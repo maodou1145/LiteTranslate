@@ -1,0 +1,84 @@
+/* 选字页样式（466 圆屏基准） */
+.root {
+  width: 466px;
+  height: 466px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #0b0b10;
+}
+.pk-bg { top: 0px; left: 0px; }
+.pk-mask { top: 0px; left: 0px; background-color: #73000000; }
+.pk-panel {
+  width: 466px;
+  height: 466px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.pk-title {
+  width: 320px;
+  height: 28px;
+  font-size: 16px;
+  color: #ffd700;
+  text-align: center;
+  margin-top: 4px;
+}
+/* 提示行（两用）：
+ * 选字模式 = 操作提示（「点一个字上屏」）
+ * 取件模式 = 人话报错（连不上时给三条自检，错误码只作末尾辅助）
+ * ⚠️ 固定 height 且始终渲染：lite 里 if 包裹的小块在 flex 容器里可能不占位，
+ *    用「空文本占位」比用 if 稳；高度控在两行内，避免挤掉下面的列表 */
+.pk-hint {
+  width: 340px;
+  height: 44px;
+  font-size: 14px;
+  color: #ffd48a;
+  text-align: center;
+  line-height: 20px;
+  margin-top: 2px;
+}
+.pk-list {
+  width: 300px;
+  height: 232px;
+  margin-top: 6px;
+}
+.pk-item {
+  width: 300px;
+  height: 40px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #2ea5a5;
+  background-color: #33163a3a;
+  margin-top: 4px;
+}
+.pk-t {
+  width: 280px;
+  height: 26px;
+  font-size: 20px;
+  color: #ffffff;
+  text-align: center;
+}
+.pk-back {
+  width: 220px;
+  height: 42px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 17px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #d4a017;
+  margin-top: 6px;
+}
+.pk-back-t {
+  width: 160px;
+  height: 20px;
+  font-size: 15px;
+  color: #c8c8d8;
+  text-align: center;
+}

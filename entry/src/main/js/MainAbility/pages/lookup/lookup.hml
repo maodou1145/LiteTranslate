@@ -1,0 +1,11 @@
+<!-- 翻译页（2026-10-03 从主页拆出）：只负责查词典/联网 + 把结果写盘 + 跳详情页。
+     本体没有菜单，只有一个加载界面（查完就跳走 / 查不到就回主菜单）-->
+<stack class="list">
+  <!-- 加载界面：查词期间显示（尺寸由 HML 注入，与主页同款做法）-->
+  <div class="loading-mask" if="{{loading}}" style="width: {{screenW}};height: {{screenH}};top: 0px;left: 0px;">
+    <image class="loading-img" src="/common/wait.png"></image>
+    <text class="loading-txt">{{loadingText}}</text>
+  </div>
+
+  <text class="toast" if="{{toastShow}}" style="top: {{toastTop}};left: {{toastLeft}};">{{toastText}}</text>
+</stack>

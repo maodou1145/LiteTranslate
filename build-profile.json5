@@ -1,0 +1,54 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "G:/p12和cer/LiteTranslate/maodou.p12",
+          "storePassword": "0000001BF4B03DE0779D895E141B9D33E737F3D32BDE5BB7E705B4D62A7705E1D0D06321B0D832D8292DFA",
+          "keyAlias": "maodou",
+          "keyPassword": "0000001BF330AC95457F41229CB26004402DB5077B19DED9886EFB5292B485260E6EEFBF57F87C2226F162",
+          "signAlg": "SHA256withECDSA",
+          "profile": "G:/系统文件存放/下载/litetranslateDebug.p7b",
+          "certpath": "G:/系统文件存放/下载/腕上词典-耄耋特供.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "compatibleSdkVersion": "4.0.0(10)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": false
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

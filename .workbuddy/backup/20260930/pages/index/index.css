@@ -1,0 +1,102 @@
+/* 手表翻译 · 页面样式（466 圆屏基准，方屏由 JS 注入实际尺寸） */
+
+/* 根容器：撑满全屏（内部子元素一律固定 px，不用百分比）*/
+.root {
+  width: 466px;
+  height: 466px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #0b0b10;
+}
+
+/* 背景层：壁纸随应用打包（轻量穿戴不支持运行时联网换图）*/
+.bg-img { top: 0px; left: 0px; }
+.bg-mask { top: 0px; left: 0px; background-color: #73000000; }
+
+/* 内容列：固定尺寸 + 居中（lite 里任何容器都要给固定 high，否则整区不渲染）*/
+.page {
+  width: 466px;
+  height: 466px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 标题 */
+.s-title {
+  width: 300px;
+  height: 26px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffd700;
+  text-align: center;
+  margin-top: 2px;
+}
+
+/* 原文：固定高度、多行可见 */
+.tr-src {
+  width: 320px;
+  height: 52px;
+  font-size: 17px;
+  color: #ffffff;
+  text-align: center;
+  line-height: 24px;
+  margin-top: 6px;
+}
+
+/* 译文：给足高度，长句换行不裁切 */
+.tr-dst {
+  width: 320px;
+  height: 96px;
+  font-size: 18px;
+  color: #9fe8ff;
+  text-align: center;
+  line-height: 26px;
+  margin-top: 4px;
+}
+
+/* 来源/状态说明（小字，也用于显示失败原因）*/
+.s-from {
+  width: 330px;
+  height: 40px;
+  font-size: 14px;
+  color: #d8d8e8;
+  text-align: center;
+  line-height: 20px;
+  margin-top: 4px;
+}
+
+/* 按钮：结构类 + 修饰类分离（lite 硬约束：不用伪类，一律独立 class）*/
+.pill {
+  width: 240px;
+  height: 44px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 22px;
+  border-width: 2px;
+  border-style: solid;
+  margin-top: 6px;
+}
+.pill-blue {
+  background-color: #16324a;
+  border-color: #34c7c7;
+}
+.pill-t {
+  width: 220px;
+  height: 24px;
+  font-size: 18px;
+  color: #ffffff;
+  text-align: center;
+}
+
+/* 轻提示（底部浮层）*/
+.toast {
+  height: 30px;
+  font-size: 14px;
+  color: #111114;
+  text-align: center;
+  background-color: #e6ffffff;
+  border-radius: 15px;
+}

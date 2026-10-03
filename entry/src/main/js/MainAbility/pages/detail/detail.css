@@ -1,0 +1,73 @@
+/* 翻译详情：CSS 照搬 Weardict show_word 的 classSelectors 原值
+ *   （.stack/.list/.words-symbols-item/.words/.section-item/.section-title/.section-text/.button-item/.button）
+ * 底色用米色 #d9c4a9（原包主题之一），正文深色；.button 尺寸照原包（70%×80），配色用磨砂 */
+.stack {
+width: 100%;
+height: 100%;
+}
+.list {
+width: 100%;
+height: 100%;
+justify-content: center;
+align-items: center;
+background-color: #d9c4a9;
+}
+.words-symbols-item {
+width: 100%;
+height: 80px;
+justify-content: center;
+align-items: flex-end;
+}
+.words {
+font-size: 38px;
+text-align: center;
+color: #1a1a1a;
+}
+.section-item {
+width: 100%;
+justify-content: flex-start;
+align-items: center;
+flex-direction: column;
+}
+.section-title {
+width: 350px;
+height: 30px;
+margin-top: 0px;
+font-size: 26px;
+color: #5080ff;
+}
+.section-text {
+width: 350px;
+font-size: 26px;
+line-height: 30px;
+color: #1a1a1a;
+}
+/* ★ 照原包：按钮**竖排**（每行一个，70% 宽居中）。
+ * 之前错写成 row → 两个 70% 并排 = 140%，必然溢出屏幕（方屏尤其明显）。*/
+.button-item {
+width: 100%;
+justify-content: flex-start;
+align-items: center;
+flex-direction: column;
+}
+.empty-item {
+width: 100%;
+height: 60px;
+}
+.button {
+width: 70%;
+height: 80px;
+margin-top: 8px;
+justify-content: center;
+align-items: center;
+background-color: #40ffffff;
+border: 2px solid #666666;
+border-radius: 40px;
+}
+.button-text {
+width: 100%;
+height: 34px;
+font-size: 26px;
+text-align: center;
+color: #ffffff;
+}

@@ -1,0 +1,74 @@
+<stack class="container" on:swipe="cancel" on:touchstart="touchStart(false)" on:touchmove="touchMove" on:touchend="touchEnd">
+    <!-- LiteTranslate 集成点③：与主页一致的壁纸背景（stack 最底层，不参与布局）-->
+    <image class="app-bg" src="/common/wall/bing.png"></image>
+    <div class="app-mask"></div>
+    <slider on:change="listenCrown" max="100" value="{{focusValue}}" min="0" ref="text"></slider>
+    <text class="text" on:longpress="pressText" style="top: {{linePos+70}}px;">{{prevLines}}\n{{nextLines}}</text>
+    <div class="text" style="height: 38px;top: {{linePos+38*lineWArr.length+70}}px;">
+        <text style="line-height:38px;">{{text}}</text>
+        <div class="text_cursor" style="opacity: {{showCursor?1:0}};margin-left: {{text.length==0?0:-2}}px;margin-right: {{text.length==0?-3:-1}}px"></div>
+        <text style="line-height:38px">{{nextText}}</text>
+    </div>
+    <text if="{{!prevLines&&!text&&nextText==constN&&!nextLines}}" class="text" style="height: 38px;top: {{linePos+38*lineWArr.length+70}}px;color: #808080;">{{prompt}}</text>
+    <image if="{{!!pinyin}}" style="width: 466px;height: 35px;top: 99px;position: absolute;" src="/common/keyboard/common/pyShadow.png"></image>
+    <input grab:click="done" class="confirm" if="{{!prevLines&&!text&&nextText==constN&&!nextLines}}" style="background-image:url('/common/keyboard/circle/confirm0.png');"></input>
+    <input grab:click="done" class="confirm" else style="background-image:url('/common/keyboard/circle/confirm.png');"></input>
+    <text if="{{!!pinyin}}" style="left: 50px;top:96px;height: 38px;color:#3895FF;position: absolute;">{{pinyin}}</text>
+    <stack class="keyContainer" grab:swipe="grabClick">
+        <image class="bar" grab:click="clickFn" grab:longpress="pressFn" grab:touchend="stopOperate" src="/common/keyboard/common/toolBar.png"></image>
+        <image style="width: 31px;height: 31px;left: 128px;top: 21px;position: absolute;" src="/common/keyboard/common/key{{keyType}}.png"></image>
+        <stack show="{{!!pinyin}}" class="bar" grab:click="expandPy">
+            <image class="container" src="/common/keyboard/common/selectBar.png"></image>
+            <list class="bar_pyList">
+                <list-item style="width: 5px;"></list-item>
+                <list-item class="bar_pyItem" style="width: {{$item.word.length*30}}px;" for="{{pyList}}">
+                    <text grab:click="clickCn($idx)">{{$item.word}}</text>
+                </list-item>
+                <list-item style="width: 40px;">
+                </list-item>
+            </list>
+            <image class="bar_shadow" src="/common/keyboard/common/shadow.png"></image>
+            <image class="bar_cover" src="/common/keyboard/common/toolCover.png"></image>
+        </stack>
+        <input class="delete" grab:click="delete" grab:longpress="pressDelete" grab:touchend="stopOperate"></input>
+        <image grab:click="click" grab:longpress="press"  grab:touchstart="touchStart(true)" grab:touchmove="touchMove" grab:touchend="touchEnd" class="keyboard" style="width: {{keyType==3?741:570}}px;left: {{keyPos}}px;opacity: {{1-aniOpacity}};" src="/common/keyboard/common/{{keyType}}.png"></image>
+        <image class="keyboard" if="{{!!aniPos}}" style="width: {{aniType==3?741:570}}px;left: {{aniPos+keyPos}}px;opacity: {{aniOpacity}};" src="/common/keyboard/common/{{aniType}}.png"></image>
+        <stack class="progress"></stack>
+        <image src="/common/keyboard/common/dot.png" class="progress_dot" style="left: {{165+(aniPos?aniDotPos:100*keyPos/(keyType==3?-275:-104))}}px;"></image>
+        <input class="btn" grab:click="clickSpace" style="left: 131px;background-image:url('/common/keyboard/circle/space.png');"></input>
+        <input class="btn" if="{{allowNewline}}" grab:click="enter" style="width: 70px;left: 265px;background-image:url('/common/keyboard/circle/enter.png');"></input>
+        <input class="btn" if="{{!allowNewline}}" grab:click="done" style="width: 70px;left: 265px;background-image:url('/common/keyboard/circle/search.png');"></input>
+    </stack>
+    <stack class="container" show="{{alertShow}}" grab:click="grabClick" grab:swipe="closeAlert"></stack>
+    <div class="alert" show="{{alertIf}}" grab:swipe="closeAlert" style="top: {{100+(alertShow?0:380)}}px;animation-name: {{alertShow?'up':'down'}};">
+        <div class="alert_bar">
+            <text style="font-size: 38px;font-family: {{font}};">{{showPy?'更多选项':'剪切板('+shearList.length+'/15)'}}</text>
+            <input class="alert_close" on:click="closeAlert"></input>
+        </div>
+        <list class="alert_list" if="{{showPy}}">
+            <!-- LiteTranslate 集成点④：本工程工具链强制 list-item 只能 1 个子节点，
+                 上游直挂 4 个 text 会编译失败，故外包一层 div（横排样式在 .alert_smallItem）-->
+            <list-item class="alert_row" for="{{pyFullList}}">
+                <div class="alert_smallItem">
+                    <text class="alert_py" grab:click="clickCn($idx*4)">{{$item[0].word}}</text>
+                    <text class="alert_py" grab:click="clickCn($idx*4+1)" style="opacity: {{1-!$item[1]}};">{{$item[1].word}}</text>
+                    <text class="alert_py" grab:click="clickCn($idx*4+2)" style="opacity: {{1-!$item[2]}};">{{$item[2].word}}</text>
+                    <text class="alert_py" grab:click="clickCn($idx*4+3)" style="opacity: {{1-!$item[3]}};">{{$item[3].word}}</text>
+                </div>
+            </list-item>
+            <list-item class="alert_smallItem">
+                <text style="font-size: 30px;color: grey;">{{pyFullList.length>0?'':'加载中,请稍后'}}</text>
+            </list-item>
+        </list>
+        <list class="alert_list" style="width: 360px;" else>
+            <list-item class="alert_item" for="{{shearList}}">
+                <text class="alert_shear" on:click="clickShear($item)">{{$item}}</text>
+            </list-item>
+            <list-item class="alert_smallItem">
+                <text style="font-size: 30px;color: grey;">长按文字区域可复制当前行</text>
+            </list-item>
+            <list-item style="height: 80px;"></list-item>
+        </list>
+    </div>
+    <text class="msg" if="{{!!msg.content}}" grab:click="closeMsg">{{ msg.content }}</text>
+</stack>

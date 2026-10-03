@@ -1,0 +1,27 @@
+<!-- 主菜单：结构照搬 Weardict home 页（stack.list > list > title-item + for 菜单项）
+     ⚠️ 加载界面与主菜单是**互斥替换**（不是叠加）——
+        叠加会遇到两个坑：① stack 子节点不认 CSS 百分比尺寸（100% 会变 0，遮罩不显示）
+        ② 层叠顺序可能与预期相反被列表盖住。互斥 + HML 注入屏幕尺寸最可靠。-->
+<stack class="list">
+  <list class="list" ref="list" onswipe="handleSwipe" if="{{!loading}}">
+    <list-item class="title-item">
+      <div class="title-item"><text class="title">翻译</text></div>
+    </list-item>
+    <list-item for="{{menu}}" class="item" onclick="handleMenu($idx)">
+      <div class="item background">
+        <image class="icon" src="{{$item.icon}}"></image>
+        <text class="text">{{$item.name}}</text>
+        <image class="right_image" src="/common/icons/ico_right.png"></image>
+      </div>
+    </list-item>
+    <list-item class="empty-item"></list-item>
+  </list>
+
+  <!-- ★ 加载界面：输入文字后先显示它（尺寸由 HML 注入，与 .page 同款做法）-->
+  <div class="loading-mask" if="{{loading}}" style="width: {{screenW}};height: {{screenH}};top: 0px;left: 0px;">
+    <image class="loading-img" src="/common/wait.png"></image>
+    <text class="loading-txt">{{loadingText}}</text>
+  </div>
+
+  <text class="toast" if="{{toastShow}}" style="top: {{toastTop}};left: {{toastLeft}};">{{toastText}}</text>
+</stack>

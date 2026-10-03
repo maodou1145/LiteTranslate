@@ -1,0 +1,98 @@
+/* 主菜单：CSS 全部照搬 Weardict home/settings 的 classSelectors 原值，一字不改
+ *   （.list/.title-item/.item/.background/.title/.text/.icon/.right_image）
+ * 唯一固定的是 .background 的背景色 = 磨砂浅灰 #40ffffff（用户选定的磨砂质感）*/
+.list {
+width: 100%;
+height: 100%;
+justify-content: center;
+align-items: center;
+background-color: #000000;
+}
+.title-item {
+width: 100%;
+height: 100px;
+justify-content: center;
+align-items: flex-end;
+}
+.item {
+width: 100%;
+height: 150px;
+justify-content: center;
+align-items: center;
+}
+/* ★ 必须显式写 flex 方向与居中：不写内容会乱排（图标被裁就是这个原因）。
+ * ⚠️ 三者总宽必须 ≤ .background 实际宽度：
+ *    方屏 .background = 408×0.9 = 367px；圆屏 = 466×0.9 = 419px。
+ *    原包 icon92+text252+right56=400 只够圆屏用，方屏会溢出裁切。
+ *    ⇒ 现在 icon 76 + text 56% + right 44：
+ *       方屏 76 + 205 + 44 = 325 ✓ ；圆屏 76 + 235 + 44 = 355 ✓ */
+.background {
+width: 90%;
+height: 140px;
+background-color: #40ffffff;
+border: 2px solid #666666;
+/* ★ 超大圆角 = 胶囊/鹅卵石形长条卡（跑道形）。
+ *   40px 是 140px 高卡片的**上限**（再大 lite 会退化成直角/渲染异常）。*/
+border-radius: 40px;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+}
+.empty-item {
+width: 100%;
+height: 80px;
+}
+.title {
+width: 100%;
+font-size: 30px;
+text-align: center;
+margin-bottom: 20px;
+color: #ffffff;
+}
+.text {
+width: 56%;
+text-align: center;
+font-size: 34px;
+color: #ffffff;
+}
+.icon {
+width: 76px;
+height: 76px;
+margin-left: 12px;
+}
+.right_image {
+width: 44px;
+height: 44px;
+margin-right: 8px;
+}
+.toast {
+width: 300px;
+height: 30px;
+font-size: 14px;
+color: #111114;
+text-align: center;
+background-color: #e6ffffff;
+border-radius: 15px;
+}
+
+/* ★ 加载界面：全屏遮罩 + 居中（wait 图标 + 文案）*/
+.loading-mask {
+width: 100%;
+height: 100%;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+background-color: #000000;
+}
+.loading-img {
+width: 108px;
+height: 100px;
+margin-bottom: 10px;
+}
+.loading-txt {
+width: 300px;
+height: 40px;
+font-size: 30px;
+color: #ffffff;
+text-align: center;
+}

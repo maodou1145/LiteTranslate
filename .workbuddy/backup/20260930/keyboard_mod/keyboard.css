@@ -1,0 +1,244 @@
+/* CrabKeyboard 圆屏键盘 · 样式
+ *
+ * ⚠️ LiteTranslate 集成点⑤（重要）：
+ *   上游是按 **lite 运行时** 的隐式 stack 语义写的 —— 在 lite 上 stack 子节点直接吃 left/top。
+ *   但本工程同一份 HAP 还要在 **非 Lite 的 wearable 运行时**（模拟器/GT 系真机走标准 ArkUI）跑，
+ *   那里 left/top 必须配 `position: absolute` 才生效。缺了它整页会塌成竖向 flex 流：
+ *   键盘图被居中裁掉两侧（Q/P 看不见），而且 keyPos 怎么变都不动 → 表现就是「键盘划不动」。
+ *   故此处给所有带 left/top 的元素统一补 `position: absolute`。
+ *   lite 运行时忽略 position（官方 MVVM 文档：不支持 position），所以真机行为不受影响。
+ */
+.container {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+}
+/* LiteTranslate 集成点③：壁纸背景层（与 pages/index 同款，466 圆屏固定尺寸） */
+.app-bg {
+    width: 466px;
+    height: 466px;
+    top: 0px;
+    left: 0px;
+    position: absolute;
+}
+.app-mask {
+    width: 466px;
+    height: 466px;
+    top: 0px;
+    left: 0px;
+    background-color: #73000000;
+    position: absolute;
+}
+.text {
+    width: 330px;
+    left: 68px;
+    line-height: 38px;
+    position: absolute;
+}
+.text_current {
+    width: 370px;
+    left: 39px;
+    height: 38px;
+    position: absolute;
+}
+.text_cursor {
+    width: 3px;
+    height: 34px;
+    background-color: #3895FF;
+}
+.confirm {
+    width: 40px;
+    height: 40px;
+    top: 70px;
+    left: 360px;
+    border-radius: 0px;
+    background-color: transparent;
+    position: absolute;
+}
+.keyContainer {
+    width: 100%;
+    height: 332px;
+    top: 134px;
+    background-color: #1C1C1C;
+    position: absolute;
+}
+.bar {
+    width: 310px;
+    height: 60px;
+    top: 5px;
+    left: 26px;
+    position: absolute;
+}
+.bar_pyList {
+    width: 260px;
+    height: 40px;
+    top: 10px;
+    left: 50px;
+    flex-direction: row;
+    background-color: transparent;
+    position: absolute;
+}
+.bar_py {
+    background-color: #404040;
+    border-radius: 15px;
+}
+.bar_pyItem {
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 5px;
+}
+.bar_shadow {
+    width: 30px;
+    height: 60px;
+    left: 280px;
+    position: absolute;
+}
+.bar_cover {
+    width: 65px;
+    height: 60px;
+    position: absolute;
+}
+.delete {
+    width: 100px;
+    height: 60px;
+    left: 341px;
+    top: 5px;
+    background-image: url('/common/keyboard/circle/delete.png');
+    background-color: transparent;
+    border-radius: 0px;
+    position: absolute;
+}
+.keyboard {
+    width: 466px;
+    height: 147px;
+    top: 70px;
+    left: 0px;
+    position: absolute;
+}
+/* .tip 左右切换提示已随平移一并移除（集成点⑪）*/
+.progress {
+    width: 124px;
+    height: 10px;
+    background-color: #303030;
+    border-radius: 10px;
+    left: 171px;
+    top: 221px;
+    position: absolute;
+}
+/* 进度点：不再随 keyPos 滑动，固定在中间（表示「左右滑动切布局」）*/
+.progress_dot {
+    width: 36px;
+    height: 22px;
+    top: 215px;
+    left: 95px;
+    position: absolute;
+}
+.btn {
+    width: 130px;
+    height: 45px;
+    top: 240px;
+    background-color: transparent;
+    border-radius: 0px;
+    position: absolute;
+}
+.alert_close {
+    width: 60px;
+    height: 60px;
+    background-color: transparent;
+    border-radius: 0px;
+    background-image: url('/common/keyboard/common/close.png');
+}
+.alert_bar {
+    width: 100%;
+    height: 100px;
+    margin-bottom: -10px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.alert {
+    width: 400px;
+    height: 420px;
+    margin-left: 33px;
+    border-radius: 40px;
+    background-color: #212121;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    animation-duration: 280ms;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+    position: absolute;
+}
+@keyframes up {
+    from {
+        transform: translateY(380px);
+    }
+    to {
+        transform: translateY(0px);
+    }
+}
+@keyframes down {
+    from {
+        transform: translateY(-380px);
+    }
+    to {
+        transform: translateY(0px);
+    }
+}
+.alert_list {
+    width: 340px;
+    height: 290px;
+    background-color: transparent;
+}
+.alert_item {
+    width: 100%;
+    height: 75px;
+    align-items: center;
+}
+.alert_shear {
+    width: 100%;
+    height: 70px;
+    text-align: left;
+    padding: 0px 10px;
+    background-color: #353535;
+    color: #d9d9d9;
+    border-radius: 20px;
+}
+.alert_smallItem {
+    width: 100%;
+    height: 83px;
+    justify-content: space-between;
+    align-items: center;
+}
+/* LiteTranslate 集成点④：list-item 的单一子节点外壳（承高，内部仍横排） */
+.alert_row {
+    width: 100%;
+    height: 83px;
+}
+.alert_py {
+    width: 80px;
+    text-align: center;
+    height: 76px;
+    color: #d9d9d9;
+    line-height: 32px;
+    background-color: #353535;
+    border-radius: 20px;
+}
+.msg {
+    width: 320px;
+    height: 70px;
+    left: 73px;
+    top: 350px;
+    background-color: #f7383838;
+    border-radius: 35px;
+    text-align: center;
+    font-size: 30px;
+    position: absolute;
+}

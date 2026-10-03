@@ -1,0 +1,41 @@
+<!-- 手表翻译 · 主页面（单屏：原文 → 译文 → 操作按钮） -->
+<stack class="root" style="width: {{screenW}};height: {{screenH}};">
+  <image class="bg-img" style="width: {{screenW}};height: {{screenH}};top: 0px;left: 0px;" src="/common/wall/bing.png"></image>
+  <div class="bg-mask" style="width: {{screenW}};height: {{screenH}};top: 0px;left: 0px;"></div>
+
+  <div class="page">
+    <text class="s-title">翻译</text>
+
+    <!-- 原文（键盘页输入后回填）-->
+    <text class="tr-src">{{trSrc}}</text>
+
+    <!-- 译文（联网/本地翻译结果）-->
+    <text class="tr-dst">{{trDst}}</text>
+
+    <!-- 来源说明：方向 / 有道词典 / 整句翻译 / 本地词库 / 失败原因 -->
+    <text class="s-from">{{trInfo}}</text>
+
+    <!-- 打开自研键盘输入（中文支持拼音 + 候选选字）-->
+    <div class="pill pill-blue" onclick="openTrInput">
+      <text class="pill-t">输入文字</text>
+    </div>
+
+    <!-- 联网 ↔ 本地 切换（选择会记住）-->
+    <div class="pill pill-blue" onclick="toggleTrMode">
+      <text class="pill-t">模式 · {{trModeLabel}}</text>
+    </div>
+
+    <!-- 用当前原文重新翻译一次 -->
+    <div class="pill pill-blue" onclick="retranslate">
+      <text class="pill-t">重新翻译</text>
+    </div>
+
+    <!-- 清空，方便翻下一句 -->
+    <div class="pill pill-blue" onclick="back">
+      <text class="pill-t">清空</text>
+    </div>
+  </div>
+
+  <!-- 轻提示 -->
+  <text class="toast" if="{{toastShow}}" style="top: {{toastTop}};">{{toastText}}</text>
+</stack>
