@@ -6,12 +6,12 @@
         "type": "HarmonyOS",
         "material": {
           "storeFile": "G:/p12和cer/LiteTranslate/maodou.p12",
-          "storePassword": "0000001BF4B03DE0779D895E141B9D33E737F3D32BDE5BB7E705B4D62A7705E1D0D06321B0D832D8292DFA",
+          "storePassword": "0000001B29D6A5B2570785216D27789E3B8829C754D609361DD7A7A001CAC50B8130F97AAB341F75D4F0D9",
           "keyAlias": "maodou",
-          "keyPassword": "0000001BF330AC95457F41229CB26004402DB5077B19DED9886EFB5292B485260E6EEFBF57F87C2226F162",
+          "keyPassword": "0000001B0961CD1E87FDB839B0B5B503E482F3DAEA4F734EDA42EE6B21EF5D104CAE99D11F9B7948470E32",
           "signAlg": "SHA256withECDSA",
-          "profile": "G:/系统文件存放/下载/litetranslateDebug.p7b",
-          "certpath": "G:/系统文件存放/下载/腕上词典-耄耋特供.cer"
+          "profile": "G:/系统文件存放/下载/litetranslateDebug (1).p7b",
+          "certpath": "G:/系统文件存放/下载/腕上词典.cer"
         }
       }
     ],
@@ -19,7 +19,12 @@
       {
         "name": "default",
         "compatibleSdkVersion": "4.0.0(10)",
+        "targetSdkVersion": "4.0.0(10)",
         "runtimeOS": "HarmonyOS",
+        /* ★★★ 关键：product 必须**引用**签名配置，否则 hvigor 会跳过签名
+         *   （日志表现为 `No signingConfig found`，
+         *     SignHap 任务空跑、entry-default-signed.hap 根本不生成）。✓ */
+        "signingConfig": "default",
         "buildOption": {
           "strictMode": {
             "caseSensitiveCheck": true,
