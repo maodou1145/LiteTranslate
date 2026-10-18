@@ -60,13 +60,13 @@ export default {
         themeIndex: 0
     },
     onInit() {
-        console.log('[LT] show_word:onInit');
+        console.log('[LT] 结果页:初始化');
         this.getBackgroundSettings();
         this.getThemeType();
         common.getParams(this, () => {
-            console.log('[LT] show_word:params result=' + (this.result ? (this.result.preview != undefined ? ('multi n=' + (this.result.data ? this.result.data.length : 0)) : ('word=' + this.result.words)) : 'null') +
+            console.log('[LT] 结果页:参数 结果=' + (this.result ? (this.result.preview != undefined ? ('候选 数量=' + (this.result.data ? this.result.data.length : 0)) : ('词=' + this.result.words)) : 'null') +
                 ' searchType=' + this.searchType + ' chineseWord=' + this.chineseWord);
-            if (this.result == null) { console.log('[LT] show_word:result null → 空结果'); return; }
+            if (this.result == null) { console.log('[LT] 结果页:结果为空'); return; }
             if (this.result.preview != undefined) {
                 this.getMultiData();
                 this.getWordBookData(false);
@@ -78,14 +78,14 @@ export default {
         });
     },
     onShow() {
-        console.log('[LT] show_word:onShow');
+        console.log('[LT] 结果页:显示');
         if (this.result == null) {
             this.showEmptyUI();
         } else if (this.result.preview != undefined) {
-            console.log('[LT] show_word:showMultiUI');
+            console.log('[LT] 结果页:显示候选列表');
             this.showMultiUI();
         } else if (this.result.preview == undefined) {
-            console.log('[LT] show_word:getDictData word=' + this.result.words);
+            console.log('[LT] 结果页:取词典数据 词=' + this.result.words);
             this.getDictData();
             this.getWordBookData();
             this.showMainUI();

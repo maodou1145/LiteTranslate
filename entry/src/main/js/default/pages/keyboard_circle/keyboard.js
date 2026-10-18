@@ -112,7 +112,7 @@ export default {
         }
     },
     onInit() {
-        console.log('[LT] kb:init keyType=' + this.keyType + ' targetPage=' + this.targetPage + ' targetKey=' + this.targetKey);
+        console.log('[LT] 键盘:初始化 模式=' + this.keyType + ' 目标页=' + this.targetPage + ' 回填字段=' + this.targetKey);
         Device.getInfo({
             success:(data)=>{
                 if (data.apiVersion>=12){
@@ -158,7 +158,7 @@ export default {
         }
     },
     cancel(e={type:'click'}){
-        console.log('[LT] kb:cancel dir=' + e.direction + ' type=' + e.type);
+        console.log('[LT] 键盘:取消 方向=' + e.direction + ' 类型=' + e.type);
         if (e.direction=='right'||e.type=='click'){
             if (this.msg.timer) {
                 let obj=new Object();
@@ -201,7 +201,7 @@ export default {
                 fail:function(){}
             });
         } catch(e) {};
-        console.log('[LT] kb:done text=[' + obj[this.targetKey] + '] → ' + this.targetPage);
+        console.log('[LT] 键盘:完成 文本=[' + obj[this.targetKey] + '] -> 目标页 ' + this.targetPage);
         Router.replace({
             uri:this.targetPage,
             params:obj

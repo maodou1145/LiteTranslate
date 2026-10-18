@@ -26,7 +26,7 @@ let clickObj = {
          *   所以 targetPage 直接指向 search_word，回填字段名 = kw。
          *   ⚠️ lite 上 router params 注入在部分设备会失效 ⇒ 键盘 data 里已经填了同款默认值，
          *      两边一致，即使 params 丢了也能正常跳转。 */
-        console.log('[LT] home:search click isRect=' + IS_RECT + ' → ' + kbPage());
+        console.log('[LT] 首页:点击搜索 方屏=' + IS_RECT + ' -> 键盘页 ' + kbPage());
         router.push({
             uri: kbPage(),
             params: {
@@ -46,7 +46,7 @@ let clickObj = {
      *   键盘必须用 keyType:0 —— 螃蟹键盘在中文模式下字母只进拼音缓冲，
      *   所以「输英文」和「输中文」不能用同一个入口。 */
     searchCn() {
-        console.log('[LT] home:searchCn click isRect=' + IS_RECT + ' → ' + kbPage());
+        console.log('[LT] 首页:点击中文查词 方屏=' + IS_RECT + ' -> 键盘页 ' + kbPage());
         router.push({
             uri: kbPage(),
             params: {
@@ -63,25 +63,25 @@ let clickObj = {
         })
     },
     about() {
-        console.log('[LT] home:about click');
+        console.log('[LT] 首页:点击关于');
         router.push({
             uri: 'pages/about/about',
         })
     },
     wordbook() {
-        console.log('[LT] home:wordbook click');
+        console.log('[LT] 首页:点击单词笔记');
         router.push({
             uri: 'pages/wordbook/wordbook',
         })
     },
     history() {
-        console.log('[LT] home:history click');
+        console.log('[LT] 首页:点击搜索历史');
         router.push({
             uri: 'pages/history/history',
         })
     },
     settings() {
-        console.log('[LT] home:settings click');
+        console.log('[LT] 首页:点击词典设置');
         router.push({
             uri: 'pages/settings/settings',
         })
@@ -124,14 +124,14 @@ export default {
                 SCREEN_W = w;
                 SCREEN_H = h;
                 IS_RECT = rect;
-                console.log('[LT] home:device w=' + w + ' h=' + h + ' shape=' + d.screenShape + ' api=' + d.apiVersion);
+                console.log('[LT] 首页:屏幕 宽=' + w + ' 高=' + h + ' 形态=' + d.screenShape + ' API=' + d.apiVersion);
                 /* 菜单条 = 屏宽 - 46（圆表 420 / 方表 362） */
                 this.screenW = w;
                 this.screenH = h;
                 this.barW = w - 46;
             },
             fail: (e, code) => {
-                console.log('[LT] home:device getInfo FAILED code=' + code + ' → 兜底 466 圆表');
+                console.log('[LT] 首页:读屏幕信息失败 码=' + code + ' -> 兜底 466 圆表');
             }
         });
     },
@@ -148,18 +148,18 @@ export default {
         });
     },
     onInit() {
-        console.log('[LT] home:onInit');
+        console.log('[LT] 首页:初始化');
         this.applyScreen();
         this.getBackgroundSettings();
     },
     onShow() {
-        console.log('[LT] home:onShow');
+        console.log('[LT] 首页:显示');
         if (this.$refs.list.rotation) {
             this.$refs.list.rotation();
         }
     },
     onHide() {
-        console.log('[LT] home:onHide');
+        console.log('[LT] 首页:隐藏');
         if (this.$refs.list.rotation) {
             this.$refs.list.rotation({
                 focus: false
@@ -168,7 +168,7 @@ export default {
     },
     onswipe(e) {
         if (e.direction == "right" && e.distance >= 150) {
-            console.log('[LT] home:swipe right → terminate');
+            console.log('[LT] 首页:右滑退出');
             app.terminate();
         }
     }

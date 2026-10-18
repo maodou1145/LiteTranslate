@@ -111,13 +111,13 @@ export default {
             var that0 = this;
             var afterMap = function (data) {
                 that0.getDictMap(data);
-                console.log('[LT] map loaded, keys=' + Object.keys(dict_map || {}).length + ' wantType=' + that0.wantType + ' word=' + that0.searchWord);
+                console.log('[LT] 查词:地图已加载 键数=' + Object.keys(dict_map || {}).length + ' 方向=' + that0.wantType + ' 词=' + that0.searchWord);
                 setTimeout(function () {
                     that0.searchWordProcess();
                 }, 5);
             };
-            console.log('[LT] search_word onInit wantType=' + this.wantType + ' word=' + this.searchWord +
-                ' searchType=' + this.searchType + ' internal_uri=[' + internal_uri + ']');
+            console.log('[LT] 查词:页面初始化 方向=' + this.wantType + ' 词=' + this.searchWord +
+                ' 库=' + this.searchType + ' 词典路径=[' + internal_uri + ']');
             if (this.wantType == "english") {
                 this.readNormalText(internal_uri + searching_file + "_" + this.searchWord[0] + "_map.bin", afterMap);
             } else if (this.wantType == "chinese") {
@@ -132,18 +132,18 @@ export default {
         dict_map = null;
     },
     searchWordProcess() {
-        console.log('[LT] searchWordProcess start wantType=' + this.wantType);
+        console.log('[LT] 查词:开始 方向=' + this.wantType);
         if (this.wantType == 'chinese') {
             this.resetChineseSearchState();
             chineseResult.words = this.searchWord;
             chineseResult.type = this.searchType;
-            console.log('[LT] cn:prepareDir ' + this.searchType + '/' + this.searchWord);
+            console.log('[LT] 查词:中文-准备目录 ' + this.searchType + '/' + this.searchWord);
             this.prepareChineseResultDir(() => {
-                console.log('[LT] cn:prepareDir done, firstFile=' + chineseSearchFileMap[chineseSearchFileIndex]);
+                console.log('[LT] 查词:中文-目录就绪 首个文件=' + chineseSearchFileMap[chineseSearchFileIndex]);
                 this.searchChineseWordProcess1();
             });
         } else if (this.wantType == 'english') {
-            console.log('[LT] en:start');
+            console.log('[LT] 查词:英文-开始');
             this.searchEnglishWordProcess1();
         }
     },
@@ -306,10 +306,10 @@ export default {
     searchChineseWordProcess1() {
         let process_list = this.objectGetValues(dict_map);
         process_list = [].concat.apply([], process_list);
-        console.log('[LT] cn:p1 file=' + chineseSearchFileMap[chineseSearchFileIndex] + ' blocks=' + process_list.length);
+        console.log('[LT] 查词:中文-文件=' + chineseSearchFileMap[chineseSearchFileIndex] + ' 块数=' + process_list.length);
         if (!process_list.length) {
             /* ★ 空表兜底：别再往下一层传，否则 process_list[0][0] 直接抛错、异常被吞、永久卡死 */
-            console.log('[LT] cn:p1 empty blocks, skip to next file');
+            console.log('[LT] 查词:中文-该文件无块，跳到下一个');
             this.chineseNextFile();
             return;
         }
@@ -318,7 +318,7 @@ export default {
     chineseNextFile() {
         if (chineseSearchFileIndex != 25) {
             chineseSearchFileIndex++;
-            console.log('[LT] cn:nextFile ' + chineseSearchFileMap[chineseSearchFileIndex]);
+            console.log('[LT] 查词:中文-下一个文件 ' + chineseSearchFileMap[chineseSearchFileIndex]);
             this.readNormalText(internal_uri + searching_file + "_" + chineseSearchFileMap[chineseSearchFileIndex] + "_map.bin", (data) => {
                 this.getDictMap(data);
                 setTimeout(() => {
@@ -326,12 +326,12 @@ export default {
                 }, 5)
             });
         } else if (chineseCurrentCount == 0) {
-            console.log('[LT] cn:null (no hit after all files)');
+            console.log('[LT] 查词:中文-全部扫完仍无结果');
             setTimeout(() => {
                 this.searchChineseResultNullFunc();
             }, 5)
         } else {
-            console.log('[LT] cn:done at last file, count=' + chineseCurrentCount);
+            console.log('[LT] 查词:中文-最后一个文件收尾 命中=' + chineseCurrentCount);
             setTimeout(() => {
                 this.searchChineseCompleted();
             }, 5)
@@ -339,11 +339,11 @@ export default {
     },
     searchChineseWordProcess2(process_list, length, index) {
         if (!process_list || !process_list[index]) {
-            console.log('[LT] cn:p2 bad index ' + index + '/' + length + ' → nextFile');
+            console.log('[LT] 查词:中文-块索引越界 ' + index + '/' + length + ' -> 下一个文件');
             this.chineseNextFile();
             return;
         }
-        console.log('[LT] cn:p2 block ' + (index + 1) + '/' + length + ' hits=' + chineseCurrentCount);
+        console.log('[LT] 查词:中文-扫描块 ' + (index + 1) + '/' + length + ' 已命中=' + chineseCurrentCount);
         this.readDictText(internal_uri + searching_file + ".bin", process_list[index][0], process_list[index][1], this.searchChineseWordProcess3, {
             process_list: process_list, length: length, index: index
         });
@@ -394,13 +394,13 @@ export default {
          *   ⇒ 等待超过 3 秒就强制收尾。*/
         if (chinesePendingWriteCount > 0) {
             chineseWaitingForWrites = true;
-            console.log('[LT] cn:waitWrites pending=' + chinesePendingWriteCount + ' (3s 强制收尾)');
+            console.log('[LT] 查词:中文-等待写入 待完成=' + chinesePendingWriteCount + '（3 秒后强制收尾）');
             if (!this._cnWaitTimer) {
                 var thatW = this;
                 this._cnWaitTimer = setTimeout(function () {
                     thatW._cnWaitTimer = null;
                     if (chineseWaitingForWrites) {
-                        console.log('[LT] cn:waitWrites timeout, force done. pending=' + chinesePendingWriteCount);
+                        console.log('[LT] 查词:中文-等待写入超时，强制收尾 待完成=' + chinesePendingWriteCount);
                         chinesePendingWriteCount = 0;
                         chineseWaitingForWrites = false;
                         thatW.searchChineseCompleted();
@@ -410,7 +410,7 @@ export default {
             return;
         }
         if (this._cnWaitTimer) { clearTimeout(this._cnWaitTimer); this._cnWaitTimer = null; }
-        console.log('[LT] cn:completed count=' + chineseResult.data.length);
+        console.log('[LT] 查词:中文-完成 结果数=' + chineseResult.data.length);
         if (chineseResult.data.length == 0) {
             this.searchChineseResultNullFunc();
             return;
