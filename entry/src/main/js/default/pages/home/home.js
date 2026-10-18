@@ -145,6 +145,26 @@ export default {
         if (this.$refs.list.rotation) {
             this.$refs.list.rotation();
         }
+        /* ★ 实测坐标（2026-10-18）：偏右这件事已经猜了三轮，不再猜了。
+         *   直接把菜单条的真实 x 打出来：
+         *     期望 x ≈ (screenW - barW) / 2   （圆表 23 / 方表 23）
+         *   x 明显大于期望值 ⇒ 容器起点偏右（list-item 内边距 / 滚动条占位）
+         *   x ≈ 0 ⇒ 菜单条从最左边开始（居中没生效，内容超宽可横拖）*/
+        var that = this;
+        setTimeout(function () {
+            try {
+                var r = that.$refs.bar;
+                var el = (r && r.length) ? r[0] : r;
+                if (el && el.getPosition) {
+                    var p = el.getPosition();
+                    var want = Math.floor((that.screenW - that.barW) / 2);
+                    console.log('[LT] 首页:菜单条实际 x=' + p.x + ' y=' + p.y +
+                        ' | 期望 x=' + want + ' | 屏宽=' + that.screenW + ' 条宽=' + that.barW);
+                } else {
+                    console.log('[LT] 首页:拿不到菜单条位置');
+                }
+            } catch (e) {}
+        }, 600);
     },
     onHide() {
         console.log('[LT] 首页:隐藏');

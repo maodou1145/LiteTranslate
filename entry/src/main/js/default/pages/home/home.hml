@@ -1,12 +1,12 @@
 <stack class="list" style="width: {{screenW}}px; height: {{screenH}}px;">
     <list class="list" on:swipe="onswipe" ref="list" style="width: {{screenW}}px; height: {{screenH}}px;">
-        <list-item class="title-item" style="width: {{screenW}}px;">
-            <div class="title-item" style="width: {{screenW}}px;">
-                <text class="title" style="width: {{screenW}}px;">腕上词典</text>
+        <list-item class="title-item">
+            <div class="title-item">
+                <text class="title" style="width: {{barW}}px;">腕上词典</text>
             </div>
         </list-item>
-        <list-item class="item" for="{{ list }}" style="width: {{screenW}}px;" @click="$item.click">
-            <stack class="background" style="width: {{barW}}px; height: 140px; background-color : {{ RounderBackgroundValue.background }}; border-radius : {{ RounderBackgroundValue.radius }};">
+        <list-item class="item" for="{{ list }}" @click="$item.click">
+            <stack class="background" ref="bar" style="width: {{barW}}px; height: 140px; background-color : {{ RounderBackgroundValue.background }}; border-radius : {{ RounderBackgroundValue.radius }};">
                 <image class="icon" src="{{ $item.icon }}"
                        style="left: {{padW}}px; top: 28px; width: 84px; height: 84px;"></image>
                 <text class="text"
@@ -15,6 +15,6 @@
                        style="left: {{barW - padW - 44}}px; top: 48px; width: 44px; height: 44px;"></image>
             </stack>
         </list-item>
-        <list-item class="empty-item" style="width: {{screenW}}px;"></list-item>
+        <list-item class="empty-item"></list-item>
     </list>
 </stack>
