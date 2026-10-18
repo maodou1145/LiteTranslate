@@ -1,67 +1,69 @@
+/*
+ * home.css —— 首页菜单
+ *
+ * ⚠️⚠️ 铁律：lite 不支持百分比宽高（width: 100% / 90%）。
+ *   原版全用百分比 ⇒ 容器按内容撑开、整条菜单比屏幕宽
+ *   ⇒ 图标被左边缘裁掉、右侧箭头贴死右边（2026-10-18 用户截图实测）。
+ *   ⇒ **一律写死像素**，按目标屏 466×466（GT3 圆屏）。
+ *   本工程全站 toast 居中也是 `(466 - w) / 2`，说明目标宽就是 466。
+ */
 .list {
-    width: 100%;
-    height: 100%;
+    width: 466px;
+    height: 466px;
     justify-content: center;
     align-items: center;
 }
 
 .title-item {
-    width: 100%;
+    width: 466px;
     height: 100px;
     justify-content: center;
     align-items: flex-end;
 }
 
-.sub-list {
-    width: 100%;
-    justify-content: center;
-    align-content: center;
-    flex-direction: column;
-}
-
 .item {
-    width: 100%;
+    width: 466px;
     height: 150px;
     justify-content: center;
     align-items: center;
 }
 
+/* 菜单条：420 = 466 - 两侧各 23，圆屏中部可用宽度 */
 .background {
-    width: 90%;
+    width: 420px;
     height: 140px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
 }
 
 .empty-item {
-    width: 100%;
+    width: 466px;
     height: 80px;
 }
 
 .title {
-    width: 100%;
+    width: 466px;
     font-size: 30px;
     text-align: center;
     margin-bottom: 20px;
 }
 
+/* 88 + 12 + 200 + 12 + 48 = 360，在 420 里居中 ⇒ 左右各 30 */
+.icon {
+    width: 88px;
+    height: 88px;
+    margin-right: 12px;
+}
+
 .text {
-    width: 252px;
+    width: 200px;
     text-align: center;
     font-size: 38px;
 }
 
-.image {
+.right_image {
     width: 48px;
     height: 48px;
-    margin-right: 20px;
-}
-
-.right_image {
-    width: 56px;
-    height: 56px;
-    margin-top: 5px;
-}
-
-.icon {
-    width: 92px;
-    height: 92px;
+    margin-left: 12px;
 }

@@ -22,7 +22,8 @@
         "icon": "$media:icon",
         "label": "$string:entry_MainAbility",
         "name": "default",
-        "type": "page"}
+        "type": "page"
+      }
     ],
     "distro": {
       "moduleType": "entry",
@@ -40,7 +41,9 @@
           "pages/wordbook/wordbook",
           "pages/home/home",
           "pages/search_word/search_word",
-          "pages/show_word/show_word"
+          "pages/show_word/show_word",
+          "pages/keyboard_circle/keyboard",
+          "pages/keyboard_rect/keyboard"
         ],
         "name": "default"
       }

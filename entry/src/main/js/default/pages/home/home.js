@@ -8,8 +8,23 @@ function getIconPath(name) {
 
 let clickObj = {
     search() {
+        /* ★ 改用螃蟹键盘（crabKeyboard）输入。
+         *   键盘完成时 `Router.replace(targetPage, {targetKey: text})` 回填，
+         *   所以 targetPage 直接指向 search_word，回填字段名 = kw。
+         *   ⚠️ lite 上 router params 注入在部分设备会失效 ⇒ 键盘 data 里已经填了同款默认值，
+         *      两边一致，即使 params 丢了也能正常跳转。 */
         router.push({
-            uri: 'pages/search_keyboard/english/english',
+            uri: 'pages/keyboard_circle/keyboard',
+            params: {
+                targetPage: '/pages/search_word/search_word',
+                backPage: '/pages/home/home',
+                targetKey: 'kw',
+                prompt: '输入单词',
+                maxLen: 30,
+                forbidden: ' ',
+                allowNewline: false,
+                keyType: 1
+            }
         })
     },
     about() {

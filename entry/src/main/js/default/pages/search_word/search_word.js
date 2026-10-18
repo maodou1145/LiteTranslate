@@ -74,6 +74,19 @@ export default {
     },
     onInit() {
         common.getParams(this, () => {
+            /* ★ 螃蟹键盘回填兜底（2026-10-18）：
+             *   键盘完成时只保证回填 targetKey（这里叫 kw），
+             *   其余参数（searchType / wantType / moveY）若因 router params 注入失效而丢失，
+             *   就用下面的默认值补齐 —— 否则 this.searchWord[0] 会直接抛错、页面黑屏。
+             *   连词都没有 ⇒ 退回上一页（home），不硬跑。 */
+            if (!this.searchWord && this.kw) { this.searchWord = this.kw; }
+            if (!this.searchType) { this.searchType = 'a'; }
+            if (!this.wantType) { this.wantType = 'english'; }
+            if (this.moveY === undefined) { this.moveY = -1; }
+            if (!this.searchWord) {
+                router.back();
+                return;
+            }
             KeepLight(true);
             if (this.wantType == "english") this.searchWord = this.searchWord.toLowerCase();
             searching_file = "dic_" + this.searchType;
