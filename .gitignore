@@ -28,3 +28,9 @@ local.properties
 .DS_Store
 Thumbs.db
 *.log
+
+# 构建产物与本地备份（不进仓库：体积大，且备份可用 git bundle / 本地目录）
+_packages/
+.workbuddy/backup/
+.tmp_ref/
+.tmp_icons/

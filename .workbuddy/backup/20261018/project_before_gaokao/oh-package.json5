@@ -1,8 +1,0 @@
-{
-  "modelVersion": "6.1.1",
-  "description": "手表翻译（LiteTranslate）—— Lite Wearable 上的中英互译小应用：自带螃蟹键盘（crabKeyboard）输入 + 联网/离线双模式翻译。",
-  "dependencies": {
-  },
-  "devDependencies": {
-  }
-}
