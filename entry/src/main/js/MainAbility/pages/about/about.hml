@@ -36,30 +36,6 @@
         </div>
       </div>
     </list-item>
-    <list-item class="item">
-      <div class="item background">
-        <div class="text_container">
-          <text class="settings_text">英汉词库</text>
-          <text class="settings_tips">收录 {{dictRows}} 词</text>
-        </div>
-      </div>
-    </list-item>
-    <list-item class="item">
-      <div class="item background">
-        <div class="text_container">
-          <text class="settings_text">中文反查</text>
-          <text class="settings_tips">收录 {{cnRows}} 词</text>
-        </div>
-      </div>
-    </list-item>
-    <list-item class="item">
-      <div class="item background">
-        <div class="text_container">
-          <text class="settings_text">屏幕适配</text>
-          <text class="settings_tips">{{screenInfo}}</text>
-        </div>
-      </div>
-    </list-item>
     <list-item class="item" onclick="goBack">
       <div class="item background">
         <div class="tc-icon">

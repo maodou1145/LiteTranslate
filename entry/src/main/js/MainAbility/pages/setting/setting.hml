@@ -4,22 +4,12 @@
     <list-item class="title-item">
       <div class="title-item"><text class="title">词典设置</text></div>
     </list-item>
-    <list-item class="item" onclick="pickNet">
+    <list-item class="item">
       <div class="item background">
         <div class="text_container">
-          <text class="settings_text">联网模式</text>
-          <text class="settings_tips">有道词典，多义项</text>
+          <text class="settings_text">翻译模式</text>
+          <text class="settings_tips">本地词库已启用 · 离线可用</text>
         </div>
-        <switch class="switch" checked="{{isNet}}"></switch>
-      </div>
-    </list-item>
-    <list-item class="item" onclick="pickLocal">
-      <div class="item background">
-        <div class="text_container">
-          <text class="settings_text">本地模式</text>
-          <text class="settings_tips">内置词库，完全离线</text>
-        </div>
-        <switch class="switch" checked="{{isLocal}}"></switch>
       </div>
     </list-item>
     <list-item class="item" onclick="goBack">

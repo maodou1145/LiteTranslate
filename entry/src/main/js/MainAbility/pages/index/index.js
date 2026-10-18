@@ -43,6 +43,10 @@ export default {
   },
 
   onInit: function () {
+    /* ★ 不再需要 imports 注册了 ✓
+     *   各页/模块**直接 `import xxx from '@system.xxx'`** ✓
+     *   —— 键盘（lookupDictV5.js）就是这么写的 ✓ 实测可靠 ✓
+     *   （先前绕的 requireNative + $app.setImports 一套已废弃 ✗ 反而引入多个 bug ✗）*/
     this.applyMetrics();
   },
 

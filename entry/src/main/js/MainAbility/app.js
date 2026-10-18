@@ -11,7 +11,24 @@
  * 注意：应用级状态只在**本次运行**内有效（进程结束即消失），
  *      所以文件仍作为「重启后恢复」的辅助通道 —— 写失败也不影响本次使用。
  */
+/* ★★★ 官方 imports 机制（照 hmlitewearable_devdemo 的 app.js ✓）
+ *   入口页 onInit 里调 `$app.setImports({ file: requireNative("system.file"), ... })`
+ *   各页用 `$app.getImports().file.readText(...)` 读文件 ✓
+ *
+ *   为什么必须这样：lite 真机上 `import file from '@system.file'` 拿到的模块**不可靠**
+ *   （预览器能读、真机读不到 —— 本项目实测多次 ✗）。
+ *   官方 demo 全程用 `requireNative("system.xxx")` + `$app.getImports()` ✓ 这是正路 ✓
+ */
+const imports = {};
+
 export default {
+    setImports: function (o) {
+        for (const k in o) { imports[k] = o[k]; }
+    },
+    getImports: function () {
+        return imports;
+    },
+
     /* ★ 翻译模式：'net' 联网 / 'local' 本地 / **'' 未设置**
      *
      * ⚠️⚠️ 这里必须是空串，**不能写 'net'**！
@@ -22,7 +39,7 @@ export default {
     trMode: '',
 
     onCreate() {
-        console.info('WristDict Application onCreate');
+        console.info('LiteTranslate Application onCreate');
     },
     onDestroy() {
         console.info('WristDict Application onDestroy');

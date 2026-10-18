@@ -1,0 +1,97 @@
+/* 词典设置：CSS 全部照搬 Weardict settings 的 classSelectors 原值
+ *   （.list/.title-item/.item/.background/.title/.text_container/.settings_text/.settings_tips/.right_image）
+ * .background 固定磨砂浅灰 #40ffffff + 细亮边 */
+/* 照原包 settings 的 .container：flex-start（用 center 时内容超高会把标题裁掉）*/
+.list {
+width: 100%;
+height: 100%;
+justify-content: flex-start;
+align-items: center;
+background-color: #000000;
+}
+/* 标题行（原包 settings 写法）：标题居中 */
+.title-item {
+width: 100%;
+height: 100px;
+justify-content: flex-start;
+align-items: center;
+flex-direction: column;
+}
+.title-tips {
+width: 100%;
+color: #808080;
+font-size: 26px;
+text-align: center;
+}
+.item {
+width: 100%;
+height: 150px;
+justify-content: center;
+align-items: center;
+}
+/* ★ 显式写 flex（不写内容会乱排）*/
+.background {
+width: 90%;
+height: 140px;
+background-color: #40ffffff;
+border: 2px solid #666666;
+/* ★ 超大圆角 = 胶囊/鹅卵石形长条卡（跑道形）。
+ *   40px 是 140px 高卡片的**上限**（再大 lite 会退化成直角/渲染异常），
+ *   视觉上已接近两端切圆的跑道形。*/
+border-radius: 40px;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+}
+.empty-item {
+width: 100%;
+height: 80px;
+}
+.title {
+width: 100%;
+font-size: 30px;
+text-align: center;
+margin-bottom: 20px;
+color: #ffffff;
+}
+/* ★ 照原包 **wordbook** 的写法：宽 100%、无 margin-left。
+ *   （原包 settings 用的是 width:70% + margin-left:40px —— 那是**为右侧图标/开关留位置**的；
+ *     本页多数行没有右侧元素，套 settings 那套会把文字推向右边 → 看着不居中）*/
+.text_container {
+height: 100%;
+width: 100%;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+/* 只有「返回主页」这一行右侧有左箭头，才用带偏移的变体（= 原包 settings 的值）
+ * ⚠️ 必须用**独立类名**：lite 的 CSS **不支持复合选择器** `.a.b` ——
+ *    写了会直接报 `00308018 Unknown Error: The '.a.b' selector is not supported` 而 BUILD FAILED。*/
+.tc-icon {
+height: 100%;
+width: 62%;        /* 62% + right_image 44 在方屏也放得下 */
+justify-content: center;
+align-items: center;
+flex-direction: column;
+margin-left: 16px;
+}
+.settings_text {
+width: 100%;       /* ⚠️ 必须给宽度：不给则按内容宽度撑出去 → 长文案（如「屏幕 圆表454×454 已修正」）
+                    *    左右两头都会被卡片裁掉（真机实测：只剩「幕 圆表454×454 已修」）*/
+font-size: 34px;
+text-align: center;
+color: #ffffff;
+}
+/* ⚠️ 必须给宽度 + 居中：否则长文案会按内容宽度撑出去、被卡片裁掉 */
+.settings_tips {
+width: 100%;
+color: #808080;
+font-size: 26px;
+margin-top: 4px;
+text-align: center;
+}
+.right_image {
+width: 44px;
+height: 44px;
+margin-right: 8px;
+}

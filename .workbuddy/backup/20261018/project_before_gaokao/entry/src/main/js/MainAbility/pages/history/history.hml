@@ -1,0 +1,26 @@
+<!-- 搜索历史：结构原样照搬 Weardict wordbook 页（标题+计数 / for 列表 / 空状态带图）-->
+<stack class="list">
+  <div class="list">
+    <list class="list" ref="list" onswipe="handleSwipe">
+      <list-item class="title-item">
+        <div class="title-item">
+          <text class="title">搜索历史</text>
+          <text class="title-tips">共 {{count}} 条</text>
+        </div>
+      </list-item>
+      <list-item for="{{rows}}" class="item" onclick="pick($idx)">
+        <div class="item background">
+          <text class="word">{{$item.s}}</text>
+          <text class="part_mean">{{$item.d}}</text>
+        </div>
+      </list-item>
+      <list-item if="{{empty}}" class="empty-item">
+        <div class="empty-item">
+          <image class="no_result" src="/common/noresult.png"></image>
+          <text>还没有记录噢</text>
+        </div>
+      </list-item>
+      <list-item if="{{!empty}}" class="item" style="height: 80px;"></list-item>
+    </list>
+  </div>
+</stack>

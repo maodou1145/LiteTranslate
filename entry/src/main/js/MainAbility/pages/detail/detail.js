@@ -265,6 +265,17 @@ export default {
     var that = this;
     if (!this.src || this.src === '-') { this.toast('没有可收藏的内容'); return; }
     var head = oneLine(this.src, 40) + '|' + oneLine(this.dst, 60);
+    /* ★ 先探测笔记文件是否存在 ✓（全新安装时不存在 ✓）
+     *   不存在 ⇒ _favFileMissing=true ⇒ 读失败分支会**直接写入** ✓
+     *   （否则第一次收藏永远失败 ✗ 用户实测 ✓）*/
+    that._favFileMissing = false;
+    try {
+      file.get({
+        uri: FILE_FAV,
+        success: function () { that._favFileMissing = false; },
+        fail: function () { that._favFileMissing = true; }
+      });
+    } catch (e) {}
 
     var apply = function (lines) {
       var kept = [];
@@ -293,9 +304,15 @@ export default {
        *   读不全 + 立刻写回 = 后面所有条目被覆盖掉。
        *   （nx_fav.txt 最多 50 条 ≈ 15KB，单次 readText 只到 4KB）*/
       readTextAll(file, FILE_FAV, function (txt, ok) {
-        /* ★★ 读失败（超时/fail）时 txt 是空串 —— **绝不能写回**！
-         *   写回 = 把已有笔记全部清成这一条（用户实测：笔记只显示 1 条、再收藏一次被替换）✗ */
-        if (!ok && !txt) { that.toast('读取笔记失败，请重试'); return; }
+        /* ★ 区分两种「读失败」✓：
+         *   ① 文件**不存在**（全新安装 ✓ file.get fail ✓）⇒ 视为空列表 ⇒ **直接写入** ✓
+         *      （否则第一次收藏永远失败 ✗ —— 用户实测 ✓）
+         *   ② 文件存在但**读超时**（真机 I/O 慢 ✓）⇒ **绝不写回** ✓
+         *      （写回 = 把已有笔记清成这一条 ✓ 那是数据丢失 ✗）*/
+        if (!ok && !txt) {
+          if (that._favFileMissing) { apply([]); return; }
+          that.toast('读取笔记失败，请重试'); return;
+        }
         apply(txt ? txt.split('\n') : []);
       });
     } catch (e) { apply([]); }

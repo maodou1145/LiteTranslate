@@ -29,7 +29,77 @@ function lookupDict(baseDir, key, then) {
   // 记录最长前缀匹配
   let bestMatch = { key: "", off: -1, len: -1, depth: -1 };
 
+  /* ★★★ 首次分块读全（对键盘完全兼容 ✓ 大 key0 也能用 ✓）
+   *   官方 step(0,1024) 首次只读 1024 B ⇒
+   *     键盘拼音词典 key0 = 160 B ✓ 行为不变 ✓
+   *     中文词库 key0 = 18 KB ✗ 读不全 ⇒ 中文查询全 miss ✗
+   *   ⇒ 首次按 4096 分块读到不满一屏 ✓ 两边都受益 ✓*/
+  function readWhole(uri, cb) {
+    var acc = '', pos = 0, guard = 0;
+    var one = function () {
+      if (guard > 64) { cb(acc); return; }
+      guard++;
+      File.readText({
+        uri: uri, position: pos, length: 4096,
+        fail: function () { cb(acc); },
+        success: function (d) {
+          var t = (d && d.text) || '';
+          if (!t) { cb(acc); return; }
+          acc += t; pos += t.length;
+          if (t.length < 4096) { cb(acc); return; }
+          setTimeout(one, 0);
+        }
+      });
+    };
+    one();
+  }
+
+  function handleEntries(text) {
+    const entries = text.split(SEP_ENTRY);
+    const targetChar = searchKey[depth];
+
+    for (let i = 0; i < entries.length; i++) {
+      const entry = entries[i];
+      if (!entry) continue;
+
+      const char = entry[0];
+      const parts = entry.substring(1).split(SEP_OFFLEN);
+      const vOff = from94(parts[0]);
+      const vLen = from94(parts[1]);
+
+      if (char === "_") {
+        bestMatch.key = searchKey.substring(0, depth);
+        bestMatch.off = vOff;
+        bestMatch.len = vLen;
+        bestMatch.depth = depth;
+      }
+
+      if (char === targetChar) {
+        if (depth === searchKey.length) {
+          break;
+        }
+        depth++;
+        return setTimeout(() => step(vOff, vLen), 0);
+      }
+    }
+
+    if (bestMatch.off !== -1) {
+      readValue(bestMatch.off, bestMatch.len, bestMatch.depth, function (v) {
+        then(depth === searchKey.length, bestMatch.key, v);
+      });
+    } else {
+      then(false, "", null);
+    }
+  }
+
   function step(readOff, readLen) {
+    /* 首次（depth=0）⇒ 分块读全 key0.dat ✓ 其余层仍按父条目给的精确区间 ✓ */
+    if (depth === 0 && readOff === 0 && readLen === 1024) {
+      readWhole(baseDir + "/key0.dat", function (full) {
+        handleEntries(full || "");
+      });
+      return;
+    }
     File.readText({
       uri: baseDir + "/key" + depth + ".dat",
       position: readOff,
