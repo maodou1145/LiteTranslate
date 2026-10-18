@@ -112,6 +112,7 @@ export default {
         }
     },
     onInit() {
+        console.log('[LT] kb:init keyType=' + this.keyType + ' targetPage=' + this.targetPage + ' targetKey=' + this.targetKey);
         Device.getInfo({
             success:(data)=>{
                 if (data.apiVersion>=12){
@@ -157,6 +158,7 @@ export default {
         }
     },
     cancel(e={type:'click'}){
+        console.log('[LT] kb:cancel dir=' + e.direction + ' type=' + e.type);
         if (e.direction=='right'||e.type=='click'){
             if (this.msg.timer) {
                 let obj=new Object();
@@ -199,6 +201,7 @@ export default {
                 fail:function(){}
             });
         } catch(e) {};
+        console.log('[LT] kb:done text=[' + obj[this.targetKey] + '] → ' + this.targetPage);
         Router.replace({
             uri:this.targetPage,
             params:obj

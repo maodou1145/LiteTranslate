@@ -4,8 +4,10 @@
  * ⚠️⚠️ 铁律：lite 不支持百分比宽高（width: 100% / 90%）。
  *   原版全用百分比 ⇒ 容器按内容撑开、整条菜单比屏幕宽
  *   ⇒ 图标被左边缘裁掉、右侧箭头贴死右边（2026-10-18 用户截图实测）。
- *   ⇒ **一律写死像素**，按目标屏 466×466（GT3 圆屏）。
- *   本工程全站 toast 居中也是 `(466 - w) / 2`，说明目标宽就是 466。
+ *
+ * ⚠️ 也不能写死 466：方表是 408，会右溢 58px（「主菜单偏右」就是这个）。
+ *   ⇒ 宽度全部由 HML 用 `style="width: {{screenW}}px"` 注入，
+ *     本文件里的数值只作为**注入失败时的兜底**（按圆表 466 算）。
  */
 .list {
     width: 466px;
@@ -28,7 +30,7 @@
     align-items: center;
 }
 
-/* 菜单条：420 = 466 - 两侧各 23，圆屏中部可用宽度 */
+/* 菜单条：实际宽度由 HML 注入 = 屏宽 - 46（圆表 420 / 方表 362） */
 .background {
     width: 420px;
     height: 140px;
@@ -49,21 +51,22 @@
     margin-bottom: 20px;
 }
 
-/* 88 + 12 + 200 + 12 + 48 = 360，在 420 里居中 ⇒ 左右各 30 */
+/* 内部合计 84 + 10 + 190 + 10 + 44 = 338
+ * 方表 362 里居中 ⇒ 左右各 12；圆表 420 里 ⇒ 左右各 41。两边都不裁。 */
 .icon {
-    width: 88px;
-    height: 88px;
-    margin-right: 12px;
+    width: 84px;
+    height: 84px;
+    margin-right: 10px;
 }
 
 .text {
-    width: 200px;
+    width: 190px;
     text-align: center;
     font-size: 38px;
 }
 
 .right_image {
-    width: 48px;
-    height: 48px;
-    margin-left: 12px;
+    width: 44px;
+    height: 44px;
+    margin-left: 10px;
 }

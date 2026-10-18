@@ -100,14 +100,31 @@ export default {
             KeepLight(true);
             if (this.wantType == "english") this.searchWord = this.searchWord.toLowerCase();
             searching_file = "dic_" + this.searchType;
+            /* ★★★ 2026-10-18 修死锁：原来这里是
+             *     readNormalText(map, getDictMap);
+             *     setTimeout(() => searchWordProcess(), 5);
+             *   readNormalText 是**异步**的，5ms 根本等不到 map 读完
+             *   ⇒ dict_map 还是初始的 [] ⇒ process_list 为空
+             *   ⇒ searchChineseWordProcess2 里 `process_list[0][0]` 直接抛错
+             *   ⇒ 异常被 setTimeout 吞掉 ⇒ 页面永远卡在「正在查询」（中文 60s 无结果的真因）
+             *   ⇒ 必须**在 map 读完的回调里**再开始搜索。*/
+            var that0 = this;
+            var afterMap = function (data) {
+                that0.getDictMap(data);
+                console.log('[LT] map loaded, keys=' + Object.keys(dict_map || {}).length + ' wantType=' + that0.wantType + ' word=' + that0.searchWord);
+                setTimeout(function () {
+                    that0.searchWordProcess();
+                }, 5);
+            };
+            console.log('[LT] search_word onInit wantType=' + this.wantType + ' word=' + this.searchWord +
+                ' searchType=' + this.searchType + ' internal_uri=[' + internal_uri + ']');
             if (this.wantType == "english") {
-                this.readNormalText(internal_uri + searching_file + "_" + this.searchWord[0] + "_map.bin", this.getDictMap);
+                this.readNormalText(internal_uri + searching_file + "_" + this.searchWord[0] + "_map.bin", afterMap);
             } else if (this.wantType == "chinese") {
-                this.readNormalText(internal_uri + searching_file + "_" + chineseSearchFileMap[chineseSearchFileIndex] + "_map.bin", this.getDictMap);
+                this.readNormalText(internal_uri + searching_file + "_" + chineseSearchFileMap[chineseSearchFileIndex] + "_map.bin", afterMap);
+            } else {
+                setTimeout(function () { that0.searchWordProcess(); }, 5);
             }
-            setTimeout(() => {
-                this.searchWordProcess();
-            }, 5)
         });
     },
     onDestroy() {
@@ -115,14 +132,18 @@ export default {
         dict_map = null;
     },
     searchWordProcess() {
+        console.log('[LT] searchWordProcess start wantType=' + this.wantType);
         if (this.wantType == 'chinese') {
             this.resetChineseSearchState();
             chineseResult.words = this.searchWord;
             chineseResult.type = this.searchType;
+            console.log('[LT] cn:prepareDir ' + this.searchType + '/' + this.searchWord);
             this.prepareChineseResultDir(() => {
+                console.log('[LT] cn:prepareDir done, firstFile=' + chineseSearchFileMap[chineseSearchFileIndex]);
                 this.searchChineseWordProcess1();
             });
         } else if (this.wantType == 'english') {
+            console.log('[LT] en:start');
             this.searchEnglishWordProcess1();
         }
     },
@@ -285,9 +306,44 @@ export default {
     searchChineseWordProcess1() {
         let process_list = this.objectGetValues(dict_map);
         process_list = [].concat.apply([], process_list);
+        console.log('[LT] cn:p1 file=' + chineseSearchFileMap[chineseSearchFileIndex] + ' blocks=' + process_list.length);
+        if (!process_list.length) {
+            /* ★ 空表兜底：别再往下一层传，否则 process_list[0][0] 直接抛错、异常被吞、永久卡死 */
+            console.log('[LT] cn:p1 empty blocks, skip to next file');
+            this.chineseNextFile();
+            return;
+        }
         this.searchChineseWordProcess2(process_list, process_list.length, 0);
     },
+    chineseNextFile() {
+        if (chineseSearchFileIndex != 25) {
+            chineseSearchFileIndex++;
+            console.log('[LT] cn:nextFile ' + chineseSearchFileMap[chineseSearchFileIndex]);
+            this.readNormalText(internal_uri + searching_file + "_" + chineseSearchFileMap[chineseSearchFileIndex] + "_map.bin", (data) => {
+                this.getDictMap(data);
+                setTimeout(() => {
+                    this.searchChineseWordProcess1();
+                }, 5)
+            });
+        } else if (chineseCurrentCount == 0) {
+            console.log('[LT] cn:null (no hit after all files)');
+            setTimeout(() => {
+                this.searchChineseResultNullFunc();
+            }, 5)
+        } else {
+            console.log('[LT] cn:done at last file, count=' + chineseCurrentCount);
+            setTimeout(() => {
+                this.searchChineseCompleted();
+            }, 5)
+        }
+    },
     searchChineseWordProcess2(process_list, length, index) {
+        if (!process_list || !process_list[index]) {
+            console.log('[LT] cn:p2 bad index ' + index + '/' + length + ' → nextFile');
+            this.chineseNextFile();
+            return;
+        }
+        console.log('[LT] cn:p2 block ' + (index + 1) + '/' + length + ' hits=' + chineseCurrentCount);
         this.readDictText(internal_uri + searching_file + ".bin", process_list[index][0], process_list[index][1], this.searchChineseWordProcess3, {
             process_list: process_list, length: length, index: index
         });
@@ -323,23 +379,8 @@ export default {
             }
         }
         if (param.length - 1 == param.index) {
-            if (chineseSearchFileIndex != 25) {
-                chineseSearchFileIndex++;
-                this.readNormalText(internal_uri + searching_file + "_" + chineseSearchFileMap[chineseSearchFileIndex] + "_map.bin", (data) => {
-                    this.getDictMap(data);
-                    setTimeout(() => {
-                        this.searchChineseWordProcess1();
-                    }, 5)
-                });
-            } else if (chineseCurrentCount == 0) {
-                setTimeout(() => {
-                    this.searchChineseResultNullFunc();
-                }, 5)
-            } else if (chineseSearchFileIndex == 25) {
-                setTimeout(() => {
-                    this.searchChineseCompleted();
-                }, 5)
-            }
+            /* 本文件所有块扫完了 ⇒ 统一交给 chineseNextFile（切下一个首字母 / 收尾）*/
+            this.chineseNextFile();
         } else {
             setTimeout(() => {
                 this.searchChineseWordProcess2(param.process_list, param.length, param.index + 1);
@@ -347,10 +388,29 @@ export default {
         }
     },
     searchChineseCompleted() {
+        /* ★★★ 2026-10-18 防死锁：原来只要 pendingWriteCount > 0 就 return，
+         *   等所有 file.writeText 回调。但 lite 上 writeText 可能**既不 success 也不 fail**
+         *   ⇒ count 永不归零 ⇒ 永远等不到结果（中文 60s 无结果的第二个真因）。
+         *   ⇒ 等待超过 3 秒就强制收尾。*/
         if (chinesePendingWriteCount > 0) {
             chineseWaitingForWrites = true;
+            console.log('[LT] cn:waitWrites pending=' + chinesePendingWriteCount + ' (3s 强制收尾)');
+            if (!this._cnWaitTimer) {
+                var thatW = this;
+                this._cnWaitTimer = setTimeout(function () {
+                    thatW._cnWaitTimer = null;
+                    if (chineseWaitingForWrites) {
+                        console.log('[LT] cn:waitWrites timeout, force done. pending=' + chinesePendingWriteCount);
+                        chinesePendingWriteCount = 0;
+                        chineseWaitingForWrites = false;
+                        thatW.searchChineseCompleted();
+                    }
+                }, 3000);
+            }
             return;
         }
+        if (this._cnWaitTimer) { clearTimeout(this._cnWaitTimer); this._cnWaitTimer = null; }
+        console.log('[LT] cn:completed count=' + chineseResult.data.length);
         if (chineseResult.data.length == 0) {
             this.searchChineseResultNullFunc();
             return;
@@ -378,23 +438,32 @@ export default {
         let analyzeUri = `internal://app/history/${this.searchType}/${this.searchWord}`;
         let word = obj.words;
         chinesePendingWriteCount++;
-        file.writeText({
-            uri: analyzeUri + "/" + obj.words,
-            text: JSON.stringify(obj),
-            success: () => {
-                this.finishChineseResultWrite();
-            },
-            fail: () => {
-                for (let i = 0, len = chineseResult.data.length; i < len; i++) {
-                    if (chineseResult.data[i] == word) {
-                        chineseResult.data.splice(i, 1);
-                        chineseCurrentCount--;
-                        break;
+        /* ★ 写入单次兜底：lite 的 writeText 可能两个回调都不来 ⇒ pending 永不归零 ⇒ 永久卡死。
+         *   每个写入 2 秒没动静就当作完成（一次有效，success/fail/超时 只认第一个）。*/
+        let settled = false;
+        let onceDone = () => {
+            if (settled) { return; }
+            settled = true;
+            this.finishChineseResultWrite();
+        };
+        try {
+            file.writeText({
+                uri: analyzeUri + "/" + obj.words,
+                text: JSON.stringify(obj),
+                success: () => { onceDone(); },
+                fail: () => {
+                    for (let i = 0, len = chineseResult.data.length; i < len; i++) {
+                        if (chineseResult.data[i] == word) {
+                            chineseResult.data.splice(i, 1);
+                            chineseCurrentCount--;
+                            break;
+                        }
                     }
+                    onceDone();
                 }
-                this.finishChineseResultWrite();
-            }
-        });
+            });
+        } catch (e) { onceDone(); }
+        setTimeout(onceDone, 2000);
         chineseCurrentCount++;
         chineseResult.data.push(obj.words);
     },

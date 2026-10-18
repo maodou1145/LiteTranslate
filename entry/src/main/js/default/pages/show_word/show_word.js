@@ -60,10 +60,13 @@ export default {
         themeIndex: 0
     },
     onInit() {
+        console.log('[LT] show_word:onInit');
         this.getBackgroundSettings();
         this.getThemeType();
         common.getParams(this, () => {
-            if (this.result == null) return;
+            console.log('[LT] show_word:params result=' + (this.result ? (this.result.preview != undefined ? ('multi n=' + (this.result.data ? this.result.data.length : 0)) : ('word=' + this.result.words)) : 'null') +
+                ' searchType=' + this.searchType + ' chineseWord=' + this.chineseWord);
+            if (this.result == null) { console.log('[LT] show_word:result null → 空结果'); return; }
             if (this.result.preview != undefined) {
                 this.getMultiData();
                 this.getWordBookData(false);
@@ -75,11 +78,14 @@ export default {
         });
     },
     onShow() {
+        console.log('[LT] show_word:onShow');
         if (this.result == null) {
             this.showEmptyUI();
         } else if (this.result.preview != undefined) {
+            console.log('[LT] show_word:showMultiUI');
             this.showMultiUI();
         } else if (this.result.preview == undefined) {
+            console.log('[LT] show_word:getDictData word=' + this.result.words);
             this.getDictData();
             this.getWordBookData();
             this.showMainUI();
