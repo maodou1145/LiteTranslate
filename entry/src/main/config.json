@@ -43,9 +43,26 @@
           "pages/search_word/search_word",
           "pages/show_word/show_word",
           "pages/keyboard_circle/keyboard",
-          "pages/keyboard_rect/keyboard"
+          "pages/keyboard_rect/keyboard",
+          "pages/net_translate/net_translate"
         ],
         "name": "default"
+      }
+    ],
+    "reqPermissions": [
+      {
+        "name": "ohos.permission.INTERNET",
+        "reason": "联网翻译需要访问网络",
+        "usedScene": {
+          "when": "inuse"
+        }
+      },
+      {
+        "name": "ohos.permission.VIBRATE",
+        "reason": "键盘按键震动反馈",
+        "usedScene": {
+          "when": "inuse"
+        }
       }
     ]
   }

@@ -42,6 +42,26 @@ let clickObj = {
             }
         })
     },
+    /* ★ 联网翻译（独立入口，2026-10-18）：
+     *   跳螃蟹键盘 → 键盘回填 kw → net_translate 页联网查 MyMemory。
+     *   和「搜索单词」完全分开：那条是离线查高考词库，这条是联网整句翻译。 */
+    searchNet() {
+        console.log('[LT] 首页:点击联网翻译 方屏=' + IS_RECT + ' -> 键盘页 ' + kbPage());
+        router.push({
+            uri: kbPage(),
+            params: {
+                targetPage: '/pages/net_translate/net_translate',
+                backPage: '/pages/home/home',
+                targetKey: 'kw',
+                prompt: '输入要翻译的内容',
+                maxLen: 60,
+                forbidden: '',
+                allowNewline: false,
+                keyType: 1,
+                wantType: 'net'
+            }
+        })
+    },
     about() {
         console.log('[LT] 首页:点击关于');
         router.push({
@@ -89,6 +109,8 @@ export default {
         },
         list: [{
             name: "搜索单词", icon: getIconPath("search.png"), click: clickObj.search
+        }, {
+            name: "联网翻译", icon: getIconPath("netsearch.png"), click: clickObj.searchNet
         }, {
             name: "单词笔记", icon: getIconPath("wordbook.png"), click: clickObj.wordbook
         }, {
