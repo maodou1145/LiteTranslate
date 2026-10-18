@@ -447,6 +447,10 @@ export default {
     buildDictASections() {
         let sections = [];
         this.addDictSection(sections, "音标", this.dict.phonetic);
+        /* ★ 词性（2026-10-18 补）：数据一直在 dict.part 里（5 字段 = 词|词性|释义|…，
+         *   V2 9 字段 = 词|标记|词性|…），但之前这里漏加 ⇒ 英汉结果页看不到词性。
+         *   放在音标后面、释义前面，符合词典习惯。*/
+        this.addDictSection(sections, "词性", this.dict.part);
         this.addDictSection(sections, "词频", this.dict.frequency);
         this.addDictSection(sections, "释义", this.dict.mean);
         this.addDictSection(sections, "例句", this.buildExampleText(this.dict.ex, this.dict.tran));
