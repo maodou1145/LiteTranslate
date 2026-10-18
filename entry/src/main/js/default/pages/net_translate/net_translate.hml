@@ -1,34 +1,27 @@
 <stack class="page">
     <list class="list" ref="list" on:swipe="onSwipe">
-        <list-item class="row" style="height: 80px;">
-            <div class="row" style="height: 80px;">
-                <text class="label">原文</text>
+        <list-item class="words-symbols-item" style="height: 110px;">
+            <div class="words-symbols-item" style="height: 110px;">
+                <text class="words">{{dst}}</text>
             </div>
         </list-item>
-        <list-item class="row" style="height: 110px;">
-            <div class="row" style="height: 110px;">
-                <text class="src">{{src}}</text>
+        <list-item class="section-item" style="height: 150px;">
+            <div class="section-item" style="height: 150px;">
+                <text class="section-title">原文</text>
+                <text class="section-text">{{src}}</text>
             </div>
         </list-item>
-        <list-item class="row" style="height: 80px;">
-            <div class="row" style="height: 80px;">
-                <text class="label">译文</text>
+        <list-item class="section-item" style="height: 100px;">
+            <div class="section-item" style="height: 100px;">
+                <text class="section-title">来源</text>
+                <text class="section-text">{{info}}</text>
             </div>
         </list-item>
-        <list-item class="row" style="height: 120px;">
-            <div class="row" style="height: 120px;">
-                <text class="dst">{{dst}}</text>
+        <list-item class="button-item" style="height: 130px;">
+            <div class="button-item" style="height: 130px;">
+                <input type="button" class="button" value="重新输入" grab:click="retype"></input>
             </div>
         </list-item>
-        <list-item class="row" style="height: 70px;">
-            <div class="row" style="height: 70px;">
-                <text class="info">{{info}}</text>
-            </div>
-        </list-item>
-        <list-item class="row" style="height: 90px;">
-            <div class="row" style="height: 90px;">
-                <input type="button" class="back" value="重新输入" grab:click="retype"></input>
-            </div>
-        </list-item>
+        <list-item class="empty-item"></list-item>
     </list>
 </stack>

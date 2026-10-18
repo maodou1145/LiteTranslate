@@ -86,7 +86,7 @@
 }
 
 .background {
-    width: 90%;
+    width: 400px;
     height: 90px;
     justify-content: center;
 }
@@ -100,14 +100,14 @@
 }
 
 .info-label {
-    width: 130px;
-    font-size: 30px;
+    width: 165px;
+    font-size: 26px;
     margin-left: 20px;
 }
 
 .info-value {
-    width: 230px;
-    font-size: 26px;
+    width: 195px;
+    font-size: 20px;
     color: rgb(128, 128, 128);
     margin-right: 20px;
     text-align: right;
