@@ -312,16 +312,51 @@ export default {
         }
     },
     searchChineseWordProcess1() {
-        let process_list = this.objectGetValues(dict_map);
-        process_list = [].concat.apply([], process_list);
-        console.log('[LT] 查词:中文-文件=' + chineseSearchFileMap[chineseSearchFileIndex] + ' 块数=' + process_list.length);
-        if (!process_list.length) {
-            /* ★ 空表兜底：别再往下一层传，否则 process_list[0][0] 直接抛错、异常被吞、永久卡死 */
-            console.log('[LT] 查词:中文-该文件无块，跳到下一个');
-            this.chineseNextFile();
-            return;
-        }
-        this.searchChineseWordProcess2(process_list, process_list.length, 0);
+        /* ★★★ 2026-10-18 换中文索引：
+         *   原来遍历 26 个 map 文件 = 500+ 块，每块 2 次 readText ⇒ 上千次 I/O，
+         *   真机根本扫不完（实测卡在 8/22、15/22）。
+         *   现在：查询词首字码点 % 128 → 只读**一个桶**
+         *        `internal://app/rawfile/cnidx/bNNN.bin`（最大 42KB ≈ 11 次 readText）
+         *        → 桶内逐行 indexOf 匹配。
+         *   桶行格式：`中文词|英文|词性|释义摘要`（由 tools 离线生成，见 memory）
+         *   ⇒ I/O 从 ~1000 次降到 ~10 次，几百毫秒出结果。*/
+        let q = String(this.searchWord || '');
+        if (!q) { this.searchChineseResultNullFunc(); return; }
+        let b = q.charCodeAt(0) % 128;
+        let name = 'b' + ('00' + b).slice(-3) + '.bin';
+        let uri = 'internal://app/rawfile/cnidx/' + name;
+        console.log('[LT] 查词:中文-索引桶=' + name + ' 词=' + q);
+        this.readNormalText(uri, (text) => {
+            if (!text) {
+                console.log('[LT] 查词:中文-桶读不到，按无结果处理');
+                this.searchChineseResultNullFunc();
+                return;
+            }
+            let lines = text.split("\n");
+            let seen = {};
+            let n = 0;
+            for (let i = 0, len = lines.length; i < len; i++) {
+                let ln = lines[i];
+                if (!ln) continue;
+                let p = ln.split("|");
+                if (!p[0] || p[0].indexOf(q) === -1) continue;
+                let en = p[1];
+                if (!en || seen[en]) continue;
+                seen[en] = 1;
+                this.searchChineseAddResult({
+                    words: en,
+                    part: p[2] || '',
+                    mean: p[3] || '',
+                    ex: '',
+                    tran: ''
+                });
+                n++;
+                if (n >= chineseCount) break;
+            }
+            console.log('[LT] 查词:中文-索引命中 ' + n + ' 条');
+            if (n === 0) { this.searchChineseResultNullFunc(); return; }
+            this.searchChineseCompleted();
+        });
     },
     chineseNextFile() {
         if (chineseSearchFileIndex != 25) {
