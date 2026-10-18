@@ -96,13 +96,13 @@ export default {
         screenW: 466,
         screenH: 466,
         barW: 420,
-        /* ★ 菜单条左右占位宽度 = (barW - 内容宽) / 2
-         *   内容宽固定 338 = icon 84 + 10 + text 190 + 10 + right 44
-         *   圆表 barW=420 ⇒ 41；方表 barW=362 ⇒ 12
-         *   ⚠️ 不要依赖 `justify-content: center` —— lite 上它撑开后的水平居中会偏
-         *      （实测首页整体右移：左留白 69 / 右留白 23）。
-         *      改成「左右占位 + flex-start」，三项宽度加起来正好等于 barW ⇒ 必然居中。*/
+        /* ★ 菜单条左右留白 = (barW - 内容宽) / 2，内容宽 = 84(图标) + 210(文字) + 44(箭头)
+         *   圆表 barW=420 ⇒ padW=41；方表 barW=362 ⇒ padW=12
+         *   ⚠️⚠️ 不要靠 flex 分配（`justify-content: center` 会偏、flex 还会压缩最后一个子元素）。
+         *      实测两个问题：① 整体右移 ② 右侧占位 div 被 shrink 成 0 → 右边贴边。
+         *      ⇒ 改用 **stack + 显式 left 定位**：每个元素的 left 都是算出来的，不可能偏。*/
         padW: 41,
+        textW: 210,
         RounderBackgroundValue: {
             background: "transparent",
             radius: 0
@@ -138,6 +138,7 @@ export default {
                 this.barW = w - 46;
                 this.padW = Math.floor((this.barW - 338) / 2);
                 if (this.padW < 0) { this.padW = 0; }
+                this.textW = this.barW - (this.padW * 2) - 84 - 44;
             },
             fail: (e, code) => {
                 console.log('[LT] 首页:读屏幕信息失败 码=' + code + ' -> 兜底 466 圆表');

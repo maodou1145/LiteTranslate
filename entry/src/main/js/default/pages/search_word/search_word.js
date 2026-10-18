@@ -7,7 +7,7 @@ import { KeepLight } from '../../common/Light.js';
 let bundle_name = ''
 let isAutoSearch = false
 let historyCount = 30
-let chineseCount = 50
+let chineseCount = 12
 let chineseCurrentCount = 0
 let chinesePendingWriteCount = 0
 let chineseWaitingForWrites = false
@@ -49,12 +49,19 @@ storage.get({
     default: '50',
     success: (data) => {
         chineseCount = Number(data);
+        /* ★ 上限夹到 12：为了凑满 50 条会把 26 个 map 文件全扫一遍（500+ 块），
+         *   真机根本等不起。12 条已经够用，凑满立刻返回。*/
+        if (!(chineseCount > 0) || chineseCount > 12) { chineseCount = 12; }
     }
 });
 let searching_file = ""
 let A_SCHEMA_V2 = "__WEICI_A_V2__"
 
 let chineseSearchFileMap = "abcdefghijklmnopqrstuvwxyz";
+/* ★ 中文反查总时限：全表扫描 500+ 块，真机不可能扫完。
+ *   到点就带着已有结果收尾（有命中显示命中，没命中报空），绝不无限等。*/
+let cnDeadline = 0;
+let CN_TOTAL_MS = 18000;
 let chineseSearchFileIndex = 0;
 
 export default {
@@ -137,7 +144,8 @@ export default {
             this.resetChineseSearchState();
             chineseResult.words = this.searchWord;
             chineseResult.type = this.searchType;
-            console.log('[LT] 查词:中文-准备目录 ' + this.searchType + '/' + this.searchWord);
+            cnDeadline = (new Date()).getTime() + CN_TOTAL_MS;
+            console.log('[LT] 查词:中文-准备目录 ' + this.searchType + '/' + this.searchWord + ' 总时限=' + CN_TOTAL_MS + 'ms');
             this.prepareChineseResultDir(() => {
                 console.log('[LT] 查词:中文-目录就绪 首个文件=' + chineseSearchFileMap[chineseSearchFileIndex]);
                 this.searchChineseWordProcess1();
@@ -338,6 +346,11 @@ export default {
         }
     },
     searchChineseWordProcess2(process_list, length, index) {
+        if (cnDeadline && (new Date()).getTime() > cnDeadline) {
+            console.log('[LT] 查词:中文-总时限到，强制收尾 已命中=' + chineseCurrentCount);
+            this.searchChineseCompleted();
+            return;
+        }
         if (!process_list || !process_list[index]) {
             console.log('[LT] 查词:中文-块索引越界 ' + index + '/' + length + ' -> 下一个文件');
             this.chineseNextFile();
@@ -715,7 +728,7 @@ export default {
             } catch (e) {
                 next("");
             }
-            setTimeout(() => { next(""); }, 1200);
+            setTimeout(() => { next(""); }, 800);
         };
         readPart(0);
     },

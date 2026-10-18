@@ -6,13 +6,14 @@
             </div>
         </list-item>
         <list-item class="item" for="{{ list }}" style="width: {{screenW}}px;" @click="$item.click">
-            <div class="item background" style="width: {{barW}}px; background-color : {{ RounderBackgroundValue.background }}; border-radius : {{ RounderBackgroundValue.radius }};">
-                <div class="pad" style="width: {{padW}}px;"></div>
-                <image class="icon" src="{{ $item.icon }}"></image>
-                <text class="text">{{ $item.name }}</text>
-                <image class="right_image" src="/common/right.png"></image>
-                <div class="pad" style="width: {{padW}}px;"></div>
-            </div>
+            <stack class="background" style="width: {{barW}}px; height: 140px; background-color : {{ RounderBackgroundValue.background }}; border-radius : {{ RounderBackgroundValue.radius }};">
+                <image class="icon" src="{{ $item.icon }}"
+                       style="left: {{padW}}px; top: 28px; width: 84px; height: 84px;"></image>
+                <text class="text"
+                      style="left: {{padW + 84}}px; top: 44px; width: {{textW}}px; text-align: center;">{{ $item.name }}</text>
+                <image class="right_image" src="/common/right.png"
+                       style="left: {{barW - padW - 44}}px; top: 48px; width: 44px; height: 44px;"></image>
+            </stack>
         </list-item>
         <list-item class="empty-item" style="width: {{screenW}}px;"></list-item>
     </list>
