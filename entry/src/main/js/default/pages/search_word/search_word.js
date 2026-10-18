@@ -81,7 +81,17 @@ export default {
              *   连词都没有 ⇒ 退回上一页（home），不硬跑。 */
             if (!this.searchWord && this.kw) { this.searchWord = this.kw; }
             if (!this.searchType) { this.searchType = 'a'; }
-            if (!this.wantType) { this.wantType = 'english'; }
+            /* ★ wantType 兜底：优先用入口传进来的；丢了就按内容自动判断 ——
+             *   含 CJK 统一汉字 ⇒ chinese（中译英），否则 english（英译中）。 */
+            if (!this.wantType) {
+                var t0 = String(this.searchWord || '');
+                var cjk0 = false;
+                for (var ci = 0; ci < t0.length; ci++) {
+                    var cc = t0.charCodeAt(ci);
+                    if (cc >= 0x4e00 && cc <= 0x9fff) { cjk0 = true; break; }
+                }
+                this.wantType = cjk0 ? 'chinese' : 'english';
+            }
             if (this.moveY === undefined) { this.moveY = -1; }
             if (!this.searchWord) {
                 router.back();
