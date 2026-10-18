@@ -42,26 +42,6 @@ let clickObj = {
             }
         })
     },
-    /* ★ 中文查词（中译英）：同一个 search_word 页面，走 wantType='chinese' 分支。
-     *   键盘必须用 keyType:0 —— 螃蟹键盘在中文模式下字母只进拼音缓冲，
-     *   所以「输英文」和「输中文」不能用同一个入口。 */
-    searchCn() {
-        console.log('[LT] 首页:点击中文查词 方屏=' + IS_RECT + ' -> 键盘页 ' + kbPage());
-        router.push({
-            uri: kbPage(),
-            params: {
-                targetPage: '/pages/search_word/search_word',
-                backPage: '/pages/home/home',
-                targetKey: 'kw',
-                prompt: '输入中文',
-                maxLen: 20,
-                forbidden: ' ',
-                allowNewline: false,
-                keyType: 0,
-                wantType: 'chinese'
-            }
-        })
-    },
     about() {
         console.log('[LT] 首页:点击关于');
         router.push({
@@ -109,8 +89,6 @@ export default {
         },
         list: [{
             name: "搜索单词", icon: getIconPath("search.png"), click: clickObj.search
-        }, {
-            name: "中文查词", icon: getIconPath("zhsearch.png"), click: clickObj.searchCn
         }, {
             name: "单词笔记", icon: getIconPath("wordbook.png"), click: clickObj.wordbook
         }, {
