@@ -35,7 +35,7 @@ let clickObj = {
                 targetKey: 'kw',
                 prompt: '输入单词',
                 maxLen: 30,
-                forbidden: ' ',
+                forbidden: '',
                 allowNewline: false,
                 keyType: 1,
                 wantType: 'english'
@@ -57,7 +57,11 @@ let clickObj = {
                 maxLen: 60,
                 forbidden: '',
                 allowNewline: false,
-                keyType: 1,
+                /* ★ 默认「中文」键盘（keyType:0）：
+                 *   模式循环是 0中文→1小写→2大写→3符号→0，
+                 *   从英文切到中文要按 3 次，从中文切到英文只要 1 次
+                 *   ⇒ 双向翻译场景默认中文更划算。切换键 = 工具栏左数第二个。*/
+                keyType: 0,
                 wantType: 'net'
             }
         })
