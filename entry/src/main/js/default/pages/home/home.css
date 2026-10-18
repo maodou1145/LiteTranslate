@@ -1,59 +1,61 @@
 /*
  * home.css —— 首页菜单
  *
- * ★★ 2026-10-18 第四次修：真正的根因是「内容比视口宽 ⇒ list 能横向滚 ⇒ 看着像偏右」
- *   之前给 `list` / `list-item` / 内部 div **全都注入了 `width: {{screenW}}px`**。
- *   list-item 的可用区其实比屏幕窄（列表有内边距），注入 466 就超出视口
- *   ⇒ 可以左右拖动 ⇒ 拖过之后内容停在偏右的位置。
- *   这才是「偏右」和「能左右滑动」是同一件事的原因。
+ * ★★★ 2026-10-18 第五版：**回到上游原版的百分比布局**，只把菜单条改成固定宽。
  *
- *   ⇒ 现在只有两处写死宽度：
- *      ① 页面根 stack / list：注入 screenW × screenH（等价 100%，但 lite 不认百分比）
- *      ② 菜单条 `.background`：注入 barW，它在 list-item 里靠 align-items:center 居中
- *     ⚠️ **list-item 本身绝不设宽度** —— 让它自己适应 list 的内容区。
+ * 五次踩坑的全过程（别再走回头路）：
+ *   1. 原版 `width: 100%` / `.background 90%`  → 看着偏右、还能左右滑
+ *   2. 全改固定 px + `justify-content: center` → 仍偏右
+ *   3. 加左右 pad div 配平                     → pad 被 flex-shrink 压成 0
+ *   4. 给 list / list-item 注入 screenW        → **内容超宽 ⇒ list 能横滚 ⇒ 更偏**
+ *   5. 现在：容器回到 `100%`（上游作者验证过能撑满），
+ *      只把菜单条 `.background` 固定成 **400px**（408/466 两屏都不超宽）
+ *      ⇒ 内容不会超出视口 ⇒ 不能横滚 ⇒ 位置稳定
  *
- *   菜单条内部三个元素全部用 **left 精确定位**（HML 注入），不靠 flex 分配：
- *     图标 left = padW；文字 left = padW+84；箭头 left = barW-padW-44
- *     padW = (barW - 338) / 2 ⇒ 圆表 41 / 方表 12
- *
- *   本文件里的数值只是**注入失败时的兜底**。
+ * ⚠️ 关键教训：`list-item` 千万别注入固定屏宽，`100%` 才安全。
+ * ⚠️ 菜单条内部三个元素用 left 绝对定位（HML 里写死），不靠 flex 分配。
  */
 .list {
-    width: 466px;
-    height: 466px;
+    width: 100%;
+    height: 100%;
     justify-content: center;
     align-items: center;
 }
 
-/* ⚠️ 下面三个 list-item 都不要写 width */
 .title-item {
+    width: 100%;
     height: 100px;
     justify-content: center;
     align-items: flex-end;
 }
 
 .item {
+    width: 100%;
     height: 150px;
     justify-content: center;
     align-items: center;
 }
 
 .empty-item {
+    width: 100%;
     height: 80px;
 }
 
-/* 菜单条：宽度由 HML 注入 = 屏宽 - 46（圆表 420 / 方表 362） */
+/* 菜单条固定 400：466 屏两侧各 33，408 屏两侧各 4，都不会超出视口 */
 .background {
+    width: 400px;
     height: 140px;
 }
 
 .title {
+    width: 100%;
     font-size: 30px;
     text-align: center;
     margin-bottom: 20px;
 }
 
-/* 以下三个只给尺寸，位置全部由 HML 的 left/top 注入 */
+/* 以下三个只给尺寸，位置由 HML 的 left/top 写死：
+ *   图标 left 31 / 文字 left 115（宽 210）/ 箭头 left 325（400-31-44） */
 .icon {
     width: 84px;
     height: 84px;

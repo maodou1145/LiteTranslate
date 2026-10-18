@@ -157,9 +157,9 @@ export default {
                 var el = (r && r.length) ? r[0] : r;
                 if (el && el.getPosition) {
                     var p = el.getPosition();
-                    var want = Math.floor((that.screenW - that.barW) / 2);
+                    var want = Math.floor((that.screenW - 400) / 2);   /* 菜单条已固定 400px */
                     console.log('[LT] 首页:菜单条实际 x=' + p.x + ' y=' + p.y +
-                        ' | 期望 x=' + want + ' | 屏宽=' + that.screenW + ' 条宽=' + that.barW);
+                        ' | 期望 x=' + want + ' | 屏宽=' + that.screenW + ' 条宽=400');
                 } else {
                     console.log('[LT] 首页:拿不到菜单条位置');
                 }
