@@ -1,4 +1,4 @@
-import { legacyHapTasks } from '@ohos/hvigor-ohos-plugin';
+﻿import { legacyHapTasks } from '@ohos/hvigor-ohos-plugin';
 
 export default {
   system: legacyHapTasks, /* Built-in plugin of Hvigor. It cannot be modified. */

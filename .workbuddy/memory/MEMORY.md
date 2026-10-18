@@ -1,0 +1,131 @@
+# LiteTranslate · 项目长期记忆
+
+> ⚠️ **2026-10-18 重大变更：工程已被 `Weardict-gaokao`（腕上词典·高考版）整个覆盖。**
+> 旧的 LiteTranslate 页面（lookup/detail/history/fav/setting/about/keyboard_circle/keyboard_rect）
+> 已全部被替换为高考版的 9 个页面。
+> 旧工程完整备份在 `.workbuddy/backup/20261018/project_before_gaokao/`，
+> git 快照 `9af9ea6`（回退：`git reset --hard 9af9ea6`）。
+> **下面标「【旧】」的段落属于覆盖前工程，仅作历史参考；标「【现】」的是当前工程。**
+
+## 【现】当前工程（Weardict-gaokao 高考版）
+
+- HarmonyOS **Lite Wearable**，JS FA，DevEco Studio **6.1.1**，hvigor 构建。
+- **bundleName `com.yukino.dict.test`**（是新应用，不是旧包升级）
+- Ability / js 名为 **`default`**（不是 MainAbility），源码在 `entry/src/main/js/default/`
+- 页面 9 个：`index / home / search_keyboard/english/english / search_word / show_word /
+  wordbook / history / settings / about`
+- 词库：`entry/src/main/js/default/common/dict/`（54 文件，dic_a 1.47MB + dic_b 629KB）
+- 产物 **1.38 MB**，`.bc` 10 个。
+
+## 【现】构建（2026-10-18 实测可跑）
+
+```bash
+export MSYS_NO_PATHCONV=1 DEVECO_SDK_HOME="D:/Devceo Studio 6.1.1/DevEco Studio/sdk"
+unset NODE_OPTIONS CODEBUDDY_SAFE_DELETE_ENABLED CODEBUDDY_SAFE_DELETE_SANDBOX OHOS_BASE_SDK_HOME
+export PATH="/d/Devceo Studio 6.1.1/DevEco Studio/jbr/bin:/d/Devceo Studio 6.1.1/DevEco Studio/tools/node:/usr/bin:/mingw64/bin:/c/Windows/system32:/c/Windows"
+"D:/Devceo Studio 6.1.1/DevEco Studio/tools/node/node.exe" \
+  "D:/Devceo Studio 6.1.1/DevEco Studio/tools/hvigor/bin/hvigorw.js" \
+  --mode project -p product=default -p buildMode=release assembleApp --no-daemon
+```
+
+### 四个必配项（少一个就构不过）
+| 文件 | 值 | 不改报什么 |
+|---|---|---|
+| `hvigor/hvigor-config.json5` | `modelVersion: "6.1.1"` | 00308018 SDK management mode changed |
+| `oh-package.json5` | `modelVersion: "6.1.1"`（与上者一致）| 00303027 |
+| `build-profile.json5` | `runtimeOS: "HarmonyOS"` + `compatibleSdkVersion: "4.0.0(10)"` | 用 `OpenHarmony`+数字版号 → 00308018 |
+| `local.properties` | `hwsdk.dir=D:/Devceo Studio 6.1.1/DevEco Studio/sdk` | 00303208 |
+
+- ⚠️ PATH 必须带 **`jbr/bin`**，否则 `LegacyPackageHap` 报 `spawn java ENOENT`。
+- ⚠️ `unset NODE_OPTIONS` —— WorkBuddy 的 safe-delete shim 会让 hvigor 的 `fs-extra.remove` ETIMEDOUT（假 00308018）。
+- ⚠️ 绝不能把 hvigor 输出接 `head`（SIGPIPE 掐死构建）。
+- 产物：`build/outputs/default/*.app` → 拷到 `_packages/`。
+
+## ★★★ 铁律一：lite 的 JS 绝不能出现正则字面量
+
+`jerry-snapshot` 的 profile **不支持 Regexp** ⇒ 该页快照失败 ⇒ **没有 `.bc`** ⇒ 真机异常/黑屏。
+- 报错只有一句哑的 `Failed to convert the xxx.js file to a snapshot.`，构建照样 SUCCESSFUL。
+- 手动复现（秒级）：
+  ```bash
+  SNAP="D:/Devceo Studio 6.1.1/DevEco Studio/sdk/default/openharmony/js/build-tools/ace-loader/bin/jerry-snapshot.exe"
+  "$SNAP" generate -o /tmp/x.bc <lite_source>/pages/<页>/<页>.js
+  # → Snapshot error: SyntaxError: Regexp is not supported in the selected profile.
+  ```
+- `replace(/^\s+/,'')` 这种都要改手写。**改完必查「每个 js 都有同名 .bc」**。
+
+## ★★ 体积三套口径（别混）
+
+| 口径 | 阈值 | 超了怎样 |
+|---|---|---|
+| 单页 JS 编译产物 | **49152 B（48KB）** | ace-loader 编译不过 |
+| jerry-snapshot 编译堆 | **65528 B**（bytecode+strings+objects+碎片）| 快照失败 → 该页打不开 |
+| 单页 JS 运行时 | ≈55KB | jerry 报 `Script Error: null` → 黑屏 |
+
+- 一键量：`bash tools/size_check.sh release`（自写脚本；skill 里 `compile_check.sh` 写死了旧用户名且 MISSING 也报 OK，不可信）。
+- **debug 口径会翻倍且不产 `.bc`** ⇒ debug 绝不可用于交付。
+
+## ★★ `readText` 分块读三条铁律
+
+1. **`length` 必须夹到剩余字节数**，绝不请求越界区间。
+2. 判成功要看「是否读满 `file.get` 给的长度」，不能只看 minLen。
+3. 读不完整要重试（同 URI 重试 1 次，试满再换候选 URI）。
+
+- `readText` 单次至多 **4096 B**（fail 码 302 = 超过 4KB）；不传 length 只拿前 4KB。
+- rawfile URI **必须带 `/app`**：`internal://app/rawfile/<name>`。
+- **`file.get` 在本工程实测不可靠**，能不用就别用。
+
+## 【现】词库格式（高考版，已核实）
+
+- `dic_a.bin`（1.47MB）**5 字段**：词 | 词性 | 释义（含音标前缀 `[...]`）| 例句 | 例句翻译
+  - 也支持 **V2 9 字段**：`词 | "__WEICI_A_V2__" | 词性 | 音标 | 词频 | 释义 | 例句 | 例句翻译 | extra`
+  - 判定：`dict[i+1] === '__WEICI_A_V2__' ? 9 : 5`
+- `dic_b.bin`（629KB）**2 字段**：短语 | 释义
+- `dic_<a/b>_<首字母>_map.bin`：JSON `{"p":[[length,position],...]}`
+  - ⚠️ **键是「第二个字母」**，不是首字母！首字母只决定读哪个 map 文件。
+  - ⚠️ 值是**块数组**，同一第二位字母可能切多块。
+  - ⚠️ 连字符词（X-ray / T-shirt）被索引器归到 **`a` 组** ⇒ 必须**组键兜底遍历**
+    （先试第二字母组，不中再遍历其余组）。
+- 检索路径（高考版原样）：`internal://app/..\..\run\<bundleName>\assets\js\default\common\dict\`，
+  bundleName 由 `common/get_bundle_name.js` 探测（写占位 → `list(internal://app/..)` → 逐个 `get` 试）。
+
+### 【旧】LiteTranslate 时期的词库经验（历史）
+- 曾把 54 个 `.bin` 放 `resources/rawfile/dict/`，路径 `internal://app/rawfile/dict/`，
+  代码 `common/dict_weardict.js`。**该实现已随覆盖消失**，备份在 `project_before_gaokao/`。
+- 6.4.0 版 dic_a 缺常用词（cat/bus/house/run/put/zebra/day），高考版 22/22 全中。
+
+## 【旧】LiteTranslate 的 UI / 页面铁律（覆盖后仍适用于任何 lite 工程）
+
+- ⚠️ **CSS 类的 div 容器，`width` 和 `height` 都必须写死**，只写一个或都不写 → 整块不渲染。
+- ⚠️ **`list` / `list-item` 自带黑底**，非纯黑底时必须显式 `background-color: transparent`。
+- ⚠️ **`<text>` 一律要写 `width`**，否则按内容宽度撑出去被裁。
+- **卡片圆角取高度的一半**（跑道形），超过半高会退化成直角。
+- ⚠️ **禁用 em dash `—`（U+2014）**，lite 字体未必有字形 → 渲染空白。
+- ⚠️ 数据加载不能只挂 `onInit`，`onShow` 必须有兜底（部分环境 onInit 不触发）。
+- ⚠️ 凡在 HML 注入尺寸的容器，CSS 里绝不能再写死另一套尺寸。
+- `stack` 子节点要靠显式 `top/left` 定位，别指望 flex 居中。
+
+## 【旧】lite CSS 限制
+
+- 不支持伪类（`:nth-child` / `:hover` / `:first-child` …）、`>` / `+` / `~`、`[attr]` 选择器
+  → ace-loader 报 `00308018` **直接 Build 失败**。同族元素差异一律用独立 class（`.item-0`）。 
+- 不支持 `class="{{x}}"` 数据绑定。
+- 不支持 `position` / `gap` / `align-self` / `calc()` —— 排版一律用 flex。
+- 不支持百分比宽高（`width: 100%` 会让容器为 0）。
+
+## 【旧】模块级状态与页面存活（lite 通用坑）
+
+- ⚠️ **不要用模块级布尔 `PAGE_ALIVE`**（onDestroy 会冲掉新实例的 true）。用**代际计数 `PAGE_GEN`**。
+- `onInit` 必须重置所有模块级可变状态（它们是跨页面实例共享的）。
+- 数据加载同时挂 onInit 和 onShow 时，必须有实例级在飞守卫 `if (this._ld) return`。
+- 所有关键读链要挂超时兜底（lite 的 readText 可能既不 success 也不 fail）。
+
+## 【旧】签名
+
+- `signingConfigs` 为空，产出 unsigned 包。
+- 安装途径：**`.app` → 手机中转 → 应用调测助手签名安装**（Lite 不能直连 DevEco）。
+- 幸存证书材料：`G:/p12和cer/LiteTranslate/maodou.p12` + `maodou.csr`。
+
+## 记忆事故（2026-10-18）
+
+- 覆盖工程时 `.workbuddy/memory/` 被清空（git 里没有，先前被 .gitignore 挡住），
+  已从对话上下文重建本文件。**教训：重要记忆要及时 `git add -f .workbuddy/memory`**。

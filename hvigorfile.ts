@@ -1,4 +1,4 @@
-import { legacyAppTasks } from '@ohos/hvigor-ohos-plugin';
+﻿import { legacyAppTasks } from '@ohos/hvigor-ohos-plugin';
 
 export default {
   system: legacyAppTasks, /* Built-in plugin of Hvigor. It cannot be modified. */

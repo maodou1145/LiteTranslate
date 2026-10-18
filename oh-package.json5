@@ -1,8 +1,10 @@
 {
   "modelVersion": "6.1.1",
-  "description": "手表翻译（LiteTranslate）—— Lite Wearable 上的中英互译小应用：自带螃蟹键盘（crabKeyboard）输入 + 联网/离线双模式翻译。",
-  "dependencies": {
-  },
-  "devDependencies": {
-  }
+  "name": "weardict-gaokao",
+  "version": "6.4.1",
+  "description": "腕上词典 高考版（维克多词库 + 生词本排序/词性分类 + GT4 图标适配）",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {}
 }

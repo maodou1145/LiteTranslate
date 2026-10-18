@@ -1,12 +1,9 @@
 {
   "name": "entry",
-  "version": "1.0.0",
-  "description": "Nexus 签到 entry module (FA / liteWearable)",
+  "version": "6.4.1",
+  "description": "腕上词典 高考版 entry 模块",
   "main": "",
   "author": "",
   "license": "",
-  "dependencies": {
-  },
-  "devDependencies": {
-  }
+  "dependencies": {}
 }

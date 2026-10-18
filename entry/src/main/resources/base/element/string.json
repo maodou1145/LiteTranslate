@@ -1,12 +1,8 @@
 {
   "string": [
     {
-      "name": "MainAbility_label",
-      "value": "腕上词典-耄耋特供"
-    },
-    {
-      "name": "MainAbility_desc",
-      "value": "腕上中英词典 · 离线词库 + 内置键盘"
+      "name": "entry_MainAbility",
+      "value": "腕上词典"
     }
   ]
 }
