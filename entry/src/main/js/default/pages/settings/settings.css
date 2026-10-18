@@ -64,14 +64,14 @@
 }
 
 .background {
-    width: 90%;
+    width: 400px;
     height: 140px;
     justify-content: flex-start;
 }
 
 .text_container {
     height: 100%;
-    width: 70%;
+    width: 260px;
     justify-content: center;
     align-items: center;
     flex-direction: column;
@@ -143,7 +143,7 @@
 }
 
 .select-text-container {
-    width: 280px;
+    width: 260px;
     height: 120px;
     justify-content: center;
     align-items: center;
@@ -153,7 +153,7 @@
 
 .select-text {
     font-size: 38px;
-    width: 233px;
+    width: 220px;
     text-align: center;
 }
 
@@ -173,7 +173,7 @@
 }
 
 .shadow {
-    width: 466px;
+    width: 400px;
     height: 80px;
 }
 

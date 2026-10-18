@@ -634,54 +634,89 @@ export default {
         });
     },
     readNormalText(uri, callback, failCallback, param=undefined) {
-        file.get({
-            uri: uri,
-            success: (data) => {
-                let length = data.length
-                let read_count = Math.ceil(length / 4096)
-                let temp = ""
-                for (let i = 0;i < read_count; i++) {
-                    file.readText({
-                        uri: uri,
-                        position: i * 4096,
-                        length: 4096,
-                        success: (data) => {
-                            temp += data.text
-                            if (i + 1 === read_count) {
-                                callback(temp, param);
-                                temp = null;
-                            }
-                        }
-                    })
-                }
-            },
-            fail: (data, code) => {
-                failCallback({
-                    data: data, code: code
-                }, param);
+        /* ★★★ 2026-10-18：原来靠 `file.get` 取文件长度再并发读。
+         *   本工程实测 file.get 不可靠（可能不回调）⇒ 整条链卡死；
+         *   并发 for 循环还会「最后一块先回来的话 temp 不完整」。
+         *   改成**串行读到不满一屏为止**，每块 1.2s 超时兜底。
+         *   map 都是纯 ASCII JSON（最大 1615 B），一次就读完。*/
+        let temp = "";
+        let pos = 0;
+        let guard = 0;
+        let finished = false;
+        let finish = () => {
+            if (finished) { return; }
+            finished = true;
+            callback(temp, param);
+        };
+        let step = () => {
+            if (finished) { return; }
+            if (guard > 40) { finish(); return; }
+            guard++;
+            let settled = false;
+            let onChunk = (t) => {
+                if (settled || finished) { return; }
+                settled = true;
+                temp += t;
+                if (t.length < 4096) { finish(); return; }
+                pos += 4096;
+                setTimeout(step, 0);
+            };
+            try {
+                file.readText({
+                    uri: uri,
+                    position: pos,
+                    length: 4096,
+                    success: (d) => { onChunk((d && d.text) || ""); },
+                    fail: () => { console.log('[LT] 查词:普通读失败 pos=' + pos); onChunk(""); }
+                });
+            } catch (e) {
+                onChunk("");
             }
-        })
+            setTimeout(() => { onChunk(""); }, 1200);
+        };
+        step();
     },
     readDictText(uri, length, position, callback, param=undefined) {
+        /* ★★★ 2026-10-18 修「卡在 8/22」：
+         *   原实现是**串行链** `success → readPart(i+1)`，且没有 fail、没有超时。
+         *   lite 上 readText 可能**既不 success 也不 fail** ⇒ 链在那一块直接断掉
+         *   ⇒ 永远走不到 callback ⇒ 页面永久卡在「正在扫描块 8/22」（用户实测）。
+         *   修法：① 挂 fail 分支 ② 每块 1.2s 超时兜底 ③ settled 守卫防重复回调
+         *        ④ 最后一块长度改用「剩余字节数」（原来 %4096 == 0 时会读 0 字节）*/
         let read_count = Math.ceil(length / 4096);
-        let last_length = length % 4096
-        let temp = ""
+        let temp = "";
+        let finished = false;
+        let finish = () => {
+            if (finished) { return; }
+            finished = true;
+            callback(temp, param);
+        };
         let readPart = (i) => {
-            if (i >= read_count) {
-                callback(temp, param);
-                temp = null;
-                return;
+            if (i >= read_count || finished) { finish(); return; }
+            let remaining = length - (i * 4096);
+            let ask = remaining > 4096 ? 4096 : remaining;
+            if (ask <= 0) { ask = 4096; }
+            let settled = false;
+            let next = (txt) => {
+                if (settled) { return; }
+                if (finished) { return; }
+                settled = true;
+                temp += txt;
+                readPart(i + 1);
+            };
+            try {
+                file.readText({
+                    uri: uri,
+                    length: ask,
+                    position: position + (i * 4096),
+                    success: (data) => { next((data && data.text) || ""); },
+                    fail: () => { console.log('[LT] 查词:中文-块读取失败 ' + i + '/' + read_count); next(""); }
+                });
+            } catch (e) {
+                next("");
             }
-            file.readText({
-                uri: uri,
-                length: i === (read_count - 1) ? (last_length === 0 ? 4096 : last_length) : 4096,
-                position: position + (i * 4096),
-                success: (data) => {
-                    temp += data.text
-                    readPart(i + 1);
-                }
-            })
-        }
+            setTimeout(() => { next(""); }, 1200);
+        };
         readPart(0);
     },
     deleteFile(uri) {

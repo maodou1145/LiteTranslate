@@ -3,11 +3,16 @@
  *
  * ⚠️⚠️ 铁律：lite 不支持百分比宽高（width: 100% / 90%）。
  *   原版全用百分比 ⇒ 容器按内容撑开、整条菜单比屏幕宽
- *   ⇒ 图标被左边缘裁掉、右侧箭头贴死右边（2026-10-18 用户截图实测）。
+ *   ⇒ 图标被左边缘裁掉、右侧箭头贴死右边（用户截图实测）。
  *
- * ⚠️ 也不能写死 466：方表是 408，会右溢 58px（「主菜单偏右」就是这个）。
- *   ⇒ 宽度全部由 HML 用 `style="width: {{screenW}}px"` 注入，
- *     本文件里的数值只作为**注入失败时的兜底**（按圆表 466 算）。
+ * ⚠️ 也不能写死 466：方表是 408，会右溢 58px（「主菜单偏右」）。
+ *   ⇒ 宽度由 HML 用 `style="width: {{screenW}}px"` 注入，本文件数值只作兜底。
+ *
+ * ⚠️⚠️ 居中不要靠 `justify-content: center`：
+ *   实测首页整体右移（左留白 69 / 右留白 23），lite 对撑开后的水平居中不可靠。
+ *   ⇒ 改成 **flex-start + 左右占位 div**：
+ *       padW + icon 84 + 10 + text 190 + 10 + right 44 + padW = barW
+ *       padW = (barW - 338) / 2  ⇒ 三项加起来正好等于容器宽 ⇒ 数学上必然居中。
  */
 .list {
     width: 466px;
@@ -30,13 +35,19 @@
     align-items: center;
 }
 
-/* 菜单条：实际宽度由 HML 注入 = 屏宽 - 46（圆表 420 / 方表 362） */
+/* 菜单条：宽度由 HML 注入 = 屏宽 - 46（圆表 420 / 方表 362） */
 .background {
     width: 420px;
     height: 140px;
     flex-direction: row;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
+}
+
+/* 左右配平占位：宽度由 HML 注入 */
+.pad {
+    width: 41px;
+    height: 10px;
 }
 
 .empty-item {
@@ -51,16 +62,16 @@
     margin-bottom: 20px;
 }
 
-/* 内部合计 84 + 10 + 190 + 10 + 44 = 338
- * 方表 362 里居中 ⇒ 左右各 12；圆表 420 里 ⇒ 左右各 41。两边都不裁。 */
+/* 84 + 210 + 44 = 338（padW 按 barW 配平）
+ * ⚠️ 不用 margin 做间距 —— lite 上 margin 支持不全，少生效一个就偏 10px。
+ *   把间距并进 text 的宽度里（文字本身居中 ⇒ 两侧自然留白）。 */
 .icon {
     width: 84px;
     height: 84px;
-    margin-right: 10px;
 }
 
 .text {
-    width: 190px;
+    width: 210px;
     text-align: center;
     font-size: 38px;
 }
@@ -68,5 +79,4 @@
 .right_image {
     width: 44px;
     height: 44px;
-    margin-left: 10px;
 }

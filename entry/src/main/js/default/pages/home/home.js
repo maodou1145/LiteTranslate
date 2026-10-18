@@ -96,6 +96,13 @@ export default {
         screenW: 466,
         screenH: 466,
         barW: 420,
+        /* ★ 菜单条左右占位宽度 = (barW - 内容宽) / 2
+         *   内容宽固定 338 = icon 84 + 10 + text 190 + 10 + right 44
+         *   圆表 barW=420 ⇒ 41；方表 barW=362 ⇒ 12
+         *   ⚠️ 不要依赖 `justify-content: center` —— lite 上它撑开后的水平居中会偏
+         *      （实测首页整体右移：左留白 69 / 右留白 23）。
+         *      改成「左右占位 + flex-start」，三项宽度加起来正好等于 barW ⇒ 必然居中。*/
+        padW: 41,
         RounderBackgroundValue: {
             background: "transparent",
             radius: 0
@@ -129,6 +136,8 @@ export default {
                 this.screenW = w;
                 this.screenH = h;
                 this.barW = w - 46;
+                this.padW = Math.floor((this.barW - 338) / 2);
+                if (this.padW < 0) { this.padW = 0; }
             },
             fail: (e, code) => {
                 console.log('[LT] 首页:读屏幕信息失败 码=' + code + ' -> 兜底 466 圆表');
