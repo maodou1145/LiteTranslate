@@ -1,0 +1,14 @@
+# 词库 / 索引树 / 反查桶都是字节级数据：position/length 按 UTF-8 字节算，
+# 机器 core.autocrlf=true 会在 checkout 时把 \n 改成 \r\n，直接破坏偏移与字段。
+# 一律按二进制处理，禁止换行转换与 diff。
+entry/src/main/resources/rawfile/** binary
+tools/dictsrc_gaokao/** binary
+
+# 源码统一 LF
+*.js text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.json5 text eol=lf
+*.css text eol=lf
+*.hml text eol=lf
