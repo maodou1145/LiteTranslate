@@ -24,9 +24,14 @@
 - **hmlwskill**（MIT）：`https://github.com/kqakqakqa/hmlwskill`（华为轻量穿戴应用开发技能）
 - **华为官方**：HarmonyOS Lite Wearable / DevEco Studio 开发文档与 SDK。
 
-## 4. 其它参考项目
+## 4. 查词引擎 / 输入法参考
 
-- **crabKeyboard**（MIT）：`https://github.com/crabPangXie/crabKeyboard`（华为手表输入法项目，作为输入/键盘交互参考；本项目未直接并入其代码）。
+- **hmlitewearable_devdemo**：`https://github.com/kqakqakqa/hmlitewearable_devdemo`
+  —— 其 `lookupDictV5.js`（`key<d>.dat` / `value<d>.dat` 前缀树 + base94 区间索引）是本工程
+  离线查词引擎的来源；本工程 `common/dictv5.js` 为兼容 Lite `@system.file`、分块读取与超时兜底的移植版。
+  关于页二维码指向该仓库。
+- **crabKeyboard**（MIT）：`https://github.com/crabPangXie/crabKeyboard`（华为手表输入法项目，
+  提供圆屏/方屏键盘与 `pinyinDictV5_20260416` 拼音词库，作为输入/键盘交互参考）。
 
 ## 5. 许可证与免责声明
 

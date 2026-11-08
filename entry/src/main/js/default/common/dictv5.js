@@ -1,0 +1,217 @@
+/*
+ * dictv5.js —— devdemo 的 lookupDictV5 引擎（kqakqakqa/hmlitewearable_devdemo）
+ *
+ * 词典格式：rawfile/dictv5/en/key<d>.dat + value<d>.dat
+ *   key0.dat 分块读全 → 逐字符下钻 → 父条目给的 (offset,length) 精确读下一层
+ *   → 遇到 '_' 叶子记 bestMatch → value<depth>.dat 取释义
+ *
+ * 相对官方 demo 的改动（都是真机踩过的坑）：
+ *   ① 官方用 `$app.getImports().file`；本工程用顶层 `import File from '@system.file'`
+ *   ② 官方 key0 固定读 1024 B；这里**分块读全**（中文首字多时会读漏）
+ *   ③ readText 的 position/length 是**字节**：分块推进按 UTF-8 字节算，不用 t.length
+ *   ④ 回调形参兼容：success(d) 可能是 {text:"..."} 也可能是裸字符串
+ *   ⑤ 每次 readText 挂 1.2s 单次超时 + 整条查询 8s 总超时（lite 可能不回调）
+ *   ⑥ 全文件**禁止正则字面量**（jerry-snapshot 不支持 Regexp ⇒ 不产 .bc ⇒ 黑屏）
+ *
+ * 生成器：tools/gen_dict_v5.py   自测：tools/test_dict_v5.py
+ */
+import File from '@system.file';
+
+var SEP_ENTRY = '\u001e';
+var SEP_OFFLEN = '\u001f';
+var CHUNK = 4096;
+var ONE_READ_TIMEOUT = 1200;
+var TOTAL_TIMEOUT = 8000;
+
+function textOf(d) {
+    if (d === undefined || d === null) { return ''; }
+    if (typeof d === 'string') { return d; }
+    if (d.text !== undefined) { return d.text || ''; }
+    return '';
+}
+
+/* UTF-8 字节长度（不能用正则；surrogate pair 两个 unit 各算 2 = 4 字节）*/
+function utf8Len(s) {
+    var n = 0;
+    for (var i = 0; i < s.length; i++) {
+        var c = s.charCodeAt(i);
+        if (c < 0x80) { n += 1; }
+        else if (c < 0x800) { n += 2; }
+        else if (c >= 0xD800 && c <= 0xDFFF) { n += 2; }
+        else { n += 3; }
+    }
+    return n;
+}
+
+function from94(s) {
+    var r = 0;
+    for (var i = 0; i < s.length; i++) {
+        r = r * 94 + (s.charCodeAt(i) - 33);
+    }
+    return r;
+}
+
+/* 查询键归一化：小写 + 去连字符/撇号/空格（xray <-> X-ray <-> x ray）*/
+export function normalizeKey(s) {
+    var src = String(s || '').toLowerCase();
+    var out = '';
+    for (var i = 0; i < src.length; i++) {
+        var c = src.charAt(i);
+        if (c !== '-' && c !== "'" && c !== '\u2019' && c !== ' ' && c !== '\u3000') {
+            out += c;
+        }
+    }
+    return out;
+}
+
+/* 单次 readText（带超时 + settled 守卫），回调 (text) */
+function readOnce(uri, position, length, cb) {
+    var settled = false;
+    var done = function (t) {
+        if (settled) { return; }
+        settled = true;
+        cb(t);
+    };
+    try {
+        File.readText({
+            uri: uri,
+            position: position,
+            length: length,
+            success: function (d) { done(textOf(d)); },
+            fail: function () { done(''); }
+        });
+    } catch (e) {
+        done('');
+    }
+    setTimeout(function () { done(''); }, ONE_READ_TIMEOUT);
+}
+
+/* 按字节分块读完一个区间（区间可能跨多块，但每块按完整 UTF-8 边界生成）*/
+function readRange(uri, position, length, cb) {
+    var acc = '';
+    var i = 0;
+    var finished = false;
+    var finish = function () {
+        if (finished) { return; }
+        finished = true;
+        cb(acc);
+    };
+    var part = function () {
+        if (finished) { return; }
+        var remaining = length - i * CHUNK;
+        if (remaining <= 0) { finish(); return; }
+        var ask = remaining > CHUNK ? CHUNK : remaining;
+        readOnce(uri, position + i * CHUNK, ask, function (t) {
+            if (finished) { return; }
+            if (!t) { finish(); return; }
+            acc += t;
+            if (utf8Len(t) < ask) { finish(); return; }
+            i++;
+            setTimeout(part, 0);
+        });
+    };
+    part();
+}
+
+/* key0.dat 读到不满一屏为止（官方 demo 只读 1024 B，会漏掉后面的首字符）
+ * ⚠️ 有的设备对「请求 4096 B 但文件只有 173 B」直接 fail ⇒ 空结果时降级用 1024 重试一次。*/
+function readWhole(uri, cb) {
+    var acc = '';
+    var pos = 0;
+    var guard = 0;
+    var fallbackTried = false;
+    var finished = false;
+    var finish = function () {
+        if (finished) { return; }
+        finished = true;
+        cb(acc);
+    };
+    var step = function (ask) {
+        if (finished) { return; }
+        if (guard > 64) { finish(); return; }
+        guard++;
+        readOnce(uri, pos, ask, function (t) {
+            if (finished) { return; }
+            if (!t) {
+                if (!fallbackTried && pos === 0) {
+                    fallbackTried = true;
+                    setTimeout(function () { step(1024); }, 0);
+                    return;
+                }
+                finish();
+                return;
+            }
+            acc += t;
+            var n = utf8Len(t);
+            if (n < ask) { finish(); return; }
+            pos += n;
+            setTimeout(function () { step(CHUNK); }, 0);
+        });
+    };
+    step(CHUNK);
+}
+
+export function lookup(baseDir, key, then) {
+    var search = normalizeKey(key);
+    var depth = 0;
+    var best = null;
+    var done = false;
+
+    var finish = function (value) {
+        if (done) { return; }
+        done = true;
+        if (then) {
+            then(depth === search.length, best ? best.key : '', value);
+        }
+    };
+
+    var finishBest = function () {
+        if (done) { return; }
+        if (!best) { finish(null); return; }
+        readRange(baseDir + '/value' + best.depth + '.dat', best.off, best.len, function (v) {
+            finish(v || null);
+        });
+    };
+
+    var handle = function (text) {
+        if (done) { return; }
+        var target = depth < search.length ? search.charAt(depth) : null;
+        var next = null;
+        var entries = String(text || '').split(SEP_ENTRY);
+        for (var i = 0; i < entries.length; i++) {
+            var entry = entries[i];
+            if (!entry) { continue; }
+            var ch = entry.charAt(0);
+            var parts = entry.substring(1).split(SEP_OFFLEN);
+            if (parts.length < 2) { continue; }
+            var off = from94(parts[0]);
+            var len = from94(parts[1]);
+            if (ch === '_') {
+                best = { off: off, len: len, depth: depth, key: search.substring(0, depth) };
+            }
+            if (target !== null && ch === target) {
+                next = { off: off, len: len };
+                break;
+            }
+        }
+        if (!next) { finishBest(); return; }
+        if (depth > 64) { finishBest(); return; }
+        depth++;
+        readRange(baseDir + '/key' + depth + '.dat', next.off, next.len, handle);
+    };
+
+    setTimeout(function () {
+        if (!done) {
+            console.log('[LT] V5:总超时 词=' + key + ' depth=' + depth);
+            finishBest();
+        }
+    }, TOTAL_TIMEOUT);
+
+    if (!search) { finish(null); return; }
+    readWhole(baseDir + '/key0.dat', handle);
+}
+
+export default {
+    lookup: lookup,
+    normalizeKey: normalizeKey
+};
