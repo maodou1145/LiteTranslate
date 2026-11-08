@@ -129,3 +129,24 @@ export PATH="/d/Devceo Studio 6.1.1/DevEco Studio/jbr/bin:/d/Devceo Studio 6.1.1
 
 - 覆盖工程时 `.workbuddy/memory/` 被清空（git 里没有，先前被 .gitignore 挡住），
   已从对话上下文重建本文件。**教训：重要记忆要及时 `git add -f .workbuddy/memory`**。
+
+## 【现】2026-11-08：主词库改用 devdemo 的 lookupDictV5（提交 87ae8fa / 2f49121）
+
+- **英→中主词库**：`resources/rawfile/dictv5/en/`（33 层 key/value dat），读取器 `common/dictv5.js`
+  （devdemo `lookupDictV5.js` 移植：`@system.file`、key0 分块读全、UTF-8 字节推进、单次 1.2s + 总 8s 超时）。
+  设备路径 `internal://app/rawfile/dictv5/en`。
+- **中→英反查**：`resources/rawfile/cnidx/bNNN.bin`（首字码点 %128，128 桶）。旧代码引用它但**文件从未生成**
+  ⇒ 中文查词一直全空，本次补齐。中文没做 V5 树：首字多会把 key0 撑到 18KB，分块读会切在汉字中间。
+- **生成链**：`tools/dictsrc_gaokao/`（旧 dic_a/dic_b + 52 map，从 js/common/dict 移出，不再进包）
+  → `python tools/gen_dict_v5.py` → `python tools/test_dict_v5.py`（37 项全过）。
+- **值格式**：`A|词|词性|音标|释义|例句|例句翻译|关联短语…` / `B|词|释义|…`；键统一归一化
+  （小写 + 去 `-`/`'`/`’`/空格）⇒ xray/X-ray/x ray 同一词条，不再插变体键、不再切库重搜。
+- ⚠️ **dic_b 其实是 dic_a 的「词+释义」简版**（同样 11070 条、同样顺序），不是另一套短语库；
+  关联短语要按 **A 库顺序** 算。
+- ⚠️ **值不能在 emit 里二次 clean**：会把字段分隔符 `|` 换成全角 `｜`，页面 `split('|')` 全废。
+- ⚠️ **readText 判「读满」必须按 UTF-8 字节**（`utf8Len(t)`），不能用 `t.length`：
+  中文桶 4096 字节 ≈ 1300 汉字，用字符数会第一块就误判读满。
+- `MAX_KEY_LEN=32` 跳过 68 条超长短语（否则 65 层）；现 key0=173B、最大块 191B、最大取值 920B，全 <4096。
+- `search_word.js` 34.7KB → 19.9KB；README/CREDITS 已同步；加了 `.gitattributes`
+  （`rawfile/**` 与 `dictsrc_gaokao/**` 设 binary，防 `core.autocrlf=true` 破坏字节偏移）。
+- **本次未构建任何包**（遵守 2026-11-07 硬指令），只改源码 + git 提交；真机验收待毛豆手动出包。
