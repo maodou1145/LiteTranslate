@@ -130,6 +130,16 @@ export PATH="/d/Devceo Studio 6.1.1/DevEco Studio/jbr/bin:/d/Devceo Studio 6.1.1
 - 覆盖工程时 `.workbuddy/memory/` 被清空（git 里没有，先前被 .gitignore 挡住），
   已从对话上下文重建本文件。**教训：重要记忆要及时 `git add -f .workbuddy/memory`**。
 
+## 方屏适配两条硬经验（2026-11-11 真机实测）
+
+- ⚠️ **`Device.getInfo` 的 `screenWidth` 不可信**：408×480 方屏上返回 **466**（圆屏设计宽），
+  只有 `screenHeight`（480）是对的。凡按屏宽算 `left/top` 的居中都会偏右 28px。
+  布局一律用 flex 居中（`width/height:100%` 的 div + `justify-content/align-items:center`）。
+- ⚠️ **`<input type="button">` 的 `height` 在 lite 上不生效**：会被父容器剩余高度撑开，
+  `background-image` 的胶囊图被纵向拉伸成「碗形/椭圆」（338×96 → 334×180）。
+  按钮一律自绘：div + 纯色 + `border-radius:高度一半` + 内层 text，
+  div/text 双绑同一 handler，handler 里 **80ms 去重**（冒泡会触发两次）。
+
 ## 【现】2026-11-08：主词库改用 devdemo 的 lookupDictV5（提交 87ae8fa / 2f49121）
 
 - **英→中主词库**：`resources/rawfile/dictv5/en/`（33 层 key/value dat），读取器 `common/dictv5.js`
