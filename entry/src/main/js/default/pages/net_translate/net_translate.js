@@ -45,7 +45,28 @@ export default {
     data: {
         src: '',
         dst: '翻译中…',
-        info: ''
+        info: '',
+        /* ★ 2026-11-11：文本区高度由 JS 按行数算出来，HML 注入。
+         *   原来写死 110/150，长句在垂直居中的容器里上下都被裁。*/
+        wordsHeight: 110,
+        srcHeight: 150
+    },
+
+    /* 按字宽估算行数 → 高度（中文 1em，英文约 0.55em，空格 0.28em）
+     * 纯手写，不用正则（lite 快照不支持 Regexp） */
+    measureHeight(text, fontSize, lineHeight, maxWidth) {
+        var s = String(text || '');
+        var lines = 1;
+        var w = 0;
+        for (var i = 0; i < s.length; i++) {
+            var c = s.charCodeAt(i);
+            if (c === 10) { lines++; w = 0; continue; }
+            /* 英文按 0.62em 估（偏保守：宁可多留一行空白，也别把末行裁掉）*/
+            var cw = c >= 0x2e80 ? fontSize : (c === 32 ? fontSize * 0.3 : fontSize * 0.62);
+            if (w + cw > maxWidth) { lines++; w = cw; }
+            else { w += cw; }
+        }
+        return Math.ceil(lines * lineHeight + 26);
     },
     onInit() {
         console.log('[LT] 联网页:初始化');
@@ -60,6 +81,7 @@ export default {
             return;
         }
         this.src = text;
+        this.srcHeight = this.measureHeight(text, 26, 30, 350);
         this.doTranslate(text);
     },
     doTranslate(text) {
@@ -89,6 +111,7 @@ export default {
                 that.info = msg || '请检查网络';
                 console.log('[LT] 联网页:失败 ' + that.info);
             }
+            that.wordsHeight = that.measureHeight(that.dst, 38, 46, 350);
         };
         /* ★ 总超时：lite 上 fetch 可能既不 success 也不 fail */
         try {
@@ -122,6 +145,10 @@ export default {
         }
     },
     retype() {
+        /* div 与 text 双绑 ⇒ 冒泡触发两次，80ms 去重（第二次 back 会误退上一页） */
+        var now = (new Date()).getTime();
+        if (this._lastRetype && now - this._lastRetype < 80) { return; }
+        this._lastRetype = now;
         console.log('[LT] 联网页:点重新输入');
         router.back();
     },

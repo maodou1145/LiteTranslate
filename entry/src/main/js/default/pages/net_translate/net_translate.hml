@@ -1,12 +1,15 @@
 <stack class="page">
     <list class="list" ref="list" on:swipe="onSwipe">
-        <list-item class="words-symbols-item" style="height: 110px;">
-            <div class="words-symbols-item" style="height: 110px;">
+        <!-- ★ 2026-11-11：高度不再写死。原来 110px 装不下整句译文，
+             多行文本在 justify-content:center 下上下都被裁，只看到中间两行。
+             现在由 JS 按字数估算行数后注入 wordsHeight / srcHeight。 -->
+        <list-item class="words-symbols-item" style="height: {{wordsHeight}}px;">
+            <div class="words-symbols-item" style="height: {{wordsHeight}}px;">
                 <text class="words">{{dst}}</text>
             </div>
         </list-item>
-        <list-item class="section-item" style="height: 150px;">
-            <div class="section-item" style="height: 150px;">
+        <list-item class="section-item" style="height: {{srcHeight}}px;">
+            <div class="section-item" style="height: {{srcHeight}}px;">
                 <text class="section-title">原文</text>
                 <text class="section-text">{{src}}</text>
             </div>
@@ -17,9 +20,11 @@
                 <text class="section-text">{{info}}</text>
             </div>
         </list-item>
-        <list-item class="button-item" style="height: 130px;">
-            <div class="button-item" style="height: 130px;">
-                <input type="button" class="button" value="重新输入" grab:click="retype"></input>
+        <list-item class="button-item" style="height: 120px;" @click="retype">
+            <div class="button-item">
+                <div class="button">
+                    <text class="button-text" @click="retype">重新输入</text>
+                </div>
             </div>
         </list-item>
         <list-item class="empty-item"></list-item>

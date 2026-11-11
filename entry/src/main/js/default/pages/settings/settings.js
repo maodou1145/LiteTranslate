@@ -14,7 +14,8 @@ let _ref = {
     mode: "mode"
 }
 
-var range;
+/* 2026-11-11：原来的模块级 `range` 已废弃，改用实例属性 this._range
+   （模块级变量在每个页面 bundle 里各一份，页面复用时容易读到上一次的值）。*/
 
 function toBoolean(value) {
     return value === "1";
@@ -46,7 +47,7 @@ export default {
         },
         dictType: 0,
         historyCount: 30,
-        chineseCount: 50,
+        chineseCount: 8,
         toast: {
             show: false,
             width: 0,
@@ -54,7 +55,10 @@ export default {
             text: ""
         },
         historyRange: [10,20,30,40,50,60,70,80],
-        chineseRange: [20,40,60,80,100,120,140,160,180,200,220,240,260,280,300],
+        /* ★ 2026-11-11：原来这里是 20/40/…/300（全是 2·4·6 打头的大数），
+         *   但 search_word 实际把 chineseCount 夹到 **12**（一次桶扫描就这么多），
+         *   选 40/300 完全无效。改成真实可选范围，值即所见。*/
+        chineseRange: [4, 6, 8, 10, 12],
         defaultIndex: 0,
         selectProcessName: "",
         colorList: [{name:"纸色",value:"#ffe2cbad",checked:true,textColor:"#000000"},{name:"黑色",value:"#000000",checked:false,textColor:"#F1F3F5"},{name:"白色",value:"#F1F3F5",checked:false,textColor:"#000000"}],
@@ -73,7 +77,7 @@ export default {
         this.getNumber("themeIndex", "0");
         this.getDictType();
         this.getNumber("historyCount", "30");
-        this.getNumber("chineseCount", "50");
+        this.getChineseCount();
         this.getThemeType();
         this.getRounderBackgroundValue();
     },
@@ -104,6 +108,20 @@ export default {
             default: defaultValue,
             success: (data) => {
                 this[key] = Number(data);
+            }
+        });
+    },
+    /* 旧版存过 20/40/300 这类超出能力范围的值 ⇒ 读出来先夹到 4~12 */
+    getChineseCount() {
+        storage.get({
+            key: 'chineseCount',
+            default: '8',
+            success: (data) => {
+                var v = Number(data);
+                if (!(v > 0)) { v = 8; }
+                if (v > 12) { v = 12; }
+                if (v < 4) { v = 4; }
+                this.chineseCount = v;
             }
         });
     },
@@ -223,12 +241,17 @@ export default {
     switchCount(value) {
         this.rotation(_ref.list, false);
         this.isShow.Main = false;
+        /* ★ 原来 `range` 是没声明的隐式全局，现在挂实例上，避免确认时取到旧值 */
         if (value === "historyCount") {
-            range = this.historyRange;
+            this._range = this.historyRange;
         } else if (value === "chineseCount") {
-            range = this.chineseRange;
+            this._range = this.chineseRange;
+        } else {
+            this._range = this.historyRange;
         }
-        this.defaultIndex = range.indexOf(this[value]);
+        var idx = this._range.indexOf(this[value]);
+        if (idx < 0) { idx = 0; }
+        this.defaultIndex = idx;
         this.selectProcessName = value;
         setTimeout(() => {
             this.isShow[value] = true;
@@ -239,7 +262,14 @@ export default {
         this.defaultIndex = data.newSelected;
     },
     confirmSelect() {
-        this[this.selectProcessName] = range[this.defaultIndex];
+        /* div 与 text 双绑同一 handler ⇒ 冒泡会触发两次，80ms 去重 */
+        var now = (new Date()).getTime();
+        if (this._lastConfirm && now - this._lastConfirm < 80) { return; }
+        this._lastConfirm = now;
+        if (!this._range) { this._range = this.historyRange; }
+        var idx = this.defaultIndex;
+        if (!(idx >= 0) || idx >= this._range.length) { idx = 0; }
+        this[this.selectProcessName] = this._range[idx];
         storage.set({
             key: this.selectProcessName,
             value: String(this[this.selectProcessName])

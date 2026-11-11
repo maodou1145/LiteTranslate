@@ -39,21 +39,32 @@
 
 .select-view {
     width: 100%;
-    height: 250px;
+    /* 2026-11-11：250→240，给底部 96px 胶囊按钮留出完整空间（方屏 480 高） */
+    height: 240px;
     selected-font-size: 38px;
     font-size: 30px;
     selected-color: #5EA1FF;
     margin-top: 5px;
 }
 
+/* ★ 自绘胶囊按钮（2026-11-11）：不再用 confirm.png 背景 —— 208 方屏上
+   input 的实际高度会被父容器撑开，338×96 的胶囊图被纵向拉伸成「碗形」。
+   纯色 + 圆角（取高度一半）在任何屏上都是标准跑道形。*/
 .button {
     width: 338px;
     height: 96px;
-    background-color: transparent;
-    background-image: url("/common/confirm.png");
-    border-radius: 0px;
-    font-size: 38px;
+    background-color: rgb(31, 113, 255);
+    border-radius: 48px;
+    justify-content: center;
+    align-items: center;
     margin-top: 9px;
+}
+
+.button-text {
+    width: 260px;
+    font-size: 38px;
+    color: #FFFFFF;
+    text-align: center;
 }
 
 .item {

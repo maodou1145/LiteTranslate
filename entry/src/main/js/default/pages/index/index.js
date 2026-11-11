@@ -5,26 +5,13 @@ import '../../common/get_bundle_name.js';
 import storage from '@system.storage';
 import common from '../../common/common.js';
 import '../../common/replace_pages.js';
-import Device from '@system.device';
 
 export default {
-    data: {
-        /* ★ 启动图标居中（2026-10-18）：原来 CSS 写死 left/top = 176px（按 466 屏算），
-         *   方屏 408 上正确值是 147 ⇒ 偏右 29px。改成读屏后算，CSS 值只作兜底。*/
-        imgLeft: 176,
-        imgTop: 176
-    },
+    data: {},
     onInit() {
-        Device.getInfo({
-            success: (d) => {
-                var w = Number(d.screenWidth) || 466;
-                var h = Number(d.screenHeight) || 466;
-                this.imgLeft = Math.floor((w - 114) / 2);
-                this.imgTop = Math.floor((h - 114) / 2);
-                console.log('[LT] 启动页:屏=' + w + 'x' + h + ' 图标 left=' + this.imgLeft + ' top=' + this.imgTop);
-            },
-            fail: () => { console.log('[LT] 启动页:读屏失败，用 466 兜底'); }
-        });
+        /* ★ 2026-11-11：删掉 Device.getInfo 算 left/top —— 方屏 408 上它返回
+         *   screenWidth=466（圆屏设计宽），(466-114)/2=176 ⇒ 图标偏右 28px。
+         *   改由 HML 的 .center-box flex 居中，彻底与屏宽解耦。*/
         common.clean();
         storage.get({
             key: 'ScreenOffAlive',

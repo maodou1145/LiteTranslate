@@ -29,6 +29,7 @@
 .words {
     width: 350px;
     font-size: 38px;
+    line-height: 46px;
     text-align: center;
 }
 
@@ -61,11 +62,21 @@
     flex-direction: column;
 }
 
+/* ★ 自绘胶囊（2026-11-11）：与原 input 按钮视觉一致，但高度不再依赖控件默认值 */
 .button {
     width: 340px;
     height: 80px;
     background-color: dodgerblue;
+    border-radius: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-text {
+    width: 260px;
     font-size: 30px;
+    color: #FFFFFF;
+    text-align: center;
 }
 
 .empty-item {

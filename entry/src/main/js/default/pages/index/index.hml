@@ -1,4 +1,9 @@
 <stack class="container" on:swipe="onswipe">
-    <image src="/common/app_icon.png" class="icon" style="left: {{imgLeft}}px; top: {{imgTop}}px;"></image>
+    <!-- ★ 2026-11-11：不再读屏算 left/top。方屏 408×480 上 Device.getInfo 返回的
+         screenWidth 是 466（圆屏设计宽），按 466 算出的 176 会偏右 28px。
+         改用 flex 居中，与屏宽无关。 -->
+    <div class="center-box">
+        <image src="/common/app_icon.png" class="icon"></image>
+    </div>
     <div class="container animation"></div>
 </stack>

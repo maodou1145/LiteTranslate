@@ -201,31 +201,39 @@
     </div>
     <stack class="container" if="{{ isShow.chineseCount }}" on:swipe="countSwipe">
         <div class="container">
-            <text class="title" style="margin-top: 30px;">设置上限值</text>
+            <text class="title" style="margin-top: 20px;">设置上限值</text>
             <text class="title-tips">值越低，性能越好</text>
             <picker-view style="font-family: {{ isGt4 ? 'HarmonyOSHans-Medium' : 'HarmonyOSCondensed-Regular' }};
                     selected-font-family: {{ isGt4 ? 'Harmony-Bold' : 'HarmonyOSCondensed-Regular' }}" class="select-view" ref="chineseCount"
                          type="text" range="{{ chineseRange }}"
                          selected="{{ defaultIndex }}" @change="selectChange">
             </picker-view>
-            <input type="button" class="button" value="确定" @click="confirmSelect"></input>
+            <!-- ★ 2026-11-11：原 <input type="button"> 高度不受 CSS 控制（方屏上被撑成
+                 334×180 的椭圆），改用自绘 div 胶囊，两层都绑同一个 handler（confirmSelect 内 80ms 去重）。-->
+            <div class="button" @click="confirmSelect">
+                <text class="button-text" @click="confirmSelect">确定</text>
+            </div>
         </div>
-        <image src="/common/top_shadow.png" class="shadow" style="top: 105px;"></image>
-        <image src="/common/bottom_shadow.png" class="shadow" style="top: 285px;"></image>
+        <image src="/common/top_shadow.png" class="shadow" style="top: 85px;"></image>
+        <image src="/common/bottom_shadow.png" class="shadow" style="top: 245px;"></image>
     </stack>
     <stack class="container" if="{{ isShow.historyCount }}" on:swipe="countSwipe">
         <div class="container">
-            <text class="title" style="margin-top: 30px;">设置上限值</text>
+            <text class="title" style="margin-top: 20px;">设置上限值</text>
             <text class="title-tips">值越低，性能越好</text>
             <picker-view style="font-family: {{ isGt4 ? 'HarmonyOSHans-Medium' : 'HarmonyOSCondensed-Regular' }};
                     selected-font-family: {{ isGt4 ? 'Harmony-Bold' : 'HarmonyOSCondensed-Regular' }}" class="select-view" ref="historyCount"
                          type="text" range="{{ historyRange }}"
                          selected="{{ defaultIndex }}" @change="selectChange">
             </picker-view>
-            <input type="button" class="button" value="确定" @click="confirmSelect"></input>
+            <!-- ★ 2026-11-11：原 <input type="button"> 高度不受 CSS 控制（方屏上被撑成
+                 334×180 的椭圆），改用自绘 div 胶囊，两层都绑同一个 handler（confirmSelect 内 80ms 去重）。-->
+            <div class="button" @click="confirmSelect">
+                <text class="button-text" @click="confirmSelect">确定</text>
+            </div>
         </div>
-        <image src="/common/top_shadow.png" class="shadow" style="top: 105px;"></image>
-        <image src="/common/bottom_shadow.png" class="shadow" style="top: 285px;"></image>
+        <image src="/common/top_shadow.png" class="shadow" style="top: 85px;"></image>
+        <image src="/common/bottom_shadow.png" class="shadow" style="top: 245px;"></image>
     </stack>
 <!--提示框-->
     <div class="toast-container" if="{{ toast.show }}" style="width: {{ toast.width }} px; left: {{ toast.left }} px;">

@@ -38,10 +38,12 @@ storage.get({
 });
 storage.get({
     key: 'chineseCount',
-    default: '50',
+    default: '8',
     success: function (data) {
         chineseCount = Number(data);
-        if (!(chineseCount > 0) || chineseCount > 12) { chineseCount = 12; }
+        /* 上限 12：一次桶扫描能稳定给出的条数；设置页的候选范围已同步为 4~12 */
+        if (!(chineseCount > 0)) { chineseCount = 8; }
+        if (chineseCount > 12) { chineseCount = 12; }
     }
 });
 

@@ -32,7 +32,7 @@ export default {
         inner: {
             longTextHeight: 400,
             overFlowHeight: 200,
-            chineseCount: 50,
+            chineseCount: 8,
             chineseTotalCount: 0,
             isMulti: false,
             isSaved: false,
@@ -167,9 +167,12 @@ export default {
         this.inner.chineseTotalCount = this.result.data.length;
         storage.get({
             key: 'chineseCount',
-            default: '50',
+            default: '8',
             success: (data) => {
-                this.inner.chineseCount = Number(data);
+                var v = Number(data);
+                if (!(v > 0)) { v = 8; }
+                if (v > 12) { v = 12; }
+                this.inner.chineseCount = v;
             }
         });
         this.inner.multiContent = [];
