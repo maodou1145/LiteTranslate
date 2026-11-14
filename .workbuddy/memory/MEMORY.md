@@ -177,3 +177,13 @@ export PATH="/d/DevEco Studio 26.0.0.851/DevEco Studio/jbr/bin:/d/DevEco Studio 
 - `search_word.js` 34.7KB → 19.9KB；README/CREDITS 已同步；加了 `.gitattributes`
   （`rawfile/**` 与 `dictsrc_gaokao/**` 设 binary，防 `core.autocrlf=true` 破坏字节偏移）。
 - **本次未构建任何包**（遵守 2026-11-07 硬指令），只改源码 + git 提交；真机验收待毛豆手动出包。
+
+## 【现】中文查词已整合进「搜索单词」（2026-11-14，提交 ebb999c）
+
+- 入口**不再传 `wantType`**；`search_word.onInit` 一律**按输入内容判方向**（含 CJK → chinese）。
+  以前 `home.js` 传死 `english`，拼音打出汉字后被当成英文查 ⇒ 必然 miss（中文"没反应"的真因）。
+- 中文候选点进去改用 `dictv5.lookup(dictv5/en, word)` 查**完整词条**（音标/例句/翻译），
+  不再是桶里的释义摘要；`common/dictv5.js` 新增 `parseEntry()` 给 search_word / show_word 共用。
+- 桶里的英文词可能含 `/`（如 `browse Taobao / TikTok / WeChat Moments`）
+  ⇒ 文件名一律过 `safeName()`（两页各有一份，逻辑一致）。
+- 键盘仍默认英文（`keyType: 1`）；查中文要在键盘里切到拼音模式。
