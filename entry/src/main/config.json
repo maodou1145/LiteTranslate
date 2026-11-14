@@ -8,8 +8,8 @@
     "vendor": "yukino",
     "bundleName": "com.yukino.dict.test",
     "version": {
-      "code": 200,
-      "name": "2.0.0"
+      "code": 210,
+      "name": "2.1.0"
     }
   },
   "deviceConfig": {},

@@ -13,7 +13,7 @@
         </list-item>
         <list-item class="section-list-item">
             <div class="section-row">
-                <text class="section-title">开发团队</text>
+                <text class="section-title">作者</text>
             </div>
         </list-item>
         <list-item class="item">
@@ -21,7 +21,7 @@
                  style="background-color: {{ RounderBackgroundValue.background }};
                          border-radius: {{ RounderBackgroundValue.radius }};">
                 <div class="info-line">
-                    <text class="info-label">团队</text>
+                    <text class="info-label">作者</text>
                     <text class="info-value">铁头耄耋</text>
                 </div>
             </div>

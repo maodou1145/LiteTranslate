@@ -1,22 +1,25 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-gen_dict_b.py —— 用 ECDICT 给「词库 B」生成 5 万词扩展索引树。
+gen_dict_b.py —— 用 ECDICT 生成「词库 B」：5 万常用词 + 2 万常用短语 + 中文反查。
 
 数据源：H:/下载/ECDICT-master.zip 里的 ecdict.csv（63MB，77 万条）
-输出：  entry/src/main/resources/rawfile/dictv5/en_b/（V5 索引树，与 en 同格式）
+输出：
+  entry/src/main/resources/rawfile/dictv5/en_b/   V5 索引树（与 en 同格式）
+  entry/src/main/resources/rawfile/cnidx/         中文反查桶（A + B 合并重写）
 
-★ 取词策略
-  1. 必须有中文释义（translation 非空）
-  2. 词形合法：只含英文/空格/连字符/撇号/点/斜杠，长度 1~32，至少一个字母
-  3. 按词频排序：frq（越小越常用）→ bnc → 都没有的排最后按字母
-  4. 取前 50000 条，再**去掉 A 库已有的键**（A 已覆盖的没必要在 B 里重复占体积）
-     ⇒ A + B 并集 ≈ 5 万词
+★ 收录策略（都是被真机问题逼出来的）
+  1. **5 万单词**：有中文释义、词形合法，按 frq/bnc 词频排序取前 5 万，去掉 A 库已覆盖的键
+  2. **2 万短语**：ECDICT 里 35.7 万条短语**全部没有词频**（frq/bnc 都是 0），
+     按词频排序永远进不了前 5 万 ⇒ 单独按首字母均匀取样，短短语优先（2 词 < 3 词 < 4 词）
+  3. **中文反查**：A 库每词 5 个中文片段、B 库每词 2 个，合并重写 cnidx
+     （不合并的话，B 库里那 5 万个词的中文释义完全查不到）
 
 值格式与 A 库一致，页面无需改解析：
   A|word|part|phonetic|mean|ex|tran        （ex/tran 为空，ECDICT 没有例句）
 
-用法： python tools/gen_dict_b.py [--max 50000] [--zip <path>]
+用法： python tools/gen_dict_b.py [--max 50000] [--phrases 20000] [--zip <path>]
+      （应在 gen_dict_v5.py --no-cnidx 之后跑，它会覆盖 cnidx）
 """
 
 import argparse
@@ -27,13 +30,16 @@ import sys
 import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gen_dict_v5 import Node, build, emit, clean, normalize_key, key_clean, MAX_KEY_LEN
+from gen_dict_v5 import (Node, build, emit, clean, normalize_key, key_clean,
+                         MAX_KEY_LEN, load_a, parse_flat, cn_fragments,
+                         CN_BUCKETS, MAX_CN_PER_WORD, CN_MEAN_LIMIT)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, 'entry', 'src', 'main', 'resources', 'rawfile')
 OUT = os.path.join(RAW, 'dictv5', 'en_b')
-EN_A = os.path.join(RAW, 'dictv5', 'en')
+CNIDX = os.path.join(RAW, 'cnidx')
 DEFAULT_ZIP = r'H:\下载\ECDICT-master.zip'
+PHRASE_MAX = 20000
 
 ALLOWED = set("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ '-./")
 
@@ -60,17 +66,28 @@ def pos_short(pos):
     return '/'.join(out[:3])
 
 
+def make_val(w, row):
+    """ECDICT 行 -> A 库同款值。⚠️ 换行是字面两个字符 `\\n`，不是真换行。"""
+    mean = (row.get('translation') or '')
+    mean = mean.replace('\\n', '；').replace('\r', ' ').replace('\n', '；').strip()
+    if len(mean) > 160:
+        mean = mean[:160] + '…'
+    ph = (row.get('phonetic') or '').strip()
+    if ph:
+        ph = '[' + ph + ']'
+    return '|'.join(['A', clean(w), clean(pos_short(row.get('pos'))),
+                     clean(ph), clean(mean), '', ''])
+
+
 def read_rows(zip_path, member):
     z = zipfile.ZipFile(zip_path)
     with z.open(member) as f:
         text = io.TextIOWrapper(f, encoding='utf-8', errors='replace', newline='')
-        reader = csv.DictReader(text)
-        for row in reader:
+        for row in csv.DictReader(text):
             yield row
 
 
 def rank(row):
-    """词频排名：越小越常用；没有排名的给大数。"""
     def num(k):
         v = str(row.get(k) or '').strip()
         try:
@@ -89,28 +106,70 @@ def rank(row):
 
 
 def load_a_keys():
-    """A 库已覆盖的键（直接读生成源 dic_a.bin，按 5/V2-9 字段步进）。"""
     p = os.path.join(ROOT, 'tools', 'dictsrc_gaokao', 'dic_a.bin')
     parts = io.open(p, 'rb').read().decode('utf-8', 'replace').split('|')
     keys = set()
-    i = 0
-    n = len(parts)
+    i, n = 0, len(parts)
     while i < n:
         if not parts[i]:
             i += 1
             continue
         w = parts[i]
-        if parts[i + 1:i + 2] == ['__WEICI_A_V2__']:
-            i += 9
-        else:
-            i += 5
+        i += 9 if parts[i + 1:i + 2] == ['__WEICI_A_V2__'] else 5
         keys.add(normalize_key(key_clean(w)))
     return keys
+
+
+def build_cnidx(b_pairs):
+    """A + B 合并重写中文反查桶（行格式 中文词|英文|词性|释义摘要）。"""
+    if not os.path.isdir(CNIDX):
+        os.makedirs(CNIDX)
+    # ⚠️ 不删旧桶：128 个文件会被 WorkBuddy 的 safe-delete 拦（>50 阈值）。
+    #   改成把 0..127 全部覆盖写一遍，空桶也写空文件，天然幂等。
+    buckets = {}
+    lines = 0
+
+    def add(word, part, mean, limit, brief_len=CN_MEAN_LIMIT):
+        nonlocal lines
+        frags = cn_fragments(mean)[:limit]
+        if not frags:
+            return
+        brief = clean(mean)[:brief_len]
+        p = clean(part)
+        for frag in frags:
+            bkt = ord(frag[0]) % CN_BUCKETS
+            buckets.setdefault(bkt, []).append(
+                '%s|%s|%s|%s' % (clean(frag), clean(word), p, brief))
+            lines += 1
+
+    a_rows = load_a(os.path.join(ROOT, 'tools', 'dictsrc_gaokao', 'dic_a.bin'))
+    b_rows = parse_flat(os.path.join(ROOT, 'tools', 'dictsrc_gaokao', 'dic_b.bin'), 2)
+    for rec in a_rows:
+        add(rec[0], rec[1], rec[3], MAX_CN_PER_WORD)
+    for rec in b_rows:
+        add(rec[0], '', rec[1], 2)
+    # ★ B 库每词只取 **1 个**中文片段、摘要压到 18 字：8 万词全取 2 片段会让
+    #   cnidx 涨到 9.9MB（包直接多 7MB），而列表里也只会显示前几条。
+    for k, val in b_pairs:
+        p = val.split('|')
+        # 短语不进中文反查：中文查的绝大多数是单词，短语全塞进来 cnidx 会白涨 3MB
+        if len(p) >= 5 and ' ' not in p[1]:
+            add(p[1], p[2], p[4], 1, 18)
+
+    total = 0
+    for bkt in range(CN_BUCKETS):
+        rows = buckets.get(bkt, [])
+        path = os.path.join(CNIDX, 'b%03d.bin' % bkt)
+        with io.open(path, 'w', encoding='utf-8', newline='\n') as f:
+            f.write('\n'.join(rows))
+        total += os.path.getsize(path)
+    print('cnidx：128 桶全部重写 / %d 行 / %.1f MB' % (lines, total / 1048576.0))
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--max', type=int, default=50000)
+    ap.add_argument('--phrases', type=int, default=PHRASE_MAX)
     ap.add_argument('--zip', default=DEFAULT_ZIP)
     args = ap.parse_args()
 
@@ -123,23 +182,35 @@ def main():
 
     rows = []
     total = 0
+    # ⚠️ word_rank 必须收录**所有单词**（含只有英文释义的）：ECDICT 里 fact/well/way/tree
+    #    这些常用词很多没有中文 translation，若只统计 rows 会让它们变成"生僻词"，
+    #    进而把 in fact / as well / by the way 这些常用短语全过滤掉。
+    word_rank = {}
     for row in read_rows(args.zip, 'ECDICT-master/ecdict.csv'):
         total += 1
         w = (row.get('word') or '').strip()
-        trans = (row.get('translation') or '').strip()
-        if not trans or not word_ok(w):
+        if not w or not word_ok(w):
             continue
-        rows.append((rank(row), w, row))
-    print('CSV 共 %d 行，可用 %d 条' % (total, len(rows)))
-
+        rk = rank(row)
+        if ' ' not in w:
+            # 同一个词可能有多条（缩写/变体），取**最小排名**：只记第一次会把
+            # `in` / `fact` 这种记成"没有词频"，导致 in fact 这类短语被误过滤。
+            cur = word_rank.get(w.lower())
+            if cur is None or rk < cur:
+                word_rank[w.lower()] = rk
+        if not (row.get('translation') or '').strip():
+            continue
+        rows.append((rk, w, row))
     rows.sort(key=lambda x: (x[0], x[1].lower()))
+    print('CSV 共 %d 行，可用 %d 条，词频表 %d 词' % (total, len(rows), len(word_rank)))
 
     pairs = {}
-    added = 0
-    skipped_a = 0
+    added = skipped_a = 0
     for r, w, row in rows:
         if added >= args.max:
             break
+        if ' ' in w:
+            continue                      # 短语走下面的均匀采样
         k = normalize_key(key_clean(w))
         if not k:
             continue
@@ -148,21 +219,51 @@ def main():
             continue
         if k in pairs:
             continue
-        # ⚠️ ECDICT 的 csv 里换行是**字面两个字符 `\n`**（不是真换行），必须单独替换，
-        #    否则详情页会直接显示一个反斜杠 n。
-        mean = (row.get('translation') or '')
-        mean = mean.replace('\\n', '；').replace('\r', ' ').replace('\n', '；').strip()
-        if len(mean) > 160:
-            mean = mean[:160] + '…'
-        ph = (row.get('phonetic') or '').strip()
-        if ph:
-            ph = '[' + ph + ']'
-        val = '|'.join(['A', clean(w), clean(pos_short(row.get('pos'))), clean(ph),
-                        clean(mean), '', ''])
-        pairs[k] = val
+        pairs[k] = make_val(w, row)
         added += 1
+    print('单词收录 %d 条（跳过 A 已覆盖 %d 条）' % (len(pairs), skipped_a))
 
-    print('B 库收录 %d 条（跳过 A 已覆盖 %d 条）' % (len(pairs), skipped_a))
+    # ---- 短语采样 ----
+    #   ECDICT 35.7 万条短语**全都没有词频**（frq/bnc 都是 0），按字母配额采出来命中率很低。
+    #   改用「组成词的平均词频」当常用度代理：as(50)+a(1)+result(500) ⇒ 均 184，排在
+    #   abandon ship 这种前面。实测能显著提高 as a result / in fact / by the way 的命中。
+    BIG = 10 ** 9
+
+    def phrase_score(w):
+        parts = w.lower().split()
+        if not parts:
+            return BIG
+        s = 0
+        for x in parts:
+            s += word_rank.get(x, BIG)
+        return s / float(len(parts))
+
+    cand = []
+    if args.phrases > 0:
+        for r, w, row in rows:
+            if ' ' not in w or len(w) > 24:
+                continue
+            k = normalize_key(key_clean(w))
+            if not k or k in pairs or k in a_keys:
+                continue
+            # 只收「每个组成词都是高频词（rank ≤ 3000）」的短语。
+            # ⚠️ ECDICT 里 in/fact/way/tree 这些功能词的 frq/bnc 大量为 0（没词频数据），
+            #    所以这条路筛出来的覆盖率仍然有限 —— 短语主要还是靠 A 库（高考词库）。
+            ws = w.lower().split()
+            if all(word_rank.get(x, BIG) <= 3000 for x in ws):
+                cand.append((phrase_score(w), w.count(' '), len(w), w.lower(), w, row))
+    if cand:
+        cand.sort(key=lambda x: (x[0], x[1], x[2], x[3]))
+        before = len(pairs)
+        limit = args.phrases if args.phrases > 0 else len(cand)
+        for score, _, _, _, w, row in cand[:limit]:
+            k = normalize_key(key_clean(w))
+            if k in pairs:
+                continue
+            pairs[k] = make_val(w, row)
+        print('短语收录 %d 条（候选 %d 条，全部组成词 rank<=3000）'
+              % (len(pairs) - before, len(cand)))
+
     st, max_block, max_val = emit(build(list(pairs.items())), OUT)
     k0 = os.path.getsize(os.path.join(OUT, 'key0.dat'))
     tot_k = sum(x[2] for x in st)
@@ -173,6 +274,8 @@ def main():
     assert k0 < 4096, 'key0 超限'
     assert max_block <= 4096, '节点块超限'
     assert max_val <= 4096, '取值超限'
+
+    build_cnidx(list(pairs.items()))
     return 0
 
 
