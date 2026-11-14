@@ -4,8 +4,21 @@ import storage from '@system.storage';
 import textlayout from '../../common/textlayout.js';
 import common from '../../common/common.js';
 import dictv5 from '../../common/dictv5.js';
+import Device from '@system.device';
 
 var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
+
+/* 「重新查询」要回到螃蟹键盘：方屏用 rect，圆屏用 circle（与 home.js 同一套判断）*/
+var IS_RECT = false;
+Device.getInfo({
+    success: function (d) {
+        IS_RECT = (d.screenShape === 'rect') || (Number(d.screenHeight) > Number(d.screenWidth));
+    },
+    fail: function () {}
+});
+function kbPage() {
+    return IS_RECT ? 'pages/keyboard_rect/keyboard' : 'pages/keyboard_circle/keyboard';
+}
 let wordBookUri = 'internal://app/wordbook'
 let wordBook = [];
 let wordBookIndex = 0
@@ -394,33 +407,32 @@ export default {
         }
         this.inner.overFlowHeight = st === "b" ? 200 : 330
     },
+    /* ★ 2026-11-14：A/B 两库生成时已合并，"切词库再搜"没有意义。
+     *   改成真正的「重新查询」= 回到螃蟹键盘重新输入。
+     *   ⚠️ 必须把 allowNewline:false 和 from 一起带上，否则键盘重建后搜索键会变换行键。*/
+    gotoKeyboard(keyType) {
+        router.push({
+            uri: kbPage(),
+            params: {
+                targetPage: '/pages/search_word/search_word',
+                backPage: '/pages/show_word/show_word',
+                targetKey: 'kw',
+                prompt: keyType === 0 ? '输入中文或拼音' : '输入单词',
+                maxLen: 30,
+                forbidden: '',
+                allowNewline: false,
+                from: 'search',
+                keyType: keyType
+            }
+        });
+    },
     searchAgain() {
         this.rotation("main", false, false);
-        common.writeMultiParams({
-            searchWord: this.dict.words,
-            searchType: this.searchType === "a" ? "b" : "a",
-            wantType: 'english',
-            moveY: this.moveY,
-            isSearchAgain: true
-        }, () => {
-            router.replace({
-                uri: "pages/search_word/search_word"
-            });
-        });
+        this.gotoKeyboard(this.inner.isMulti ? 0 : 1);
     },
     chineseSearchAgain() {
         this.rotation("multi", false, false);
-        common.writeMultiParams({
-            searchWord: this.chineseWord,
-            searchType: this.searchType === "a" ? "b" : "a",
-            wantType: 'chinese',
-            moveY: this.moveY,
-            isSearchAgain: true
-        }, () => {
-            router.replace({
-                uri: "pages/search_word/search_word"
-            });
-        });
+        this.gotoKeyboard(0);
     },
     showMainUI() {
         this.isShow.Multi = false;
