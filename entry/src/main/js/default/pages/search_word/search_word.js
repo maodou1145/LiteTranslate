@@ -60,6 +60,23 @@ function utf8Len(s) {
     return n;
 }
 
+/* 文件名安全化：桶里的英文词可能带 '/'（如 browse Taobao / TikTok），
+ * 直接当路径会把文件写到子目录里 ⇒ 统一换成 '_'（纯手写，lite 禁正则字面量）*/
+function safeName(s) {
+    var src = String(s || '');
+    var out = '';
+    for (var i = 0; i < src.length; i++) {
+        var c = src.charAt(i);
+        if (c === '/' || c === '\\' || c === ':' || c === '*' || c === '?' ||
+            c === '"' || c === '<' || c === '>' || c === '|') {
+            out += '_';
+        } else {
+            out += c;
+        }
+    }
+    return out;
+}
+
 function textOf(d) {
     if (d === undefined || d === null) { return ''; }
     if (typeof d === 'string') { return d; }
@@ -82,15 +99,16 @@ export default {
             /* 键盘回填兜底：只保证 kw，其余参数可能丢 */
             if (!this.searchWord && this.kw) { this.searchWord = this.kw; }
             if (!this.searchType) { this.searchType = 'a'; }
-            if (!this.wantType) {
-                var t0 = String(this.searchWord || '');
-                var cjk0 = false;
-                for (var ci = 0; ci < t0.length; ci++) {
-                    var cc = t0.charCodeAt(ci);
-                    if (cc >= 0x4e00 && cc <= 0x9fff) { cjk0 = true; break; }
-                }
-                this.wantType = cjk0 ? 'chinese' : 'english';
+            /* ★ 2026-11-14：**一律按内容判方向**，不再信入口传的 wantType。
+             *   键盘默认是英文模式，用户切到拼音打汉字后 wantType 仍是 english
+             *   ⇒ 以前中文会被丢进 V5 英文树，必然 miss（中文查词"没反应"的真因）。*/
+            var t0 = String(this.searchWord || '');
+            var cjk0 = false;
+            for (var ci = 0; ci < t0.length; ci++) {
+                var cc = t0.charCodeAt(ci);
+                if (cc >= 0x4e00 && cc <= 0x9fff) { cjk0 = true; break; }
             }
+            this.wantType = cjk0 ? 'chinese' : 'english';
             if (this.moveY === undefined) { this.moveY = -1; }
             if (!this.searchWord) { router.back(); return; }
 
@@ -133,7 +151,7 @@ export default {
                 that.searchEnglishResultNullFunc();
                 return;
             }
-            var obj = that.parseV5Value(value);
+            var obj = dictv5.parseEntry(value);
             if (!obj) { that.searchEnglishResultNullFunc(); return; }
             console.log('[LT] 查词:V5 命中 词=' + obj.words + ' 类型=' + obj.type +
                 ' 关联=' + (obj.related ? obj.related.length : 0));
@@ -149,34 +167,6 @@ export default {
             console.log('[LT] 查词:V5 异常 ' + e);
             finish(null);
         }
-    },
-
-    /* 值：A|word|part|phonetic|mean|ex|tran|relWord1|relMean1|...   /   B|word|mean|... */
-    parseV5Value(v) {
-        var p = String(v || '').split('|');
-        if (p.length < 3) { return null; }
-        var rel = [];
-        var start = 0;
-        var obj = null;
-        if (p[0] === 'A' && p.length >= 7) {
-            obj = {
-                words: p[1], part: p[2], phonetic: p[3], frequency: '',
-                mean: p[4], ex: p[5], tran: p[6], extra: '', type: 'a', related: rel
-            };
-            start = 7;
-        } else if (p[0] === 'B') {
-            obj = {
-                words: p[1], part: '', phonetic: '', frequency: '',
-                mean: p[2], ex: '', tran: '', extra: '', type: 'b', related: rel
-            };
-            start = 3;
-        } else {
-            return null;
-        }
-        for (var i = start; i + 1 < p.length && rel.length < 6; i += 2) {
-            if (p[i]) { rel.push({ words: p[i], mean: p[i + 1] || '' }); }
-        }
-        return obj;
     },
 
     searchEnglishCompleted(obj) {
@@ -210,7 +200,7 @@ export default {
 
     /* ---------------- 中 → 英：cnidx 反查桶 ---------------- */
     prepareChineseResultDir(callback) {
-        var analyzeUri = 'internal://app/history/' + this.searchType + '/' + this.searchWord;
+        var analyzeUri = 'internal://app/history/' + this.searchType + '/' + safeName(this.searchWord);
         var that = this;
         var makeDir = function () {
             file.mkdir({
@@ -309,7 +299,7 @@ export default {
 
     searchChineseAddResult(obj) {
         var that = this;
-        var analyzeUri = 'internal://app/history/' + this.searchType + '/' + this.searchWord;
+        var analyzeUri = 'internal://app/history/' + this.searchType + '/' + safeName(this.searchWord);
         var word = obj.words;
         chinesePendingWriteCount++;
         var settled = false;
@@ -320,7 +310,7 @@ export default {
         };
         try {
             file.writeText({
-                uri: analyzeUri + '/' + obj.words,
+                uri: analyzeUri + '/' + safeName(obj.words),
                 text: JSON.stringify(obj),
                 success: function () { onceDone(); },
                 fail: function () {
@@ -420,7 +410,7 @@ export default {
 
     recordIntoChineseHistory(callback) {
         var history_path = 'internal://app/history';
-        var write_path = history_path + '/' + this.searchType + '/' + this.searchWord + '/list.json';
+        var write_path = history_path + '/' + this.searchType + '/' + safeName(this.searchWord) + '/list.json';
         var history = [];
         var searchType = this.searchType + 'C';
         var write_data = [chineseResult.words, searchType];

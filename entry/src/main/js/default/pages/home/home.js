@@ -37,8 +37,9 @@ let clickObj = {
                 maxLen: 30,
                 forbidden: '',
                 allowNewline: false,
-                keyType: 1,
-                wantType: 'english'
+                /* ★ 2026-11-14：不传 wantType —— search_word 按**输入内容**判中英。
+                 *   键盘里切到中文（拼音）打汉字，也能直接走中文反查，不用另开入口。*/
+                keyType: 1
             }
         })
     },

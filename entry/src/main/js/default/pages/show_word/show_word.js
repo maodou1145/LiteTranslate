@@ -3,11 +3,29 @@ import file from '@system.file';
 import storage from '@system.storage';
 import textlayout from '../../common/textlayout.js';
 import common from '../../common/common.js';
+import dictv5 from '../../common/dictv5.js';
 
+var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
 let wordBookUri = 'internal://app/wordbook'
 let wordBook = [];
 let wordBookIndex = 0
 let dictChineseIndex = 0
+
+/* 与 search_word.js 里的 safeName 保持一致（写/读中文候选缓存文件用）*/
+function safeName(s) {
+    var src = String(s || '');
+    var out = '';
+    for (var i = 0; i < src.length; i++) {
+        var c = src.charAt(i);
+        if (c === '/' || c === '\\' || c === ':' || c === '*' || c === '?' ||
+            c === '"' || c === '<' || c === '>' || c === '|') {
+            out += '_';
+        } else {
+            out += c;
+        }
+    }
+    return out;
+}
 
 let toastTimeout = null;
 
@@ -201,7 +219,7 @@ export default {
             let i = startIndex + loaded;
             let wordKey = allWords[i];
             file.readText({
-                uri: 'internal://app/history/' + this.searchType + '/' + this.chineseWord + '/' + wordKey,
+                uri: 'internal://app/history/' + this.searchType + '/' + safeName(this.chineseWord) + '/' + safeName(wordKey),
                 success: (fileData) => {
                     let obj = null;
                     try {
@@ -246,18 +264,35 @@ export default {
         processItem();
         checkDone();
     },
+    /* ★ 2026-11-14：点中文候选词时**直接用 V5 查完整词条**（音标/例句/翻译齐全），
+     *   不再只显示反查桶里的释义摘要。查不到再退回历史文件里那份摘要。*/
     loadFullWordData(word, callback) {
-        file.readText({
-            uri: 'internal://app/history/' + this.searchType + '/' + this.chineseWord + '/' + word,
-            success: (data) => {
-                let obj = JSON.parse(data.text);
-                data.text = null;
-                callback(obj);
-            },
-            fail: () => {
-                callback(null);
-            }
-        });
+        var settled = false;
+        var done = function (obj) {
+            if (settled) { return; }
+            settled = true;
+            callback(obj);
+        };
+        var fallback = function () {
+            file.readText({
+                uri: 'internal://app/history/' + this.searchType + '/' + safeName(this.chineseWord) + '/' + safeName(word),
+                success: function (data) {
+                    var obj = null;
+                    try { obj = JSON.parse(data.text); } catch (e) { obj = null; }
+                    data.text = null;
+                    done(obj);
+                },
+                fail: function () { done(null); }
+            });
+        };
+        try {
+            dictv5.lookup(DICT_EN_URI, word, function (matched, key, value) {
+                var obj = value ? dictv5.parseEntry(value) : null;
+                if (obj) { done(obj); } else { fallback(); }
+            });
+        } catch (e) {
+            fallback();
+        }
     },
     getWordBookData(isCheck = true) {
         file.readText({
@@ -336,7 +371,9 @@ export default {
         });
     },
     writeMultiDataFromObj(obj) {
-        if (this.searchType == "a") {
+        /* 按词条自身类型渲染（中文候选里可能混着 B 库短语）*/
+        var st = obj.type || this.searchType;
+        if (st == "a") {
             this.dict.words = obj.words
             this.dict.part = obj.part
             this.dict.phonetic = obj.phonetic || ""
@@ -347,7 +384,7 @@ export default {
             this.dict.extra = obj.extra || ""
             this.inner.sections = this.buildDictASections();
             this.inner.longTextHeight = 0;
-        } else if (this.searchType == "b") {
+        } else if (st == "b") {
             this.dict.words = obj.words
             this.dict.mean = obj.mean
             this.inner.sections = [];
@@ -355,7 +392,7 @@ export default {
                 this.inner.longTextHeight = this.getTextHeight(this.dict.mean, 350, "topBox", "bottomBox");
             }, 50)
         }
-        this.inner.overFlowHeight = this.searchType === "b" ? 200 : 330
+        this.inner.overFlowHeight = st === "b" ? 200 : 330
     },
     searchAgain() {
         this.rotation("main", false, false);

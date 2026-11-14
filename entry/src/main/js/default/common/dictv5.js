@@ -211,7 +211,41 @@ export function lookup(baseDir, key, then) {
     readWhole(baseDir + '/key0.dat', handle);
 }
 
+/* 解析词条取值 → 页面统一对象（search_word 与 show_word 共用）
+ *   A|word|part|phonetic|mean|ex|tran|relWord1|relMean1|...
+ *   B|word|mean|relWord1|relMean1|...
+ */
+export function parseEntry(v) {
+    var p = String(v || '').split('|');
+    if (p.length < 3) { return null; }
+    var rel = [];
+    var start = 0;
+    var obj = null;
+    if (p[0] === 'A' && p.length >= 7) {
+        obj = {
+            words: p[1], part: p[2], phonetic: p[3], frequency: '',
+            mean: p[4], ex: p[5], tran: p[6], extra: '',
+            type: 'a', related: rel
+        };
+        start = 7;
+    } else if (p[0] === 'B') {
+        obj = {
+            words: p[1], part: '', phonetic: '', frequency: '',
+            mean: p[2], ex: '', tran: '', extra: '',
+            type: 'b', related: rel
+        };
+        start = 3;
+    } else {
+        return null;
+    }
+    for (var i = start; i + 1 < p.length && rel.length < 6; i += 2) {
+        if (p[i]) { rel.push({ words: p[i], mean: p[i + 1] || '' }); }
+    }
+    return obj;
+}
+
 export default {
     lookup: lookup,
-    normalizeKey: normalizeKey
+    normalizeKey: normalizeKey,
+    parseEntry: parseEntry
 };
