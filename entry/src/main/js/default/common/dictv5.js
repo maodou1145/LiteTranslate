@@ -244,8 +244,25 @@ export function parseEntry(v) {
     return obj;
 }
 
+/* 中文反查：与英文同一套 V5 树，只是键前面多一个 ASCII 桶字符
+ *   （首字有两千多个，直接当第一层会把 key0 撑爆；40 个桶字符足够分散）
+ *   语义是**从头匹配**：输「苹果」✓、「苹」✓（前缀）、「果」✗ */
+export function lookupCn(baseDir, q, then) {
+    var s = String(q || '');
+    if (!s) {
+        then(false, '', null);
+        return;
+    }
+    /* ⚠️ 桶字符只用 0-9a-z：lookup() 内部会 toLowerCase()，大写桶字符会被打小写
+     *   ⇒ 键永远对不上（「大流行」查不到就是这个原因）。*/
+    var SAFE36 = '0123456789abcdefghijklmnopqrstuvwxyz';
+    var head = SAFE36.charAt(s.charCodeAt(0) % 36);
+    lookup(baseDir, head + s, then);
+}
+
 export default {
     lookup: lookup,
+    lookupCn: lookupCn,
     normalizeKey: normalizeKey,
     parseEntry: parseEntry
 };

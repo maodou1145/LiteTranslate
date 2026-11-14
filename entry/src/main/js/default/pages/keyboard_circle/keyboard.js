@@ -119,6 +119,18 @@ export default {
         /* ★ 2026-11-14：页面被重建（从结果页返回 / router.replace 往返）时，
          *   router params 不会重新注入，data 默认值会让「搜索键」退回「换行键」。
          *   入口用 `from` 标记 params 是否真的到过；没到就用上一次的配置。*/
+        var that = this;
+        var restore = function (cfg) {
+            if (!cfg) { return; }
+            that.targetPage = cfg.targetPage;
+            that.backPage = cfg.backPage;
+            that.targetKey = cfg.targetKey;
+            that.prompt = cfg.prompt;
+            that.maxLen = cfg.maxLen;
+            that.forbidden = cfg.forbidden;
+            that.allowNewline = cfg.allowNewline;
+            that.keyType = cfg.keyType;
+        };
         if (this.from) {
             LAST_CFG = {
                 targetPage: this.targetPage, backPage: this.backPage,
@@ -126,15 +138,15 @@ export default {
                 maxLen: this.maxLen, forbidden: this.forbidden,
                 allowNewline: this.allowNewline, keyType: this.keyType
             };
-        } else if (LAST_CFG) {
-            this.targetPage = LAST_CFG.targetPage;
-            this.backPage = LAST_CFG.backPage;
-            this.targetKey = LAST_CFG.targetKey;
-            this.prompt = LAST_CFG.prompt;
-            this.maxLen = LAST_CFG.maxLen;
-            this.forbidden = LAST_CFG.forbidden;
-            this.allowNewline = LAST_CFG.allowNewline;
-            this.keyType = LAST_CFG.keyType;
+        } else {
+            /* params 全丢：先取 $app 里首页刚存的那份（同步），再退上次缓存 */
+            var kbCfg = null;
+            try {
+                $app.getData(function (d) {
+                    if (d && d.kbCfg) { kbCfg = d.kbCfg; }
+                });
+            } catch (e) {}
+            if (kbCfg) { restore(kbCfg); } else { restore(LAST_CFG); }
         }
         console.log('[LT] 键盘:初始化 模式=' + this.keyType + ' 换行=' + this.allowNewline +
             ' 目标页=' + this.targetPage + ' 回填字段=' + this.targetKey);

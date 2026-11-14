@@ -34,3 +34,4 @@ _packages/
 .workbuddy/backup/
 .tmp_ref/
 .tmp_icons/
+.tmp_old_cnidx/

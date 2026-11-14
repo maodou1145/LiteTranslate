@@ -37,9 +37,10 @@ from gen_dict_v5 import (Node, build, emit, clean, normalize_key, key_clean,
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, 'entry', 'src', 'main', 'resources', 'rawfile')
 OUT = os.path.join(RAW, 'dictv5', 'en_b')
-CNIDX = os.path.join(RAW, 'cnidx')
+OUT_CN = os.path.join(RAW, 'dictv5', 'cn')
 DEFAULT_ZIP = r'H:\下载\ECDICT-master.zip'
 PHRASE_MAX = 20000
+SAFE36 = '0123456789abcdefghijklmnopqrstuvwxyz'
 
 ALLOWED = set("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ '-./")
 
@@ -120,50 +121,58 @@ def load_a_keys():
     return keys
 
 
-def build_cnidx(b_pairs):
-    """A + B 合并重写中文反查桶（行格式 中文词|英文|词性|释义摘要）。"""
-    if not os.path.isdir(CNIDX):
-        os.makedirs(CNIDX)
-    # ⚠️ 不删旧桶：128 个文件会被 WorkBuddy 的 safe-delete 拦（>50 阈值）。
-    #   改成把 0..127 全部覆盖写一遍，空桶也写空文件，天然幂等。
-    buckets = {}
-    lines = 0
+def build_cn_tree(b_pairs):
+    """中文反查也用 V5 索引树（与英文同构，复用同一个读取器）。
 
-    def add(word, part, mean, limit, brief_len=CN_MEAN_LIMIT):
-        nonlocal lines
-        frags = cn_fragments(mean)[:limit]
-        if not frags:
-            return
-        brief = clean(mean)[:brief_len]
-        p = clean(part)
-        for frag in frags:
-            bkt = ord(frag[0]) % CN_BUCKETS
-            buckets.setdefault(bkt, []).append(
-                '%s|%s|%s|%s' % (clean(frag), clean(word), p, brief))
-            lines += 1
+    ★ 键 = <桶字符><中文片段>：桶字符 = chr(48 + 首字码点 % 40)
+      为什么加桶字符：中文首字有两千多个，直接当首层会让 key0.dat 涨到 18KB，
+      超过 readText 单次 4096 上限、分块还会切在汉字中间。
+      用 40 个 ASCII 桶字符打头，key0 只剩 40 条（<1KB），一次读完。
+    ★ 值 = 英文词列表（'|' 分隔，最多 8 个）；页面点候选时再用英文树查完整词条。
+    ★ 只支持「从头匹配」（V5 前缀语义）：输「苹果」✓、「苹」✓（前缀）、「果」✗。
+      中文查词基本都从词首开始，够用；换来的是和英文完全一致的可靠性。
+    """
+    m = {}
+    def add(word, mean, limit):
+        for frag in cn_fragments(mean)[:limit]:
+            lst = m.setdefault(frag, [])
+            if word not in lst and len(lst) < 8:
+                lst.append(word)
 
     a_rows = load_a(os.path.join(ROOT, 'tools', 'dictsrc_gaokao', 'dic_a.bin'))
     b_rows = parse_flat(os.path.join(ROOT, 'tools', 'dictsrc_gaokao', 'dic_b.bin'), 2)
     for rec in a_rows:
-        add(rec[0], rec[1], rec[3], MAX_CN_PER_WORD)
+        add(rec[0], rec[3], MAX_CN_PER_WORD)
     for rec in b_rows:
-        add(rec[0], '', rec[1], 2)
-    # ★ B 库每词只取 **1 个**中文片段、摘要压到 18 字：8 万词全取 2 片段会让
-    #   cnidx 涨到 9.9MB（包直接多 7MB），而列表里也只会显示前几条。
+        add(rec[0], rec[1], 2)
     for k, val in b_pairs:
         p = val.split('|')
-        # 短语不进中文反查：中文查的绝大多数是单词，短语全塞进来 cnidx 会白涨 3MB
         if len(p) >= 5 and ' ' not in p[1]:
-            add(p[1], p[2], p[4], 1, 18)
+            add(p[1], p[4], 1)
 
-    total = 0
-    for bkt in range(CN_BUCKETS):
-        rows = buckets.get(bkt, [])
-        path = os.path.join(CNIDX, 'b%03d.bin' % bkt)
-        with io.open(path, 'w', encoding='utf-8', newline='\n') as f:
-            f.write('\n'.join(rows))
-        total += os.path.getsize(path)
-    print('cnidx：128 桶全部重写 / %d 行 / %.1f MB' % (lines, total / 1048576.0))
+    # ★ 每个中文片段的**所有前缀（≥2 字）都建键**：
+    #   释义里是「大流行的」，用户输「大流行」必须能中 —— V5 只在节点有值时才算命中，
+    #   不给前缀挂值就查不到。前缀键会互相合并（苹果 / 苹果树 共享「苹果」）。
+    table = {}
+    for frag, words in m.items():
+        if not frag:
+            continue
+        # ⚠️ 桶字符必须只用 0-9a-z：读取器 lookup() 会 toLowerCase()，
+        #    用大写字母当桶字符会被打小写 → 键永远对不上（实测「大流行」查不到就是这个）。
+        head = SAFE36[ord(frag[0]) % 36]
+        for n in range(2, len(frag) + 1):
+            k = head + frag[:n]
+            lst = table.setdefault(k, [])
+            for w in words:
+                if w not in lst and len(lst) < 8:
+                    lst.append(w)
+    pairs = [(k, '|'.join(v)) for k, v in table.items()]
+    st, mb, mv = emit(build(pairs), OUT_CN)
+    k0 = os.path.getsize(os.path.join(OUT_CN, 'key0.dat'))
+    tot = sum(x[2] + x[3] for x in st)
+    print('V5 cn：%d 层 / %d 个中文键 / %.1f MB   key0=%d B（最大块 %d / 最大取值 %d）'
+          % (len(st), len(pairs), tot / 1048576.0, k0, mb, mv))
+    assert k0 < 4096 and mb <= 4096 and mv <= 4096, 'cn 树超限'
 
 
 def main():
@@ -275,7 +284,7 @@ def main():
     assert max_block <= 4096, '节点块超限'
     assert max_val <= 4096, '取值超限'
 
-    build_cnidx(list(pairs.items()))
+    build_cn_tree(list(pairs.items()))
     return 0
 
 

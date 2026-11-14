@@ -1,10 +1,5 @@
 {
   "app": {
-    "apiVersion": {
-      "compatible": 10,
-      "releaseType": "Release",
-      "target": 10
-    },
     "vendor": "yukino",
     "bundleName": "com.yukino.dict.test",
     "version": {

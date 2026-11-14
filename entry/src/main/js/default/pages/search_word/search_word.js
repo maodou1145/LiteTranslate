@@ -24,7 +24,8 @@ import dictv5 from '../../common/dictv5.js';
 var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
 /* ★ 2026-11-14：扩展词库 B（ECDICT 5 万常用词，A 查不到时自动兜底）*/
 var DICT_EN_B_URI = 'internal://app/rawfile/dictv5/en_b';
-var CNIDX_URI = 'internal://app/rawfile/cnidx/';
+/* 中文反查树（与英文同构，键 = <桶字符><中文前缀>）*/
+var DICT_CN_URI = 'internal://app/rawfile/dictv5/cn';
 var useExtDict = true;
 storage.get({
     key: 'ExtDict',
@@ -233,59 +234,54 @@ export default {
     },
 
     /* ---------------- 中 → 英：cnidx 反查桶 ---------------- */
+    /* ★ 2026-11-14：这里原来用 file.get 判存在 + rmdir + mkdir 三段串行。
+     *   本工程实测 **file.get 经常不回调**（记忆里的老坑）⇒ 整条中文查词链卡死在这里，
+     *   表现就是「中文反查没反应」。改成直接 mkdir（recursive 幂等）+ 超时兜底。*/
     prepareChineseResultDir(callback) {
         var analyzeUri = 'internal://app/history/' + this.searchType + '/' + safeName(this.searchWord);
-        var that = this;
-        var makeDir = function () {
+        var done = false;
+        var once = function () {
+            if (done) { return; }
+            done = true;
+            callback();
+        };
+        try {
             file.mkdir({
                 uri: analyzeUri, recursive: true,
-                success: callback, fail: callback
+                success: once, fail: once
             });
-        };
-        this.checkFileExist(analyzeUri, function (isExist) {
-            if (isExist) {
-                file.rmdir({
-                    uri: analyzeUri, recursive: true,
-                    success: makeDir, fail: makeDir
-                });
-            } else {
-                makeDir();
-            }
-        });
+        } catch (e) {
+            once();
+        }
+        setTimeout(once, 1200);
     },
 
+    /* ★ 2026-11-14：中文反查改成和英文**同一套 V5 索引树**（rawfile/dictv5/cn）。
+     *   原来读 cnidx 桶要自己分块 + 逐行 indexOf，踩了 file.get 不回调、
+     *   4096 字节切在汉字中间一堆坑；换成 V5 后复用已验证的 lookup，键 = <桶字符><中文>。
+     *   值是英文词列表（'|' 分隔），点候选时再用英文树查完整词条。*/
     searchChineseFromIndex() {
         var that = this;
         var q = String(this.searchWord || '');
         if (!q) { this.searchChineseResultNullFunc(); return; }
-        var b = q.charCodeAt(0) % 128;
-        var name = 'b' + ('00' + b).slice(-3) + '.bin';
-        console.log('[LT] 查词:中文-索引桶=' + name + ' 词=' + q);
-        this.readNormalText(CNIDX_URI + name, function (text) {
-            if (!text) {
-                console.log('[LT] 查词:中文-桶读不到，按无结果处理');
+        console.log('[LT] 查词:中文-V5 词=' + q);
+        dictv5.lookupCn(DICT_CN_URI, q, function (matched, key, value) {
+            if (!value) {
+                console.log('[LT] 查词:中文-未命中 词=' + q);
                 that.searchChineseResultNullFunc();
                 return;
             }
-            var lines = text.split('\n');
+            var words = String(value).split('|');
             var seen = {};
             var n = 0;
-            for (var i = 0; i < lines.length; i++) {
-                var ln = lines[i];
-                if (!ln) { continue; }
-                var p = ln.split('|');
-                if (!p[0] || p[0].indexOf(q) === -1) { continue; }
-                var en = p[1];
-                if (!en || seen[en]) { continue; }
-                seen[en] = 1;
-                that.searchChineseAddResult({
-                    words: en, part: p[2] || '', mean: p[3] || '',
-                    ex: '', tran: ''
-                });
+            for (var i = 0; i < words.length && n < chineseCount; i++) {
+                var w = words[i];
+                if (!w || seen[w]) { continue; }
+                seen[w] = 1;
+                that.searchChineseAddResult({ words: w, part: '', mean: '', ex: '', tran: '' });
                 n++;
-                if (n >= chineseCount) { break; }
             }
-            console.log('[LT] 查词:中文-索引命中 ' + n + ' 条');
+            console.log('[LT] 查词:中文-命中 ' + n + ' 条 键=' + key);
             if (n === 0) { that.searchChineseResultNullFunc(); return; }
             that.searchChineseCompleted();
         });

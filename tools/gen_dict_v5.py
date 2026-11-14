@@ -184,9 +184,8 @@ def emit(root, outdir):
     """自底向上铺排 V5 索引树（复制自旧工程 tools/gen_dict_v5.py，已真机验证）。"""
     if not os.path.isdir(outdir):
         os.makedirs(outdir)
-    for f in os.listdir(outdir):
-        if f.endswith('.dat'):
-            os.remove(os.path.join(outdir, f))
+    # ⚠️ 不再删除旧 .dat：一次删几十个会被 WorkBuddy 的 safe-delete 拦（>50 文件阈值），
+    #    异常直接把生成脚本打断。改成直接覆盖同名文件；层数变少时残留的旧层不会被 lookup 读到。
 
     levels = [[root]]
     while True:

@@ -26,49 +26,46 @@ let clickObj = {
          *   所以 targetPage 直接指向 search_word，回填字段名 = kw。
          *   ⚠️ lite 上 router params 注入在部分设备会失效 ⇒ 键盘 data 里已经填了同款默认值，
          *      两边一致，即使 params 丢了也能正常跳转。 */
+        var cfg = {
+            targetPage: '/pages/search_word/search_word',
+            backPage: '/pages/home/home',
+            targetKey: 'kw',
+            prompt: '输入单词',
+            maxLen: 30,
+            forbidden: '',
+            allowNewline: false,
+            /* ★ 不传 wantType —— search_word 按**输入内容**判中英 */
+            from: 'search',
+            keyType: 1
+        };
+        /* ★ 2026-11-14：params 在部分设备/页面重建时会丢，同步存一份到 $app。
+         *   键盘拿不到 params 时用它兜底，否则会沿用上一次的 targetPage（点「联网翻译」
+         *   却跳进本地查词结算页，就是这条链踩的）。*/
+        try { $app.saveData({ kbCfg: cfg }); } catch (e) {}
         console.log('[LT] 首页:点击搜索 方屏=' + IS_RECT + ' -> 键盘页 ' + kbPage());
-        router.push({
-            uri: kbPage(),
-            params: {
-                targetPage: '/pages/search_word/search_word',
-                backPage: '/pages/home/home',
-                targetKey: 'kw',
-                prompt: '输入单词',
-                maxLen: 30,
-                forbidden: '',
-                allowNewline: false,
-                /* ★ 2026-11-14：不传 wantType —— search_word 按**输入内容**判中英。
-                 *   键盘里切到中文（拼音）打汉字，也能直接走中文反查，不用另开入口。
-                 *   from 是给键盘的哨兵：页面重建时 params 会丢，键盘靠它判断要不要用缓存。*/
-                from: 'search',
-                keyType: 1
-            }
-        })
+        router.push({ uri: kbPage(), params: cfg });
     },
     /* ★ 联网翻译（独立入口，2026-10-18）：
      *   跳螃蟹键盘 → 键盘回填 kw → net_translate 页联网查 MyMemory。
      *   和「搜索单词」完全分开：那条是离线查高考词库，这条是联网整句翻译。 */
     searchNet() {
+        var cfg = {
+            targetPage: '/pages/net_translate/net_translate',
+            backPage: '/pages/home/home',
+            targetKey: 'kw',
+            prompt: '输入要翻译的内容',
+            maxLen: 60,
+            forbidden: '',
+            allowNewline: false,
+            /* ★ 默认「中文」键盘（keyType:0）：模式循环 0中文→1小写→2大写→3符号→0，
+             *   英文切中文要按 3 次、中文切英文只要 1 次 ⇒ 双向翻译默认中文更划算。*/
+            keyType: 0,
+            from: 'net',
+            wantType: 'net'
+        };
+        try { $app.saveData({ kbCfg: cfg }); } catch (e) {}
         console.log('[LT] 首页:点击联网翻译 方屏=' + IS_RECT + ' -> 键盘页 ' + kbPage());
-        router.push({
-            uri: kbPage(),
-            params: {
-                targetPage: '/pages/net_translate/net_translate',
-                backPage: '/pages/home/home',
-                targetKey: 'kw',
-                prompt: '输入要翻译的内容',
-                maxLen: 60,
-                forbidden: '',
-                allowNewline: false,
-                /* ★ 默认「中文」键盘（keyType:0）：
-                 *   模式循环是 0中文→1小写→2大写→3符号→0，
-                 *   从英文切到中文要按 3 次，从中文切到英文只要 1 次
-                 *   ⇒ 双向翻译场景默认中文更划算。切换键 = 工具栏左数第二个。*/
-                keyType: 0,
-                from: 'net',
-                wantType: 'net'
-            }
-        })
+        router.push({ uri: kbPage(), params: cfg });
     },
     about() {
         console.log('[LT] 首页:点击关于');
