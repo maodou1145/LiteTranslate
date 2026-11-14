@@ -39,6 +39,8 @@ export default {
         ScreenOffAlive: true,
         SaveKeyboardWord: true,
         CleanKeyboardAfterSearch: false,
+        /* 扩展词库 B（ECDICT 5 万常用词）：主库查不到时自动兜底 */
+        ExtDict: true,
         RounderBackground: false,
         isNeedSaveData: true,
         RounderBackgroundValue: {
@@ -69,6 +71,7 @@ export default {
         this.isGt4 = app.setSwipeToDismiss != undefined;
         this.getBoolean("RounderBackground", "0");
         this.getBoolean("AutoSearch", "1");
+        this.getBoolean("ExtDict", "1");
         this.getBoolean("AlwaysOn", "1");
         this.getBoolean("ScreenOffAlive", "1");
         this.getBoolean("SaveKeyboardWord", "1");

@@ -110,6 +110,17 @@
                 <text class="title">搜索设置</text>
             </div>
         </list-item>
+        <list-item class="item" @click="handleBooleanChange('ExtDict')">
+            <div class="item background" freeze="true"
+                 style="background-color: {{ RounderBackgroundValue.background }};
+                         border-radius: {{ RounderBackgroundValue.radius }};">
+                <div class="text_container">
+                    <text class="settings_text">扩展词库\n（5 万常用词）</text>
+                    <text class="settings_tips">主库查不到时自动查</text>
+                </div>
+                <switch class="switch" checked="{{ ExtDict }}"></switch>
+            </div>
+        </list-item>
         <list-item class="item" @click="handleBooleanChange('SaveKeyboardWord')">
             <div class="item background" freeze="true"
                  style="background-color: {{ RounderBackgroundValue.background }};

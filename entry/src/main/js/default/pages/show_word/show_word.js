@@ -7,6 +7,7 @@ import dictv5 from '../../common/dictv5.js';
 import Device from '@system.device';
 
 var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
+var DICT_EN_B_URI = 'internal://app/rawfile/dictv5/en_b';
 
 /* 「重新查询」要回到螃蟹键盘：方屏用 rect，圆屏用 circle（与 home.js 同一套判断）*/
 var IS_RECT = false;
@@ -302,7 +303,12 @@ export default {
             dictv5.lookup(DICT_EN_URI, word, function (matched, key, value) {
                 /* 只认精确命中（否则 "apple tree" 会回退成 "apple"）*/
                 var obj = (matched && value) ? dictv5.parseEntry(value) : null;
-                if (obj) { done(obj); } else { fallback(); }
+                if (obj) { done(obj); return; }
+                /* A 库没有 ⇒ 查扩展库 B（5 万常用词）*/
+                dictv5.lookup(DICT_EN_B_URI, word, function (m2, k2, v2) {
+                    var obj2 = (m2 && v2) ? dictv5.parseEntry(v2) : null;
+                    if (obj2) { done(obj2); } else { fallback(); }
+                });
             });
         } catch (e) {
             fallback();

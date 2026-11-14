@@ -22,7 +22,15 @@ import { KeepLight } from '../../common/Light.js';
 import dictv5 from '../../common/dictv5.js';
 
 var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
+/* ★ 2026-11-14：扩展词库 B（ECDICT 5 万常用词，A 查不到时自动兜底）*/
+var DICT_EN_B_URI = 'internal://app/rawfile/dictv5/en_b';
 var CNIDX_URI = 'internal://app/rawfile/cnidx/';
+var useExtDict = true;
+storage.get({
+    key: 'ExtDict',
+    default: '1',
+    success: function (data) { useExtDict = (data !== '0'); }
+});
 
 var historyCount = 30;
 var chineseCount = 12;
@@ -95,6 +103,12 @@ export default {
     },
 
     onInit() {
+        /* 每次进页面刷一次扩展库开关（模块级变量只在 bundle 首次加载时读过 storage）*/
+        storage.get({
+            key: 'ExtDict',
+            default: '1',
+            success: function (data) { useExtDict = (data !== '0'); }
+        });
         common.getParams(this, () => {
             /* 键盘回填兜底：只保证 kw，其余参数可能丢 */
             if (!this.searchWord && this.kw) { this.searchWord = this.kw; }
@@ -160,15 +174,27 @@ export default {
         /* 引擎内部有 8s 总超时，这里再挂 12s 保底（防 import/回调彻底失效） */
         this._v5Timer = setTimeout(function () { finish(null); }, 12000);
         try {
+            /* A 库没精确命中 ⇒ 若开了扩展词库就去 B 库再查一次 */
+            var tryExt = function () {
+                if (!useExtDict) { finish(null); return; }
+                dictv5.lookup(DICT_EN_B_URI, that.searchWord, function (m2, k2, v2) {
+                    if (m2 && v2) {
+                        console.log('[LT] 查词:扩展库B 命中 词=' + that.searchWord);
+                        finish(v2);
+                    } else {
+                        finish(null);
+                    }
+                });
+            };
             dictv5.lookup(DICT_EN_URI, this.searchWord, function (matched, key, value) {
                 /* ★ 2026-11-14：只有**精确命中**才算结果。
                  *   V5 找不到完整键时会回退到「最长前缀」词条 ⇒ 搜 apple tree 会拿到 apple。
                  *   实测就是这个坑，必须卡 matched。*/
-                if (matched) {
+                if (matched && value) {
                     finish(value);
                 } else {
-                    console.log('[LT] 查词:V5 仅前缀命中 词=' + that.searchWord + ' 前缀=[' + key + ']');
-                    finish(null);
+                    console.log('[LT] 查词:主库未精确命中 词=' + that.searchWord + ' 前缀=[' + key + '] → 试 B 库');
+                    tryExt();
                 }
             });
         } catch (e) {
