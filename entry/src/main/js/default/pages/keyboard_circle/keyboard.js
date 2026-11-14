@@ -139,14 +139,10 @@ export default {
                 allowNewline: this.allowNewline, keyType: this.keyType
             };
         } else {
-            /* params 全丢：先取 $app 里首页刚存的那份（同步），再退上次缓存 */
-            var kbCfg = null;
-            try {
-                $app.getData(function (d) {
-                    if (d && d.kbCfg) { kbCfg = d.kbCfg; }
-                });
-            } catch (e) {}
-            if (kbCfg) { restore(kbCfg); } else { restore(LAST_CFG); }
+            /* params 全丢（页面重建）：用上一次进入键盘时的配置恢复。
+             *   ⚠️ 不要用 $app.saveData/getData —— 那是 english.js 在用的全局数据槽，
+             *      塞键盘配置会把它的数据冲掉。模块级变量重建时仍存活，够用。*/
+            restore(LAST_CFG);
         }
         console.log('[LT] 键盘:初始化 模式=' + this.keyType + ' 换行=' + this.allowNewline +
             ' 目标页=' + this.targetPage + ' 回填字段=' + this.targetKey);

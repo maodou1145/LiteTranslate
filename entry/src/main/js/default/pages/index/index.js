@@ -1,10 +1,8 @@
 import router from '../../common/router.js';
 import app from '@system.app';
 import file from '@system.file';
-import '../../common/get_bundle_name.js';
 import storage from '@system.storage';
 import common from '../../common/common.js';
-import '../../common/replace_pages.js';
 
 export default {
     data: {},
@@ -18,9 +16,14 @@ export default {
             default: '1',
             success: function (data) {
                 if (data == '1' && !app.setSwipeToDismiss) {
-                    app.screenOnVisible({
-                        visible: true
-                    })
+                    /* 兼容：模拟器/部分设备没有 screenOnVisible，别让它把启动页打崩 */
+                    try {
+                        app.screenOnVisible({
+                            visible: true
+                        })
+                    } catch (e) {
+                        console.log('[LT] 启动页:screenOnVisible 不可用');
+                    }
                 }
             }
         });
@@ -30,17 +33,18 @@ export default {
         this.checkDir("internal://app/wordbook/b");
     },
     checkDir(uri) {
-        file.get({
-            uri: uri,
-            fail: (data, code) => {
-                if (code == 301) {
-                    file.mkdir({
-                        uri: uri,
-                        recursive: true
-                    });
-                }
-            }
-        });
+        /* 直接建（recursive 幂等），不再用 file.get 探测：
+         *   file.get 在本工程实测不稳定，且部分运行环境根本不存在该接口，
+         *   一抛异常整个启动页模块就挂掉（表现为 Error loading app）。*/
+        try {
+            file.mkdir({
+                uri: uri,
+                recursive: true,
+                fail: function () {}
+            });
+        } catch (e) {
+            console.log('[LT] 启动页:mkdir 失败 ' + uri);
+        }
     },
     onswipe(e) {
         if (e.direction == 'right' && e.distance >= 150 && !this.isUpgrading) {
@@ -48,31 +52,34 @@ export default {
         }
     },
     readNormalText(uri, callback) {
-        file.get({
-            uri: uri,
-            success: (data) => {
-                let length = data.length;
-                let read_count = Math.ceil(length / 4096);
-                let temp = "";
-                for (let i = 0;i < read_count; i++) {
-                    file.readText({
-                        uri: uri,
-                        position: i * 4096,
-                        length: 4096,
-                        success: (data) => {
-                            temp += data.text
-                            if (i + 1 === read_count) {
-                                callback(temp);
-                                temp = null;
-                            }
-                        }
-                    })
-                }
-            },
-            fail: () => {
-                callback(null);
-            }
-        })
+        /* 不依赖 file.get 的 length：按 4096 逐块读，读到不满一块为止。
+         * 兼容回调形参（可能是 {text} 也可能是裸字符串），按 UTF-8 字节推进。*/
+        let acc = '';
+        let pos = 0;
+        let guard = 0;
+        let step = () => {
+            if (guard++ > 64) { callback(acc || null); return; }
+            file.readText({
+                uri: uri,
+                position: pos,
+                length: 4096,
+                success: (data) => {
+                    let t = (data && data.text !== undefined) ? data.text : (data || '');
+                    if (!t) { callback(pos === 0 ? null : acc); return; }
+                    acc += t;
+                    let n = 0;
+                    for (let i = 0; i < t.length; i++) {
+                        let c = t.charCodeAt(i);
+                        n += (c < 0x80) ? 1 : (c < 0x800 ? 2 : ((c >= 0xD800 && c <= 0xDFFF) ? 2 : 3));
+                    }
+                    if (n < 4096) { callback(acc); return; }
+                    pos += n;
+                    step();
+                },
+                fail: () => { callback(pos === 0 ? null : acc); }
+            });
+        };
+        step();
     },
     upgradeHistory(callback1, callback2) {
         this.readNormalText("internal://app/history.json", (data) => {

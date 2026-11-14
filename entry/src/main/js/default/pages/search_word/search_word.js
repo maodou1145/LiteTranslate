@@ -95,6 +95,10 @@ function textOf(d) {
 
 export default {
     data: {
+        /* ★ 键盘 finish 用 Router.replace({params:{kw: text}}) 回填。
+         *   lite 的 params 只对**已声明的 data 字段**可靠生效，没声明就会丢
+         *   ⇒ searchWord 为空、走 router.back()，表现就是「输入完什么也查不到」。*/
+        kw: '',
         searchWord: '',
         searchType: '',
         wantType: '',
@@ -481,14 +485,6 @@ export default {
     },
 
     /* ---------------- 文件工具 ---------------- */
-    checkFileExist(uri, callback) {
-        file.get({
-            uri: uri,
-            success: function () { callback(true); },
-            fail: function () { callback(false); }
-        });
-    },
-
     /* 串行分块读：按 UTF-8 字节推进，★ 判「读满」必须用字节长度而不是 t.length */
     readNormalText(uri, callback) {
         var temp = '';

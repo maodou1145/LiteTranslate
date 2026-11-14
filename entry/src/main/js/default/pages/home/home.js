@@ -38,10 +38,6 @@ let clickObj = {
             from: 'search',
             keyType: 1
         };
-        /* ★ 2026-11-14：params 在部分设备/页面重建时会丢，同步存一份到 $app。
-         *   键盘拿不到 params 时用它兜底，否则会沿用上一次的 targetPage（点「联网翻译」
-         *   却跳进本地查词结算页，就是这条链踩的）。*/
-        try { $app.saveData({ kbCfg: cfg }); } catch (e) {}
         console.log('[LT] 首页:点击搜索 方屏=' + IS_RECT + ' -> 键盘页 ' + kbPage());
         router.push({ uri: kbPage(), params: cfg });
     },
@@ -63,7 +59,6 @@ let clickObj = {
             from: 'net',
             wantType: 'net'
         };
-        try { $app.saveData({ kbCfg: cfg }); } catch (e) {}
         console.log('[LT] 首页:点击联网翻译 方屏=' + IS_RECT + ' -> 键盘页 ' + kbPage());
         router.push({ uri: kbPage(), params: cfg });
     },
