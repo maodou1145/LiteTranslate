@@ -38,7 +38,9 @@ let clickObj = {
                 forbidden: '',
                 allowNewline: false,
                 /* ★ 2026-11-14：不传 wantType —— search_word 按**输入内容**判中英。
-                 *   键盘里切到中文（拼音）打汉字，也能直接走中文反查，不用另开入口。*/
+                 *   键盘里切到中文（拼音）打汉字，也能直接走中文反查，不用另开入口。
+                 *   from 是给键盘的哨兵：页面重建时 params 会丢，键盘靠它判断要不要用缓存。*/
+                from: 'search',
                 keyType: 1
             }
         })
@@ -63,6 +65,7 @@ let clickObj = {
                  *   从英文切到中文要按 3 次，从中文切到英文只要 1 次
                  *   ⇒ 双向翻译场景默认中文更划算。切换键 = 工具栏左数第二个。*/
                 keyType: 0,
+                from: 'net',
                 wantType: 'net'
             }
         })
