@@ -22,6 +22,7 @@
         "icon": "$media:icon",
         "label": "$string:entry_MainAbility",
         "name": "default",
+        "srcLanguage": "js",
         "type": "page"
       }
     ],
