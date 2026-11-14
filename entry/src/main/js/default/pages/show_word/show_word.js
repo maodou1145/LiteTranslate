@@ -417,29 +417,39 @@ export default {
     /* ★ 2026-11-14：A/B 两库生成时已合并，"切词库再搜"没有意义。
      *   改成真正的「重新查询」= 回到螃蟹键盘重新输入。
      *   ⚠️ 必须把 allowNewline:false 和 from 一起带上，否则键盘重建后搜索键会变换行键。*/
-    gotoKeyboard(keyType) {
-        router.push({
-            uri: kbPage(),
-            params: {
-                targetPage: '/pages/search_word/search_word',
-                backPage: '/pages/show_word/show_word',
-                targetKey: 'kw',
-                prompt: keyType === 0 ? '输入中文或拼音' : '输入单词',
-                maxLen: 30,
-                forbidden: '',
-                allowNewline: false,
-                from: 'search',
-                keyType: keyType
-            }
-        });
-    },
+    /* ★ 2026-11-14：按钮语义从「换词库查询」改为「本地查询」。
+     *   A/B 两库生成时已合并，切库早没意义；这里就是**拿当前词在本机词库再查一次**
+     *   （纯离线，不联网、不回键盘），查完 replace 回本页刷新。*/
     searchAgain() {
         this.rotation("main", false, false);
-        this.gotoKeyboard(this.inner.isMulti ? 0 : 1);
+        var word = this.dict.words;
+        if (!word || word === '加载中...') { word = this.chineseWord; }
+        if (!word) { return; }
+        common.writeMultiParams({
+            searchWord: word,
+            searchType: 'a',
+            moveY: this.moveY,
+            isSearchAgain: true
+        }, () => {
+            router.replace({
+                uri: "pages/search_word/search_word"
+            });
+        });
     },
     chineseSearchAgain() {
         this.rotation("multi", false, false);
-        this.gotoKeyboard(0);
+        var word = this.chineseWord;
+        if (!word) { return; }
+        common.writeMultiParams({
+            searchWord: word,
+            searchType: 'a',
+            moveY: this.moveY,
+            isSearchAgain: true
+        }, () => {
+            router.replace({
+                uri: "pages/search_word/search_word"
+            });
+        });
     },
     showMainUI() {
         this.isShow.Multi = false;

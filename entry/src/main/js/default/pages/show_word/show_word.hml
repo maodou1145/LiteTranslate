@@ -26,7 +26,7 @@
                            value="{{ inner.isSaved ? '从单词笔记删除单词' : '添加到单词笔记' }}"
                            grab:click="saveToWordBook">
                     </input>
-                    <input type="button" class="button" value="重新查询"
+                    <input type="button" class="button" value="本地查询"
                            grab:click="searchAgain">
                     </input>
                 </div>
@@ -40,7 +40,7 @@
                            value="{{ inner.isSaved ? '从单词笔记删除单词' : '添加到单词笔记' }}"
                            grab:click="saveToWordBook">
                     </input>
-                    <input type="button" class="button" value="重新查询"
+                    <input type="button" class="button" value="本地查询"
                            grab:click="searchAgain">
                     </input>
                 </div>
@@ -75,7 +75,7 @@
                      style="flex-direction: row; margin-left: 0px;
                              background-color: {{ RounderBackgroundValue.background }};
                              border-radius: {{ RounderBackgroundValue.radius }};">
-                    <text class="multi-word" style="width: 80%;">重新查询</text>
+                    <text class="multi-word" style="width: 80%;">本地查询</text>
                     <image class="right" src="/common/right.png" style="margin-top: 8px;"></image>
                 </div>
             </list-item>
