@@ -110,42 +110,6 @@
                 <text class="title">搜索设置</text>
             </div>
         </list-item>
-        <list-item class="radio-item" @click="handleChangeDictType('a')">
-            <div class="radio-item background" freeze="true"
-                 style="background-color: {{ RounderBackgroundValue.background }};
-                         border-radius: {{ RounderBackgroundValue.radius }};">
-                <div class="select-text-container">
-                    <text class="select-text">词库 A</text>
-                    <text class="select-tips">维克多词典，推荐</text>
-                </div>
-                <input type="radio" class="radio" checked="{{ dictType === 0 }}" name="settings"
-                       value="a">
-                </input>
-            </div>
-        </list-item>
-        <list-item class="radio-item" @click="handleChangeDictType('b')">
-            <div class="radio-item background" freeze="true"
-                 style="background-color: {{ RounderBackgroundValue.background }};
-                         border-radius: {{ RounderBackgroundValue.radius }};">
-                <div class="select-text-container">
-                    <text class="select-text">词库 B</text>
-                    <text class="select-tips">覆盖单词多，备用</text>
-                </div>
-                <input type="radio" class="radio" checked="{{ dictType === 1 }}" name="settings"
-                       value="b">
-                </input>
-            </div>
-        </list-item>
-        <list-item class="item" @click="handleBooleanChange('AutoSearch')">
-            <div class="item background" freeze="true"
-                 style="background-color: {{ RounderBackgroundValue.background }};
-                         border-radius: {{ RounderBackgroundValue.radius }};">
-                <div class="text_container">
-                    <text class="settings_text">无结果时自动\n搜索另一词库</text>
-                </div>
-                <switch class="switch" checked="{{ AutoSearch }}"></switch>
-            </div>
-        </list-item>
         <list-item class="item" @click="handleBooleanChange('SaveKeyboardWord')">
             <div class="item background" freeze="true"
                  style="background-color: {{ RounderBackgroundValue.background }};

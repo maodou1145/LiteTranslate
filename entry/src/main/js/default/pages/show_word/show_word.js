@@ -300,7 +300,8 @@ export default {
         };
         try {
             dictv5.lookup(DICT_EN_URI, word, function (matched, key, value) {
-                var obj = value ? dictv5.parseEntry(value) : null;
+                /* 只认精确命中（否则 "apple tree" 会回退成 "apple"）*/
+                var obj = (matched && value) ? dictv5.parseEntry(value) : null;
                 if (obj) { done(obj); } else { fallback(); }
             });
         } catch (e) {

@@ -161,7 +161,15 @@ export default {
         this._v5Timer = setTimeout(function () { finish(null); }, 12000);
         try {
             dictv5.lookup(DICT_EN_URI, this.searchWord, function (matched, key, value) {
-                finish(value);
+                /* ★ 2026-11-14：只有**精确命中**才算结果。
+                 *   V5 找不到完整键时会回退到「最长前缀」词条 ⇒ 搜 apple tree 会拿到 apple。
+                 *   实测就是这个坑，必须卡 matched。*/
+                if (matched) {
+                    finish(value);
+                } else {
+                    console.log('[LT] 查词:V5 仅前缀命中 词=' + that.searchWord + ' 前缀=[' + key + ']');
+                    finish(null);
+                }
             });
         } catch (e) {
             console.log('[LT] 查词:V5 异常 ' + e);
