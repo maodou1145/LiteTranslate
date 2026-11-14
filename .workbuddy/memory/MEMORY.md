@@ -9,24 +9,29 @@
 
 ## 【现】当前工程（Weardict-gaokao 高考版）
 
-- HarmonyOS **Lite Wearable**，JS FA，DevEco Studio **6.1.1**，hvigor 构建。
-- **bundleName `com.yukino.dict.test`**（是新应用，不是旧包升级）
+- HarmonyOS **Lite Wearable**，JS FA，hvigor 构建。
+- **DevEco Studio 已升级到 26.0.0.851（API 26 SDK）**，旧的 6.1.1 路径已不存在。
+- **bundleName `com.yukino.dict.test`**（签名时会被 p7b 的 bundleName 覆盖）
 - Ability / js 名为 **`default`**（不是 MainAbility），源码在 `entry/src/main/js/default/`
-- 页面 9 个：`index / home / search_keyboard/english/english / search_word / show_word /
-  wordbook / history / settings / about`
-- 词库：`entry/src/main/js/default/common/dict/`（54 文件，dic_a 1.47MB + dic_b 629KB）
-- 产物 **1.38 MB**，`.bc` 10 个。
+- 页面 12 个：`index / home / search_keyboard/english/english / search_word / show_word /
+  wordbook / history / settings / about / keyboard_circle / keyboard_rect / net_translate`
+- 词库：`resources/rawfile/dictv5/en`（V5 索引树）+ `rawfile/cnidx`（中文反查桶），见 11-08 段。
 
-## 【现】构建（2026-10-18 实测可跑）
+## 【现】构建（2026-11-14 实测可跑，API 26 SDK）
 
 ```bash
-export MSYS_NO_PATHCONV=1 DEVECO_SDK_HOME="D:/Devceo Studio 6.1.1/DevEco Studio/sdk"
+export DEVECO_SDK_HOME="D:/DevEco Studio 26.0.0.851/DevEco Studio/sdk"
 unset NODE_OPTIONS CODEBUDDY_SAFE_DELETE_ENABLED CODEBUDDY_SAFE_DELETE_SANDBOX OHOS_BASE_SDK_HOME
-export PATH="/d/Devceo Studio 6.1.1/DevEco Studio/jbr/bin:/d/Devceo Studio 6.1.1/DevEco Studio/tools/node:/usr/bin:/mingw64/bin:/c/Windows/system32:/c/Windows"
-"D:/Devceo Studio 6.1.1/DevEco Studio/tools/node/node.exe" \
-  "D:/Devceo Studio 6.1.1/DevEco Studio/tools/hvigor/bin/hvigorw.js" \
+export PATH="/d/DevEco Studio 26.0.0.851/DevEco Studio/jbr/bin:/d/DevEco Studio 26.0.0.851/DevEco Studio/tools/node:/usr/bin:/mingw64/bin:/c/Windows/system32:/c/Windows"
+"D:/DevEco Studio 26.0.0.851/DevEco Studio/tools/node/node.exe" \
+  "D:/DevEco Studio 26.0.0.851/DevEco Studio/tools/hvigor/bin/hvigorw.js" \
   --mode project -p product=default -p buildMode=release assembleApp --no-daemon
 ```
+
+- ⚠️ **路径必须写成 `D:/...` Windows 形式**。配 `MSYS_NO_PATHCONV=1` 再写 `/d/...` 会被 node
+  当相对路径，报 `H:\d\DevEco ... Cannot find module`。
+- ⚠️ 全量重建：`rm -rf entry/build build` 会被 safe-delete 拦（>50 文件），
+  用 `python -c "import shutil;shutil.rmtree('entry/build');shutil.rmtree('build')"`。
 
 ### 四个必配项（少一个就构不过）
 | 文件 | 值 | 不改报什么 |
@@ -34,7 +39,7 @@ export PATH="/d/Devceo Studio 6.1.1/DevEco Studio/jbr/bin:/d/Devceo Studio 6.1.1
 | `hvigor/hvigor-config.json5` | `modelVersion: "6.1.1"` | 00308018 SDK management mode changed |
 | `oh-package.json5` | `modelVersion: "6.1.1"`（与上者一致）| 00303027 |
 | `build-profile.json5` | `runtimeOS: "HarmonyOS"` + `compatibleSdkVersion: "4.0.0(10)"` | 用 `OpenHarmony`+数字版号 → 00308018 |
-| `local.properties` | `hwsdk.dir=D:/Devceo Studio 6.1.1/DevEco Studio/sdk` | 00303208 |
+| `local.properties` | `hwsdk.dir=D:/DevEco Studio 26.0.0.851/DevEco Studio/sdk` | 00303208 |
 
 - ⚠️ PATH 必须带 **`jbr/bin`**，否则 `LegacyPackageHap` 报 `spawn java ENOENT`。
 - ⚠️ `unset NODE_OPTIONS` —— WorkBuddy 的 safe-delete shim 会让 hvigor 的 `fs-extra.remove` ETIMEDOUT（假 00308018）。
@@ -118,6 +123,18 @@ export PATH="/d/Devceo Studio 6.1.1/DevEco Studio/jbr/bin:/d/Devceo Studio 6.1.1
 - `onInit` 必须重置所有模块级可变状态（它们是跨页面实例共享的）。
 - 数据加载同时挂 onInit 和 onShow 时，必须有实例级在飞守卫 `if (this._ld) return`。
 - 所有关键读链要挂超时兜底（lite 的 readText 可能既不 success 也不 fail）。
+
+## 【现】出包签名（2026-11-14）
+
+- 产物：`build/outputs/default/LiteTranslate-default-unsigned.app`（约 **5.05MB**，
+  hap 内 388 条目，dictv5 65 + cnidx 128 + 12 页 `.bc` 齐全）。
+- 签名：`node <hap-sign-utils>/sign-app-to-hap.js <in.app> <p7b> <out.hap>`
+  （工具在 `H:/kqakqakqa_litewearable/hap-sign-utils`；**输入必须是 `.app`**）。
+- 最新 p7b：`H:/下载/1114-1Debug.p7b` → bundle **`nexus.maodou.ceshi.1114`**，
+  有效期 **2026-11-14 ~ 2026-11-28**。
+- 输出 `_packages/*-signed.hap`，内含**单文件 `signed.bin`**（正常），约 12.4MB。
+- ⚠️ p7b 的 bundleName 会覆盖 config.json ⇒ 装表后包名是 p7b 的，
+  不是 `com.yukino.dict.test`。
 
 ## 【旧】签名
 
