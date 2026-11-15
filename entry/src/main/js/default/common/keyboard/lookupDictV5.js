@@ -35,23 +35,54 @@ function lookupDict(baseDir, key, then) {
    *     中文词库 key0 = 18 KB ✗ 读不全 ⇒ 中文查询全 miss ✗
    *   ⇒ 首次按 4096 分块读到不满一屏 ✓ 两边都受益 ✓*/
   function readWhole(uri, cb) {
-    var acc = '', pos = 0, guard = 0;
-    var one = function () {
-      if (guard > 64) { cb(acc); return; }
+    var acc = '', pos = 0, guard = 0, settled = false;
+    var utf8Len = function (t) {
+      var n = 0;
+      for (var i = 0; i < t.length; i++) {
+        var c = t.charCodeAt(i);
+        n += (c < 0x80) ? 1 : (c < 0x800 ? 2 : ((c >= 0xD800 && c <= 0xDFFF) ? 2 : 3));
+      }
+      return n;
+    };
+    var finish = function () { if (settled) return; settled = true; cb(acc); };
+    /* ★ 2026-11-15：首次**不传 position/length** 裸读。
+     *   真机 readText 对「length > 文件长度」直接 fail（key0 只有 160 B），
+     *   传 4096 会把整个拼音词库读成空的 ⇒ 打了拼音没有任何候选。
+     *   后续按 4096 分块、按 **UTF-8 字节数**推进；末块越界 fail 时
+     *   降级「只传 position 不传 length」再读一次取剩余。*/
+    var one = function (bare) {
+      if (guard > 64) { finish(); return; }
       guard++;
-      File.readText({
-        uri: uri, position: pos, length: 4096,
-        fail: function () { cb(acc); },
+      var opt = {
+        uri: uri,
+        fail: function () {
+          if (pos > 0 && !bare) { one(true); return; }
+          finish();
+        },
         success: function (d) {
           var t = (d && d.text) || '';
-          if (!t) { cb(acc); return; }
-          acc += t; pos += t.length;
-          if (t.length < 4096) { cb(acc); return; }
-          setTimeout(one, 0);
+          var n = utf8Len(t);
+          if (bare) {
+            if (t && n < 4096) acc += t;
+            finish(); return;
+          }
+          if (!t) {
+            if (pos > 0) { one(true); return; }
+            finish(); return;
+          }
+          acc += t;
+          pos += n;
+          if (n < 4096) { finish(); return; }
+          setTimeout(function () { one(false); }, 0);
         }
-      });
+      };
+      if (pos > 0) {
+        opt.position = pos;
+        if (!bare) opt.length = 4096;
+      }
+      File.readText(opt);
     };
-    one();
+    one(false);
   }
 
   function handleEntries(text) {

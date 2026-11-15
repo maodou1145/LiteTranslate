@@ -405,8 +405,8 @@ export default {
         };
         var that = this;
         file.readText({
+            /* 真机对 length > 文件大小 会 fail，别写死 4096 */
             uri: history_path + '/list.json',
-            length: 4096,
             success: function (data) {
                 try { history = JSON.parse(textOf(data)); } catch (e) { history = []; }
                 if (!(history instanceof Array)) { history = []; }
@@ -451,8 +451,8 @@ export default {
             file.writeText({ uri: history_path + '/list.json', text: JSON.stringify(history) });
         };
         file.readText({
+            /* 真机对 length > 文件大小 会 fail，别写死 4096 */
             uri: history_path + '/list.json',
-            length: 4096,
             success: function (data) {
                 try { history = JSON.parse(textOf(data)); } catch (e) { history = []; }
                 if (!(history instanceof Array)) { history = []; }
@@ -506,13 +506,14 @@ export default {
                 setTimeout(step, 0);
             };
             try {
-                file.readText({
+                var ropt = {
                     uri: uri,
-                    position: pos,
-                    length: 4096,
                     success: function (d) { onChunk(textOf(d)); },
                     fail: function () { onChunk(''); }
-                });
+                };
+                /* 首块裸读（真机 length 超过文件大小会 fail），之后按 4096 分块 */
+                if (pos > 0) { ropt.position = pos; ropt.length = 4096; }
+                file.readText(ropt);
             } catch (e) { onChunk(''); }
             setTimeout(function () { onChunk(''); }, 1200);
         };

@@ -73,13 +73,18 @@ function readOnce(uri, position, length, cb) {
         cb(t);
     };
     try {
-        File.readText({
+        var opt = {
             uri: uri,
-            position: position,
-            length: length,
             success: function (d) { done(textOf(d)); },
             fail: function () { done(''); }
-        });
+        };
+        /* ★ 2026-11-15：position/length **只在需要时传**。
+         *   真机 readText 对「请求长度 > 文件实际长度」会直接 fail
+         *   （key0.dat 只有 173~275 B，却请求 4096 ⇒ fail ⇒ 整棵树读不出来）。
+         *   不传 length 时真机按文件头读（≤4096 或全部），这是最保险的取法。*/
+        if (position !== undefined && position !== null) { opt.position = position; }
+        if (length !== undefined && length !== null) { opt.length = length; }
+        File.readText(opt);
     } catch (e) {
         done('');
     }
@@ -114,41 +119,44 @@ function readRange(uri, position, length, cb) {
 }
 
 /* key0.dat 读到不满一屏为止（官方 demo 只读 1024 B，会漏掉后面的首字符）
- * ⚠️ 有的设备对「请求 4096 B 但文件只有 173 B」直接 fail ⇒ 空结果时降级用 1024 重试一次。*/
+ * ★ 首块不传 position/length 裸读：真机对「length > 文件长度」直接 fail。
+ * ★ 后续块固定 4096 会在末块越过文件尾 ⇒ 同样 fail ⇒
+ *   降级成「只传 position、不传 length」再读一次取剩余；
+ *   只有明显不足一块才认作尾块，避免真机忽略 position 时重复累加。*/
 function readWhole(uri, cb) {
     var acc = '';
     var pos = 0;
     var guard = 0;
-    var fallbackTried = false;
     var finished = false;
     var finish = function () {
         if (finished) { return; }
         finished = true;
         cb(acc);
     };
-    var step = function (ask) {
+    var step = function (bare) {
         if (finished) { return; }
         if (guard > 64) { finish(); return; }
         guard++;
-        readOnce(uri, pos, ask, function (t) {
+        var usePos = pos > 0 ? pos : null;
+        var ask = (usePos && !bare) ? CHUNK : null;
+        readOnce(uri, usePos, ask, function (t) {
             if (finished) { return; }
+            var n = utf8Len(t);
+            if (bare) {
+                if (t && n < CHUNK) { acc += t; }
+                finish(); return;
+            }
             if (!t) {
-                if (!fallbackTried && pos === 0) {
-                    fallbackTried = true;
-                    setTimeout(function () { step(1024); }, 0);
-                    return;
-                }
-                finish();
-                return;
+                if (usePos) { setTimeout(function () { step(true); }, 0); return; }
+                finish(); return;
             }
             acc += t;
-            var n = utf8Len(t);
-            if (n < ask) { finish(); return; }
+            if (n < CHUNK) { finish(); return; }
             pos += n;
-            setTimeout(function () { step(CHUNK); }, 0);
+            setTimeout(function () { step(false); }, 0);
         });
     };
-    step(CHUNK);
+    step(false);
 }
 
 export function lookup(baseDir, key, then) {

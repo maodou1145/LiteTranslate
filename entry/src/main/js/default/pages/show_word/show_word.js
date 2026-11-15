@@ -367,10 +367,10 @@ export default {
     },
     getWordBookData(isCheck = true) {
         file.readText({
+            /* 不传 length：真机对 length > 文件大小 直接 fail */
             uri: wordBookUri + "/list.json",
-            length: 4096,
             success: (data) => {
-                wordBook = JSON.parse(data.text);
+                try { wordBook = JSON.parse(data.text); } catch (e) { wordBook = []; }
                 if (isCheck) this.checkWordBook();
             }
         });

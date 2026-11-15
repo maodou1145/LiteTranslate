@@ -53,33 +53,52 @@ export default {
     },
     readNormalText(uri, callback) {
         /* 不依赖 file.get 的 length：按 4096 逐块读，读到不满一块为止。
-         * 兼容回调形参（可能是 {text} 也可能是裸字符串），按 UTF-8 字节推进。*/
+         * 兼容回调形参（可能是 {text} 也可能是裸字符串），按 UTF-8 字节推进。
+         * ⚠️ 末块请求 4096 越过文件尾 ⇒ 真机 fail ⇒ 降级「只传 position 不传 length」
+         *    再读一次取剩余；只有不足一块才认作尾块，防止重复累加。*/
         let acc = '';
         let pos = 0;
         let guard = 0;
-        let step = () => {
+        const utf8Len = (t) => {
+            let n = 0;
+            for (let i = 0; i < t.length; i++) {
+                const c = t.charCodeAt(i);
+                n += (c < 0x80) ? 1 : (c < 0x800 ? 2 : ((c >= 0xD800 && c <= 0xDFFF) ? 2 : 3));
+            }
+            return n;
+        };
+        let step = (bare) => {
             if (guard++ > 64) { callback(acc || null); return; }
-            file.readText({
+            var ropt = {
                 uri: uri,
-                position: pos,
-                length: 4096,
                 success: (data) => {
                     let t = (data && data.text !== undefined) ? data.text : (data || '');
-                    if (!t) { callback(pos === 0 ? null : acc); return; }
-                    acc += t;
-                    let n = 0;
-                    for (let i = 0; i < t.length; i++) {
-                        let c = t.charCodeAt(i);
-                        n += (c < 0x80) ? 1 : (c < 0x800 ? 2 : ((c >= 0xD800 && c <= 0xDFFF) ? 2 : 3));
+                    let n = utf8Len(t);
+                    if (bare) {
+                        if (t && n < 4096) acc += t;
+                        callback(acc || null); return;
                     }
+                    if (!t) {
+                        if (pos > 0) { step(true); return; }
+                        callback(pos === 0 ? null : acc); return;
+                    }
+                    acc += t;
                     if (n < 4096) { callback(acc); return; }
                     pos += n;
-                    step();
+                    step(false);
                 },
-                fail: () => { callback(pos === 0 ? null : acc); }
-            });
+                fail: () => {
+                    if (pos > 0 && !bare) { step(true); return; }
+                    callback(pos === 0 ? null : acc);
+                }
+            };
+            if (pos > 0) {
+                ropt.position = pos;
+                if (!bare) ropt.length = 4096;
+            }
+            file.readText(ropt);
         };
-        step();
+        step(false);
     },
     upgradeHistory(callback1, callback2) {
         this.readNormalText("internal://app/history.json", (data) => {

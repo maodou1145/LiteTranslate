@@ -274,8 +274,8 @@ export default {
         this.rotation(this.selectProcessName, false);
         if (this.selectProcessName == "historyCount") {
             file.readText({
+                /* 不传 length：真机对 length > 文件大小 直接 fail */
                 uri: "internal://app/history/list.json",
-                length: 4096,
                 success: (data) => {
                     let history = JSON.parse(data.text);
                     if (history.length > this.historyCount) {

@@ -31,8 +31,8 @@ function analyzeItem(renderObj = render_temp) {
             item_uri = working_uri + "/" + history[index][1][0] + "/" + history[index][0];
             if (history[index][1][1] != undefined) {
                 fs.rawApi.readText({
+                    /* 不传 length：真机对 length > 文件大小 直接 fail */
                     uri: item_uri + "/list.json",
-                    length: 4096,
                     success: (data) => {
                         obj = JSON.parse(data.text);
                         data.text = null;
