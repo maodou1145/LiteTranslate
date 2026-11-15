@@ -490,6 +490,47 @@ export default {
         });
     },
 
+    /* MyMemory 常返回 "apple." / "Hello. " ⇒ 去掉标点和首尾空白再拿去查本地库。
+     *   ⚠️ 不能用正则（jerry-snapshot 不支持 Regexp）。*/
+    cleanProbe(t) {
+        var s = String(t || '').toLowerCase();
+        var out = '';
+        for (var i = 0; i < s.length; i++) {
+            var c = s.charAt(i);
+            var code = s.charCodeAt(i);
+            if ((code >= 97 && code <= 122) || (code >= 48 && code <= 57) ||
+                c === ' ' || c === '-' || c === "'") {
+                out += c;
+            }
+        }
+        var a = 0, b = out.length - 1;
+        while (a <= b && out.charAt(a) === ' ') { a++; }
+        while (b >= a && out.charAt(b) === ' ') { b--; }
+        return (a <= b) ? out.substring(a, b + 1) : '';
+    },
+
+    /* 联网译文只有一句，缺音标 / 词性 / 例句。
+     *   拿「英文那一侧」的词查本地 A、B 两库，命中就把结果页升级成完整词条。
+     *   ⚠️ 2.5s 兜底：本地树可能既不 success 也不 fail，绝不能拖住联网结果。*/
+    lookupLocalForNet(word, callback) {
+        var settled = false;
+        var finishLocal = function (obj) {
+            if (settled) { return; }
+            settled = true;
+            callback(obj);
+        };
+        try {
+            dictv5.lookup(DICT_EN_URI, word, function (m, k, v) {
+                var obj = (m && v) ? dictv5.parseEntry(v) : null;
+                if (obj) { finishLocal(obj); return; }
+                dictv5.lookup(DICT_EN_B_URI, word, function (m2, k2, v2) {
+                    finishLocal((m2 && v2) ? dictv5.parseEntry(v2) : null);
+                });
+            });
+        } catch (e) { finishLocal(null); }
+        setTimeout(function () { finishLocal(null); }, 2500);
+    },
+
     /* 联网翻译：本页自己发请求（MyMemory 免 key），完成后原地渲染成词条页
      *   方向自动判：含 CJK ⇒ 中→英，否则 英→中
      *   ⚠️ 必须有总超时（lite 上 fetch 可能既不 success 也不 fail）*/
@@ -512,6 +553,7 @@ export default {
         var finish = function (dst) {
             if (done) { return; }
             done = true;
+            /* 先把译文立刻显示出来，别让用户等本地词库 */
             var obj = {
                 words: src, part: info, phonetic: '', frequency: '',
                 mean: dst, ex: '', tran: '', extra: '', type: 'b', related: []
@@ -521,6 +563,33 @@ export default {
             console.log('[LT] 结果页:联网完成 原文=[' + src + '] 译文=[' + dst + ']');
             that.writeMultiDataFromObj(obj);
             that.showMainUI();
+            that.getWordBookData();
+
+            /* ★ 2026-11-15：联网结果补音标 / 词性 / 例句。
+             *   中→英用译文查（「苹果」→ apple），英→中用原文查（apple → 本地词条）；
+             *   查到就升级成 A 类词条页，网络译文放进「补充」段。*/
+            var probe = that.cleanProbe(hasCjk ? dst : src);
+            if (!probe) { return; }
+            that.lookupLocalForNet(probe, function (local) {
+                if (!local) { return; }
+                var full = {
+                    words: src,
+                    part: local.part || '',
+                    phonetic: local.phonetic || '',
+                    frequency: '',
+                    mean: local.mean || dst,
+                    ex: local.ex || '',
+                    tran: local.tran || '',
+                    extra: 'MyMemory · ' + info + '\n' + dst,
+                    type: 'a',
+                    related: local.related || []
+                };
+                that.result = full;
+                that.searchType = 'a';
+                that.writeMultiDataFromObj(full);
+                that.showMainUI();
+                console.log('[LT] 结果页:联网结果已补全本地词条 词=[' + probe + ']');
+            });
         };
         try {
             setTimeout(function () { finish('翻译失败：超时未响应'); }, 12000);
