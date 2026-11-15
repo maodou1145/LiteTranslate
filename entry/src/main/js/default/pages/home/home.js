@@ -46,9 +46,11 @@ let clickObj = {
      *   和「搜索单词」完全分开：那条是离线查高考词库，这条是联网整句翻译。 */
     searchNet() {
         var cfg = {
-            targetPage: '/pages/net_translate/net_translate',
+            /* ★ 2026-11-15：联网搜索**直达结果页**，不再经过 net_translate 中转。
+             *   用独立回填键 netKw 标记联网模式 —— show_word 见到它就自己发请求渲染。*/
+            targetPage: '/pages/show_word/show_word',
             backPage: '/pages/home/home',
-            targetKey: 'kw',
+            targetKey: 'netKw',
             prompt: '输入要翻译的内容',
             maxLen: 60,
             forbidden: '',
