@@ -5,7 +5,9 @@
  *   - 英→中：rawfile/dictv5/en 的 V5 索引树（common/dictv5.js），一次查询 ≈ 词长次 I/O
  *   - 键统一归一化 ⇒ xray / X-ray / x ray 同一词条，不再需要「组键兜底遍历」
  *   - A/B 两库在生成时合并 ⇒ 不再切库重搜、不再读 map、不再探测 bundleName
- *   - 中→英：rawfile/cnidx/bNNN.bin 反查桶（生成器同时产出，旧版文件缺失导致中文全空）
+ *   - 中→英：rawfile/dictv5/cn 反查树（与英文同构）
+ *     ⚠️ 2026-11-15：该词库已按毛豆要求移除（从长计议），本地中→英暂不可用；
+ *        代码链路保留，把数据放回 dictv5/cn 即恢复；中文输入可走联网翻译。
  *
  * ★ 结果对象结构保持不变（show_word / wordbook / history 都依赖它）：
  *   单词 { words, part, phonetic, frequency, mean, ex, tran, extra, type, related }
@@ -24,7 +26,9 @@ import dictv5 from '../../common/dictv5.js';
 var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
 /* ★ 2026-11-14：扩展词库 B（ECDICT 5 万常用词，A 查不到时自动兜底）*/
 var DICT_EN_B_URI = 'internal://app/rawfile/dictv5/en_b';
-/* 中文反查树（与英文同构，键 = <桶字符><中文前缀>）*/
+/* 中文反查树（与英文同构，键 = <桶字符><中文前缀>）
+ * ⚠️ 2026-11-15：词库数据已移除，该路径当前不存在。
+ *    lookupCn 读不到会快速走空结果（不会崩），数据放回即恢复。*/
 var DICT_CN_URI = 'internal://app/rawfile/dictv5/cn';
 var useExtDict = true;
 storage.get({
@@ -263,7 +267,8 @@ export default {
     /* ★ 2026-11-14：中文反查改成和英文**同一套 V5 索引树**（rawfile/dictv5/cn）。
      *   原来读 cnidx 桶要自己分块 + 逐行 indexOf，踩了 file.get 不回调、
      *   4096 字节切在汉字中间一堆坑；换成 V5 后复用已验证的 lookup，键 = <桶字符><中文>。
-     *   值是英文词列表（'|' 分隔），点候选时再用英文树查完整词条。*/
+     *   值是英文词列表（'|' 分隔），点候选时再用英文树查完整词条。
+     *   ⚠️ 2026-11-15 词库已移除，本函数当前恒走「未命中/搜索无结果」；保留代码待重建。*/
     searchChineseFromIndex() {
         var that = this;
         var q = String(this.searchWord || '');

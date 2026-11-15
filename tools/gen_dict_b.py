@@ -7,6 +7,9 @@ gen_dict_b.py —— 用 ECDICT 生成「词库 B」：5 万常用词 + 2 万常
 输出：
   entry/src/main/resources/rawfile/dictv5/en_b/   V5 索引树（与 en 同格式）
   entry/src/main/resources/rawfile/cnidx/         中文反查桶（A + B 合并重写）
+  entry/src/main/resources/rawfile/dictv5/cn/     中文反查 V5 树
+      ⚠️ 2026-11-15 起**默认不生成**：工程已移除中文词库（从长计议）。
+         需要重建时显式加 --cn；否则重跑本脚本不会把删掉的 3MB 带回来。
 
 ★ 收录策略（都是被真机问题逼出来的）
   1. **5 万单词**：有中文释义、词形合法，按 frq/bnc 词频排序取前 5 万，去掉 A 库已覆盖的键
@@ -180,6 +183,8 @@ def main():
     ap.add_argument('--max', type=int, default=50000)
     ap.add_argument('--phrases', type=int, default=PHRASE_MAX)
     ap.add_argument('--zip', default=DEFAULT_ZIP)
+    ap.add_argument('--cn', action='store_true',
+                    help='同时重建中文反查树 dictv5/cn（工程当前已移除该词库，默认不生成）')
     args = ap.parse_args()
 
     if not os.path.isfile(args.zip):
@@ -284,7 +289,10 @@ def main():
     assert max_block <= 4096, '节点块超限'
     assert max_val <= 4096, '取值超限'
 
-    build_cn_tree(list(pairs.items()))
+    if args.cn:
+        build_cn_tree(list(pairs.items()))
+    else:
+        print('跳过中文反查树 dictv5/cn（需要时加 --cn）')
     return 0
 
 

@@ -39,3 +39,7 @@ _packages/
 # 本地临时验证脚本/解包目录
 .tmp_sim/
 .tmp_old_cnidx/
+
+# Python 编译缓存
+__pycache__/
+*.pyc
