@@ -45,6 +45,10 @@ let toastTimeout = null;
 
 export default {
     data: {
+        /* ★ 2026-11-15：联网翻译的结果也走本页展示。
+         *   netMode=true ⇒ 按钮给「本地查询」（拿原文去本地词库查）；
+         *   netMode=false ⇒ 按钮给「继续查词」（回键盘，本地查词场景）。*/
+        netMode: false,
         isShow: {
             Loading: true,
             Main: false,
@@ -417,39 +421,48 @@ export default {
     /* ★ 2026-11-14：A/B 两库生成时已合并，"切词库再搜"没有意义。
      *   改成真正的「重新查询」= 回到螃蟹键盘重新输入。
      *   ⚠️ 必须把 allowNewline:false 和 from 一起带上，否则键盘重建后搜索键会变换行键。*/
-    /* ★ 2026-11-14：按钮语义从「换词库查询」改为「本地查询」。
-     *   A/B 两库生成时已合并，切库早没意义；这里就是**拿当前词在本机词库再查一次**
-     *   （纯离线，不联网、不回键盘），查完 replace 回本页刷新。*/
+    /* 本地查词结果页：回到键盘继续查下一个词（英文键盘）*/
     searchAgain() {
         this.rotation("main", false, false);
+        this.gotoKeyboard(1);
+    },
+
+    /* 联网结果页：拿原文去本地词库查一次（纯离线）*/
+    netSearchLocal() {
         var word = this.dict.words;
-        if (!word || word === '加载中...') { word = this.chineseWord; }
-        if (!word) { return; }
+        if (!word || word === '加载中...') { return; }
+        console.log('[LT] 结果页:联网结果转本地查询 词=' + word);
         common.writeMultiParams({
             searchWord: word,
             searchType: 'a',
-            moveY: this.moveY,
-            isSearchAgain: true
+            moveY: -1
         }, () => {
             router.replace({
                 uri: "pages/search_word/search_word"
             });
         });
     },
+
+    /* 回到键盘继续输入：keyType 0=中文 1=英文小写 */
+    gotoKeyboard(keyType) {
+        router.push({
+            uri: kbPage(),
+            params: {
+                targetPage: '/pages/search_word/search_word',
+                backPage: '/pages/show_word/show_word',
+                targetKey: 'kw',
+                prompt: keyType === 0 ? '输入中文或拼音' : '输入单词',
+                maxLen: 30,
+                forbidden: '',
+                allowNewline: false,
+                from: 'search',
+                keyType: keyType
+            }
+        });
+    },
     chineseSearchAgain() {
         this.rotation("multi", false, false);
-        var word = this.chineseWord;
-        if (!word) { return; }
-        common.writeMultiParams({
-            searchWord: word,
-            searchType: 'a',
-            moveY: this.moveY,
-            isSearchAgain: true
-        }, () => {
-            router.replace({
-                uri: "pages/search_word/search_word"
-            });
-        });
+        this.gotoKeyboard(0);
     },
     showMainUI() {
         this.isShow.Multi = false;

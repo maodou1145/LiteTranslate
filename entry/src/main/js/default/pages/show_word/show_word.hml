@@ -27,7 +27,10 @@
                            grab:click="saveToWordBook">
                     </input>
                     <input type="button" class="button" value="本地查询"
-                           grab:click="searchAgain">
+                           grab:click="netSearchLocal" if="{{ netMode }}">
+                    </input>
+                    <input type="button" class="button" value="继续查词"
+                           grab:click="searchAgain" if="{{ !netMode }}">
                     </input>
                 </div>
             </list-item>
@@ -41,7 +44,10 @@
                            grab:click="saveToWordBook">
                     </input>
                     <input type="button" class="button" value="本地查询"
-                           grab:click="searchAgain">
+                           grab:click="netSearchLocal" if="{{ netMode }}">
+                    </input>
+                    <input type="button" class="button" value="继续查词"
+                           grab:click="searchAgain" if="{{ !netMode }}">
                     </input>
                 </div>
             </list-item>
@@ -75,7 +81,7 @@
                      style="flex-direction: row; margin-left: 0px;
                              background-color: {{ RounderBackgroundValue.background }};
                              border-radius: {{ RounderBackgroundValue.radius }};">
-                    <text class="multi-word" style="width: 80%;">本地查询</text>
+                    <text class="multi-word" style="width: 80%;">继续查词</text>
                     <image class="right" src="/common/right.png" style="margin-top: 8px;"></image>
                 </div>
             </list-item>

@@ -2,6 +2,9 @@
  * net_translate —— 独立的联网翻译页（2026-10-18）
  *
  * 入口：首页「联网翻译」→ 螃蟹键盘 → 本页（键盘回填字段 = kw）
+ * 落点：★ 2026-11-15 起本页只做「请求 + 中转」，拿到结果后 replace 到 show_word 展示
+ *       （params: result{type:'b'} + searchType:'b' + netMode:true）
+ *       失败也跳，把失败原因当释义显示，结果页还能点「本地查询」切回本地词库。
  * 接口：MyMemory（免 key）：https://api.mymemory.translated.net/get?q=..&langpair=en|zh-CN
  * 方向：含 CJK ⇒ 中→英；否则 英→中（自动判断）
  *
@@ -12,6 +15,7 @@
  */
 import fetchApi from '@system.fetch';
 import router from '../../common/router.js';
+import common from '../../common/common.js';
 
 /* UTF-8 百分号编码（手写，不用 encodeURIComponent）*/
 function utf8pct(c) {
@@ -99,6 +103,34 @@ export default {
             '&langpair=' + from + '%7C' + to;
 
         var done = false;
+
+        /* 把结果交给 show_word 展示（本页只做中转）*/
+        var jump = function (srcText, dstText, infoText) {
+            var obj = {
+                words: srcText,
+                part: infoText,
+                phonetic: '',
+                frequency: '',
+                mean: dstText,
+                ex: '',
+                tran: '',
+                extra: '',
+                type: 'b',
+                related: []
+            };
+            console.log('[LT] 联网页:跳结果页 原文=[' + srcText + '] 译文=[' + dstText + ']');
+            common.writeMultiParams({
+                result: obj,
+                searchType: 'b',
+                netMode: true,
+                moveY: -1
+            }, function () {
+                router.replace({
+                    uri: 'pages/show_word/show_word'
+                });
+            });
+        };
+
         var finish = function (t, msg) {
             if (done) { return; }
             done = true;
@@ -106,12 +138,13 @@ export default {
                 that.dst = t;
                 that.info = that.info + ' · MyMemory';
                 console.log('[LT] 联网页:成功 [' + t + ']');
+                jump(text, t, that.info);
             } else {
                 that.dst = '翻译失败';
                 that.info = msg || '请检查网络';
                 console.log('[LT] 联网页:失败 ' + that.info);
+                jump(text, '翻译失败：' + that.info, that.info);
             }
-            that.wordsHeight = that.measureHeight(that.dst, 38, 46, 350);
         };
         /* ★ 总超时：lite 上 fetch 可能既不 success 也不 fail */
         try {
