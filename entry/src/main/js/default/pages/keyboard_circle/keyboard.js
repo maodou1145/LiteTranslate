@@ -206,6 +206,24 @@ export default {
         }
     },
     done(){
+        /* ★ 2026-11-15：拼音还没上屏就点搜索 ⇒ 先把首选候选上屏。
+         *   不处理的话有两种表现，都很难查：
+         *     ① this.text 为空 ⇒ 直接弹「请先输入文本」，用户以为键盘坏了；
+         *     ② 把 "nihao" 这种纯字母交出去 ⇒ 联网翻译判成英文方向（中译英失效）、
+         *        本地查词拿拼音去查英文库（必然无结果）。
+         *   和主流输入法一致：有候选就上屏首选，没候选就把原字母上屏（至少看得见）。*/
+        if (this.pinyin) {
+            var pyFirst = (this.pyList && this.pyList.length) ? this.pyList[0] : null;
+            if (pyFirst && pyFirst.word) {
+                this.input(pyFirst.word);
+                this.pinyin = pyFirst.len > 0 ? this.pinyin.substring(pyFirst.len) : '';
+            } else {
+                this.input(this.pinyin);
+                this.pinyin = '';
+            }
+            this.pyList = [];
+            this.updateCandidates();
+        }
         if (!this.prevLines&&!this.text&&this.nextText==this.constN&&!this.nextLines) {
             this.sendMsg('请先输入文本');
             return;

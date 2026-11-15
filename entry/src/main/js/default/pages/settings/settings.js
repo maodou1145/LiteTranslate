@@ -153,15 +153,9 @@ export default {
         }
     },
     onShow() {
-        if (router.getLastUri() == "pages/search_keyboard/english/english") {
-            this.isShow.Main = false;
-            this.isShow.SearchSettings = true;
-            setTimeout(() => {
-                this.rotation(_ref.settings, true);
-            }, 50);
-        } else {
-            this.rotation(_ref.list, true);
-        }
+        /* ★ 2026-11-15：原来会判断「是否从 search_keyboard 页回来」再直接进搜索设置。
+         *   那个页面已经删除（config 里也没有、无人跳转），分支永远不成立，直接走列表。*/
+        this.rotation(_ref.list, true);
     },
     handleSwitchTheme(index) {
         if (index === this.themeIndex) return;
@@ -354,19 +348,13 @@ export default {
     },
     handleSettingsSwipe(e) {
         if (e.direction == 'right' && e.distance >= 150) {
-            if (router.getLastUri() == "pages/search_keyboard/english/english") {
-                this.rotation(_ref.settings, false);
-                setTimeout(() => {
-                    router.back();
-                }, 100);
-            } else {
-                this.rotation(_ref.settings, false);
-                this.isShow.SearchSettings = false;
-                setTimeout(() => {
-                    this.isShow.Main = true;
-                    this.rotation(_ref.list, true);
-                }, 50);
-            }
+            /* 同上：search_keyboard 页已删，只保留「回设置列表」这一条路径 */
+            this.rotation(_ref.settings, false);
+            this.isShow.SearchSettings = false;
+            setTimeout(() => {
+                this.isShow.Main = true;
+                this.rotation(_ref.list, true);
+            }, 50);
         }
     },
     showToast(text, width, time) {

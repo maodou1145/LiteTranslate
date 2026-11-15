@@ -384,10 +384,6 @@ export default {
         });
     },
 
-    isSearchFromKeyboard() {
-        return router.getLastUri() === 'pages/search_keyboard/english/english';
-    },
-
     resetChineseSearchState() {
         chineseCurrentCount = 0;
         chinesePendingWriteCount = 0;
