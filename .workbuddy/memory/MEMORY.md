@@ -14,10 +14,14 @@
 > （tag/oxford/collins）+ 精选短语 5718（带音标或星级且组成词 rank<=3000）。
 > 切词：去音标/[]/()<>/【】/词性前缀，按标点切纯中文词；≥3 字去尾 的地得，2 字「好的」保留并补「好」；
 > 使固定→固定（保留使用/使命/使馆/使者）；单字停用「学」。排序：exact 优先 → `rank + pos*150`
-> （pos 只数中文义项）→ 短语靠后；值 = `|` 分隔英文词（最多 8，无释义预览）。
+> （pos 只数中文义项）→ 短语靠后；值 = `|` 分隔英文词（最多 8；候选中文释义预览由 search_word 查 en/en_b 补）。
 > 前缀键 = SAFE36[首字码点%36] + 中文词条的全部前缀（含单字）；`searchChineseFromIndex` 必须
-> `matched && value`（卡掉 高考→高 这种最长前缀回退）。`gen_dict_b.py`/`gen_dict_v5.py` 的旧 cnidx 与
-> `--cn` 已清理；`test_dict_v5.py` 已改测新 cn 树。拼音词库 `pinyinDictV5_20260416/` 保留（键盘输入依赖）。
+> `matched && value`（卡掉 高考→高 这种最长前缀回退）。
+> 候选列表预览（2026-12-20）：`search_word.lookupPreview` 对候选英文词查 en→en_b 取 mean，
+> `cleanPreview` 去 `[..]`/首尾标点后组 `part.mean`，写候选 stub 的 `mean`（`cnPreviewCache` 缓存 + 2.5s 兜底，
+> 并发取完后按原顺序落盘）；`show_word.loadMultiBatch` 截 36 字显示。
+> `gen_dict_b.py`/`gen_dict_v5.py` 的旧 cnidx 与 `--cn` 已清理；`test_dict_v5.py` 已改测新 cn 树。
+> 拼音词库 `pinyinDictV5_20260416/` 保留（键盘输入依赖）。
 
 ## 【现】当前工程（Weardict-gaokao 高考版）
 
