@@ -52,10 +52,9 @@ export default {
         }
     },
     readNormalText(uri, callback) {
-        /* 不依赖 file.get 的 length：按 4096 逐块读，读到不满一块为止。
-         * 兼容回调形参（可能是 {text} 也可能是裸字符串），按 UTF-8 字节推进。
-         * ⚠️ 末块请求 4096 越过文件尾 ⇒ 真机 fail ⇒ 降级「只传 position 不传 length」
-         *    再读一次取剩余；只有不足一块才认作尾块，防止重复累加。*/
+        /* 按 4096 逐块读，读到不满一块为止；兼容回调形参，按 UTF-8 字节推进。
+         * 首块显式 position:0 + length:4096（真机验证过的写法），失败降级 1024 → 不传 length；
+         * 末块越界 fail 降级「只传 position」取剩余。*/
         let acc = '';
         let pos = 0;
         let guard = 0;
@@ -67,38 +66,41 @@ export default {
             }
             return n;
         };
-        let step = (bare) => {
+        let step = (mode) => {
             if (guard++ > 64) { callback(acc || null); return; }
             var ropt = {
                 uri: uri,
                 success: (data) => {
                     let t = (data && data.text !== undefined) ? data.text : (data || '');
                     let n = utf8Len(t);
-                    if (bare) {
+                    if (mode === 'bare') {
                         if (t && n < 4096) acc += t;
                         callback(acc || null); return;
                     }
+                    let ask = mode === 'small' ? 1024 : 4096;
                     if (!t) {
-                        if (pos > 0) { step(true); return; }
+                        if (mode === 'full') { step('small'); return; }
+                        if (mode === 'small' || mode === 'chunk') { step('bare'); return; }
                         callback(pos === 0 ? null : acc); return;
                     }
                     acc += t;
-                    if (n < 4096) { callback(acc); return; }
+                    if (n < ask) { callback(acc); return; }
                     pos += n;
-                    step(false);
+                    step('chunk');
                 },
                 fail: () => {
-                    if (pos > 0 && !bare) { step(true); return; }
+                    if (mode === 'full') { step('small'); return; }
+                    if (mode === 'small' || mode === 'chunk') { step('bare'); return; }
                     callback(pos === 0 ? null : acc);
                 }
             };
-            if (pos > 0) {
-                ropt.position = pos;
-                if (!bare) ropt.length = 4096;
-            }
+            if (mode === 'full') { ropt.position = 0; ropt.length = 4096; }
+            else if (mode === 'small') { ropt.position = 0; ropt.length = 1024; }
+            else if (mode === 'chunk') { ropt.position = pos; ropt.length = 4096; }
+            else if (pos > 0) { ropt.position = pos; }
             file.readText(ropt);
         };
-        step(false);
+        step('full');
     },
     upgradeHistory(callback1, callback2) {
         this.readNormalText("internal://app/history.json", (data) => {

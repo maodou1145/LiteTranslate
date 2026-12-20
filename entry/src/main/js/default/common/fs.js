@@ -101,38 +101,43 @@ export default class fs {
             return n;
         };
         const done = (err) => { if (callback) callback(err, acc); };
-        const step = (bare) => {
+        /* 首块显式 position:0 + length:4096（真机验证过的写法），失败降级 1024 → 不传 length；
+         * 后续块按 UTF-8 字节推进，末块越界 fail 降级「只传 position」取剩余。*/
+        const step = (mode) => {
             if (guard++ > 64) { done(undefined); return; }
             const opt = {
                 uri: uri,
                 success: (data) => {
                     const t = (data && data.text !== undefined) ? data.text : (data || '');
                     const n = utf8Len(t);
-                    if (bare) {
+                    if (mode === 'bare') {
                         if (t && n < 4096) acc += t;
                         done(undefined); return;
                     }
+                    const ask = mode === 'small' ? 1024 : 4096;
                     if (!t) {
-                        if (pos > 0) { step(true); return; }
+                        if (mode === 'full') { step('small'); return; }
+                        if (mode === 'small' || mode === 'chunk') { step('bare'); return; }
                         done(undefined); return;
                     }
                     acc += t;
-                    if (n < 4096) { done(undefined); return; }
+                    if (n < ask) { done(undefined); return; }
                     pos += n;
-                    step(false);
+                    step('chunk');
                 },
                 fail: (data, code) => {
-                    if (pos > 0 && !bare) { step(true); return; }
+                    if (mode === 'full') { step('small'); return; }
+                    if (mode === 'small' || mode === 'chunk') { step('bare'); return; }
                     done(pos === 0 ? (code || true) : undefined);
                 }
             };
-            if (pos > 0) {
-                opt.position = pos;
-                if (!bare) opt.length = 4096;
-            }
+            if (mode === 'full') { opt.position = 0; opt.length = 4096; }
+            else if (mode === 'small') { opt.position = 0; opt.length = 1024; }
+            else if (mode === 'chunk') { opt.position = pos; opt.length = 4096; }
+            else if (pos > 0) { opt.position = pos; }
             system_file.default.readText(opt);
         };
-        step(false);
+        step('full');
     }
 
     static readLargeFile(uri, callback=undefined) {

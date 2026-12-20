@@ -45,46 +45,48 @@ function lookupDict(baseDir, key, then) {
       return n;
     };
     var finish = function () { if (settled) return; settled = true; cb(acc); };
-    /* ★ 2026-11-15：首次**不传 position/length** 裸读。
-     *   真机 readText 对「length > 文件长度」直接 fail（key0 只有 160 B），
-     *   传 4096 会把整个拼音词库读成空的 ⇒ 打了拼音没有任何候选。
-     *   后续按 4096 分块、按 **UTF-8 字节数**推进；末块越界 fail 时
-     *   降级「只传 position 不传 length」再读一次取剩余。*/
-    var one = function (bare) {
+    /* ★ 2026-12-20 修正：首块显式 position:0 + length:4096（11-14 真机验证过的写法），
+     *   失败再降级 1024 → 不传 length；后续块 4096，末块越界 fail 降级只传 position。*/
+    var one = function (mode) {
       if (guard > 64) { finish(); return; }
       guard++;
+      var p = pos > 0 ? pos : null;
+      var len = null;
+      if (mode === 'full') { p = 0; len = 4096; }
+      else if (mode === 'small') { p = 0; len = 1024; }
+      else if (mode === 'chunk') { p = pos; len = 4096; }
       var opt = {
         uri: uri,
         fail: function () {
-          if (pos > 0 && !bare) { one(true); return; }
+          if (mode === 'full') { one('small'); return; }
+          if (mode === 'small' || mode === 'chunk') { one('bare'); return; }
           finish();
         },
         success: function (d) {
           var t = (d && d.text) || '';
           var n = utf8Len(t);
-          if (bare) {
+          if (mode === 'bare') {
             if (t && n < 4096) acc += t;
             finish(); return;
           }
+          var ask = mode === 'small' ? 1024 : 4096;
           if (!t) {
-            if (pos > 0) { one(true); return; }
+            if (mode === 'full') { one('small'); return; }
+            if (mode === 'small' || mode === 'chunk') { one('bare'); return; }
             finish(); return;
           }
           acc += t;
+          if (n < ask) { finish(); return; }
           pos += n;
-          if (n < 4096) { finish(); return; }
-          setTimeout(function () { one(false); }, 0);
+          setTimeout(function () { one('chunk'); }, 0);
         }
       };
-      if (pos > 0) {
-        opt.position = pos;
-        if (!bare) opt.length = 4096;
-      }
+      if (p !== null) { opt.position = p; }
+      if (len !== null) { opt.length = len; }
       File.readText(opt);
     };
-    one(false);
+    one('full');
   }
-
   function handleEntries(text) {
     const entries = text.split(SEP_ENTRY);
     const targetChar = searchKey[depth];

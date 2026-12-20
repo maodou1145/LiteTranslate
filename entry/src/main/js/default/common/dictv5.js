@@ -133,32 +133,43 @@ function readWhole(uri, cb) {
         finished = true;
         cb(acc);
     };
-    var step = function (bare) {
+    /* ★ 2026-12-20 修正：首块回到**显式 position:0 + length:4096**
+     *   （11-14 真机验收英文可用时就是这种写法；lite 的 length 上限 4096，
+     *    超过文件大小会按实际内容返回，不会 fail）。
+     *   仍保留两级降级：full(4096) 失败/空 → small(1024) → bare(不传 length)。
+     *   这样两种真机语义都覆盖：正常走 full 一次读完；若设备确实对越界 length
+     *   返回 fail，会自动降级，不会把整棵树读空。*/
+    var step = function (mode) {
         if (finished) { return; }
         if (guard > 64) { finish(); return; }
         guard++;
-        var usePos = pos > 0 ? pos : null;
-        var ask = (usePos && !bare) ? CHUNK : null;
-        readOnce(uri, usePos, ask, function (t) {
+        var p = pos > 0 ? pos : null;
+        var len = null;
+        if (mode === 'full') { p = 0; len = CHUNK; }
+        else if (mode === 'small') { p = 0; len = 1024; }
+        else if (mode === 'chunk') { p = pos; len = CHUNK; }
+        readOnce(uri, p, len, function (t) {
             if (finished) { return; }
-            var n = utf8Len(t);
-            if (bare) {
-                if (t && n < CHUNK) { acc += t; }
+            if (mode === 'bare') {
+                if (t && utf8Len(t) < CHUNK) { acc += t; }
                 finish(); return;
             }
+            var ask = mode === 'small' ? 1024 : CHUNK;
             if (!t) {
-                if (usePos) { setTimeout(function () { step(true); }, 0); return; }
+                if (mode === 'full') { setTimeout(function () { step('small'); }, 0); return; }
+                if (mode === 'small') { setTimeout(function () { step('bare'); }, 0); return; }
+                if (mode === 'chunk') { setTimeout(function () { step('bare'); }, 0); return; }
                 finish(); return;
             }
             acc += t;
-            if (n < CHUNK) { finish(); return; }
+            var n = utf8Len(t);
+            if (n < ask) { finish(); return; }
             pos += n;
-            setTimeout(function () { step(false); }, 0);
+            setTimeout(function () { step('chunk'); }, 0);
         });
     };
-    step(false);
+    step('full');
 }
-
 export function lookup(baseDir, key, then) {
     var search = normalizeKey(key);
     var depth = 0;
