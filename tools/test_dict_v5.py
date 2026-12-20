@@ -3,7 +3,7 @@
 """
 test_dict_v5.py —— 用 Python 复现 devdemo lookupDictV5 的检索算法，离线验证生成的索引树。
 
-不依赖真机/构建：直接读 rawfile/dictv5/en 与 rawfile/cnidx，
+不依赖真机/构建：直接读 rawfile/dictv5/en 与 rawfile/dictv5/cn，
 逐层按 base94 偏移下钻，确认「常用词 / 短语 / 变体 / 中文反查」全部命中。
 
 用法： python tools/test_dict_v5.py
@@ -16,7 +16,8 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, 'entry', 'src', 'main', 'resources', 'rawfile')
 EN = os.path.join(RAW, 'dictv5', 'en')
-CNIDX = os.path.join(RAW, 'cnidx')
+CN = os.path.join(RAW, 'dictv5', 'cn')
+SAFE36 = '0123456789abcdefghijklmnopqrstuvwxyz'
 SEP_ENTRY = '\x1e'
 SEP_OFFLEN = '\x1f'
 
@@ -83,29 +84,14 @@ def lookup(base, key, verbose=False):
 
 
 def cn_lookup(q):
-    """复现 search_word.js 的中文桶逻辑（首字码点 % 128）。"""
+    """复现 dictv5.lookupCn：键 = SAFE36[首字码点%36] + 中文查询，要求完整前缀命中。"""
     if not q:
-        return []
-    b = ord(q[0]) % 128
-    path = os.path.join(CNIDX, 'b%03d.bin' % b)
-    if not os.path.isfile(path):
-        return []
-    text = io.open(path, 'rb').read().decode('utf-8', errors='replace')
-    out, seen = [], set()
-    for line in text.split('\n'):
-        if not line:
-            continue
-        p = line.split('|')
-        if len(p) < 2 or p[0].find(q) == -1:
-            continue
-        if p[1] in seen:
-            continue
-        seen.add(p[1])
-        out.append(p[1])
-        if len(out) >= 12:
-            break
-    return out
-
+        return None
+    head = SAFE36[ord(q[0]) % 36]
+    k, v = lookup(CN, head + q)
+    if not k or k != normalize(head + q) or not v:
+        return None
+    return v.split('|')
 
 def main():
     print('== V5 索引树离线自测 ==')
@@ -124,8 +110,8 @@ def main():
             fail += 1
             print('  MISS %-14s (best=%r)' % (w, k))
 
-    print('== 中文反查桶 ==')
-    for q in ['学校', '苹果', '朋友', '学习', '重要', '因为', '白天', '工作']:
+    print('== 中文反查（dictv5/cn）==')
+    for q in ['学校', '苹果', '朋友', '学习', '重要', '因为', '白天', '工作', '苹果树']:
         r = cn_lookup(q)
         if r:
             ok += 1

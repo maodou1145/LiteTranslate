@@ -332,6 +332,7 @@ export default {
     /* ★ 2026-11-14：点中文候选词时**直接用 V5 查完整词条**（音标/例句/翻译齐全），
      *   不再只显示反查桶里的释义摘要。查不到再退回历史文件里那份摘要。*/
     loadFullWordData(word, callback) {
+        var that = this;
         var settled = false;
         var done = function (obj) {
             if (settled) { return; }
@@ -340,7 +341,7 @@ export default {
         };
         var fallback = function () {
             file.readText({
-                uri: 'internal://app/history/' + this.searchType + '/' + safeName(this.chineseWord) + '/' + safeName(word),
+                uri: 'internal://app/history/' + that.searchType + '/' + safeName(that.chineseWord) + '/' + safeName(word),
                 success: function (data) {
                     var obj = null;
                     try { obj = JSON.parse(data.text); } catch (e) { obj = null; }

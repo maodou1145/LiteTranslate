@@ -9,8 +9,7 @@ gen_dict_v5.py —— 把「维克多高考词库」转成 devdemo 的 lookupDic
 输出：
   entry/src/main/resources/rawfile/dictv5/en/key<d>.dat + value<d>.dat
       —— 英→中主词库（A 库完整词条 + B 库短语合并），键为小写词形 + 归一化变体
-  entry/src/main/resources/rawfile/cnidx/bNNN.bin
-      —— 中→英反查桶（辅助索引，按中文词首字码点 % 128 分桶）
+  （中文反查树 dictv5/cn 由独立脚本 tools/gen_dict_cn.py 生成）
 
 格式（严格对齐官方 demo，字节口径）：
   key<d>.dat   深度 d 各节点的「子条目块」，块间 \\x1e
@@ -29,7 +28,6 @@ gen_dict_v5.py —— 把「维克多高考词库」转成 devdemo 的 lookupDic
   3. 必须自底向上铺排，父条目才知道子块在下一层的区间
 
 用法： python tools/gen_dict_v5.py
-       python tools/gen_dict_v5.py --no-cnidx     # 只生成 en 树
 """
 
 import io
@@ -42,20 +40,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC_DIR = os.path.join(ROOT, 'tools', 'dictsrc_gaokao')
 RAW_DIR = os.path.join(ROOT, 'entry', 'src', 'main', 'resources', 'rawfile')
 OUT_EN = os.path.join(RAW_DIR, 'dictv5', 'en')
-OUT_CNIDX = os.path.join(RAW_DIR, 'cnidx')
 
 SEP_ENTRY = '\x1e'
 SEP_OFFLEN = '\x1f'
 CH_START = 33
 BASE = 94
 A_SCHEMA_V2 = '__WEICI_A_V2__'
-CN_BUCKETS = 128
-MAX_CN_PER_WORD = 5           # 每个英文词最多贡献几条中文反查行
-MAX_CN_FRAGMENT = 8           # 中文片段最大字数
-CN_MEAN_LIMIT = 24            # 反查行里释义摘要长度
 MAX_KEY_LEN = 32              # 超长短语不入树（否则前缀树深度失控、查词 I/O 暴增）
 
-_SPLIT_CN = re.compile(r'[^一-鿿]+')
 
 
 def to94(n):
@@ -257,20 +249,6 @@ def emit(root, outdir):
     return stats, (max(all_blocks) if all_blocks else 0), (max(all_vals) if all_vals else 0)
 
 
-def cn_fragments(mean):
-    """从释义里抽出中文词/短语片段（2~8 字），按出现顺序去重。"""
-    out = []
-    seen = set()
-    for seg in _SPLIT_CN.split(mean or ''):
-        if len(seg) < 2:
-            continue
-        seg = seg[:MAX_CN_FRAGMENT]
-        if seg not in seen:
-            seen.add(seg)
-            out.append(seg)
-    return out
-
-
 def build_en():
     a = load_a(os.path.join(SRC_DIR, 'dic_a.bin'))
     b = parse_flat(os.path.join(SRC_DIR, 'dic_b.bin'), 2)
@@ -325,46 +303,8 @@ def build_en():
     return list(uniq.items()), a, b
 
 
-def build_cnidx(a, b):
-    """生成中文反查桶；行格式 中文词|英文|词性|释义摘要（与 search_word.js 一致）。"""
-    if not os.path.isdir(OUT_CNIDX):
-        os.makedirs(OUT_CNIDX)
-    for f in os.listdir(OUT_CNIDX):
-        if f.endswith('.bin'):
-            os.remove(os.path.join(OUT_CNIDX, f))
-    buckets = {}
-    lines = 0
-    for rec, limit in ((a, MAX_CN_PER_WORD), (b, 2)):
-        for r in rec:
-            if len(r) == 7:
-                w, part, _ph, mean = r[0], r[1], r[2], r[3]
-            else:
-                w, part, mean = r[0], '', r[1]
-            frags = cn_fragments(mean)[:limit]
-            if not frags:
-                continue
-            brief = clean(mean)[:CN_MEAN_LIMIT]
-            p = clean(part)
-            for frag in frags:
-                bkt = ord(frag[0]) % CN_BUCKETS
-                buckets.setdefault(bkt, []).append('%s|%s|%s|%s' %
-                                                   (clean(frag), clean(w), p, brief))
-                lines += 1
-    for bkt, rows in buckets.items():
-        path = os.path.join(OUT_CNIDX, 'b%03d.bin' % bkt)
-        with io.open(path, 'w', encoding='utf-8', newline='\n') as f:
-            f.write('\n'.join(rows))
-    sizes = [os.path.getsize(os.path.join(OUT_CNIDX, 'b%03d.bin' % k))
-             for k in buckets]
-    print('cnidx：%d 桶 / %d 行 / 合计 %.0f KB / 最大桶 %.1f KB'
-          % (len(buckets), lines, sum(sizes) / 1024.0,
-             (max(sizes) if sizes else 0) / 1024.0))
-    return lines
-
-
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--no-cnidx', action='store_true', help='只生成 en 索引树')
     args = ap.parse_args()
 
     pairs, a, b = build_en()
@@ -385,8 +325,6 @@ def main():
     assert from94(to94(1234567)) == 1234567
     print('base94 互逆自测 OK')
 
-    if not args.no_cnidx:
-        build_cnidx(a, b)
     return 0
 
 

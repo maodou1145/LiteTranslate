@@ -1,28 +1,23 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-gen_dict_b.py —— 用 ECDICT 生成「词库 B」：5 万常用词 + 2 万常用短语 + 中文反查。
+gen_dict_b.py —— 用 ECDICT 生成「词库 B」：5 万常用词 + 2 万常用短语。
 
 数据源：H:/下载/ECDICT-master.zip 里的 ecdict.csv（63MB，77 万条）
 输出：
   entry/src/main/resources/rawfile/dictv5/en_b/   V5 索引树（与 en 同格式）
-  entry/src/main/resources/rawfile/cnidx/         中文反查桶（A + B 合并重写）
-  entry/src/main/resources/rawfile/dictv5/cn/     中文反查 V5 树
-      ⚠️ 2026-11-15 起**默认不生成**：工程已移除中文词库（从长计议）。
-         需要重建时显式加 --cn；否则重跑本脚本不会把删掉的 3MB 带回来。
+
+（中文反查库 rawfile/dictv5/cn 已改由独立脚本 tools/gen_dict_cn.py 生成。）
 
 ★ 收录策略（都是被真机问题逼出来的）
   1. **5 万单词**：有中文释义、词形合法，按 frq/bnc 词频排序取前 5 万，去掉 A 库已覆盖的键
   2. **2 万短语**：ECDICT 里 35.7 万条短语**全部没有词频**（frq/bnc 都是 0），
      按词频排序永远进不了前 5 万 ⇒ 单独按首字母均匀取样，短短语优先（2 词 < 3 词 < 4 词）
-  3. **中文反查**：A 库每词 5 个中文片段、B 库每词 2 个，合并重写 cnidx
-     （不合并的话，B 库里那 5 万个词的中文释义完全查不到）
 
 值格式与 A 库一致，页面无需改解析：
   A|word|part|phonetic|mean|ex|tran        （ex/tran 为空，ECDICT 没有例句）
 
 用法： python tools/gen_dict_b.py [--max 50000] [--phrases 20000] [--zip <path>]
-      （应在 gen_dict_v5.py --no-cnidx 之后跑，它会覆盖 cnidx）
 """
 
 import argparse
@@ -33,17 +28,14 @@ import sys
 import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gen_dict_v5 import (Node, build, emit, clean, normalize_key, key_clean,
-                         MAX_KEY_LEN, load_a, parse_flat, cn_fragments,
-                         CN_BUCKETS, MAX_CN_PER_WORD, CN_MEAN_LIMIT)
+from gen_dict_v5 import (build, emit, clean, normalize_key, key_clean,
+                         MAX_KEY_LEN, load_a)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, 'entry', 'src', 'main', 'resources', 'rawfile')
 OUT = os.path.join(RAW, 'dictv5', 'en_b')
-OUT_CN = os.path.join(RAW, 'dictv5', 'cn')
 DEFAULT_ZIP = r'H:\下载\ECDICT-master.zip'
 PHRASE_MAX = 20000
-SAFE36 = '0123456789abcdefghijklmnopqrstuvwxyz'
 
 ALLOWED = set("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ '-./")
 
@@ -124,67 +116,11 @@ def load_a_keys():
     return keys
 
 
-def build_cn_tree(b_pairs):
-    """中文反查也用 V5 索引树（与英文同构，复用同一个读取器）。
-
-    ★ 键 = <桶字符><中文片段>：桶字符 = chr(48 + 首字码点 % 40)
-      为什么加桶字符：中文首字有两千多个，直接当首层会让 key0.dat 涨到 18KB，
-      超过 readText 单次 4096 上限、分块还会切在汉字中间。
-      用 40 个 ASCII 桶字符打头，key0 只剩 40 条（<1KB），一次读完。
-    ★ 值 = 英文词列表（'|' 分隔，最多 8 个）；页面点候选时再用英文树查完整词条。
-    ★ 只支持「从头匹配」（V5 前缀语义）：输「苹果」✓、「苹」✓（前缀）、「果」✗。
-      中文查词基本都从词首开始，够用；换来的是和英文完全一致的可靠性。
-    """
-    m = {}
-    def add(word, mean, limit):
-        for frag in cn_fragments(mean)[:limit]:
-            lst = m.setdefault(frag, [])
-            if word not in lst and len(lst) < 8:
-                lst.append(word)
-
-    a_rows = load_a(os.path.join(ROOT, 'tools', 'dictsrc_gaokao', 'dic_a.bin'))
-    b_rows = parse_flat(os.path.join(ROOT, 'tools', 'dictsrc_gaokao', 'dic_b.bin'), 2)
-    for rec in a_rows:
-        add(rec[0], rec[3], MAX_CN_PER_WORD)
-    for rec in b_rows:
-        add(rec[0], rec[1], 2)
-    for k, val in b_pairs:
-        p = val.split('|')
-        if len(p) >= 5 and ' ' not in p[1]:
-            add(p[1], p[4], 1)
-
-    # ★ 每个中文片段的**所有前缀（≥2 字）都建键**：
-    #   释义里是「大流行的」，用户输「大流行」必须能中 —— V5 只在节点有值时才算命中，
-    #   不给前缀挂值就查不到。前缀键会互相合并（苹果 / 苹果树 共享「苹果」）。
-    table = {}
-    for frag, words in m.items():
-        if not frag:
-            continue
-        # ⚠️ 桶字符必须只用 0-9a-z：读取器 lookup() 会 toLowerCase()，
-        #    用大写字母当桶字符会被打小写 → 键永远对不上（实测「大流行」查不到就是这个）。
-        head = SAFE36[ord(frag[0]) % 36]
-        for n in range(2, len(frag) + 1):
-            k = head + frag[:n]
-            lst = table.setdefault(k, [])
-            for w in words:
-                if w not in lst and len(lst) < 8:
-                    lst.append(w)
-    pairs = [(k, '|'.join(v)) for k, v in table.items()]
-    st, mb, mv = emit(build(pairs), OUT_CN)
-    k0 = os.path.getsize(os.path.join(OUT_CN, 'key0.dat'))
-    tot = sum(x[2] + x[3] for x in st)
-    print('V5 cn：%d 层 / %d 个中文键 / %.1f MB   key0=%d B（最大块 %d / 最大取值 %d）'
-          % (len(st), len(pairs), tot / 1048576.0, k0, mb, mv))
-    assert k0 < 4096 and mb <= 4096 and mv <= 4096, 'cn 树超限'
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--max', type=int, default=50000)
     ap.add_argument('--phrases', type=int, default=PHRASE_MAX)
     ap.add_argument('--zip', default=DEFAULT_ZIP)
-    ap.add_argument('--cn', action='store_true',
-                    help='同时重建中文反查树 dictv5/cn（工程当前已移除该词库，默认不生成）')
     args = ap.parse_args()
 
     if not os.path.isfile(args.zip):
@@ -289,10 +225,6 @@ def main():
     assert max_block <= 4096, '节点块超限'
     assert max_val <= 4096, '取值超限'
 
-    if args.cn:
-        build_cn_tree(list(pairs.items()))
-    else:
-        print('跳过中文反查树 dictv5/cn（需要时加 --cn）')
     return 0
 
 

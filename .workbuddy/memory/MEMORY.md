@@ -7,14 +7,17 @@
 > git 快照 `9af9ea6`（回退：`git reset --hard 9af9ea6`）。
 > **下面标「【旧】」的段落属于覆盖前工程，仅作历史参考；标「【现】」的是当前工程。**
 
-> ⚠️ **2026-11-15：中文反查词库 `dictv5/cn/` 已按毛豆要求删除（「先把中文词库删了，从长计议」）。**
-> 17 个文件 / 3.0MB 已 `git rm`；物理备份 `.workbuddy/backup/20261115/dictv5_cn/`，
-> 也可 `git checkout 295f9ec -- entry/src/main/resources/rawfile/dictv5/cn` 恢复。
-> **代码链路全部保留**（`dictv5.lookupCn` / `search_word.searchChineseFromIndex` / 中文候选 UI / 中文搜索上限设置），
-> 读不到文件时快速走「搜索无结果」、不崩不卡；数据放回 `dictv5/cn` 即恢复。
-> `tools/gen_dict_b.py` 默认**不再生成 cn 树**，需要重建时显式加 `--cn`（防止重跑 B 库把 3MB 带回来）。
-> 拼音词库 `pinyinDictV5_20260416/`（3.9MB）**没删** —— 键盘中文输入依赖它，不属于「中文词库」。
-> 下面提到 `cnidx` / 中文反查的旧段落均属删除前状态，仅作参考。
+> ★ **中文反查库：2026-11-15 删除过旧版；2026-12-20 已重做恢复。**
+> 旧版（17 文件/3.0MB）备份 `.workbuddy/backup/20261115/dictv5_cn/`，可 `git checkout 295f9ec` 找回。
+> **重做版**：`tools/gen_dict_cn.py` → `rawfile/dictv5/cn/`（14 文件 / 2.18MB / 8 层 / 72004 前缀键；
+> key0=275B、最大节点块 3206B、最大取值 180B）。数据源 = 高考 A 库 11070 + ECDICT 常用词 18471
+> （tag/oxford/collins）+ 精选短语 5718（带音标或星级且组成词 rank<=3000）。
+> 切词：去音标/[]/()<>/【】/词性前缀，按标点切纯中文词；≥3 字去尾 的地得，2 字「好的」保留并补「好」；
+> 使固定→固定（保留使用/使命/使馆/使者）；单字停用「学」。排序：exact 优先 → `rank + pos*150`
+> （pos 只数中文义项）→ 短语靠后；值 = `|` 分隔英文词（最多 8，无释义预览）。
+> 前缀键 = SAFE36[首字码点%36] + 中文词条的全部前缀（含单字）；`searchChineseFromIndex` 必须
+> `matched && value`（卡掉 高考→高 这种最长前缀回退）。`gen_dict_b.py`/`gen_dict_v5.py` 的旧 cnidx 与
+> `--cn` 已清理；`test_dict_v5.py` 已改测新 cn 树。拼音词库 `pinyinDictV5_20260416/` 保留（键盘输入依赖）。
 
 ## 【现】当前工程（Weardict-gaokao 高考版）
 
@@ -24,8 +27,8 @@
 - Ability / js 名为 **`default`**（不是 MainAbility），源码在 `entry/src/main/js/default/`
 - 页面 10 个：`index / home / search_word / show_word / wordbook / history / settings /
   about / keyboard_circle / keyboard_rect`（net_translate、search_keyboard/english 已删）
-- 词库：`rawfile/dictv5/en`（高考 A 库）+ `en_b`（ECDICT 5 万词扩展）+ `pinyinDictV5_20260416`（键盘拼音）。
-  **中文反查 `dictv5/cn` 已于 2026-11-15 删除**（见顶部说明）。
+- 词库：`rawfile/dictv5/en`（高考 A 库）+ `en_b`（ECDICT 5 万词扩展）
+  + `dictv5/cn`（2026-12-20 重做的中文反查树，2.18MB）+ `pinyinDictV5_20260416`（键盘拼音）。
 
 ## 【现】构建（2026-11-14 实测可跑，API 26 SDK）
 
@@ -197,5 +200,5 @@ export PATH="/d/DevEco Studio 26.0.0.851/DevEco Studio/jbr/bin:/d/DevEco Studio 
 - 桶里的英文词可能含 `/`（如 `browse Taobao / TikTok / WeChat Moments`）
   ⇒ 文件名一律过 `safeName()`（两页各有一份，逻辑一致）。
 - 键盘仍默认英文（`keyType: 1`）；查中文要在键盘里切到拼音模式。
-- ⚠️ **2026-11-15 起中文反查词库已删**，本段描述的是删除前的状态；本地中→英当前恒无结果，
-  中文输入请走 home 的「联网搜索」（MyMemory 中→英，结果页会用译文查英文库补音标/词性）。
+- ★ **2026-12-20 中文反查已重做恢复**：见顶部；本段的中文候选 UI / 落盘链路沿用，
+  `lookupCn` 现在要求 matched（避免前缀回退误命中）。
