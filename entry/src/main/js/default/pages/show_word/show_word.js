@@ -260,6 +260,22 @@ export default {
         });
         this.inner.multiContent = [];
         this.inner.index = 0;
+        /* ★ 2026-12-20：优先用 result.items（候选 + 中文释义预览随参数带过来），
+         *   不再依赖 history 候选 stub 文件是否写成功（真机中文子目录 mkdir/写文件可能失败）。
+         *   老数据路径（history 点进来的候选）没有 items 再走 loadMultiBatch 读文件。*/
+        var preset = this.result && this.result.items;
+        if (preset && preset.length) {
+            var arr = [];
+            for (var i = 0; i < preset.length; i++) {
+                var sm = preset[i].showMean || '';
+                if (sm.length > 36) { sm = sm.substring(0, 36) + '...'; }
+                arr.push({ words: preset[i].words, showMean: sm });
+            }
+            this.inner.multiContent = arr;
+            this.inner.chineseTotalCount = arr.length;
+            this.inner.index = arr.length;
+            return;
+        }
         this.loadMultiBatch(0);
     },
     finishMultiLoad() {

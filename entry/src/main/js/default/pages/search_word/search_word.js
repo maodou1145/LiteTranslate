@@ -356,19 +356,25 @@ export default {
             var n = cands.length;
             console.log('[LT] 查词:中文-命中 ' + n + ' 条 键=' + key);
             if (n === 0) { that.searchChineseResultNullFunc(); return; }
-            /* 并发取候选词的中文释义预览；全部回来（或各自 2.5s 兜底）后按原顺序落盘 */
+            /* 并发取候选词的中文释义预览；全部回来（或各自 2.5s 兜底）后：
+             *   ① 把 items（候选 + 预览）直接塞进 result 带往结果页 —— 结果页不依赖
+             *      候选 stub 文件是否写成功（真机 mkdir/写中文子目录可能失败）；
+             *   ② 同时异步把 stub 写出去（历史/回退用，失败也不影响展示）。*/
             var previews = [];
             var pending = n;
             var onPreview = function (idx, pv) {
                 previews[idx] = pv || '';
                 pending--;
                 if (pending === 0) {
+                    var items = [];
                     for (var k = 0; k < cands.length; k++) {
+                        items.push({ words: cands[k], showMean: previews[k] || '' });
                         that.searchChineseAddResult({
                             words: cands[k], part: '', mean: previews[k],
                             ex: '', tran: ''
                         });
                     }
+                    chineseResult.items = items;
                     that.searchChineseCompleted();
                 }
             };
@@ -381,25 +387,9 @@ export default {
     },
 
     searchChineseCompleted() {
-        /* 防死锁：writeText 可能两个回调都不来，3 秒后强制收尾 */
+        /* ★ 2026-12-20：不再等候选 stub 写盘 —— 展示走 result.items（参数通道），
+         *   写盘只是异步缓存/历史，慢或失败都不能把结果扣住或把候选删掉。*/
         var that = this;
-        if (chinesePendingWriteCount > 0) {
-            chineseWaitingForWrites = true;
-            console.log('[LT] 查词:中文-等待写入 待完成=' + chinesePendingWriteCount);
-            if (!this._cnWaitTimer) {
-                this._cnWaitTimer = setTimeout(function () {
-                    that._cnWaitTimer = null;
-                    if (chineseWaitingForWrites) {
-                        console.log('[LT] 查词:中文-等待写入超时，强制收尾');
-                        chinesePendingWriteCount = 0;
-                        chineseWaitingForWrites = false;
-                        that.searchChineseCompleted();
-                    }
-                }, 3000);
-            }
-            return;
-        }
-        if (this._cnWaitTimer) { clearTimeout(this._cnWaitTimer); this._cnWaitTimer = null; }
         console.log('[LT] 查词:中文-完成 结果数=' + chineseResult.data.length);
         if (chineseResult.data.length === 0) { this.searchChineseResultNullFunc(); return; }
         var preview = chineseResult.data[0];
@@ -437,13 +427,9 @@ export default {
                 text: JSON.stringify(obj),
                 success: function () { onceDone(); },
                 fail: function () {
-                    for (var i = 0; i < chineseResult.data.length; i++) {
-                        if (chineseResult.data[i] === word) {
-                            chineseResult.data.splice(i, 1);
-                            chineseCurrentCount--;
-                            break;
-                        }
-                    }
+                    /* ★ 写缓存失败（如真机 mkdir/中文子目录不行）不能把候选从结果里删掉，
+                     *   只记日志继续；展示用的是 result.items。*/
+                    console.log('[LT] 查词:中文-候选缓存写入失败 词=' + word);
                     onceDone();
                 }
             });
