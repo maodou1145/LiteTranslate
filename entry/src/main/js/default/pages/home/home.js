@@ -2,6 +2,7 @@ import router from '../../common/router.js'
 import app from '@system.app';
 import storage from '@system.storage';
 import Device from '@system.device';
+import crown from '../../common/crown.js';
 
 function getIconPath(name) {
     return '/common/' + name;
@@ -141,6 +142,8 @@ export default {
                 this.padW = Math.floor((this.barW - 338) / 2);
                 if (this.padW < 0) { this.padW = 0; }
                 this.textW = this.barW - (this.padW * 2) - 84 - 44;
+                /* ★ 2026-12-20：写 data 会让 <list> 重渲染丢表冠焦点，补焦 */
+                crown.on(this, 'list');
             },
             fail: (e, code) => {
                 console.log('[LT] 首页:读屏幕信息失败 码=' + code + ' -> 兜底 466 圆表');
@@ -166,9 +169,8 @@ export default {
     },
     onShow() {
         console.log('[LT] 首页:显示');
-        if (this.$refs.list.rotation) {
-            this.$refs.list.rotation();
-        }
+        /* ★ 2026-12-20：lite 表冠焦点会被异步 data 写入冲掉 ⇒ 多段补焦 */
+        crown.on(this, 'list');
         /* ★ 实测坐标（2026-10-18）：偏右这件事已经猜了三轮，不再猜了。
          *   直接把菜单条的真实 x 打出来：
          *     期望 x ≈ (screenW - barW) / 2   （圆表 23 / 方表 23）
@@ -192,11 +194,7 @@ export default {
     },
     onHide() {
         console.log('[LT] 首页:隐藏');
-        if (this.$refs.list.rotation) {
-            this.$refs.list.rotation({
-                focus: false
-            });
-        }
+        crown.off(this, 'list');
     },
     onswipe(e) {
         if (e.direction == "right" && e.distance >= 150) {

@@ -2,6 +2,7 @@ import router from '../../common/router.js';
 import fs from '../../common/fs';
 import storage from '@system.storage';
 import common from '../../common/common.js';
+import crown from '../../common/crown.js';
 
 let working_uri = "internal://app/history";
 let history = [];
@@ -150,11 +151,8 @@ export default {
         analyzeItem(this.content);
     },
     rotation(ref, value) {
-        if (this.$refs[ref].rotation) {
-            this.$refs[ref].rotation({
-                focus: value
-            });
-        }
+        if (value) { crown.on(this, ref); }
+        else { crown.off(this, ref); }
     },
     doNotPropagation(event) {
         event[event.StopPropagation ? "StopPropagation" : "stopPropagation"]();

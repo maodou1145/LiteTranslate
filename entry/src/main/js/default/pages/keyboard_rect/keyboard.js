@@ -12,6 +12,7 @@ import File from '@system.file';
 import Router from '@system.router';
 import Device from '@system.device';
 import lookupDict from '../../common/keyboard/lookupDictV5';
+import crown from '../../common/crown';
 const key_en=[
     ["q","w","e","r","t","y","u","i","o","p"],
     ["a","s","d","f","g","h","j","k","l"],
@@ -167,14 +168,11 @@ export default {
         this.loadPrefs();
     },
     onShow(){
-        if (this.$refs.text.rotation) {
-            this.$refs.text.rotation()
-        };
+        /* ★ 2026-12-20：表冠焦点会被 data 写入/重渲染冲掉 ⇒ 统一多段补焦 */
+        crown.on(this, 'text');
     },
     onHide(){
-        if (this.$refs.text.rotation) {
-            this.$refs.text.rotation({focus:false})
-        };
+        crown.off(this, 'text');
     },
     onDestroy(){
         clearInterval(timer_cursor);

@@ -2,6 +2,7 @@ import router from '../../common/router.js';
 import fs from '../../common/fs.js';
 import common from '../../common/common.js';
 import storage from '@system.storage';
+import crown from '../../common/crown.js';
 
 let working_uri = "internal://app/wordbook";
 let wordbook = [];          // list.json 原始条目 [词,[首,次],type]
@@ -253,11 +254,14 @@ export default {
         }
         this.currentPos = g.header;
         this.showWord = true;
+        /* ★ 新列表出现后重新补焦（listWord 是刚渲染出来的） */
+        this.rotation('listWord', true);
     },
     // 二级：返回词性列表
     backToPos() {
         this.showWord = false;
         this.moveY = -1;
+        this.rotation('listPos', true);
     },
     showdetails(index, event) {
         var offset = -1;
@@ -288,11 +292,8 @@ export default {
         }
     },
     rotation(ref, value) {
-        if (this.$refs[ref].rotation) {
-            this.$refs[ref].rotation({
-                focus: value
-            });
-        }
+        if (value) { crown.on(this, ref); }
+        else { crown.off(this, ref); }
     },
     doNotPropagation(event) {
         event[event.StopPropagation ? "StopPropagation" : "stopPropagation"]();

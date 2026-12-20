@@ -1,6 +1,7 @@
 import router from '../../common/router.js'
 import storage from '@system.storage';
 import app from '@system.app';
+import crown from '../../common/crown.js';
 
 export default {
     data: {
@@ -42,6 +43,9 @@ export default {
             this.rotation(true);
         }, 50);
     },
+    onHide() {
+        crown.off(this, 'list');
+    },
     openSource() {
         this.rotation(false);
         this.showQrDialog = true;
@@ -73,12 +77,7 @@ export default {
         }
     },
     rotation(focus) {
-        setTimeout(() => {
-            if (this.$refs.list && this.$refs.list.rotation) {
-                this.$refs.list.rotation({
-                    focus: focus
-                });
-            }
-        }, 50);
+        if (focus) { crown.on(this, 'list'); }
+        else { crown.off(this, 'list'); }
     }
 }

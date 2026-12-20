@@ -6,6 +6,7 @@ import common from '../../common/common.js';
 import dictv5 from '../../common/dictv5.js';
 import Device from '@system.device';
 import fetchApi from '@system.fetch';
+import crown from '../../common/crown.js';
 
 var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
 var DICT_EN_B_URI = 'internal://app/rawfile/dictv5/en_b';
@@ -830,15 +831,8 @@ export default {
         return rowCount;
     },
     rotation(ref, bol_type=true, isTimer=true) {
-        let rotation_func = () => {
-            if (this.$refs[ref].rotation) {
-                this.$refs[ref].rotation({
-                    focus: bol_type
-                })
-            }
-        }
-        if (isTimer) setTimeout(rotation_func, 50);
-        else rotation_func();
+        if (bol_type) { crown.on(this, ref); }
+        else { crown.off(this, ref); }
     },
     showToast(text, width, time) {
         clearTimeout(toastTimeout);

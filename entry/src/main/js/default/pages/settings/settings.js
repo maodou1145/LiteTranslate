@@ -3,6 +3,7 @@ import storage from '@system.storage';
 import file from '@system.file';
 import app from '@system.app';
 import { KeepLight } from '../../common/Light.js';
+import crown from '../../common/crown.js';
 
 let toastTimeout = null;
 let _ref = {
@@ -156,6 +157,9 @@ export default {
         /* ★ 2026-11-15：原来会判断「是否从 search_keyboard 页回来」再直接进搜索设置。
          *   那个页面已经删除（config 里也没有、无人跳转），分支永远不成立，直接走列表。*/
         this.rotation(_ref.list, true);
+    },
+    onHide() {
+        crown.offAll(this, ['list', 'settings', 'theme', 'chineseCount', 'historyCount']);
     },
     handleSwitchTheme(index) {
         if (index === this.themeIndex) return;
@@ -369,13 +373,8 @@ export default {
         }, time);
     },
     rotation(ref, focus) {
-        setTimeout(() => {
-            if (this.$refs[ref] && this.$refs[ref].rotation) {
-                this.$refs[ref].rotation({
-                    focus: focus
-                });
-            }
-        }, 50);
+        if (focus) { crown.on(this, ref); }
+        else { crown.off(this, ref); }
     },
     listScroll(ref, index) {
         if (this.$refs[ref] && this.$refs[ref].scrollTo) {
