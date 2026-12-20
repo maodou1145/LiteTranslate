@@ -94,6 +94,72 @@ function textOf(d) {
     return '';
 }
 
+/* ★ 2026-12-20：中文候选列表要显示中文释义预览（show_word.loadMultiBatch 读 stub 的 mean）。
+ *   不在 cn 树里重复存释义（会把 2MB 前缀树吹到 6MB+），改为候选词查本地 en/en_b 取 mean，
+ *   清洗（去 [音标]/括号注释、换行转；、收掉开头标点）后写进候选 stub 文件。
+ *   ⚠️ 只针对候选英文词（≤8 个）查，带模块级缓存；每个都挂 2.5s 兜底不拖住结果页。*/
+var cnPreviewCache = {};
+
+function cleanPreview(mean, part) {
+    var src = String(mean || '');
+    var out = '';
+    var inBracket = false;
+    for (var i = 0; i < src.length; i++) {
+        var c = src.charAt(i);
+        if (c === '[') { inBracket = true; continue; }
+        if (c === ']') { inBracket = false; continue; }
+        if (inBracket) { continue; }
+        if (c === '\n' || c === '\r') { c = '；'; }
+        out += c;
+    }
+    /* 压缩连续空格 */
+    var compact = '';
+    for (var j = 0; j < out.length; j++) {
+        var ch = out.charAt(j);
+        if (ch === ' ' || ch === '\u3000') {
+            if (compact && compact.charAt(compact.length - 1) !== ' ') { compact += ' '; }
+        } else {
+            compact += ch;
+        }
+    }
+    /* 去首尾空白和常见标点（& 来自 A 库 [C] & [U] 语法标记） */
+    var junk = ' &；;，,。.';
+    var a = 0, b = compact.length - 1;
+    while (a <= b && junk.indexOf(compact.charAt(a)) >= 0) { a++; }
+    while (b >= a && junk.indexOf(compact.charAt(b)) >= 0) { b--; }
+    var res = (a <= b) ? compact.substring(a, b + 1) : '';
+    var p = String(part || '');
+    if (p) { res = p + (res ? '. ' + res : ''); }
+    if (res.length > 80) { res = res.substring(0, 80); }
+    return res;
+}
+
+function lookupPreview(word, cb) {
+    var key = String(word || '');
+    if (!key) { cb(''); return; }
+    if (Object.prototype.hasOwnProperty.call(cnPreviewCache, key)) {
+        cb(cnPreviewCache[key]);
+        return;
+    }
+    var settled = false;
+    var finish = function (obj) {
+        if (settled) { return; }
+        settled = true;
+        var pv = obj ? cleanPreview(obj.mean, obj.part) : '';
+        if (pv) { cnPreviewCache[key] = pv; }
+        cb(pv);
+    };
+    try {
+        dictv5.lookup(DICT_EN_URI, key, function (m, k, v) {
+            if (m && v) { finish(dictv5.parseEntry(v)); return; }
+            dictv5.lookup(DICT_EN_B_URI, key, function (m2, k2, v2) {
+                finish((m2 && v2) ? dictv5.parseEntry(v2) : null);
+            });
+        });
+    } catch (e) { finish(null); }
+    setTimeout(function () { finish(null); }, 2500);
+}
+
 export default {
     data: {
         /* ★ 键盘 finish 用 Router.replace({params:{kw: text}}) 回填。
@@ -280,17 +346,37 @@ export default {
             }
             var words = String(value).split('|');
             var seen = {};
-            var n = 0;
-            for (var i = 0; i < words.length && n < chineseCount; i++) {
+            var cands = [];
+            for (var i = 0; i < words.length && cands.length < chineseCount; i++) {
                 var w = words[i];
                 if (!w || seen[w]) { continue; }
                 seen[w] = 1;
-                that.searchChineseAddResult({ words: w, part: '', mean: '', ex: '', tran: '' });
-                n++;
+                cands.push(w);
             }
+            var n = cands.length;
             console.log('[LT] 查词:中文-命中 ' + n + ' 条 键=' + key);
             if (n === 0) { that.searchChineseResultNullFunc(); return; }
-            that.searchChineseCompleted();
+            /* 并发取候选词的中文释义预览；全部回来（或各自 2.5s 兜底）后按原顺序落盘 */
+            var previews = [];
+            var pending = n;
+            var onPreview = function (idx, pv) {
+                previews[idx] = pv || '';
+                pending--;
+                if (pending === 0) {
+                    for (var k = 0; k < cands.length; k++) {
+                        that.searchChineseAddResult({
+                            words: cands[k], part: '', mean: previews[k],
+                            ex: '', tran: ''
+                        });
+                    }
+                    that.searchChineseCompleted();
+                }
+            };
+            for (var j = 0; j < n; j++) {
+                (function (idx) {
+                    lookupPreview(cands[idx], function (pv) { onPreview(idx, pv); });
+                })(j);
+            }
         });
     },
 
