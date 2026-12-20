@@ -51,9 +51,9 @@ CJK = re.compile(u'^[\u4e00-\u9fff]+$')
 # 单字停用词：本身不是词义（虚词/量词），避免污染反查
 STOP = set('的地得了着和与或等使把被让叫给对向为于以及并而但却就才都也又还更很最不没无有是在中上下里外前后个条种名位本学')
 
-MAX_TERMS_A = 5       # 每个 A 库词最多提取 5 条中文词条
+MAX_TERMS_A = 6       # 每个 A 库词最多提取 6 条中文词条（短语释义常有多义）
 MAX_TERMS_E = 4       # 每个 ECDICT 词最多提取 4 条
-MAX_TERM_LEN = 6      # 中文词条最长字数
+MAX_TERM_LEN = 10     # 中文词条最长字数（旧 6：把「有导游陪同的观光」这类 7~10 字短语全丢了）
 MAX_CAND = 8          # 每个前缀节点最多英文候选数
 MAX_TERMS_P = 1       # 每个 ECDICT 短语最多提取 1 条中文词条
 PHRASE_MAX_WORDS = 4  # 短语最多由几个词组成
@@ -109,16 +109,23 @@ def strip_marks(s):
 
 
 def terms_of(text, limit=MAX_TERMS_A, maxlen=MAX_TERM_LEN):
-    """从中文释义里提取规范中文词条（去词性/括号/标点，去重，限长）。"""
+    """从中文释义里提取规范中文词条（去词性/括号/标点，去重，限长）。
+
+    ★ 2026-12-20：短语释义大量用省略号（「与……大不相同」「对……有瘾」「在…的末梢」），
+      旧实现按标点切，整段含 … 的会被 CJK 判定丢光 ⇒ 中文搜短语失败。
+      现在先把 …/……/... 当分隔符，再按标点切；同时去掉开头结构助词「的/在/对/与/向/为/把/被/以/因/由/和/跟/同」，
+      让「在…的末梢」能出「末梢」，「对…有瘾」能出「有瘾」。
+    """
     s = strip_marks(text)
+    s = s.replace('……', '；').replace('…', '；').replace('...', '；')
     out = []
     seen = set()
     count = 0
     cjk_pos = 0
     for part in re.split(r'[；;，,、/|\n\s]+', s):
-        p = part.strip(' .:：…,，。')
+        p = part.strip(' .:：…,，。!！?？"“”\'‘’')
         p = re.sub(r'^[a-zA-Z]{1,6}\.\s*', '', p)   # 残留词性前缀 vt. / n.
-        p = p.strip(' .:：…')
+        p = p.strip(' .:：…,，。!！?？')
         if not p or not CJK.match(p):
             continue
         pos = cjk_pos
@@ -126,18 +133,33 @@ def terms_of(text, limit=MAX_TERMS_A, maxlen=MAX_TERM_LEN):
         if p in STOP:
             continue
         cands = [p]
+        # 去掉开头的介词/结构助词：在…的末梢→的末梢→末梢；与…一起→一起
+        lead = '在的对与向为把被以因由和跟同'
+        q2 = p
+        guard = 0
+        while len(q2) > 1 and guard < 4:
+            c0 = q2[0]
+            if c0 == '的' or (lead.find(c0) >= 0 and len(q2) > 2):
+                q2 = q2[1:]
+                guard += 1
+            else:
+                break
+        if q2 != p and len(q2) >= 2:
+            cands.append(q2)
         # 使动短语规范：使固定→固定、使烦恼→烦恼（保留 使用/使命/使馆/使者 等真词）
         if len(p) >= 3 and p[0] == '使' and p[1] not in '用命馆者劲':
             cands = [p[1:]]
         elif p[-1] in '的地得':
             if len(p) >= 3:
-                cands = [p[:-1]]                    # 极好的→极好；全日制的→全日制
+                cands = [p[:-1]] + cands          # 极好的→极好；全日制的→全日制
             elif len(p) == 2:
                 cands = [p, p[:-1]]                 # 好的 保留「好的」并补一个「好」
         added = False
         for q in cands:
             if not q or len(q) > maxlen or q in STOP:
                 continue
+            if q[0] in '的地得':
+                continue                            # 「的末梢」这种碎片不进索引
             if q not in seen:
                 seen.add(q)
                 out.append((q, pos))
