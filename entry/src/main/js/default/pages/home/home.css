@@ -1,72 +1,70 @@
 /*
- * home.css —— 首页菜单
- *
- * ★★★ 2026-10-18 第五版：**回到上游原版的百分比布局**，只把菜单条改成固定宽。
- *
- * 五次踩坑的全过程（别再走回头路）：
- *   1. 原版 `width: 100%` / `.background 90%`  → 看着偏右、还能左右滑
- *   2. 全改固定 px + `justify-content: center` → 仍偏右
- *   3. 加左右 pad div 配平                     → pad 被 flex-shrink 压成 0
- *   4. 给 list / list-item 注入 screenW        → **内容超宽 ⇒ list 能横滚 ⇒ 更偏**
- *   5. 现在：容器回到 `100%`（上游作者验证过能撑满），
- *      只把菜单条 `.background` 固定成 **400px**（408/466 两屏都不超宽）
- *      ⇒ 内容不会超出视口 ⇒ 不能横滚 ⇒ 位置稳定
- *
- * ⚠️ 关键教训：`list-item` 千万别注入固定屏宽，`100%` 才安全。
- * ⚠️ 菜单条内部三个元素用 left 绝对定位（HML 里写死），不靠 flex 分配。
+ * home.css —— NexusBox 风格主页（2026-12-25 重写）
+ * 非 <list>：整组 div 靠 offsetY 平移（无惯性，手指动多少动多少）；
+ * 卡片固定 74px 高、间距 8px，灰色背景 + 极简色块图标。
  */
-.list {
+.container {
     width: 100%;
     height: 100%;
-    justify-content: center;
-    align-items: center;
+    background-color: #000000;
 }
 
-.title-item {
-    width: 100%;
-    height: 100px;
-    justify-content: center;
-    align-items: flex-end;
+.menu-col {
+    flex-direction: column;
 }
 
-.item {
-    width: 100%;
-    height: 150px;
-    justify-content: center;
-    align-items: center;
-}
-
-.empty-item {
-    width: 100%;
-    height: 80px;
-}
-
-/* 菜单条固定 400：466 屏两侧各 33，408 屏两侧各 4，都不会超出视口 */
-.background {
-    width: 400px;
-    height: 140px;
-}
-
-.title {
-    width: 100%;
-    font-size: 30px;
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-/* 以下三个只给尺寸，位置由 HML 的 left/top 写死：
- *   图标 left 31 / 文字 left 115（宽 210）/ 箭头 left 325（400-31-44） */
-.icon {
-    width: 84px;
-    height: 84px;
-}
-
-.text {
-    font-size: 38px;
+.menu-title {
+    height: 44px;
+    line-height: 44px;
+    font-size: 28px;
+    color: #FFFFFF;
     text-align: center;
 }
 
-.right_image {
+.menu-card {
+    height: 74px;
+    margin-bottom: 8px;
+    background-color: #3A3A3A;
+    border-radius: 37px;
+    flex-direction: row;
+    align-items: center;
+}
+
+.icon-box {
     width: 44px;
     height: 44px;
+    border-radius: 12px;
+    margin-left: 16px;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon-ch {
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+    font-size: 24px;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.card-label {
+    height: 40px;
+    line-height: 40px;
+    font-size: 26px;
+    color: #FFFFFF;
+    margin-left: 16px;
+    text-align: left;
+}
+
+.open-box {
+    left: 0;
+    top: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+.open-icon-box {
+    justify-content: center;
+    align-items: center;
 }

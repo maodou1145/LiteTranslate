@@ -13,6 +13,7 @@ import Router from '@system.router';
 import Device from '@system.device';
 import lookupDict from '../../common/keyboard/lookupDictV5';
 import crown from '../../common/crown';
+import openanim from '../../common/openanim';
 const key_en=[
     ["q","w","e","r","t","y","u","i","o","p"],
     ["a","s","d","f","g","h","j","k","l"],
@@ -67,6 +68,18 @@ const easeOutBack = t => {
 
 /* 上一次进入键盘时的配置（页面重建时 params 会丢，用它恢复）*/
 let LAST_CFG = null;
+let ALLOW_TYPES = [0, 1, 2, 3];
+
+function parseAllowTypes(str) {
+    if (!str) { return [0, 1, 2, 3]; }
+    var parts = String(str).split(',');
+    var out = [];
+    for (var i = 0; i < parts.length; i++) {
+        var v = Number(parts[i]);
+        if ((v === 0 || v === 1 || v === 2 || v === 3) && out.indexOf(v) === -1) { out.push(v); }
+    }
+    return out.length ? out : [0, 1, 2, 3];
+}
 
 export default {
     data: {
@@ -84,6 +97,13 @@ export default {
         allowNewline:false,// ★ 默认搜索键（本工程两个入口都不换行；重建时也靠它兜底）
         from:'',           // 入口标记：params 是否真的注入过（重建判断用）
         keyType:1,        // 可选：默认键盘类型：0 中文，1 小写，2 大写，3 符号
+        allowTypes:'',      // 允许切换的键盘面板（逗号分隔，如 '1,3'；空 = 全部 0,1,2,3）
+        wantType:'',        // 锁定查词方向：'english' 或 'chinese'（空 = search_word 按内容判方向）
+        openIdx:-1,
+        openAni:0,
+        openIconCh:'',
+        openIconStyle:'',
+        openTextStyle:'',
 
         //页面数据，勿动
         font:'HarmonyOSHans-Medium',
@@ -131,13 +151,16 @@ export default {
             that.forbidden = cfg.forbidden;
             that.allowNewline = cfg.allowNewline;
             that.keyType = cfg.keyType;
+            that.allowTypes = cfg.allowTypes || '';
+            that.wantType = cfg.wantType || '';
         };
         if (this.from) {
             LAST_CFG = {
                 targetPage: this.targetPage, backPage: this.backPage,
                 targetKey: this.targetKey, prompt: this.prompt,
                 maxLen: this.maxLen, forbidden: this.forbidden,
-                allowNewline: this.allowNewline, keyType: this.keyType
+                allowNewline: this.allowNewline, keyType: this.keyType,
+                allowTypes: this.allowTypes, wantType: this.wantType
             };
         } else {
             /* params 全丢（页面重建）：用上一次进入键盘时的配置恢复。
@@ -145,6 +168,10 @@ export default {
              *      塞键盘配置会把它的数据冲掉。模块级变量重建时仍存活，够用。*/
             restore(LAST_CFG);
         }
+        ALLOW_TYPES = parseAllowTypes(this.allowTypes);
+        if (ALLOW_TYPES.indexOf(this.keyType) === -1) { this.keyType = ALLOW_TYPES[0]; }
+        this.aniType = this.keyType;
+        openanim.attachEnter(this);
         console.log('[LT] 键盘:初始化 模式=' + this.keyType + ' 换行=' + this.allowNewline +
             ' 目标页=' + this.targetPage + ' 回填字段=' + this.targetKey);
         Device.getInfo({
@@ -170,11 +197,14 @@ export default {
     onShow(){
         /* ★ 2026-12-20：表冠焦点会被 data 写入/重渲染冲掉 ⇒ 统一多段补焦 */
         crown.on(this, 'text');
+        openanim.playEnter(this);
     },
     onHide(){
         crown.off(this, 'text');
+        openanim.stop(this);
     },
     onDestroy(){
+        openanim.stop(this);
         clearInterval(timer_cursor);
         clearInterval(timer_operate);
         clearInterval(timer_ani);
@@ -194,6 +224,7 @@ export default {
             if (this.msg.timer) {
                 let obj=new Object();
                 obj[this.targetKey]='';
+                try { $app.addAllParams(obj); } catch (e) {}
                 Router.replace({
                     uri:this.backPage?this.backPage:this.targetPage,
                     params:obj
@@ -238,6 +269,7 @@ export default {
         };
         let obj=new Object();
         obj[this.targetKey]=text||(this.prevLines.split('\r').join('') + this.text + this.nextText + this.nextLines).slice(0,-1);
+        if (this.wantType) { obj.wantType = this.wantType; }
         /* ★ 兜底：把回填内容同时写进文件。
          *   原因：`Router.replace` 的 params 注入在**部分设备/仿真器上会失效**，
          *   主页 onShow 里拿不到 trInput 就不会翻译（表现为「输入完点确定，回到主菜单什么都没发生」）。
@@ -251,6 +283,7 @@ export default {
             });
         } catch(e) {};
         console.log('[LT] 键盘:完成 文本=[' + obj[this.targetKey] + '] -> 目标页 ' + this.targetPage);
+        try { $app.addAllParams(obj); } catch (e) {}
         Router.replace({
             uri:this.targetPage,
             params:obj
@@ -894,6 +927,14 @@ export default {
         moveKey=false;
         this.back(this.lineWArr.length*-38);
     },
+    nextAllowedType(cur, step) {
+        var t = cur;
+        for (var i = 0; i < 4; i++) {
+            t = (t + step + 4) % 4;
+            if (ALLOW_TYPES.indexOf(t) !== -1) { return t; }
+        }
+        return cur;
+    },
     //左滑
     incKeyboard(){
         if (this.pinyin) {
@@ -908,7 +949,8 @@ export default {
                 this.keyPos=this.aniPos+466;
             };
         };
-        this.aniType=(this.keyType+1)%4;
+        this.aniType=this.nextAllowedType(this.keyType,1);
+        if (this.aniType===this.keyType) { this.aniPos=0; return; }
         this.aniPos=this.keyType==3?741:570;
         this.aniOpacity=0;
         this.aniDotPos=100;
@@ -928,7 +970,8 @@ export default {
                 this.keyPos=this.aniPos+466;
             };
         };
-        this.aniType=(this.keyType+3)%4;
+        this.aniType=this.nextAllowedType(this.keyType,-1);
+        if (this.aniType===this.keyType) { this.aniPos=0; return; }
         this.aniPos=this.aniType==3?-741:-570;
         this.aniOpacity=0;
         this.aniDotPos=0;
@@ -1092,7 +1135,8 @@ export default {
         this.msg.content='';
         this.msg.timer=null
     },
-    grabClick(){}
+    grabClick(){},
+    openMaskNoop(){}
 };
 // 字符宽度表（真机实测，0x00-0x7F + 0xB7）
 var W=[

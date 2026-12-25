@@ -1,204 +1,348 @@
-import router from '../../common/router.js'
 import app from '@system.app';
-import storage from '@system.storage';
 import Device from '@system.device';
+import router from '../../common/router.js';
 import crown from '../../common/crown.js';
+import openanim from '../../common/openanim.js';
 
-function getIconPath(name) {
-    return '/common/' + name;
-}
+/*
+ * 主页（2026-12-25）：复刻腕连工具箱 NexusBox 主页与过渡动画
+ *  - 不用官方 <list>：菜单组 div 整体按 offsetY 平移，1:1 跟手滑动（无惯性）+ 表冠 slider 驱动；
+ *  - 图标极简自绘：纯色圆角色块 + 单字符（无 PNG 图标），灰色卡片紧凑排列；
+ *  - 去程：openAni 0->1（400ms），彩色图标块从原位放大滑向屏幕中心、黑底淡入铺满 -> 跳目标页；
+ *  - 回程：子页返回重建主页时读取模块级 RETURN_OPEN_IDX/RETURN_OFFSET_Y，
+ *          openAni 1->0（400ms）缩回原卡片图标位置；
+ *  - 冷启动：startAni 1->0（600ms）菜单组上移淡入。
+ */
 
-/* ★ 屏幕形态（2026-10-18）
- *   圆表 466×466 ⇒ keyboard_circle
- *   方表 408×480 ⇒ keyboard_rect（它的 pyShadow 已改成 408，上游是 466 会右溢）
- *   默认按圆表兜底；getInfo 回来后再纠正。 */
-let SCREEN_W = 466;
-let SCREEN_H = 466;
-let IS_RECT = false;
+var STEP = 82;          /* 卡片 74 + 间距 8 */
+var MENU_BASE_TOP = 52; /* 菜单组静止时 top：标题 44px -> 第一张卡片 top=96 */
+var ICON_TOP0 = 111;    /* 第一张图标 44x44 的静止屏幕 top（96 + (74-44)/2 = 111） */
+var ICON_SIZE = 44;
 
-function kbPage() {
-    return IS_RECT ? 'pages/keyboard_rect/keyboard' : 'pages/keyboard_circle/keyboard';
-}
+/* 模块级变量在页面重建后仍存活（同 keyboard.js 的 LAST_CFG 机制），用于跨实例传递回程动画参数 */
+var RETURN_OPEN_IDX = -1;
+var RETURN_OFFSET_Y = 0;
 
-let clickObj = {
-    search() {
-        /* ★ 改用螃蟹键盘（crabKeyboard）输入。
-         *   键盘完成时 `Router.replace(targetPage, {targetKey: text})` 回填，
-         *   所以 targetPage 直接指向 search_word，回填字段名 = kw。
-         *   ⚠️ lite 上 router params 注入在部分设备会失效 ⇒ 键盘 data 里已经填了同款默认值，
-         *      两边一致，即使 params 丢了也能正常跳转。 */
-        var cfg = {
-            targetPage: '/pages/search_word/search_word',
-            backPage: '/pages/home/home',
-            targetKey: 'kw',
-            prompt: '输入单词',
-            maxLen: 30,
-            forbidden: '',
-            allowNewline: false,
-            /* ★ 不传 wantType —— search_word 按**输入内容**判中英 */
-            from: 'search',
-            keyType: 1
-        };
-        console.log('[LT] 首页:点击搜索 方屏=' + IS_RECT + ' -> 键盘页 ' + kbPage());
-        router.push({ uri: kbPage(), params: cfg });
-    },
-    /* ★ 联网翻译（独立入口，2026-10-18）：
-     *   跳螃蟹键盘 → 键盘回填 kw → net_translate 页联网查 MyMemory。
-     *   和「搜索单词」完全分开：那条是离线查高考词库，这条是联网整句翻译。 */
-    searchNet() {
-        var cfg = {
-            /* ★ 2026-11-15：联网搜索**直达结果页**，不再经过 net_translate 中转。
-             *   用独立回填键 netKw 标记联网模式 —— show_word 见到它就自己发请求渲染。*/
-            targetPage: '/pages/show_word/show_word',
-            backPage: '/pages/home/home',
-            targetKey: 'netKw',
-            prompt: '输入要翻译的内容',
-            maxLen: 60,
-            forbidden: '',
-            allowNewline: false,
-            /* ★ 默认「中文」键盘（keyType:0）：模式循环 0中文→1小写→2大写→3符号→0，
-             *   英文切中文要按 3 次、中文切英文只要 1 次 ⇒ 双向翻译默认中文更划算。*/
-            keyType: 0,
-            from: 'net',
-            wantType: 'net'
-        };
-        console.log('[LT] 首页:点击联网翻译 方屏=' + IS_RECT + ' -> 键盘页 ' + kbPage());
-        router.push({ uri: kbPage(), params: cfg });
-    },
-    about() {
-        console.log('[LT] 首页:点击关于');
-        router.push({
-            uri: 'pages/about/about',
-        })
-    },
-    wordbook() {
-        console.log('[LT] 首页:点击单词笔记');
-        router.push({
-            uri: 'pages/wordbook/wordbook',
-        })
-    },
-    history() {
-        console.log('[LT] 首页:点击搜索历史');
-        router.push({
-            uri: 'pages/history/history',
-        })
-    },
-    settings() {
-        console.log('[LT] 首页:点击词典设置');
-        router.push({
-            uri: 'pages/settings/settings',
-        })
-    }
-}
+var PAGE_GEN = 0;
 
 export default {
     data: {
-        /* ★ 屏幕尺寸（HML 里注入，替代 CSS 里写死的 466）
-         *   CSS 不支持百分比 ⇒ 写死 466 会在方表 408 上右溢 58px（用户实测「主菜单偏右」）。
-         *   初值按圆表给，getInfo 回来后再覆盖。 */
-        screenW: 466,
-        screenH: 466,
-        barW: 420,
-        /* ★ 菜单条左右留白 = (barW - 内容宽) / 2，内容宽 = 84(图标) + 210(文字) + 44(箭头)
-         *   圆表 barW=420 ⇒ padW=41；方表 barW=362 ⇒ padW=12
-         *   ⚠️⚠️ 不要靠 flex 分配（`justify-content: center` 会偏、flex 还会压缩最后一个子元素）。
-         *      实测两个问题：① 整体右移 ② 右侧占位 div 被 shrink 成 0 → 右边贴边。
-         *      ⇒ 改用 **stack + 显式 left 定位**：每个元素的 left 都是算出来的，不可能偏。*/
-        padW: 41,
-        textW: 210,
-        RounderBackgroundValue: {
-            background: "transparent",
-            radius: 0
-        },
-        list: [{
-            name: "搜索单词", icon: getIconPath("search.png"), click: clickObj.search
-        }, {
-            name: "联网翻译", icon: getIconPath("netsearch.png"), click: clickObj.searchNet
-        }, {
-            name: "单词笔记", icon: getIconPath("wordbook.png"), click: clickObj.wordbook
-        }, {
-            name: "搜索历史", icon: getIconPath("history.png"), click: clickObj.history
-        }, {
-            name: "词典设置", icon: getIconPath("settings.png"), click: clickObj.settings
-        }, {
-            name: "关于词典", icon: getIconPath("about.png"), click: clickObj.about
-        }]
+        width: 408,
+        height: 480,
+        barW: 336,
+        labelW: 240,
+        menuLeft: 36,
+        iconLeft: 52,
+
+        offsetY: 0,
+        focusValue: 50,
+        menuTop: MENU_BASE_TOP,
+        listOpacity: 0,
+
+        openAni: 0,
+        openIdx: -1,
+        startAni: 1,
+
+        openBoxStyle: '',
+        openIconBoxStyle: '',
+        openIconTextStyle: '',
+        openIconCh: ''
     },
-    /* 读屏幕尺寸 + 形态。失败就保持 466 圆表兜底。 */
-    applyScreen() {
-        Device.getInfo({
-            success: (d) => {
-                var w = Number(d.screenWidth) || 466;
-                var h = Number(d.screenHeight) || 466;
-                var rect = (d.screenShape === 'rect');
-                SCREEN_W = w;
-                SCREEN_H = h;
-                IS_RECT = rect;
-                console.log('[LT] 首页:屏幕 宽=' + w + ' 高=' + h + ' 形态=' + d.screenShape + ' API=' + d.apiVersion);
-                /* 菜单条 = 屏宽 - 46（圆表 420 / 方表 362） */
-                this.screenW = w;
-                this.screenH = h;
-                this.barW = w - 46;
-                this.padW = Math.floor((this.barW - 338) / 2);
-                if (this.padW < 0) { this.padW = 0; }
-                this.textW = this.barW - (this.padW * 2) - 84 - 44;
-                /* ★ 2026-12-20：写 data 会让 <list> 重渲染丢表冠焦点，补焦 */
-                crown.on(this, 'list');
-            },
-            fail: (e, code) => {
-                console.log('[LT] 首页:读屏幕信息失败 码=' + code + ' -> 兜底 466 圆表');
-            }
-        });
-    },
-    getBackgroundSettings() {
-        storage.get({
-            key: 'RounderBackground',
-            default: '0',
-            success: (data) => {
-                if (data == '1') {
-                    this.RounderBackgroundValue.background = "rgb(36,36,36)";
-                    this.RounderBackgroundValue.radius = 75;
-                }
-            }
-        });
-    },
+
     onInit() {
-        console.log('[LT] 首页:初始化');
-        this.applyScreen();
-        this.getBackgroundSettings();
-    },
-    onShow() {
-        console.log('[LT] 首页:显示');
-        /* ★ 2026-12-20：lite 表冠焦点会被异步 data 写入冲掉 ⇒ 多段补焦 */
-        crown.on(this, 'list');
-        /* ★ 实测坐标（2026-10-18）：偏右这件事已经猜了三轮，不再猜了。
-         *   直接把菜单条的真实 x 打出来：
-         *     期望 x ≈ (screenW - barW) / 2   （圆表 23 / 方表 23）
-         *   x 明显大于期望值 ⇒ 容器起点偏右（list-item 内边距 / 滚动条占位）
-         *   x ≈ 0 ⇒ 菜单条从最左边开始（居中没生效，内容超宽可横拖）*/
+        PAGE_GEN++;
+        this._gen = PAGE_GEN;
+        this._isRect = true;
+        this._minOffset = -140;
+        this._booted = false;
+        this._moveDir = 0;
+        this._moved = false;
+
+        /* 回程动画只认本模块 openItem 主动写入的 RETURN_OPEN_IDX（消费一次即清），
+         * 绝不从 $app 全局参数猜 openIdx —— 全局参数里可能残留上次跳转值导致假回程。*/
+        var idx = RETURN_OPEN_IDX;
+        RETURN_OPEN_IDX = -1;
+        if (idx >= 0 && idx < 6) {
+            this.offsetY = RETURN_OFFSET_Y;
+        }
+
+        if (idx >= 0 && idx < 6) {
+            this.openIdx = idx;
+            this.openAni = 1;
+            this.startAni = 0;
+            this.openIconCh = openanim.getInfo(idx).ch;
+        } else {
+            this.openIdx = -1;
+            this.openAni = 0;
+            this.startAni = 1;
+            this.offsetY = 0;
+        }
+
         var that = this;
-        setTimeout(function () {
-            try {
-                var r = that.$refs.bar;
-                var el = (r && r.length) ? r[0] : r;
-                if (el && el.getPosition) {
-                    var p = el.getPosition();
-                    var want = Math.floor((that.screenW - 400) / 2);   /* 菜单条已固定 400px */
-                    console.log('[LT] 首页:菜单条实际 x=' + p.x + ' y=' + p.y +
-                        ' | 期望 x=' + want + ' | 屏宽=' + that.screenW + ' 条宽=400');
-                } else {
-                    console.log('[LT] 首页:拿不到菜单条位置');
-                }
-            } catch (e) {}
-        }, 600);
+        this.updateUI();
+        Device.getInfo({
+            success: function (d) {
+                var rect = (d.screenShape === 'rect') || (Number(d.screenHeight) > Number(d.screenWidth));
+                var w = Number(d.screenWidth) || (rect ? 408 : 466);
+                if (rect && (w > 450 || w < 360)) { w = 408; }
+                var h = Number(d.screenHeight) || (rect ? 480 : 466);
+                that.applySize(w, h, rect);
+                that.beginAnim();
+            },
+            fail: function () {
+                that.applySize(that.width, that.height, that.width < that.height);
+                that.beginAnim();
+            }
+        });
+        this._bootTimer = setTimeout(function () { that.beginAnim(); }, 250);
     },
+
+    applySize(w, h, rect) {
+        this._isRect = !!rect;
+        this.width = w;
+        this.height = h;
+        this.barW = rect ? (w - 72) : (w - 84);
+        this.menuLeft = Math.floor((w - this.barW) / 2);
+        this.labelW = this.barW - 96;
+        this.iconLeft = this.menuLeft + 16;
+        this._minOffset = Math.min(0, h - 620);
+        if (this.offsetY < this._minOffset) { this.offsetY = this._minOffset; }
+        if (this.offsetY > 0) { this.offsetY = 0; }
+        this.updateUI();
+    },
+
+    beginAnim() {
+        if (this._booted) { return; }
+        this._booted = true;
+        if (this._bootTimer) { clearTimeout(this._bootTimer); this._bootTimer = null; }
+        var that = this;
+        if (this.openIdx >= 0) {
+            setTimeout(function () {
+                if (!that._alive()) { return; }
+                that.tween('openAni', 0, 400, null);
+            }, 60);
+        } else {
+            this.tween('startAni', 0, 600, null);
+        }
+    },
+
+    onShow() {
+        crown.on(this, 'crownSlider');
+    },
+
     onHide() {
-        console.log('[LT] 首页:隐藏');
-        crown.off(this, 'list');
+        crown.off(this, 'crownSlider');
     },
+
+    onDestroy() {
+        this._destroyed = true;
+        this.clearTimers();
+        crown.off(this, 'crownSlider');
+    },
+
+    _alive() {
+        return !this._destroyed && this._gen === PAGE_GEN;
+    },
+
+    clearTimers() {
+        var keys = ['_tw_openAni', '_tw_offsetY', '_tw_startAni', '_crownBackTimer', '_movedTimer', '_bootTimer'];
+        for (var i = 0; i < keys.length; i++) {
+            var k = keys[i];
+            if (this[k]) { clearInterval(this[k]); clearTimeout(this[k]); this[k] = null; }
+        }
+    },
+
+    updateUI() {
+        var opOpen = 1 - this.openAni * 2;
+        if (opOpen < 0) { opOpen = 0; }
+        var opStart = 1 - this.startAni * 2;
+        if (opStart < 0) { opStart = 0; }
+        this.listOpacity = Math.round(opOpen * opStart * 100) / 100;
+        this.menuTop = Math.round(MENU_BASE_TOP + this.offsetY + 240 * this.startAni);
+
+        if (this.openIdx >= 0 && this.openIdx < 6) {
+            var t = this.openAni;
+            var bw = Math.round(ICON_SIZE + (this.width - ICON_SIZE) * t);
+            var bh = Math.round(ICON_SIZE + (this.height - ICON_SIZE) * t);
+            var bl = Math.round(this.iconLeft * (1 - t));
+            var bt = Math.round((ICON_TOP0 + STEP * this.openIdx + this.offsetY) * (1 - t));
+            var br = Math.round(12 * (1 - t));
+            this.openBoxStyle = 'width:' + bw + 'px;height:' + bh + 'px;left:' + bl + 'px;top:' + bt +
+                'px;border-radius:' + br + 'px;background-color:rgba(0,0,0,' + Math.round(t * 100) / 100 + ');';
+
+            var isz = Math.round(44 + 76 * t);
+            var ibr = Math.round(12 + 20 * t);
+            var ifs = Math.round(24 + 36 * t);
+            var ibg = openanim.getInfo(this.openIdx).bg;
+            this.openIconBoxStyle = 'width:' + isz + 'px;height:' + isz + 'px;border-radius:' + ibr + 'px;background-color:' + ibg + ';';
+            this.openIconTextStyle = 'width:' + isz + 'px;height:' + isz + 'px;line-height:' + isz +
+                'px;font-size:' + ifs + 'px;color:#FFFFFF;text-align:center;';
+        }
+    },
+
+    tween(prop, target, time, callback) {
+        var timerKey = '_tw_' + prop;
+        if (this[timerKey]) { clearInterval(this[timerKey]); this[timerKey] = null; }
+        var startValue = Number(this[prop]) || 0;
+        var delta = target - startValue;
+        var that = this;
+        if (Math.abs(delta) < 0.001) {
+            this[prop] = target;
+            this.updateUI();
+            if (callback) { callback(); }
+            return;
+        }
+        var duration = time || 200;
+        var startTime = Date.now();
+        this[timerKey] = setInterval(function () {
+            if (!that._alive()) { clearInterval(that[timerKey]); return; }
+            var p = Math.min((Date.now() - startTime) / duration, 1);
+            var eased = 1 - Math.pow(1 - p, 3);
+            that[prop] = (p >= 1) ? target : (startValue + delta * eased);
+            that.updateUI();
+            if (p >= 1) {
+                clearInterval(that[timerKey]);
+                that[timerKey] = null;
+                if (callback) { callback(); }
+            }
+        }, 33);
+    },
+
+    applyScrollDelta(d) {
+        var minY = this._minOffset;
+        if (this.offsetY >= 0 && d > 0) {
+            this.offsetY = Math.min(60, this.offsetY + d * (1 - this.offsetY / 80));
+        } else if (this.offsetY <= minY && d < 0) {
+            this.offsetY = Math.max(minY - 60, this.offsetY + d * (1 - (minY - this.offsetY) / 80));
+        } else {
+            this.offsetY = this.offsetY + d;
+            if (this.offsetY > 60) { this.offsetY = 60; }
+            if (this.offsetY < minY - 60) { this.offsetY = minY - 60; }
+        }
+    },
+
+    touchStart(e) {
+        if (this.openAni > 0) { return; }
+        if (this._tw_offsetY) { clearInterval(this._tw_offsetY); this._tw_offsetY = null; }
+        this._moveDir = 0;
+        this._moved = false;
+        this._downX = e.globalX;
+        this._downY = e.globalY;
+        this._lastY = e.globalY;
+    },
+
+    touchMove(e) {
+        if (this.openAni > 0) { return; }
+        var dx = e.globalX - this._downX;
+        var dy = e.globalY - this._downY;
+        if (!this._moveDir) {
+            if (Math.abs(dy) > 10 || Math.abs(dx) > 10) {
+                this._moveDir = (Math.abs(dy) >= Math.abs(dx)) ? 1 : -1;
+            }
+        }
+        if (this._moveDir === 1) {
+            this._moved = true;
+            var stepY = e.globalY - this._lastY;
+            this.applyScrollDelta(stepY);
+            this.updateUI();
+        }
+        this._lastY = e.globalY;
+    },
+
+    /* 无惯性：松手即停，只有越界时回弹归位 */
+    touchEnd() {
+        var minY = this._minOffset;
+        if (this._moveDir === 1) {
+            if (this.offsetY > 0) {
+                this.tween('offsetY', 0, 200, null);
+            } else if (this.offsetY < minY) {
+                this.tween('offsetY', minY, 200, null);
+            }
+        }
+        this._moveDir = 0;
+        var that = this;
+        if (this._movedTimer) { clearTimeout(this._movedTimer); }
+        this._movedTimer = setTimeout(function () { that._moved = false; }, 90);
+    },
+
+    listenCrown(e) {
+        if (this.openAni > 0 || !this._booted) { return; }
+        if (this._tw_offsetY) { clearInterval(this._tw_offsetY); this._tw_offsetY = null; }
+        var value = Number(e.value);
+        this.applyScrollDelta((this.focusValue - value) * 22);
+        this.focusValue = value;
+        if (this.focusValue === 0 || this.focusValue === 100) { this.focusValue = 50; }
+        this.updateUI();
+        var that = this;
+        if (this._crownBackTimer) { clearTimeout(this._crownBackTimer); }
+        this._crownBackTimer = setTimeout(function () {
+            if (!that._alive()) { return; }
+            if (that.offsetY > 0) { that.tween('offsetY', 0, 200, null); }
+            else if (that.offsetY < that._minOffset) { that.tween('offsetY', that._minOffset, 200, null); }
+        }, 90);
+    },
+
+    openItem(idx) {
+        if (this._moved || this.openAni > 0) { return; }
+        if (this._tw_offsetY) { clearInterval(this._tw_offsetY); this._tw_offsetY = null; }
+        this.openIdx = idx;
+        this.openIconCh = openanim.getInfo(idx).ch;
+        this.updateUI();
+
+        var that = this;
+        this.tween('openAni', 1, 400, function () {
+            if (!that._alive()) { return; }
+            RETURN_OPEN_IDX = idx;
+            RETURN_OFFSET_Y = Math.round(that.offsetY);
+            that.navigate(idx);
+        });
+    },
+
+    navigate(idx) {
+        if (idx === 0 || idx === 1) {
+            var isEn = (idx === 0);
+            var cfg = {
+                targetPage: '/pages/search_word/search_word',
+                backPage: '/pages/home/home',
+                targetKey: 'kw',
+                prompt: isEn ? '输入英文单词' : '输入中文或拼音',
+                maxLen: isEn ? 40 : 30,
+                forbidden: '',
+                allowNewline: false,
+                keyType: isEn ? 1 : 0,
+                allowTypes: isEn ? '1,3' : '0,3',
+                wantType: isEn ? 'english' : 'chinese',
+                from: isEn ? 'en' : 'cn',
+                openIdx: idx
+            };
+            router.push({
+                uri: this._kbUri(),
+                params: cfg
+            });
+            return;
+        }
+        var uris = ['', '', 'pages/wordbook/wordbook', 'pages/history/history', 'pages/settings/settings', 'pages/about/about'];
+        if (idx < 2 || idx > 5) { return; }
+        router.push({
+            uri: uris[idx],
+            params: { openIdx: idx }
+        });
+    },
+
+    _kbUri() {
+        return this._isRect ? 'pages/keyboard_rect/keyboard' : 'pages/keyboard_circle/keyboard';
+    },
+
+    tap0() { this.openItem(0); },
+    tap1() { this.openItem(1); },
+    tap2() { this.openItem(2); },
+    tap3() { this.openItem(3); },
+    tap4() { this.openItem(4); },
+    tap5() { this.openItem(5); },
+    noop() {},
+
     onswipe(e) {
-        if (e.direction == "right" && e.distance >= 150) {
-            console.log('[LT] 首页:右滑退出');
+        if (e.direction == 'right' && e.distance >= 150) {
             app.terminate();
         }
     }

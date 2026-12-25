@@ -3,6 +3,7 @@ import fs from '../../common/fs';
 import storage from '@system.storage';
 import common from '../../common/common.js';
 import crown from '../../common/crown.js';
+import openanim from '../../common/openanim.js';
 
 let working_uri = "internal://app/history";
 let history = [];
@@ -63,6 +64,12 @@ var deleteItem = -1;
 
 export default {
     data: {
+        openIdx: -1,
+        openAni: 0,
+        openIconCh: '',
+        openIconStyle: '',
+        openTextStyle: '',
+
         content: render_temp,
         showDialog: false,
         showLoading: false,
@@ -75,6 +82,7 @@ export default {
         }
     },
     onInit() {
+        openanim.attachEnter(this);
         this.getBackgroundSettings();
         common.clean();
         storage.get({
@@ -97,6 +105,7 @@ export default {
             }
         });
     },
+    openMaskNoop() {},
     onShow() {
         this.rotation("list", true);
         if (this.moveY !== -1) {
@@ -106,11 +115,14 @@ export default {
                 });
             }
         }
+            openanim.playEnter(this);
     },
     onHide() {
+        openanim.stop(this);
         this.rotation("list", false);
     },
     onDestroy() {
+        openanim.stop(this);
         history = null;
     },
     showdetails(index, event) {

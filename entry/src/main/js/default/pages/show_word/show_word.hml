@@ -26,11 +26,8 @@
                            value="{{ inner.isSaved ? '从单词笔记删除单词' : '添加到单词笔记' }}"
                            grab:click="saveToWordBook">
                     </input>
-                    <input type="button" class="button" value="本地查询"
-                           grab:click="netSearchLocal" if="{{ netMode }}">
-                    </input>
                     <input type="button" class="button" value="继续查词"
-                           grab:click="searchAgain" if="{{ !netMode }}">
+                           grab:click="searchAgain">
                     </input>
                 </div>
             </list-item>
@@ -43,11 +40,8 @@
                            value="{{ inner.isSaved ? '从单词笔记删除单词' : '添加到单词笔记' }}"
                            grab:click="saveToWordBook">
                     </input>
-                    <input type="button" class="button" value="本地查询"
-                           grab:click="netSearchLocal" if="{{ netMode }}">
-                    </input>
                     <input type="button" class="button" value="继续查词"
-                           grab:click="searchAgain" if="{{ !netMode }}">
+                           grab:click="searchAgain">
                     </input>
                 </div>
             </list-item>

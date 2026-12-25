@@ -185,16 +185,26 @@ export default {
             /* 键盘回填兜底：只保证 kw，其余参数可能丢 */
             if (!this.searchWord && this.kw) { this.searchWord = this.kw; }
             if (!this.searchType) { this.searchType = 'a'; }
-            /* ★ 2026-11-14：**一律按内容判方向**，不再信入口传的 wantType。
-             *   键盘默认是英文模式，用户切到拼音打汉字后 wantType 仍是 english
-             *   ⇒ 以前中文会被丢进 V5 英文树，必然 miss（中文查词"没反应"的真因）。*/
+            /* ★ 2026-12-25：主页拆成「英文查词」「中文反查」后，入口会传 wantType 锁定方向
+             *   （键盘 done 透传 wantType + $app.addAllParams 兜底）。
+             *   有合法锁定值就强制走该方向；没有（如从生词本/历史等其他入口进来）再按内容判方向。*/
             var t0 = String(this.searchWord || '');
             var cjk0 = false;
             for (var ci = 0; ci < t0.length; ci++) {
                 var cc = t0.charCodeAt(ci);
                 if (cc >= 0x4e00 && cc <= 0x9fff) { cjk0 = true; break; }
             }
-            this.wantType = cjk0 ? 'chinese' : 'english';
+            var locked = '';
+            if (this.wantType === 'english' || this.wantType === 'chinese') {
+                locked = this.wantType;
+            } else {
+                try {
+                    $app.getAllParams(function (p) {
+                        if (p && (p.wantType === 'english' || p.wantType === 'chinese')) { locked = p.wantType; }
+                    });
+                } catch (e) {}
+            }
+            this.wantType = locked ? locked : (cjk0 ? 'chinese' : 'english');
             if (this.moveY === undefined) { this.moveY = -1; }
             if (!this.searchWord) { router.back(); return; }
 

@@ -3,6 +3,7 @@ import fs from '../../common/fs.js';
 import common from '../../common/common.js';
 import storage from '@system.storage';
 import crown from '../../common/crown.js';
+import openanim from '../../common/openanim.js';
 
 let working_uri = "internal://app/wordbook";
 let wordbook = [];          // list.json 原始条目 [词,[首,次],type]
@@ -186,6 +187,12 @@ var deleteItem = -1;
 
 export default {
     data: {
+        openIdx: -1,
+        openAni: 0,
+        openIconCh: '',
+        openIconStyle: '',
+        openTextStyle: '',
+
         showWord: false,        // false=词性列表，true=某词性下的单词列表
         groups: groups,
         groupWords: groupWords,
@@ -199,6 +206,7 @@ export default {
         },
     },
     onInit() {
+        openanim.attachEnter(this);
         this.getBackgroundSettings();
         common.clean();
     },
@@ -217,6 +225,7 @@ export default {
     listRef() {
         return this.showWord ? 'listWord' : 'listPos';
     },
+    openMaskNoop() {},
     onShow() {
         this.rotation(this.listRef(), true);
         if (this.showWord && this.moveY !== -1) {
@@ -226,11 +235,14 @@ export default {
                 });
             }
         }
+            openanim.playEnter(this);
     },
     onHide() {
+        openanim.stop(this);
         this.rotation(this.listRef(), false);
     },
     onDestroy() {
+        openanim.stop(this);
         wordbook = null;
         all_notes = null;
         groups = null;

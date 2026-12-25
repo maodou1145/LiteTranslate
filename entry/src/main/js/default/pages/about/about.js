@@ -2,9 +2,16 @@ import router from '../../common/router.js'
 import storage from '@system.storage';
 import app from '@system.app';
 import crown from '../../common/crown.js';
+import openanim from '../../common/openanim.js';
 
 export default {
     data: {
+        openIdx: -1,
+        openAni: 0,
+        openIconCh: '',
+        openIconStyle: '',
+        openTextStyle: '',
+
         versionName: '',
         isShow: false,
         showQrDialog: false,
@@ -15,6 +22,7 @@ export default {
         }
     },
     onInit() {
+        openanim.attachEnter(this);
         this.versionName = app.getInfo().versionName;
         this.getBoolean('RounderBackground', '0');
     },
@@ -37,13 +45,16 @@ export default {
             this.RounderBackgroundValue.radius = 0;
         }
     },
+    openMaskNoop() {},
     onShow() {
         setTimeout(() => {
             this.isShow = true;
             this.rotation(true);
         }, 50);
+            openanim.playEnter(this);
     },
     onHide() {
+        openanim.stop(this);
         crown.off(this, 'list');
     },
     openSource() {

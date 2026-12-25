@@ -1,21 +1,44 @@
-<stack class="list">
-    <list class="list" on:swipe="onswipe" ref="list">
-        <list-item class="title-item">
-            <div class="title-item">
-                <text class="title">腕上词典</text>
-            </div>
-        </list-item>
-        <list-item class="item" for="{{ list }}" @click="$item.click">
-            <stack class="background" ref="bar"
-                   style="background-color: {{ RounderBackgroundValue.background }}; border-radius: {{ RounderBackgroundValue.radius }};">
-                <image class="icon" src="{{ $item.icon }}"
-                       style="left: 31px; top: 28px; width: 84px; height: 84px;"></image>
-                <text class="text"
-                      style="left: 115px; top: 44px; width: 210px; text-align: center;">{{ $item.name }}</text>
-                <image class="right_image" src="/common/right.png"
-                       style="left: 325px; top: 48px; width: 44px; height: 44px;"></image>
-            </stack>
-        </list-item>
-        <list-item class="empty-item"></list-item>
-    </list>
+<stack class="container" on:touchstart="touchStart" on:touchmove="touchMove" on:touchend="touchEnd" on:swipe="onswipe">
+    <div class="menu-col" style="top: {{menuTop}};left: {{menuLeft}};width: {{barW}};opacity: {{listOpacity}};">
+        <text class="menu-title" style="width: {{barW}};">腕上词典</text>
+
+        <div class="menu-card" style="width: {{barW}};" on:click="tap0">
+            <div class="icon-box" style="background-color: #3B82F6;"><text class="icon-ch">A</text></div>
+            <text class="card-label" style="width: {{labelW}};">英文查词</text>
+        </div>
+
+        <div class="menu-card" style="width: {{barW}};" on:click="tap1">
+            <div class="icon-box" style="background-color: #F59E0B;"><text class="icon-ch">中</text></div>
+            <text class="card-label" style="width: {{labelW}};">中文反查</text>
+        </div>
+
+        <div class="menu-card" style="width: {{barW}};" on:click="tap2">
+            <div class="icon-box" style="background-color: #10B981;"><text class="icon-ch">词</text></div>
+            <text class="card-label" style="width: {{labelW}};">单词笔记</text>
+        </div>
+
+        <div class="menu-card" style="width: {{barW}};" on:click="tap3">
+            <div class="icon-box" style="background-color: #8B5CF6;"><text class="icon-ch">史</text></div>
+            <text class="card-label" style="width: {{labelW}};">搜索历史</text>
+        </div>
+
+        <div class="menu-card" style="width: {{barW}};" on:click="tap4">
+            <div class="icon-box" style="background-color: #06B6D4;"><text class="icon-ch">设</text></div>
+            <text class="card-label" style="width: {{labelW}};">词典设置</text>
+        </div>
+
+        <div class="menu-card" style="width: {{barW}};" on:click="tap5">
+            <div class="icon-box" style="background-color: #64748B;"><text class="icon-ch">i</text></div>
+            <text class="card-label" style="width: {{labelW}};">关于词典</text>
+        </div>
+    </div>
+
+    <slider ref="crownSlider" style="width: 20px;height: 20px;top: 0;left: 0;opacity: 0;"
+            max="100" min="0" value="{{focusValue}}" on:change="listenCrown"></slider>
+
+    <div show="{{openIdx>=0&&openAni>0}}" class="open-box" style="{{openBoxStyle}}" grab:click="noop">
+        <div class="open-icon-box" style="{{openIconBoxStyle}}">
+            <text style="{{openIconTextStyle}}">{{openIconCh}}</text>
+        </div>
+    </div>
 </stack>

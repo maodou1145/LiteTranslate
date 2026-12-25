@@ -214,5 +214,10 @@
     <div class="toast-container" if="{{ toast.show }}" style="width: {{ toast.width }} px; left: {{ toast.left }} px;">
         <text>{{ toast.text }}</text>
     </div>
+    <div show="{{openIdx>=0&&openAni<1}}" class="open-mask"
+         grab:click="openMaskNoop" grab:touchstart="openMaskNoop" grab:touchmove="openMaskNoop" grab:touchend="openMaskNoop">
+        <div class="open-icon-box" style="{{openIconStyle}}">
+            <text style="{{openTextStyle}}">{{openIconCh}}</text>
+        </div>
+    </div>
 </stack>
-

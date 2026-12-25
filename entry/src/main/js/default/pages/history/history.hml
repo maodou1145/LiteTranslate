@@ -41,4 +41,10 @@
         <image style="width : 108px; height : 100px;margin-bottom: 10px;" src="/common/wait.png"></image>
         <text>正在加载结果</text>
     </div>
+    <div show="{{openIdx>=0&&openAni<1}}" class="open-mask"
+         grab:click="openMaskNoop" grab:touchstart="openMaskNoop" grab:touchmove="openMaskNoop" grab:touchend="openMaskNoop">
+        <div class="open-icon-box" style="{{openIconStyle}}">
+            <text style="{{openTextStyle}}">{{openIconCh}}</text>
+        </div>
+    </div>
 </stack>

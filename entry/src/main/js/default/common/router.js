@@ -23,6 +23,9 @@ export default class router {
     * @param obj router传入参数，就和系统的router一样的参数
     */
    static replace(obj) {
+      if (globalApp && globalApp.addAllParams && obj && obj.params && Object.keys(obj.params).length > 0) {
+         globalApp.addAllParams(obj.params);
+      }
       if (globalApp && globalApp.onPageChange) globalApp.onPageChange(obj.uri);
       system_router.default.replace(obj);
    }
@@ -35,6 +38,9 @@ export default class router {
    static push(obj) {
       pages_array.push(current_uri);
       globalApp.writeRouterUriList(pages_array);
+      if (globalApp && globalApp.addAllParams && obj && obj.params && Object.keys(obj.params).length > 0) {
+         globalApp.addAllParams(obj.params);
+      }
       system_router.default.replace(obj);
       if (globalApp && globalApp.onPageChange) globalApp.onPageChange(obj.uri);
    }
@@ -47,6 +53,9 @@ export default class router {
    static back(obj) {
       let uri = pages_array.pop();
       globalApp.writeRouterUriList(pages_array);
+      if (globalApp && globalApp.addAllParams && obj && obj.params && Object.keys(obj.params).length > 0) {
+         globalApp.addAllParams(obj.params);
+      }
       if (obj == undefined) {
          system_router.default.replace({
             uri: uri

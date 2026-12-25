@@ -45,13 +45,6 @@
     ],
     "reqPermissions": [
       {
-        "name": "ohos.permission.INTERNET",
-        "reason": "联网翻译需要访问网络",
-        "usedScene": {
-          "when": "inuse"
-        }
-      },
-      {
         "name": "ohos.permission.VIBRATE",
         "reason": "键盘按键震动反馈",
         "usedScene": {

@@ -5,41 +5,12 @@ import textlayout from '../../common/textlayout.js';
 import common from '../../common/common.js';
 import dictv5 from '../../common/dictv5.js';
 import Device from '@system.device';
-import fetchApi from '@system.fetch';
 import crown from '../../common/crown.js';
 
 var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
 var DICT_EN_B_URI = 'internal://app/rawfile/dictv5/en_b';
 
 /* 「重新查询」要回到螃蟹键盘：方屏用 rect，圆屏用 circle（与 home.js 同一套判断）*/
-/* UTF-8 百分号编码（手写，lite 不保证有 encodeURIComponent；不能用正则）*/
-function _pct(c) {
-    var h = '0123456789ABCDEF';
-    return '%' + h.charAt((c >> 4) & 15) + h.charAt(c & 15);
-}
-
-function encodeURL(str) {
-    var s = String(str || '');
-    var out = '';
-    for (var i = 0; i < s.length; i++) {
-        var c = s.charCodeAt(i);
-        if ((c >= 48 && c <= 57) || (c >= 65 && c <= 90) || (c >= 97 && c <= 122) ||
-            c === 45 || c === 46 || c === 95 || c === 126) {
-            out += s.charAt(i);
-        } else if (c < 0x80) {
-            out += _pct(c);
-        } else if (c < 0x800) {
-            out += _pct(0xC0 | (c >> 6));
-            out += _pct(0x80 | (c & 0x3F));
-        } else if (c < 0xD800 || c >= 0xE000) {
-            out += _pct(0xE0 | (c >> 12));
-            out += _pct(0x80 | ((c >> 6) & 0x3F));
-            out += _pct(0x80 | (c & 0x3F));
-        }
-    }
-    return out;
-}
-
 var IS_RECT = false;
 Device.getInfo({
     success: function (d) {
@@ -75,14 +46,6 @@ let toastTimeout = null;
 
 export default {
     data: {
-        /* ★ 2026-11-15：联网翻译的结果也走本页展示。
-         *   netMode=true ⇒ 按钮给「本地查询」（拿原文去本地词库查）；
-         *   netMode=false ⇒ 按钮给「继续查词」（回键盘，本地查词场景）。*/
-        netMode: false,
-        /* ★ 2026-11-15：联网搜索的回填键（键盘 targetKey='netKw'）。
-         *   有这个值就说明是「直接进结果页、由本页自己发请求」的联网流程，
-         *   不再经过 net_translate 中转页。*/
-        netKw: '',
         isShow: {
             Loading: true,
             Main: false,
@@ -134,15 +97,6 @@ export default {
         this.getBackgroundSettings();
         this.getThemeType();
         common.getParams(this, () => {
-            /* ★ 2026-11-15：联网搜索**直达本页**（键盘 targetKey='netKw'）。
-             *   有这个键就自己发请求，不再经过 net_translate 中转页。*/
-            if (this.netKw) {
-                console.log('[LT] 结果页:联网模式 词=[' + this.netKw + ']');
-                this.netMode = true;
-                this.cleanKeyboard();
-                this.startNetTranslate(this.netKw);
-                return;
-            }
             console.log('[LT] 结果页:参数 结果=' + (this.result ? (this.result.preview != undefined ? ('候选 数量=' + (this.result.data ? this.result.data.length : 0)) : ('词=' + this.result.words)) : 'null') +
                 ' searchType=' + this.searchType + ' chineseWord=' + this.chineseWord);
             if (this.result == null) { console.log('[LT] 结果页:结果为空'); return; }
@@ -158,11 +112,6 @@ export default {
     },
     onShow() {
         console.log('[LT] 结果页:显示');
-        /* 联网模式：请求还没回来，保持 loading，别先闪一下「搜索无结果」*/
-        if (this.netKw && !this.result) {
-            console.log('[LT] 结果页:等待联网结果');
-            return;
-        }
         if (this.result == null) {
             this.showEmptyUI();
         } else if (this.result.preview != undefined) {
@@ -492,152 +441,6 @@ export default {
         this.gotoKeyboard(1);
     },
 
-    /* 联网结果页：拿原文去本地词库查一次（纯离线）*/
-    netSearchLocal() {
-        var word = this.dict.words;
-        if (!word || word === '加载中...') { return; }
-        console.log('[LT] 结果页:联网结果转本地查询 词=' + word);
-        common.writeMultiParams({
-            searchWord: word,
-            searchType: 'a',
-            moveY: -1
-        }, () => {
-            router.replace({
-                uri: "pages/search_word/search_word"
-            });
-        });
-    },
-
-    /* MyMemory 常返回 "apple." / "Hello. " ⇒ 去掉标点和首尾空白再拿去查本地库。
-     *   ⚠️ 不能用正则（jerry-snapshot 不支持 Regexp）。*/
-    cleanProbe(t) {
-        var s = String(t || '').toLowerCase();
-        var out = '';
-        for (var i = 0; i < s.length; i++) {
-            var c = s.charAt(i);
-            var code = s.charCodeAt(i);
-            if ((code >= 97 && code <= 122) || (code >= 48 && code <= 57) ||
-                c === ' ' || c === '-' || c === "'") {
-                out += c;
-            }
-        }
-        var a = 0, b = out.length - 1;
-        while (a <= b && out.charAt(a) === ' ') { a++; }
-        while (b >= a && out.charAt(b) === ' ') { b--; }
-        return (a <= b) ? out.substring(a, b + 1) : '';
-    },
-
-    /* 联网译文只有一句，缺音标 / 词性 / 例句。
-     *   拿「英文那一侧」的词查本地 A、B 两库，命中就把结果页升级成完整词条。
-     *   ⚠️ 2.5s 兜底：本地树可能既不 success 也不 fail，绝不能拖住联网结果。*/
-    lookupLocalForNet(word, callback) {
-        var settled = false;
-        var finishLocal = function (obj) {
-            if (settled) { return; }
-            settled = true;
-            callback(obj);
-        };
-        try {
-            dictv5.lookup(DICT_EN_URI, word, function (m, k, v) {
-                var obj = (m && v) ? dictv5.parseEntry(v) : null;
-                if (obj) { finishLocal(obj); return; }
-                dictv5.lookup(DICT_EN_B_URI, word, function (m2, k2, v2) {
-                    finishLocal((m2 && v2) ? dictv5.parseEntry(v2) : null);
-                });
-            });
-        } catch (e) { finishLocal(null); }
-        setTimeout(function () { finishLocal(null); }, 2500);
-    },
-
-    /* 联网翻译：本页自己发请求（MyMemory 免 key），完成后原地渲染成词条页
-     *   方向自动判：含 CJK ⇒ 中→英，否则 英→中
-     *   ⚠️ 必须有总超时（lite 上 fetch 可能既不 success 也不 fail）*/
-    startNetTranslate(text) {
-        var that = this;
-        var src = String(text || '');
-        if (!src) { this.showEmptyUI(); return; }
-        var hasCjk = false;
-        for (var i = 0; i < src.length; i++) {
-            var c = src.charCodeAt(i);
-            if (c >= 0x4e00 && c <= 0x9fff) { hasCjk = true; break; }
-        }
-        var from = hasCjk ? 'zh-CN' : 'en';
-        var to = hasCjk ? 'en' : 'zh-CN';
-        var info = hasCjk ? '中文 → English · MyMemory' : 'English → 中文 · MyMemory';
-        var url = 'https://api.mymemory.translated.net/get?q=' + encodeURL(src) +
-            '&langpair=' + from + '%7C' + to;
-
-        var done = false;
-        var finish = function (dst) {
-            if (done) { return; }
-            done = true;
-            /* 先把译文立刻显示出来，别让用户等本地词库 */
-            var obj = {
-                words: src, part: info, phonetic: '', frequency: '',
-                mean: dst, ex: '', tran: '', extra: '', type: 'b', related: []
-            };
-            that.result = obj;
-            that.searchType = 'b';
-            console.log('[LT] 结果页:联网完成 原文=[' + src + '] 译文=[' + dst + ']');
-            that.writeMultiDataFromObj(obj);
-            that.showMainUI();
-            that.getWordBookData();
-
-            /* ★ 2026-11-15：联网结果补音标 / 词性 / 例句。
-             *   中→英用译文查（「苹果」→ apple），英→中用原文查（apple → 本地词条）；
-             *   查到就升级成 A 类词条页，网络译文放进「补充」段。*/
-            var probe = that.cleanProbe(hasCjk ? dst : src);
-            if (!probe) { return; }
-            that.lookupLocalForNet(probe, function (local) {
-                if (!local) { return; }
-                var full = {
-                    words: src,
-                    part: local.part || '',
-                    phonetic: local.phonetic || '',
-                    frequency: '',
-                    mean: local.mean || dst,
-                    ex: local.ex || '',
-                    tran: local.tran || '',
-                    extra: 'MyMemory · ' + info + '\n' + dst,
-                    type: 'a',
-                    related: local.related || []
-                };
-                that.result = full;
-                that.searchType = 'a';
-                that.writeMultiDataFromObj(full);
-                that.showMainUI();
-                console.log('[LT] 结果页:联网结果已补全本地词条 词=[' + probe + ']');
-            });
-        };
-        try {
-            setTimeout(function () { finish('翻译失败：超时未响应'); }, 12000);
-        } catch (e) {}
-
-        console.log('[LT] 结果页:联网请求 ' + url);
-        try {
-            fetchApi.fetch({
-                url: url,
-                method: 'GET',
-                success: function (res) {
-                    var raw = res ? res.data : null;
-                    var t = '';
-                    try {
-                        var o = raw;
-                        if (typeof raw === 'string') { o = JSON.parse(raw); }
-                        if (o && o.responseData) { t = String(o.responseData.translatedText || ''); }
-                    } catch (e) { t = ''; }
-                    if (!t) { finish('翻译失败：没解析出译文'); return; }
-                    finish(t);
-                },
-                fail: function (e, code) {
-                    finish('翻译失败：网络错误（' + code + '）');
-                }
-            });
-        } catch (e) {
-            finish('翻译失败：联网模块不可用');
-        }
-    },
-
     /* 回到键盘继续输入：keyType 0=中文 1=英文小写 */
     gotoKeyboard(keyType) {
         router.push({
@@ -651,7 +454,9 @@ export default {
                 forbidden: '',
                 allowNewline: false,
                 from: 'search',
-                keyType: keyType
+                keyType: keyType,
+                allowTypes: keyType === 0 ? '0,3' : '1,3',
+                wantType: keyType === 0 ? 'chinese' : 'english'
             }
         });
     },

@@ -4,6 +4,7 @@ import file from '@system.file';
 import app from '@system.app';
 import { KeepLight } from '../../common/Light.js';
 import crown from '../../common/crown.js';
+import openanim from '../../common/openanim.js';
 
 let toastTimeout = null;
 let _ref = {
@@ -28,6 +29,12 @@ function toString(value) {
 
 export default {
     data: {
+        openIdx: -1,
+        openAni: 0,
+        openIconCh: '',
+        openIconStyle: '',
+        openTextStyle: '',
+
         isShow: {
             Main: true,
             SearchSettings: false,
@@ -69,6 +76,7 @@ export default {
         isGt4: false
     },
     onInit() {
+        openanim.attachEnter(this);
         this.isGt4 = app.setSwipeToDismiss != undefined;
         this.getBoolean("RounderBackground", "0");
         this.getBoolean("AutoSearch", "1");
@@ -153,12 +161,15 @@ export default {
             this.colorList[i].checked = false;
         }
     },
+    openMaskNoop() {},
     onShow() {
         /* ★ 2026-11-15：原来会判断「是否从 search_keyboard 页回来」再直接进搜索设置。
          *   那个页面已经删除（config 里也没有、无人跳转），分支永远不成立，直接走列表。*/
         this.rotation(_ref.list, true);
+            openanim.playEnter(this);
     },
     onHide() {
+        openanim.stop(this);
         crown.offAll(this, ['list', 'settings', 'theme', 'chineseCount', 'historyCount']);
     },
     handleSwitchTheme(index) {
