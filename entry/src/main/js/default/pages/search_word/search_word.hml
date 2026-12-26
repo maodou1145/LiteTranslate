@@ -1,70 +1,67 @@
-<stack style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;" on:swipe="onSwipe">
-    <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
-    <list class="sw-list" ref="candList" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
-            <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
-                <text class="text-38px title-text sw-hdr-title">{{headerTitle}}</text>
-                <div on:click="goHome" class="roundBtn" style="left: {{uiSizes.uiWidth - 72}}px;">
-                    <image style="width: 44px; height: 44px;" src="/common/chevron_left-44px.png"></image>
-                </div>
+<stack class="sw-root" on:swipe="onSwipe">
+    <image class="sw-bg" src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
+    <div class="sw-page">
+        <div class="sw-top-gap" style="height: {{topGapPct}}%;"></div>
+
+        <div class="sw-hdr" style="width: {{hdrWPct}}%;">
+            <text class="sw-hdr-title">{{headerTitle}}</text>
+            <div class="sw-back-btn" on:click="goHome">
+                <image class="sw-back-img" src="/common/chevron_left-44px.png"></image>
+            </div>
+        </div>
+
+        <div class="sw-gap1"></div>
+
+        <div class="sw-bar" style="width: {{barWPct}}%;">
+            <div class="sw-input" on:click="openKeyboard">
+                <div class="sw-pad-left"></div>
+                <text if="{{query}}" class="sw-input-txt">{{query}}</text>
+                <text else class="sw-input-ph">{{placeholder}}</text>
+            </div>
+            <input class="sw-search-btn" on:click="onSearchBtn"></input>
+        </div>
+
+        <div class="sw-gap2"></div>
+
+        <div if="{{showIdle}}" class="sw-state">
+            <image class="sw-idle-ic" src="/common/menu/search.png"></image>
+            <text class="sw-state-txt">{{idleTitle}}</text>
+            <text class="sw-state-sub">候选词会直接显示在下方</text>
+        </div>
+
+        <div if="{{showLoading}}" class="sw-state">
+            <stack class="sw-spin-box">
+                <image class="sw-sway" src="/common/menu/search.png" style="left: {{swayLeft}}px;"></image>
             </stack>
-        </list-item>
+            <text class="sw-state-txt">正在查询…</text>
+            <text class="sw-state-sub">{{query}}</text>
+        </div>
 
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: 72px; justify-content: center; background-color: transparent;">
-            <div class="sw-bar" style="width: {{uiSizes.uiWidth}}px;">
-                <div class="sw-input" style="width: {{inputW}}px;" on:click="openKeyboard">
-                    <div class="sw-pad-left"></div>
-                    <text if="{{query}}" class="sw-input-txt" style="width: {{inputTxtW}}px;">{{query}}</text>
-                    <text else class="sw-input-ph" style="width: {{inputTxtW}}px;">{{placeholder}}</text>
+        <div if="{{showEmpty}}" class="sw-state">
+            <text class="sw-state-txt">{{emptyTitle}}</text>
+            <text class="sw-state-sub">{{query}}</text>
+            <div class="sw-act-row">
+                <input class="sw-act-btn" on:click="retrySearch"></input>
+                <input class="sw-act-back" on:click="goHome"></input>
+            </div>
+        </div>
+
+        <list if="{{showList}}" class="sw-list" ref="candList">
+            <list-item for="{{items}}" class="sw-item">
+                <div class="sw-item-inner" style="width: {{cardW}}%;" on:click="onPick($idx)">
+                    <div class="sw-item-pad"></div>
+                    <div class="sw-item-txt-col">
+                        <text class="sw-item-title">{{$item.words}}</text>
+                        <text class="sw-item-sub">{{$item.sub}}</text>
+                    </div>
+                    <div class="sw-item-arrow-box">
+                        <image class="sw-item-arrow" src="/common/right.png"></image>
+                    </div>
                 </div>
-                <input class="sw-search-btn" style="width: 110px; height: 56px;" on:click="onSearchBtn"></input>
-            </div>
-        </list-item>
-
-        <list-item if="{{showIdle}}" style="width: {{uiSizes.screenWidth}}px; height: {{stateH}}px; justify-content: center; background-color: transparent;">
-            <div class="sw-state" style="width: {{uiSizes.uiWidth}}px; height: {{stateH}}px;">
-                <image class="sw-idle-ic" src="/common/menu/search.png"></image>
-                <text class="sw-state-txt">{{idleTitle}}</text>
-                <text class="sw-state-sub">候选词会直接显示在下方</text>
-            </div>
-        </list-item>
-
-        <list-item if="{{showLoading}}" style="width: {{uiSizes.screenWidth}}px; height: {{stateH}}px; justify-content: center; background-color: transparent;">
-            <div class="sw-state" style="width: {{uiSizes.uiWidth}}px; height: {{stateH}}px;">
-                <stack class="sw-spin-box">
-                    <image class="sw-sway" src="/common/menu/search.png" style="left: {{swayLeft}}px;"></image>
-                </stack>
-                <text class="sw-state-txt">正在查询…</text>
-                <text class="sw-state-sub">{{query}}</text>
-            </div>
-        </list-item>
-
-        <list-item if="{{showEmpty}}" style="width: {{uiSizes.screenWidth}}px; height: {{stateH}}px; justify-content: center; background-color: transparent;">
-            <div class="sw-state" style="width: {{uiSizes.uiWidth}}px; height: {{stateH}}px;">
-                <text class="sw-state-txt">{{emptyTitle}}</text>
-                <text class="sw-state-sub">{{query}}</text>
-                <div class="sw-act-row">
-                    <input class="sw-act-btn" style="width: 140px; height: 52px;" on:click="retrySearch"></input>
-                    <input class="sw-act-back" style="width: 140px; height: 52px;" on:click="goHome"></input>
-                </div>
-            </div>
-        </list-item>
-
-        <list-item for="{{items}}" class="sw-item">
-            <div class="sw-item-inner" on:click="onPick($idx)">
-                <div class="sw-item-pad"></div>
-                <div class="sw-item-txt-col">
-                    <text class="sw-item-title">{{$item.words}}</text>
-                    <text class="sw-item-sub">{{$item.sub}}</text>
-                </div>
-                <div class="sw-item-arrow-box">
-                    <image class="sw-item-arrow" src="/common/right.png"></image>
-                </div>
-            </div>
-        </list-item>
-
-        <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
-    </list>
+            </list-item>
+            <list-item class="sw-tail"></list-item>
+        </list>
+    </div>
 
     <div show="{{openIdx>=0&&openAni<1}}" class="open-mask"
          on:click="openMaskNoop" on:touchstart="openMaskNoop" on:touchmove="openMaskNoop" on:touchend="openMaskNoop">

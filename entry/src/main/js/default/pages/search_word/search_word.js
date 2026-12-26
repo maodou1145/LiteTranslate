@@ -180,6 +180,10 @@ export default {
         inputW: 194,
         inputTxtW: 168,
         stateH: 200,
+        cardW: 100,
+        topGapPct: 8,
+        hdrWPct: 84,
+        barWPct: 86,
 
         headerTitle: '英文查词',
         placeholder: '输入英文单词',
@@ -256,30 +260,23 @@ export default {
         });
 
         var self = this;
-        /* devdemo 界面：getInfo 取 windowWidth/windowHeight 算 uiSizes；形态仍只看 screenShape */
-        devui.attach(this, function (ui) { self.applyUiSizes(ui); });
+        /* 背景图仍用 uiSizes 显式 px（devui 已按 screenShape 修正圆屏 466x466）；
+         * 布局容器全部百分比 + flex 居中，不依赖像素值 */
+        devui.attach(this);
         Device.getInfo({
             success: function (d) {
                 var shape = d && d.screenShape ? String(d.screenShape) : '';
                 var rect = (shape === 'rect');
                 if (!shape) { rect = Number(d.screenHeight) > Number(d.screenWidth); }
                 self._isRect = rect;
+                /* 圆屏用更小的顶部留白 + 更窄的容器，避免贴圆边被裁 */
+                self.topGapPct = rect ? 8 : 15;
+                self.hdrWPct = rect ? 84 : 66;
+                self.barWPct = rect ? 86 : 80;
+                self.cardW = rect ? 100 : 84;
             },
             fail: function () {}
         });
-    },
-
-    applyUiSizes(ui) {
-        /* 搜索条宽 uiWidth：输入框 = uiWidth - 110(搜索钮) - 12(间隙)；状态区高 = uiHeight - 96 - 72 - 44 */
-        var uiW = (ui && ui.uiWidth) ? Number(ui.uiWidth) : 336;
-        var uiH = (ui && ui.uiHeight) ? Number(ui.uiHeight) : 396;
-        var iw = uiW - 122;
-        if (iw < 120) { iw = 120; }
-        this.inputW = iw;
-        this.inputTxtW = iw - 26;
-        var sh = uiH - 96 - 72 - 44;
-        if (sh < 120) { sh = 120; }
-        this.stateH = sh;
     },
 
     onShow() {
