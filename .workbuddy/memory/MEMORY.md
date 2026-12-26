@@ -7,7 +7,7 @@
 ## 工程与构建（DevEco 26.0.0.851 / API 26）
 - bundleName `com.yukino.dict.test`（签名时被 p7b 覆盖）；Ability 名 `default`。
 - 页面 10 个：index / home / search_word / show_word / wordbook / history / settings / about / keyboard_circle / keyboard_rect。
-- **主页（2026-12-25 NexusBox 风重写）**：非 `<list>`，div 灰卡（74px 高、间距 8px、`#3A3A3A`）靠 offsetY **无惯性** 1:1 平移；隐藏 slider `crownSlider` 接管表冠；图标纯自绘色块+单字，须与 `common/openanim.js` `ICONS` 一致。6 入口：0 英文查词(键盘1,3默认1锁en)、1 中文反查(键盘0,3默认0锁cn)、2 笔记、3 历史、4 设置、5 关于。**联网翻译已彻底删除**（无 INTERNET 权限、无 netKw/fetch）。
+- **主页（2026-12-25 NexusBox 风重写）**：非 `<list>`，div 灰卡（74px 高、间距 8px、`#3A3A3A`）靠 offsetY **无惯性** 1:1 平移；隐藏 slider `crownSlider` 接管表冠；方屏卡片顶满全宽408(left=0)，图标为 `common/menu/*.png` 透明底白线条（原版图标配色圆底已抠除，放大镜×2/书/文档/齿轮/i），路径须与 `common/openanim.js` `ICONS` 的 src 一致；过渡遮罩也用 `<image src={{openIconSrc}}>`（120→240px）。6 入口：0 英文查词(键盘1,3默认1锁en)、1 中文反查(键盘0,3默认0锁cn)、2 笔记、3 历史、4 设置、5 关于。**联网翻译已彻底删除**（无 INTERNET 权限、无 netKw/fetch）。
 - 键盘新增 `allowTypes` 面板白名单 + `wantType` 方向锁定（done 透传并 `$app.addAllParams`），空 allowTypes 兼容旧 4 面板循环。过渡：主页 `openAni` + 模块级 `RETURN_OPEN_IDX`（不回 `$app` 猜）回程缩回；6 个一级页用 `openanim.js` 去程遮罩（attachEnter 必须在 `common.clean()` 前）。
 - **路由铁律**：`common/router.js` 只在 params 非空时同步 `addAllParams`（空覆盖会冲掉 `common.writeMultiParams` 传的查询 result！）。
 - 词库：`rawfile/dictv5/en`（高考 A 库 11070）+ `en_b`（ECDICT 5 万）+ `dictv5/cn`（中文反查）+ `pinyinDictV5_20260416`。

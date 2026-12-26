@@ -216,8 +216,6 @@
     </div>
     <div show="{{openIdx>=0&&openAni<1}}" class="open-mask"
          grab:click="openMaskNoop" grab:touchstart="openMaskNoop" grab:touchmove="openMaskNoop" grab:touchend="openMaskNoop">
-        <div class="open-icon-box" style="{{openIconStyle}}">
-            <text style="{{openTextStyle}}">{{openIconCh}}</text>
-        </div>
+        <image src="{{openIconSrc}}" style="{{openIconImgStyle}}"></image>
     </div>
 </stack>

@@ -101,9 +101,8 @@ export default {
         wantType:'',        // 锁定查词方向：'english' 或 'chinese'（空 = search_word 按内容判方向）
         openIdx:-1,
         openAni:0,
-        openIconCh:'',
-        openIconStyle:'',
-        openTextStyle:'',
+        openIconSrc: '',
+        openIconImgStyle: '',
 
         font:'HarmonyOSHans-Medium',
 

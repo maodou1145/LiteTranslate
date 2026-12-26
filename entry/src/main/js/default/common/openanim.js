@@ -3,9 +3,9 @@
  *
  * 与主页 home.js 配套：
  *  1. 去程（主页 -> 一级目标页）：
- *     主页先跑 openAni 0->1（彩色圆角色块从卡片图标原位放大滑向屏幕正中，黑底淡入铺满），
+ *     主页先跑 openAni 0->1（透明底图标从卡片原位放大滑向屏幕正中，黑底淡入铺满），
  *     动画完成后 router.push 带 openIdx 跳目标页；目标页本模块把 openAni 0->1（300ms），
- *     同色图标从 120px 放大到 240px 并连同黑底遮罩一起淡出，露出真实页面。
+ *     同一图标从 120px 放大到 240px 并连同黑底遮罩一起淡出，露出真实页面。
  *  2. 回程（一级目标页 -> 主页）：
  *     主页靠模块级标记恢复 openIdx 和 offsetY，让 openAni 1->0（400ms），
  *     全屏黑块缩回卡片图标原位，菜单同时淡入。
@@ -14,12 +14,12 @@
  */
 
 var ICONS = [
-    { bg: '#3B82F6', ch: 'A' },   /* 0 英文查词 */
-    { bg: '#F59E0B', ch: '中' },  /* 1 中文反查 */
-    { bg: '#10B981', ch: '词' },  /* 2 单词笔记 */
-    { bg: '#8B5CF6', ch: '史' },  /* 3 搜索历史 */
-    { bg: '#06B6D4', ch: '设' },  /* 4 词典设置 */
-    { bg: '#64748B', ch: 'i' }    /* 5 关于词典 */
+    { src: '/common/menu/search.png' },    /* 0 英文查词 */
+    { src: '/common/menu/search.png' },    /* 1 中文反查 */
+    { src: '/common/menu/wordbook.png' },  /* 2 单词笔记 */
+    { src: '/common/menu/history.png' },   /* 3 搜索历史 */
+    { src: '/common/menu/settings.png' },  /* 4 词典设置 */
+    { src: '/common/menu/about.png' }      /* 5 关于词典 */
 ];
 
 function getInfo(idx) {
@@ -31,12 +31,9 @@ function getInfo(idx) {
 function buildStyles(idx, t) {
     var inf = getInfo(idx);
     var s = Math.round(120 + 120 * t);      /* 120 -> 240 */
-    var r = Math.round(28 + 40 * t);        /* 28 -> 68 */
-    var fs = Math.round(60 + 50 * t);       /* 60 -> 110 */
     return {
-        iconStyle: 'width:' + s + 'px;height:' + s + 'px;border-radius:' + r + 'px;background-color:' + inf.bg + ';',
-        textStyle: 'font-size:' + fs + 'px;width:' + s + 'px;line-height:' + s + 'px;color:#FFFFFF;text-align:center;',
-        ch: inf.ch
+        src: inf.src,
+        imgStyle: 'width:' + s + 'px;height:' + s + 'px;'
     };
 }
 
@@ -58,9 +55,8 @@ function attachEnter(ctx) {
         ctx.openIdx = idx;
         ctx.openAni = 0;
         var st = buildStyles(idx, 0);
-        ctx.openIconCh = st.ch;
-        ctx.openIconStyle = st.iconStyle;
-        ctx.openTextStyle = st.textStyle;
+        ctx.openIconSrc = st.src;
+        ctx.openIconImgStyle = st.imgStyle;
         return true;
     }
     ctx.openIdx = -1;
@@ -75,8 +71,8 @@ function playEnter(ctx) {
     ctx._oaPlayed = true;
     clearTimers(ctx);
     var st0 = buildStyles(ctx.openIdx, ctx.openAni || 0);
-    ctx.openIconStyle = st0.iconStyle;
-    ctx.openTextStyle = st0.textStyle;
+    ctx.openIconSrc = st0.src;
+    ctx.openIconImgStyle = st0.imgStyle;
     ctx._oaDelayTimer = setTimeout(function () {
         ctx._oaDelayTimer = null;
         var startTime = Date.now();
@@ -86,8 +82,8 @@ function playEnter(ctx) {
             var eased = 1 - Math.pow(1 - p, 3);
             ctx.openAni = p >= 1 ? 1 : eased;
             var st = buildStyles(ctx.openIdx, eased);
-            ctx.openIconStyle = st.iconStyle;
-            ctx.openTextStyle = st.textStyle;
+            ctx.openIconSrc = st.src;
+            ctx.openIconImgStyle = st.imgStyle;
             if (p >= 1) { clearTimers(ctx); }
         }, 33);
     }, 150);

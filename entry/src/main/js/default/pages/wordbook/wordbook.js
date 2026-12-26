@@ -189,9 +189,8 @@ export default {
     data: {
         openIdx: -1,
         openAni: 0,
-        openIconCh: '',
-        openIconStyle: '',
-        openTextStyle: '',
+        openIconSrc: '',
+        openIconImgStyle: '',
 
         showWord: false,        // false=词性列表，true=某词性下的单词列表
         groups: groups,

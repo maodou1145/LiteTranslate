@@ -30,22 +30,10 @@
     align-items: center;
 }
 
-.icon-box {
+.icon-img {
     width: 44px;
     height: 44px;
-    border-radius: 12px;
     margin-left: 16px;
-    justify-content: center;
-    align-items: center;
-}
-
-.icon-ch {
-    width: 44px;
-    height: 44px;
-    line-height: 44px;
-    font-size: 24px;
-    color: #FFFFFF;
-    text-align: center;
 }
 
 .card-label {
@@ -60,11 +48,6 @@
 .open-box {
     left: 0;
     top: 0;
-    justify-content: center;
-    align-items: center;
-}
-
-.open-icon-box {
     justify-content: center;
     align-items: center;
 }

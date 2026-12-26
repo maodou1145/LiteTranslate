@@ -8,9 +8,8 @@ export default {
     data: {
         openIdx: -1,
         openAni: 0,
-        openIconCh: '',
-        openIconStyle: '',
-        openTextStyle: '',
+        openIconSrc: '',
+        openIconImgStyle: '',
 
         versionName: '',
         isShow: false,

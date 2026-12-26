@@ -29,10 +29,10 @@ export default {
     data: {
         width: 408,
         height: 480,
-        barW: 336,
-        labelW: 240,
-        menuLeft: 36,
-        iconLeft: 52,
+        barW: 408,
+        labelW: 312,
+        menuLeft: 0,
+        iconLeft: 16,
 
         offsetY: 0,
         focusValue: 50,
@@ -44,9 +44,8 @@ export default {
         startAni: 1,
 
         openBoxStyle: '',
-        openIconBoxStyle: '',
-        openIconTextStyle: '',
-        openIconCh: ''
+        openIconSrc: '',
+        openIconImgStyle: '',
     },
 
     onInit() {
@@ -70,7 +69,6 @@ export default {
             this.openIdx = idx;
             this.openAni = 1;
             this.startAni = 0;
-            this.openIconCh = openanim.getInfo(idx).ch;
         } else {
             this.openIdx = -1;
             this.openAni = 0;
@@ -101,8 +99,8 @@ export default {
         this._isRect = !!rect;
         this.width = w;
         this.height = h;
-        this.barW = rect ? (w - 72) : (w - 84);
-        this.menuLeft = Math.floor((w - this.barW) / 2);
+        this.barW = rect ? w : (w - 84); /* 方屏顶满全宽（408->408）；圆屏留边防裁切 */
+        this.menuLeft = rect ? 0 : Math.floor((w - this.barW) / 2);
         this.labelW = this.barW - 96;
         this.iconLeft = this.menuLeft + 16;
         this._minOffset = Math.min(0, h - 620);
@@ -171,12 +169,8 @@ export default {
                 'px;border-radius:' + br + 'px;background-color:rgba(0,0,0,' + Math.round(t * 100) / 100 + ');';
 
             var isz = Math.round(44 + 76 * t);
-            var ibr = Math.round(12 + 20 * t);
-            var ifs = Math.round(24 + 36 * t);
-            var ibg = openanim.getInfo(this.openIdx).bg;
-            this.openIconBoxStyle = 'width:' + isz + 'px;height:' + isz + 'px;border-radius:' + ibr + 'px;background-color:' + ibg + ';';
-            this.openIconTextStyle = 'width:' + isz + 'px;height:' + isz + 'px;line-height:' + isz +
-                'px;font-size:' + ifs + 'px;color:#FFFFFF;text-align:center;';
+            this.openIconSrc = openanim.getInfo(this.openIdx).src;
+            this.openIconImgStyle = 'width:' + isz + 'px;height:' + isz + 'px;';
         }
     },
 
@@ -286,7 +280,6 @@ export default {
         if (this._moved || this.openAni > 0) { return; }
         if (this._tw_offsetY) { clearInterval(this._tw_offsetY); this._tw_offsetY = null; }
         this.openIdx = idx;
-        this.openIconCh = openanim.getInfo(idx).ch;
         this.updateUI();
 
         var that = this;
