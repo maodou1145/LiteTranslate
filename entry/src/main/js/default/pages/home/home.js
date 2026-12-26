@@ -6,7 +6,10 @@ import openanim from '../../common/openanim.js';
 
 /*
  * 主页（2026-12-25）：复刻腕连工具箱 NexusBox 主页与过渡动画
- *  - 不用官方 <list>：菜单组 div 整体按 offsetY 平移，1:1 跟手滑动（无惯性）+ 表冠 slider 驱动；
+ *  - 不用官方 <list>：菜单组 div 整体按 offsetY 平移，1:1 跟手滑动 + 松手惯性滚动；
+ *    （2026-12-26）手势引擎搬运自 NexusBox：touchStart/Move/End 记最后 3 段位移 +
+ *    4 个时间戳求速度，松手 inertia() 每 33ms 按 0.85 衰减，越界 100px 橡皮筋阻尼，
+ *    到顶/底或速度 <0.3 停止后 tween 200ms 回弹归位；
  *  - 图标极简自绘：纯色圆角色块 + 单字符（无 PNG 图标），灰色卡片紧凑排列；
  *  - 去程：openAni 0->1（400ms），彩色图标块从原位放大滑向屏幕中心、黑底淡入铺满 -> 跳目标页；
  *  - 回程：子页返回重建主页时读取模块级 RETURN_OPEN_IDX/RETURN_OFFSET_Y，
@@ -18,6 +21,14 @@ var STEP = 82;          /* 卡片 74 + 间距 8 */
 var MENU_BASE_TOP = 52; /* 菜单组静止时 top：标题 44px -> 第一张卡片 top=96 */
 var ICON_TOP0 = 111;    /* 第一张图标 44x44 的静止屏幕 top（96 + (74-44)/2 = 111） */
 var ICON_SIZE = 44;
+
+/* 手势引擎参数（搬运自 NexusBox pages/index/index.js） */
+var OVERSHOOT = 100;      /* 越界橡皮筋最大拖出距离 px */
+var OVERSHOOT_DAMP = 105; /* 阻尼分母：1 - gap/105（gap 到 100 时余 0.047） */
+var INERTIA_FRAME = 33;   /* 惯性帧间隔 ms（≈30fps） */
+var INERTIA_DECAY = 0.85; /* 每帧速度衰减 */
+var MAX_SPEED = 10;       /* 松手速度上限 px/ms（nexusBox 同款） */
+var MIN_VEL = 0.3;        /* 每帧位移低于此值停止惯性 */
 
 /* 模块级变量在页面重建后仍存活（同 keyboard.js 的 LAST_CFG 机制），用于跨实例传递回程动画参数 */
 var RETURN_OPEN_IDX = -1;
@@ -56,6 +67,12 @@ export default {
         this._booted = false;
         this._moveDir = 0;
         this._moved = false;
+
+        /* 手势速度采样（nexusBox 同款：最多 3 段位移 + 4 个时间戳，unshift 头插） */
+        this._dis = [];
+        this._ts = [];
+        this._oriY = 0;
+        this._inertiaTimer = null;
 
         /* 回程动画只认本模块 openItem 主动写入的 RETURN_OPEN_IDX（消费一次即清），
          * 绝不从 $app 全局参数猜 openIdx —— 全局参数里可能残留上次跳转值导致假回程。*/
@@ -131,6 +148,7 @@ export default {
 
     onHide() {
         crown.off(this, 'crownSlider');
+        this.stopInertia();
     },
 
     onDestroy() {
@@ -144,7 +162,7 @@ export default {
     },
 
     clearTimers() {
-        var keys = ['_tw_openAni', '_tw_offsetY', '_tw_startAni', '_crownBackTimer', '_movedTimer', '_bootTimer'];
+        var keys = ['_tw_openAni', '_tw_offsetY', '_tw_startAni', '_inertiaTimer', '_crownBackTimer', '_movedTimer', '_bootTimer'];
         for (var i = 0; i < keys.length; i++) {
             var k = keys[i];
             if (this[k]) { clearInterval(this[k]); clearTimeout(this[k]); this[k] = null; }
@@ -206,24 +224,45 @@ export default {
     applyScrollDelta(d) {
         var minY = this._minOffset;
         if (this.offsetY >= 0 && d > 0) {
-            this.offsetY = Math.min(60, this.offsetY + d * (1 - this.offsetY / 80));
+            /* 顶部橡皮筋：越拉越沉（nexusBox 阻尼：1 - gap/105） */
+            var gap = this.offsetY;
+            this.offsetY = Math.min(OVERSHOOT, this.offsetY + d * (1 - gap / OVERSHOOT_DAMP));
         } else if (this.offsetY <= minY && d < 0) {
-            this.offsetY = Math.max(minY - 60, this.offsetY + d * (1 - (minY - this.offsetY) / 80));
+            /* 底部橡皮筋 */
+            var gapB = minY - this.offsetY;
+            this.offsetY = Math.max(minY - OVERSHOOT, this.offsetY + d * (1 - gapB / OVERSHOOT_DAMP));
         } else {
             this.offsetY = this.offsetY + d;
-            if (this.offsetY > 60) { this.offsetY = 60; }
-            if (this.offsetY < minY - 60) { this.offsetY = minY - 60; }
+            if (this.offsetY > OVERSHOOT) { this.offsetY = OVERSHOOT; }
+            if (this.offsetY < minY - OVERSHOOT) { this.offsetY = minY - OVERSHOOT; }
         }
+    },
+
+    stopInertia() {
+        if (this._inertiaTimer) {
+            clearInterval(this._inertiaTimer);
+            this._inertiaTimer = null;
+        }
+    },
+
+    /* 滑动/惯性刚结束时防误触：90ms 后才允许点开卡片 */
+    markMoved() {
+        var that = this;
+        if (this._movedTimer) { clearTimeout(this._movedTimer); }
+        this._movedTimer = setTimeout(function () { that._moved = false; }, 90);
     },
 
     touchStart(e) {
         if (this.openAni > 0) { return; }
+        this.stopInertia();
         if (this._tw_offsetY) { clearInterval(this._tw_offsetY); this._tw_offsetY = null; }
         this._moveDir = 0;
         this._moved = false;
         this._downX = e.globalX;
         this._downY = e.globalY;
-        this._lastY = e.globalY;
+        this._oriY = e.globalY;
+        this._dis = [];
+        this._ts = [e.timestamp || Date.now()];
     },
 
     touchMove(e) {
@@ -237,31 +276,101 @@ export default {
         }
         if (this._moveDir === 1) {
             this._moved = true;
-            var stepY = e.globalY - this._lastY;
-            this.applyScrollDelta(stepY);
+            var distance = e.globalY - this._oriY;
+            /* 速度采样：最多 3 段位移 + 4 个时间戳（unshift 头插，nexusBox 同款） */
+            this._ts.unshift(e.timestamp || Date.now());
+            this._dis.unshift(distance);
+            if (this._ts.length > 4) { this._ts.length = 4; }
+            if (this._dis.length > 3) { this._dis.length = 3; }
+            this.applyScrollDelta(distance);
             this.updateUI();
+            this._oriY = e.globalY;
         }
-        this._lastY = e.globalY;
     },
 
-    /* 无惯性：松手即停，只有越界时回弹归位 */
+    /* 松手：越界先回弹；界内则按最后几段采样算速度交给 inertia 减速滑行 */
     touchEnd() {
-        var minY = this._minOffset;
+        if (this.openAni > 0) { return; }
         if (this._moveDir === 1) {
+            var minY = this._minOffset;
             if (this.offsetY > 0) {
                 this.tween('offsetY', 0, 200, null);
+                this.markMoved();
             } else if (this.offsetY < minY) {
                 this.tween('offsetY', minY, 200, null);
+                this.markMoved();
+            } else {
+                this.inertia();
             }
+        } else {
+            this.markMoved();
         }
         this._moveDir = 0;
+        this._dis = [];
+        this._ts = [];
+    },
+
+    /* 惯性滑行（搬运自 NexusBox：速度 px/ms × 30 = 每帧位移，0.85/帧衰减，
+       越界时按 gap/105 二次阻尼；到顶/底或 |vel|<0.3 后 200ms 回弹归位） */
+    inertia() {
+        this.stopInertia();
+        var minY = this._minOffset;
+        var totalDist = 0;
+        var totalShift = 0;
+        var n = Math.min(this._dis.length, this._ts.length - 1);
+        if (n <= 0) { this.markMoved(); return; }
+        for (var i = 0; i < n; i++) {
+            totalDist += Math.abs(this._dis[i]);
+            totalShift += this._dis[i];
+        }
+        var totalTime = this._ts[0] - this._ts[n];
+        if (totalTime <= 0 || totalDist === 0) { this.markMoved(); return; }
+        var v = Math.sign(totalShift) * Math.min(totalDist / totalTime, MAX_SPEED);
+        var vel = v * 30;   /* px/ms -> px/帧（33ms ≈ 30fps） */
         var that = this;
-        if (this._movedTimer) { clearTimeout(this._movedTimer); }
-        this._movedTimer = setTimeout(function () { that._moved = false; }, 90);
+        var oneFrame = function () {
+            if (!that._alive()) { that.stopInertia(); return; }
+            if (that.offsetY >= 0) {
+                var gap = Math.min(OVERSHOOT, that.offsetY);
+                vel *= INERTIA_DECAY - INERTIA_DECAY * (gap / OVERSHOOT_DAMP);
+                that.offsetY += vel;
+                if (that.offsetY >= OVERSHOOT) {
+                    that.offsetY = OVERSHOOT;
+                    that.stopInertia();
+                    that.tween('offsetY', 0, 200, null);
+                    that.markMoved();
+                    return;
+                }
+            } else if (that.offsetY <= minY) {
+                var gapB = Math.min(OVERSHOOT, minY - that.offsetY);
+                vel *= INERTIA_DECAY - INERTIA_DECAY * (gapB / OVERSHOOT_DAMP);
+                that.offsetY += vel;
+                if (that.offsetY <= minY - OVERSHOOT) {
+                    that.offsetY = minY - OVERSHOOT;
+                    that.stopInertia();
+                    that.tween('offsetY', minY, 200, null);
+                    that.markMoved();
+                    return;
+                }
+            } else {
+                that.offsetY += vel;
+                vel *= INERTIA_DECAY;
+            }
+            that.updateUI();
+            if (Math.abs(vel) < MIN_VEL) {
+                that.stopInertia();
+                if (that.offsetY >= 0) { that.tween('offsetY', 0, 200, null); }
+                else if (that.offsetY <= minY) { that.tween('offsetY', minY, 200, null); }
+                that.markMoved();
+            }
+        };
+        this._inertiaTimer = setInterval(oneFrame, INERTIA_FRAME);
+        oneFrame();
     },
 
     listenCrown(e) {
         if (this.openAni > 0 || !this._booted) { return; }
+        this.stopInertia();
         if (this._tw_offsetY) { clearInterval(this._tw_offsetY); this._tw_offsetY = null; }
         var value = Number(e.value);
         this.applyScrollDelta((this.focusValue - value) * 22);

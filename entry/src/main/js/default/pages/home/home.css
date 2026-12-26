@@ -1,6 +1,6 @@
 /*
  * home.css —— NexusBox 风格主页（2026-12-25 重写）
- * 非 <list>：整组 div 靠 offsetY 平移（无惯性，手指动多少动多少）；
+ * 非 <list>：整组 div 靠 offsetY 平移（手指 1:1 跟手，松手后惯性滑行 + 越界橡皮筋回弹）；
  * 卡片固定 74px 高、间距 8px，灰色背景 + 极简色块图标。
  */
 .container {
@@ -15,8 +15,11 @@
     top: 0;
 }
 
+/* ★ 必须写死 height：lite 里未设宽高的 div 默认为 0，column 容器整区不渲染（真机整屏看不到菜单）
+ *   7 张卡 44 + 7*(74+8) = 618，留余量取 640；滚动靠外层 offsetY 平移，高度不受屏高限制 */
 .menu-col {
     flex-direction: column;
+    height: 640px;
 }
 
 .menu-head {

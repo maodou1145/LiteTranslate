@@ -43,7 +43,7 @@
         </div>
     </div>
 
-    <slider ref="crownSlider" style="width: 20px;height: 20px;top: 0;left: 0;opacity: 0;"
+    <slider ref="crownSlider" style="width: 20px;height: 20px;top: 0;left: 0;opacity: 0.01;"
             max="100" min="0" value="{{focusValue}}" on:change="listenCrown"></slider>
 
     <div show="{{openIdx>=0&&openAni>0}}" class="open-box" style="{{openBoxStyle}}" grab:click="noop">
