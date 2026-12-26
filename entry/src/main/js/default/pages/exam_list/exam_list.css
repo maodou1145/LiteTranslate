@@ -1,7 +1,7 @@
 .el-root {
     width: 100%;
     height: 100%;
-    background-color: #000000;
+    background-color: #101011;
 }
 
 .el-page {
@@ -72,16 +72,8 @@
     justify-content: center;
 }
 
-.el-shader-top {
-    height: 5%;
-}
-
-.el-shader-bot {
-    height: 5%;
-}
-
 .el-list {
-    height: 90%;
+    height: 100%;
     background-color: transparent;
 }
 
@@ -108,7 +100,7 @@
     width: 100%;
     height: 54px;
     border-radius: 27px;
-    background-color: #262626;
+    background-color: #26ffffff;
     flex-direction: row;
     align-items: center;
 }

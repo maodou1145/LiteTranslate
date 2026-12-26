@@ -15,7 +15,6 @@
         <div class="eh-gap"></div>
 
         <div class="eh-list-col" style="width: {{barWPct}}%; height: {{listHPct}}%;">
-            <image class="eh-shader-top" src="/common/menu/shader_top.png" style="width: {{listWPct}}%;"></image>
             <list class="eh-list" ref="examList" style="width: {{listWPct}}%;">
                 <list-item class="eh-top-pad">
                     <div class="eh-pad-box"></div>
@@ -38,7 +37,6 @@
                     <div class="eh-pad-box"></div>
                 </list-item>
             </list>
-            <image class="eh-shader-bot" src="/common/menu/shader.png" style="width: {{listWPct}}%;"></image>
         </div>
     </div>
 

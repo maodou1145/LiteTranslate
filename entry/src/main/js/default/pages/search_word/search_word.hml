@@ -38,7 +38,6 @@
             </div>
 
             <div if="{{showList}}" class="sw-list-col">
-                <image class="sw-shader-top" src="/common/menu/shader_top.png"></image>
                 <list class="sw-list" ref="candList">
                     <list-item class="sw-top-pad">
                         <div class="sw-pad-box"></div>
@@ -59,7 +58,6 @@
                         <div class="sw-pad-box"></div>
                     </list-item>
                 </list>
-                <image class="sw-shader-bot" src="/common/menu/shader.png"></image>
             </div>
 
             <div if="{{showEmpty}}" class="sw-state">

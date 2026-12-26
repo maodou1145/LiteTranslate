@@ -15,7 +15,6 @@
         <div class="el-gap"></div>
 
         <div class="el-list-col" style="width: {{barWPct}}%; height: {{listHPct}}%;">
-            <image class="el-shader-top" src="/common/menu/shader_top.png" style="width: {{listWPct}}%;"></image>
             <list class="el-list" ref="wordList" style="width: {{listWPct}}%;">
                 <list-item class="el-top-pad">
                     <div class="el-pad-box"></div>
@@ -29,7 +28,6 @@
                     </div>
                 </list-item>
             </list>
-            <image class="el-shader-bot" src="/common/menu/shader.png" style="width: {{listWPct}}%;"></image>
         </div>
 
         <div class="el-nav" style="width: {{barWPct}}%;">

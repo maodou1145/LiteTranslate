@@ -15,7 +15,6 @@
         <div class="es-gap"></div>
 
         <div class="es-list-col" style="width: {{barWPct}}%; height: {{listHPct}}%;">
-            <image class="es-shader-top" src="/common/menu/shader_top.png" style="width: {{listWPct}}%;"></image>
             <list class="es-list" ref="sentList" style="width: {{listWPct}}%;">
                 <list-item class="es-top-pad">
                     <div class="es-pad-box"></div>
@@ -34,7 +33,6 @@
                     <div class="es-pad-box"></div>
                 </list-item>
             </list>
-            <image class="es-shader-bot" src="/common/menu/shader.png" style="width: {{listWPct}}%;"></image>
         </div>
 
         <div class="es-nav" style="width: {{barWPct}}%;">

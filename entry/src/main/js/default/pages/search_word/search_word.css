@@ -6,7 +6,7 @@
 .sw-root {
     width: 100%;
     height: 100%;
-    background-color: #000000;
+    background-color: #101011;
 }
 
 .sw-page {
@@ -179,18 +179,8 @@
 
 .sw-list {
     width: 408px;
-    height: 90%;
+    height: 100%;
     background-color: transparent;
-}
-
-.sw-shader-top {
-    width: 408px;
-    height: 5%;
-}
-
-.sw-shader-bot {
-    width: 408px;
-    height: 5%;
 }
 
 .sw-top-pad {
@@ -222,15 +212,7 @@
     width: 408px;
     height: 76px;
     border-radius: 20px;
-    background-color: #24ffffff;
-    border-top-width: 1px;
-    border-right-width: 1px;
-    border-bottom-width: 1px;
-    border-left-width: 1px;
-    border-top-color: #30ffffff;
-    border-right-color: #30ffffff;
-    border-bottom-color: #30ffffff;
-    border-left-color: #30ffffff;
+    background-color: #26ffffff;
     flex-direction: row;
     align-items: center;
 }
