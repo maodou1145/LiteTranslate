@@ -294,23 +294,13 @@ export default {
     navigate(idx) {
         if (idx === 0 || idx === 1) {
             var isEn = (idx === 0);
-            var cfg = {
-                targetPage: '/pages/search_word/search_word',
-                backPage: '/pages/home/home',
-                targetKey: 'kw',
-                prompt: isEn ? '输入英文单词' : '输入中文或拼音',
-                maxLen: isEn ? 40 : 30,
-                forbidden: '',
-                allowNewline: false,
-                keyType: isEn ? 1 : 0,
-                allowTypes: isEn ? '1,3' : '0,3',
-                wantType: isEn ? 'english' : 'chinese',
-                from: isEn ? 'en' : 'cn',
-                openIdx: idx
-            };
             router.push({
-                uri: this._kbUri(),
-                params: cfg
+                uri: 'pages/search_word/search_word',
+                params: {
+                    entry: 'home',
+                    wantType: isEn ? 'english' : 'chinese',
+                    openIdx: idx
+                }
             });
             return;
         }

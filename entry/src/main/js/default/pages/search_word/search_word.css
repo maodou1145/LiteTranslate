@@ -1,49 +1,315 @@
-._empty {
-    width: 100%;
-    height: 100%;
-    background-color: black;
+/*
+ * search_word.css —— 轻鸿浏览器 search 风格一体候选搜索页（2026-12-26）
+ * 顶栏圆玻璃返回钮 + 胶囊搜索框（点击跳键盘）+ 蓝色搜索钮 + 下方圆玻璃候选框。
+ */
+.sw-root {
+    left: 0;
+    top: 0;
+    background-color: #000000;
+}
+
+.sw-hdr {
+    height: 52px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sw-hdr-btn {
+    width: 52px;
+    height: 52px;
+    border-radius: 26px;
+    background-color: #18ffffff;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: #29ffffff;
+    border-right-color: #29ffffff;
+    border-bottom-color: #29ffffff;
+    border-left-color: #29ffffff;
     justify-content: center;
     align-items: center;
+}
+
+.sw-back-img {
+    width: 38px;
+    height: 38px;
+}
+
+.sw-hdr-title {
+    height: 38px;
+    line-height: 38px;
+    font-size: 30px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.sw-hdr-space {
+    width: 52px;
+    height: 52px;
+}
+
+.sw-body {
     flex-direction: column;
 }
 
-.wait {
-    width: 108px;
-    height: 100px;
-    margin-bottom: 10px;
+.sw-bar {
+    height: 60px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.title {
-    font-size: 38px;
+.sw-input {
+    height: 56px;
+    border-radius: 28px;
+    background-color: #18ffffff;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: #29ffffff;
+    border-right-color: #29ffffff;
+    border-bottom-color: #29ffffff;
+    border-left-color: #29ffffff;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 20px;
 }
 
-.tips {
-    font-size: 30px;
-    color: rgb(128, 128, 128);
+.sw-input-txt {
+    height: 32px;
+    line-height: 32px;
+    font-size: 22px;
+    color: #ffffff;
+    text-overflow: ellipsis;
+}
+
+.sw-input-ph {
+    height: 32px;
+    line-height: 32px;
+    font-size: 20px;
+    color: #b3b3b8;
+}
+
+.sw-search-btn {
+    width: 112px;
+    height: 56px;
+    background-color: #0091ff;
+    border-radius: 28px;
+    justify-content: center;
+    align-items: center;
+}
+
+.sw-search-btn-txt {
+    width: 100px;
+    height: 30px;
+    line-height: 30px;
+    font-size: 22px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.sw-cand-frame {
+    margin-top: 22px;
+    border-radius: 26px;
+    background-color: #18ffffff;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: #29ffffff;
+    border-right-color: #29ffffff;
+    border-bottom-color: #29ffffff;
+    border-left-color: #29ffffff;
+    justify-content: center;
+    align-items: center;
+}
+
+.sw-state {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sw-idle-ic {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 14px;
+    opacity: 0.8;
+}
+
+.sw-state-txt {
+    height: 36px;
+    line-height: 36px;
+    font-size: 26px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.sw-state-sub {
+    height: 28px;
+    line-height: 28px;
+    font-size: 17px;
+    color: #b3b3b8;
+    text-align: center;
     margin-top: 10px;
-    color: #FFC83D;
 }
 
-.progress {
+.sw-spin-box {
+    width: 72px;
+    height: 72px;
+    margin-bottom: 14px;
+}
+
+.sw-sway {
+    width: 44px;
+    height: 44px;
+    top: 14px;
+    left: 10px;
+}
+
+.sw-list-wrap {
+    flex-direction: column;
+    align-items: center;
+}
+
+.sw-list {
+    left: 6px;
+    top: 2px;
+    background-color: transparent;
+}
+
+.sw-top-pad {
+    height: 14px;
+}
+
+.sw-top-pad-box {
+    height: 14px;
+    width: 100%;
+}
+
+.sw-tail-pad {
+    height: 40px;
+}
+
+.sw-tail-box {
+    height: 40px;
+    width: 100%;
+}
+
+.sw-item {
+    height: 90px;
+}
+
+.sw-item-inner {
+    height: 84px;
+    border-radius: 40px;
+    background-color: #18ffffff;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: #29ffffff;
+    border-right-color: #29ffffff;
+    border-bottom-color: #29ffffff;
+    border-left-color: #29ffffff;
+}
+
+.sw-item-title {
+    height: 30px;
+    line-height: 30px;
+    left: 24px;
+    top: 12px;
+    font-size: 22px;
+    color: #ffffff;
+    text-overflow: ellipsis;
+    text-align: left;
+}
+
+.sw-item-sub {
+    height: 26px;
+    line-height: 26px;
+    left: 24px;
+    top: 46px;
+    font-size: 15px;
+    color: #b3b3b8;
+    text-overflow: ellipsis;
+    text-align: left;
+}
+
+.sw-item-arrow {
+    width: 26px;
+    height: 26px;
+    left: 308px;
+    top: 29px;
+}
+
+.sw-shader-top {
+    height: 48px;
+    left: 0px;
+    top: 0px;
+}
+
+.sw-shader-bot {
+    height: 48px;
+    left: 0px;
+    top: 218px;
+}
+
+.sw-act-row {
+    width: 344px;
+    height: 56px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.sw-act-btn {
+    width: 140px;
+    height: 52px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 26px;
+    background-color: #18ffffff;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: #29ffffff;
+    border-right-color: #29ffffff;
+    border-bottom-color: #29ffffff;
+    border-left-color: #29ffffff;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+
+.sw-primary {
+    background-color: #0091ff;
+    border-top-width: 0px;
+    border-right-width: 0px;
+    border-bottom-width: 0px;
+    border-left-width: 0px;
+}
+
+.sw-act-txt {
+    width: 130px;
+    height: 28px;
+    line-height: 28px;
+    font-size: 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.open-mask {
+    left: 0;
+    top: 0;
     width: 100%;
     height: 100%;
-    color: lightskyblue;
-    background-color: transparent;
-    stroke-width: 15px;
-    start-angle: 0;
-    total-angle: 360;
-    animation-duration: 2s;
-    animation-name: rotate;
-    animation-iteration-count: infinite;
-    animation-timing-function: ease-in-out;
-}
-
-@keyframes rotate {
-    from {
-        transform: rotate(0deg);
-    }
-
-    to {
-        transform: rotate(360deg);
-    }
+    background-color: #000000;
+    justify-content: center;
+    align-items: center;
 }

@@ -166,6 +166,11 @@ export default {
              *   ⚠️ 不要用 $app.saveData/getData —— 那是 english.js 在用的全局数据槽，
              *      塞键盘配置会把它的数据冲掉。模块级变量重建时仍存活，够用。*/
             restore(LAST_CFG);
+            try {
+                $app.getAllParams(function (p) {
+                    if (p && p.targetPage && p.targetKey) { restore(p); }
+                });
+            } catch (e) {}
         }
         ALLOW_TYPES = parseAllowTypes(this.allowTypes);
         if (ALLOW_TYPES.indexOf(this.keyType) === -1) { this.keyType = ALLOW_TYPES[0]; }
@@ -223,6 +228,7 @@ export default {
             if (this.msg.timer) {
                 let obj=new Object();
                 obj[this.targetKey]='';
+                if (this.wantType) { obj.wantType = this.wantType; }
                 try { $app.addAllParams(obj); } catch (e) {}
                 Router.replace({
                     uri:this.backPage?this.backPage:this.targetPage,
@@ -269,6 +275,7 @@ export default {
         let obj=new Object();
         obj[this.targetKey]=text||(this.prevLines.split('\r').join('') + this.text + this.nextText + this.nextLines).slice(0,-1);
         if (this.wantType) { obj.wantType = this.wantType; }
+        if (this.targetKey === 'kw') { obj.kwSubmit = '1'; }
         /* ★ 兜底：把回填内容同时写进文件。
          *   原因：`Router.replace` 的 params 注入在**部分设备/仿真器上会失效**，
          *   主页 onShow 里拿不到 trInput 就不会翻译（表现为「输入完点确定，回到主菜单什么都没发生」）。
