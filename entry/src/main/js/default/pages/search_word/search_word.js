@@ -174,8 +174,7 @@ export default {
         /* UI 百分比容器参数（数字，HML 里拼 % 单位） */
         hdrWPct: 86,
         barWPct: 92,
-        inputWPct: 70,
-        btnWPct: 27,
+        inputWPct: 67,
         bodyHPct: 58,
 
         headerTitle: '英文查词',
@@ -277,8 +276,7 @@ export default {
             this.barWPct = 84;
             this.bodyHPct = 60;
         }
-        this.inputWPct = 70;
-        this.btnWPct = 27;
+        this.inputWPct = 67;
     },
 
     onShow() {

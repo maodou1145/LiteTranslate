@@ -3,8 +3,7 @@
         <div class="sw-top-gap"></div>
 
         <div class="sw-hdr" style="width: {{hdrWPct}}%;">
-            <input type="button" class="sw-hdr-btn" value=""
-                   style="width: 52px; height: 52px; border-radius: 26px;" grab:click="goHome"></input>
+            <input class="sw-hdr-btn" style="width: 52px; height: 52px;" grab:click="goHome"></input>
             <text class="sw-hdr-title">{{headerTitle}}</text>
             <div class="sw-hdr-space"></div>
         </div>
@@ -17,8 +16,7 @@
                 <text if="{{query}}" class="sw-input-txt">{{query}}</text>
                 <text else class="sw-input-ph">{{placeholder}}</text>
             </div>
-            <input type="button" class="sw-search-btn" value="搜索"
-                   style="width: {{btnWPct}}%; height: 56px; border-radius: 28px;" grab:click="onSearchBtn"></input>
+            <input class="sw-search-btn" style="width: 110px; height: 56px;" grab:click="onSearchBtn"></input>
         </div>
 
         <div class="sw-gap2"></div>
@@ -68,10 +66,8 @@
                 <text class="sw-state-txt">{{emptyTitle}}</text>
                 <text class="sw-state-sub">{{query}}</text>
                 <div class="sw-act-row">
-                    <input type="button" class="sw-act-btn sw-primary" value="重试"
-                           style="width: 44%; height: 52px; border-radius: 26px;" grab:click="retrySearch"></input>
-                    <input type="button" class="sw-act-btn" value="返回"
-                           style="width: 44%; height: 52px; border-radius: 26px;" grab:click="goHome"></input>
+                    <input class="sw-act-btn" style="width: 140px; height: 52px;" grab:click="retrySearch"></input>
+                    <input class="sw-act-back" style="width: 140px; height: 52px;" grab:click="goHome"></input>
                 </div>
             </div>
         </div>

@@ -42,17 +42,9 @@
 .sw-hdr-btn {
     width: 52px;
     height: 52px;
-    border-radius: 26px;
-    background-color: #262626;
-    background-image: url('/common/menu/back_input.png');
-    border-top-width: 1px;
-    border-right-width: 1px;
-    border-bottom-width: 1px;
-    border-left-width: 1px;
-    border-top-color: #29ffffff;
-    border-right-color: #29ffffff;
-    border-bottom-color: #29ffffff;
-    border-left-color: #29ffffff;
+    background-color: transparent;
+    border-radius: 0px;
+    background-image: url('/common/menu/input_back_52.png');
 }
 
 .sw-hdr-title {
@@ -116,17 +108,11 @@
 }
 
 .sw-search-btn {
+    width: 110px;
     height: 56px;
-    background-color: #0091ff;
-    border-radius: 28px;
-    border-top-width: 0px;
-    border-right-width: 0px;
-    border-bottom-width: 0px;
-    border-left-width: 0px;
-    font-size: 22px;
-    line-height: 30px;
-    color: #ffffff;
-    text-align: center;
+    background-color: transparent;
+    border-radius: 0px;
+    background-image: url('/common/menu/input_search_110.png');
 }
 
 .sw-body {
@@ -293,8 +279,8 @@
 }
 
 .sw-act-row {
-    width: 90%;
-    height: 56px;
+    width: 296px;
+    height: 52px;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
@@ -302,30 +288,19 @@
 }
 
 .sw-act-btn {
-    width: 44%;
+    width: 140px;
     height: 52px;
-    border-radius: 26px;
-    background-color: #262626;
-    border-top-width: 1px;
-    border-right-width: 1px;
-    border-bottom-width: 1px;
-    border-left-width: 1px;
-    border-top-color: #29ffffff;
-    border-right-color: #29ffffff;
-    border-bottom-color: #29ffffff;
-    border-left-color: #29ffffff;
-    font-size: 20px;
-    line-height: 28px;
-    color: #ffffff;
-    text-align: center;
+    background-color: transparent;
+    border-radius: 0px;
+    background-image: url('/common/menu/input_retry_140.png');
 }
 
-.sw-primary {
-    background-color: #0091ff;
-    border-top-width: 0px;
-    border-right-width: 0px;
-    border-bottom-width: 0px;
-    border-left-width: 0px;
+.sw-act-back {
+    width: 140px;
+    height: 52px;
+    background-color: transparent;
+    border-radius: 0px;
+    background-image: url('/common/menu/input_back_home_140.png');
 }
 
 .open-mask {
