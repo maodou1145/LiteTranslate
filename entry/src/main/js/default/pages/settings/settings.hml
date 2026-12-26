@@ -7,6 +7,8 @@
     </div>
 
     <list class="list" ref="list" on:swipe="handleSwipe" if="{{ isShow.Main }}" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
+
         <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
             <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
                 <text class="text-38px title-text st-hdr-title">设置</text>
@@ -101,6 +103,8 @@
     </list>
 
     <list class="list" ref="settings" if="{{ isShow.SearchSettings }}" on:swipe="handleSettingsSwipe" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
+
         <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
             <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
                 <text class="text-38px title-text st-hdr-title">搜索设置</text>
@@ -142,6 +146,8 @@
     </list>
 
     <list class="list" ref="theme" if="{{ isShow.Theme }}" on:swipe="handleThemeSwipe" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
+
         <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
             <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
                 <text class="text-38px title-text st-hdr-title">主题设置</text>

@@ -32,12 +32,14 @@ function compute(w, h) {
     var uiH = s[1];
     var topMargin = Math.round((H - uiH) / 2);
     var navTop = topMargin + uiH - 64;
+    var circular = !(H > W);
     return {
         screenWidth: W,
         screenHeight: H,
         uiWidth: uiW,
         uiHeight: uiH,
         topMargin: topMargin,
+        topPad: topMargin + 24 + (circular ? 30 : 0),
         leftMargin: Math.round((W - uiW) / 2),
         navTop: navTop,
         listH: navTop
@@ -145,8 +147,8 @@ var devui = {
                     } else if (shape === 'rect') {
                         size = pickRect(w, h);
                         ctx._devShape = 'rect';
-                    } else if (w && h && (w === h || w > h)) {
-                        /* 无 screenShape：w===h 或 w>h 视为圆屏 */
+                    } else if (w && h && (w === h || w > h || (w === 466 && h === 480) || (w === 454 && h === 480))) {
+                        /* 无 screenShape：w===h / w>h / 圆屏真机 466x480 误报 视为圆屏 */
                         size = pickCircular(w);
                         ctx._devShape = 'circle';
                     } else {
@@ -154,6 +156,7 @@ var devui = {
                         ctx._devShape = 'rect';
                     }
                     ctx.uiSizes = compute(size[0], size[1]);
+                    if (ctx._devShape === 'circle') { ctx.uiSizes.topPad = ctx.uiSizes.topMargin + 24 + 30; }
                     if (cb) { try { cb(ctx.uiSizes); } catch (e) {} }
                 },
                 fail: function () {
@@ -161,6 +164,7 @@ var devui = {
                     /* 拿不到 getInfo：方屏按 408×480，其余（含圆屏）按 466×466 兜底 */
                     var fs = ctx._devShape === 'rect' ? [408, 480] : [466, 466];
                     ctx.uiSizes = compute(fs[0], fs[1]);
+                    if (ctx._devShape !== 'rect') { ctx.uiSizes.topPad = ctx.uiSizes.topMargin + 24 + 30; }
                     if (cb) { try { cb(ctx.uiSizes); } catch (e) {} }
                 }
             });

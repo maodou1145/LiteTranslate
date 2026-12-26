@@ -20,7 +20,7 @@ export default {
         dialogText: '',
         dialogHasQr: false,
         dialogHasText: false,
-        uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
+        uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
     },
     onInit() {
         openanim.attachEnter(this);

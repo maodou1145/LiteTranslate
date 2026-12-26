@@ -200,7 +200,7 @@ export default {
         showDialog: false,
         totalCount: wordbook.length,
         moveY: -1,
-        uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
+        uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
     },
     onInit() {
         openanim.attachEnter(this);
