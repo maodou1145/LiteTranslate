@@ -90,10 +90,24 @@ export default {
             radius: 0
         },
         colorList: [{name:"纸色",value:"#ffe2cbad",checked:true,textColor:"#000000"},{name:"黑色",value:"#000000",checked:false,textColor:"#F1F3F5"},{name:"白色",value:"#F1F3F5",checked:false,textColor:"#000000"}],
-        themeIndex: 0
+        themeIndex: 0,
+        width: 408,
+        height: 480
     },
     onInit() {
         console.log('[LT] 结果页:初始化');
+        var that = this;
+        Device.getInfo({
+            success: function (d) {
+                var rect = (d.screenShape === 'rect') || (Number(d.screenHeight) > Number(d.screenWidth));
+                var w = Number(d.windowWidth) || Number(d.screenWidth) || (rect ? 408 : 466);
+                var h = Number(d.windowHeight) || Number(d.screenHeight) || (rect ? 480 : 466);
+                if (rect && (w > 450 || w < 360)) { w = 408; }
+                that.width = w;
+                that.height = h;
+            },
+            fail: function () {}
+        });
         this.getBackgroundSettings();
         this.getThemeType();
         common.getParams(this, () => {
