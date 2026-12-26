@@ -13,21 +13,26 @@
         </div>
 
         <div class="menu-card" style="width: {{barW}};" on:click="tap2">
+            <image class="icon-img" src="/common/menu/exam.png"></image>
+            <text class="card-label" style="width: {{labelW}};">考纲词库</text>
+        </div>
+
+        <div class="menu-card" style="width: {{barW}};" on:click="tap3">
             <image class="icon-img" src="/common/menu/wordbook.png"></image>
             <text class="card-label" style="width: {{labelW}};">单词笔记</text>
         </div>
 
-        <div class="menu-card" style="width: {{barW}};" on:click="tap3">
+        <div class="menu-card" style="width: {{barW}};" on:click="tap4">
             <image class="icon-img" src="/common/menu/history.png"></image>
             <text class="card-label" style="width: {{labelW}};">搜索历史</text>
         </div>
 
-        <div class="menu-card" style="width: {{barW}};" on:click="tap4">
+        <div class="menu-card" style="width: {{barW}};" on:click="tap5">
             <image class="icon-img" src="/common/menu/settings.png"></image>
             <text class="card-label" style="width: {{labelW}};">词典设置</text>
         </div>
 
-        <div class="menu-card" style="width: {{barW}};" on:click="tap5">
+        <div class="menu-card" style="width: {{barW}};" on:click="tap6">
             <image class="icon-img" src="/common/menu/about.png"></image>
             <text class="card-label" style="width: {{labelW}};">关于词典</text>
         </div>

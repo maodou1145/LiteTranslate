@@ -1,0 +1,181 @@
+.el-root {
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+}
+
+.el-page {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.el-top-gap {
+    width: 100%;
+    height: 9%;
+}
+
+.el-hdr {
+    height: 50px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.el-back-btn {
+    width: 52px;
+    height: 52px;
+    background-color: transparent;
+    border-radius: 0px;
+    background-image: url('/common/menu/input_back_52.png');
+}
+
+.el-hdr-title {
+    width: 64%;
+    height: 36px;
+    line-height: 36px;
+    font-size: 28px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.el-hdr-space {
+    width: 52px;
+    height: 50px;
+}
+
+.el-sub-bar {
+    height: 26px;
+    justify-content: center;
+    align-items: center;
+}
+
+.el-sub {
+    width: 96%;
+    height: 24px;
+    line-height: 24px;
+    font-size: 15px;
+    color: #b3b3b8;
+    text-align: center;
+}
+
+.el-gap {
+    width: 100%;
+    height: 1%;
+}
+
+.el-list-col {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.el-shader-top {
+    height: 5%;
+}
+
+.el-shader-bot {
+    height: 5%;
+}
+
+.el-list {
+    height: 90%;
+    background-color: transparent;
+}
+
+.el-top-pad {
+    width: 100%;
+    height: 4px;
+    background-color: transparent;
+}
+
+.el-pad-box {
+    width: 100%;
+    height: 100%;
+}
+
+.el-item {
+    width: 100%;
+    height: 62px;
+    background-color: transparent;
+    justify-content: center;
+    align-items: center;
+}
+
+.el-card {
+    width: 100%;
+    height: 54px;
+    border-radius: 27px;
+    background-color: #262626;
+    flex-direction: row;
+    align-items: center;
+}
+
+.el-card-pad {
+    width: 6%;
+    height: 10px;
+}
+
+.el-card-no {
+    width: 16%;
+    height: 28px;
+    line-height: 28px;
+    font-size: 17px;
+    color: #8c8c92;
+    text-align: left;
+}
+
+.el-card-word {
+    width: 62%;
+    height: 32px;
+    line-height: 32px;
+    font-size: 23px;
+    color: #ffffff;
+    text-align: left;
+    text-overflow: ellipsis;
+}
+
+.el-card-arrow {
+    width: 20px;
+    height: 20px;
+}
+
+.el-nav {
+    height: 50px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1%;
+}
+
+.el-nav-btn {
+    width: 31%;
+    height: 46px;
+    border-radius: 23px;
+    justify-content: center;
+    align-items: center;
+}
+
+.el-nav-txt {
+    width: 90%;
+    height: 28px;
+    line-height: 28px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.el-page-num {
+    width: 36%;
+    height: 30px;
+    line-height: 30px;
+    font-size: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.el-bot-gap {
+    width: 100%;
+    height: 1%;
+}

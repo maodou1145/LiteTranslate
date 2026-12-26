@@ -53,6 +53,7 @@ STOP = set('的地得了着和与或等使把被让叫给对向为于以及并�
 
 MAX_TERMS_A = 6       # 每个 A 库词最多提取 6 条中文词条（短语释义常有多义）
 MAX_TERMS_E = 4       # 每个 ECDICT 词最多提取 4 条
+MAX_TERMS_EXAM = 6    # 8 类考纲标签词最多提取 6 条（2026-12-26 考纲同步扩充）
 MAX_TERM_LEN = 10     # 中文词条最长字数（旧 6：把「有导游陪同的观光」这类 7~10 字短语全丢了）
 MAX_CAND = 8          # 每个前缀节点最多英文候选数
 MAX_TERMS_P = 1       # 每个 ECDICT 短语最多提取 1 条中文词条
@@ -206,7 +207,7 @@ def build_cn_tree(zip_path, outdir, max_cand=MAX_CAND, phrase_limit=-1, phrase_t
         tags = set((row.get('tag') or '').split())
         star = (row.get('oxford') or '').strip() == '1' or num(row.get('collins')) >= 1
         if (tags & TAGS) or star:
-            sel.append((w, tr, rk))
+            sel.append((w, tr, rk, 1 if (tags & TAGS) else 0))
     print('ECDICT 总行 %d，选中常用词 %d' % (total, len(sel)))
 
     cand_map = collections.defaultdict(list)   # 中文词条 -> [(word,pos,is_phrase,rank,src)]
@@ -230,12 +231,12 @@ def build_cn_tree(zip_path, outdir, max_cand=MAX_CAND, phrase_limit=-1, phrase_t
         add_word(r[0], r[3], is_phr, 'A', rk, MAX_TERMS_A)
 
     seen = set()
-    for (w, tr, rk) in sel:
+    for (w, tr, rk, is_exam) in sel:
         nk = normalize_key(key_clean(w))
         if nk in seen:
             continue
         seen.add(nk)
-        add_word(w, tr, False, 'E', rk, MAX_TERMS_E)
+        add_word(w, tr, False, 'E', rk, MAX_TERMS_EXAM if is_exam else MAX_TERMS_E)
 
     # ---- ECDICT 常用短语（apple tree / give up / look up ...）----
     #   ECDICT 的短语没有词频，用「组成词的平均词频」当常用度代理。

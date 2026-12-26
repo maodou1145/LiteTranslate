@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "zk",
+    "count": 1602,
+    "pages": 54,
+    "idxBytes": 478
+  },
+  {
+    "tag": "gk",
+    "count": 3677,
+    "pages": 123,
+    "idxBytes": 1171
+  },
+  {
+    "tag": "cet4",
+    "count": 3847,
+    "pages": 129,
+    "idxBytes": 1238
+  },
+  {
+    "tag": "cet6",
+    "count": 5407,
+    "pages": 181,
+    "idxBytes": 1760
+  },
+  {
+    "tag": "ky",
+    "count": 4801,
+    "pages": 161,
+    "idxBytes": 1558
+  },
+  {
+    "tag": "ielts",
+    "count": 5036,
+    "pages": 168,
+    "idxBytes": 1628
+  },
+  {
+    "tag": "toefl",
+    "count": 6969,
+    "pages": 233,
+    "idxBytes": 2281
+  },
+  {
+    "tag": "gre",
+    "count": 7504,
+    "pages": 251,
+    "idxBytes": 2460
+  }
+]

@@ -1,0 +1,47 @@
+<stack class="el-root" on:swipe="onSwipe">
+    <div class="el-page">
+        <div class="el-top-gap"></div>
+
+        <div class="el-hdr" style="width: {{hdrWPct}}%;">
+            <input class="el-back-btn" style="width: 52px; height: 52px;" grab:click="goBack"></input>
+            <text class="el-hdr-title">{{title}}</text>
+            <div class="el-hdr-space"></div>
+        </div>
+
+        <div class="el-sub-bar" style="width: {{barWPct}}%;">
+            <text class="el-sub">{{subText}}</text>
+        </div>
+
+        <div class="el-gap"></div>
+
+        <div class="el-list-col" style="width: {{barWPct}}%; height: {{listHPct}}%;">
+            <image class="el-shader-top" src="/common/menu/shader_top.png" style="width: {{listWPct}}%;"></image>
+            <list class="el-list" ref="wordList" style="width: {{listWPct}}%;">
+                <list-item class="el-top-pad">
+                    <div class="el-pad-box"></div>
+                </list-item>
+                <list-item for="{{words}}" class="el-item">
+                    <div class="el-card" grab:click="onPickWord($idx)">
+                        <div class="el-card-pad"></div>
+                        <text class="el-card-no">{{$item.no}}</text>
+                        <text class="el-card-word">{{$item.w}}</text>
+                        <image class="el-card-arrow" src="/common/right.png"></image>
+                    </div>
+                </list-item>
+            </list>
+            <image class="el-shader-bot" src="/common/menu/shader.png" style="width: {{listWPct}}%;"></image>
+        </div>
+
+        <div class="el-nav" style="width: {{barWPct}}%;">
+            <div class="el-nav-btn" style="background-color: {{prevBg}};" grab:click="prevPage">
+                <text class="el-nav-txt" style="color: {{prevColor}};">上一页</text>
+            </div>
+            <text class="el-page-num">{{pageNum}} / {{pageCount}}</text>
+            <div class="el-nav-btn" style="background-color: {{nextBg}};" grab:click="nextPage">
+                <text class="el-nav-txt" style="color: {{nextColor}};">下一页</text>
+            </div>
+        </div>
+
+        <div class="el-bot-gap"></div>
+    </div>
+</stack>

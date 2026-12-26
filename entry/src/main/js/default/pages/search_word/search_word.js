@@ -26,6 +26,7 @@ import openanim from '../../common/openanim.js';
 var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
 var DICT_EN_B_URI = 'internal://app/rawfile/dictv5/en_b';
 var DICT_CN_URI = 'internal://app/rawfile/dictv5/cn';
+var DICT_LEMMA_URI = 'internal://app/rawfile/lemma';
 
 var useExtDict = true;
 storage.get({
@@ -466,15 +467,11 @@ export default {
         };
         this._v5Timer = setTimeout(function () { finish(null); }, 12000);
         try {
-            var tryExt = function () {
-                if (!useExtDict) { finish(null); return; }
-                dictv5.lookup(DICT_EN_B_URI, that.searchWord, function (m2, k2, v2) {
-                    if (m2 && v2) { finish(v2); } else { finish(null); }
+            /* en 精确 -> en_b 精确(开关允许时) -> lemma 变形还原到原形再查完整词条 */
+            dictv5.lookupEnRaw(DICT_EN_URI, DICT_EN_B_URI, DICT_LEMMA_URI,
+                this.searchWord, useExtDict, function (val) {
+                    finish(val || null);
                 });
-            };
-            dictv5.lookup(DICT_EN_URI, this.searchWord, function (matched, key, value) {
-                if (matched && value) { finish(value); } else { tryExt(); }
-            });
         } catch (e) {
             finish(null);
         }
@@ -796,7 +793,7 @@ export default {
     deleteDir(uri) { file.rmdir({ uri: uri, recursive: true }); }
 }
 
-/* 按英文词查完整词条：A 库 -> B 库，4s 超时兜底 */
+/* 按英文词查完整词条：A 库 -> B 库 -> lemma 变形还原，6s 超时兜底 */
 function lookupFullEntry(word, cb) {
     var settled = false;
     var done = function (obj) {
@@ -805,15 +802,9 @@ function lookupFullEntry(word, cb) {
         cb(obj);
     };
     try {
-        dictv5.lookup(DICT_EN_URI, word, function (m, k, v) {
-            if (m && v) {
-                done(dictv5.parseEntry(v));
-                return;
-            }
-            dictv5.lookup(DICT_EN_B_URI, word, function (m2, k2, v2) {
-                done((m2 && v2) ? dictv5.parseEntry(v2) : null);
-            });
+        dictv5.lookupEnObj(DICT_EN_URI, DICT_EN_B_URI, DICT_LEMMA_URI, word, useExtDict, function (obj) {
+            done(obj || null);
         });
     } catch (e) { done(null); }
-    setTimeout(function () { done(null); }, 4000);
+    setTimeout(function () { done(null); }, 6000);
 }

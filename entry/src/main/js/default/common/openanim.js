@@ -16,10 +16,11 @@
 var ICONS = [
     { src: '/common/menu/search.png' },    /* 0 英文查词 */
     { src: '/common/menu/search.png' },    /* 1 中文反查 */
-    { src: '/common/menu/wordbook.png' },  /* 2 单词笔记 */
-    { src: '/common/menu/history.png' },   /* 3 搜索历史 */
-    { src: '/common/menu/settings.png' },  /* 4 词典设置 */
-    { src: '/common/menu/about.png' }      /* 5 关于词典 */
+    { src: '/common/menu/exam.png' },      /* 2 考纲词库 */
+    { src: '/common/menu/wordbook.png' },  /* 3 单词笔记 */
+    { src: '/common/menu/history.png' },   /* 4 搜索历史 */
+    { src: '/common/menu/settings.png' },  /* 5 词典设置 */
+    { src: '/common/menu/about.png' }      /* 6 关于词典 */
 ];
 
 function getInfo(idx) {

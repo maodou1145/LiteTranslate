@@ -52,7 +52,7 @@ export default {
         PAGE_GEN++;
         this._gen = PAGE_GEN;
         this._isRect = true;
-        this._minOffset = -140;
+        this._minOffset = -206;
         this._booted = false;
         this._moveDir = 0;
         this._moved = false;
@@ -61,11 +61,11 @@ export default {
          * 绝不从 $app 全局参数猜 openIdx —— 全局参数里可能残留上次跳转值导致假回程。*/
         var idx = RETURN_OPEN_IDX;
         RETURN_OPEN_IDX = -1;
-        if (idx >= 0 && idx < 6) {
+        if (idx >= 0 && idx < 7) {
             this.offsetY = RETURN_OFFSET_Y;
         }
 
-        if (idx >= 0 && idx < 6) {
+        if (idx >= 0 && idx < 7) {
             this.openIdx = idx;
             this.openAni = 1;
             this.startAni = 0;
@@ -103,7 +103,8 @@ export default {
         this.menuLeft = rect ? 0 : Math.floor((w - this.barW) / 2);
         this.labelW = this.barW - 96;
         this.iconLeft = this.menuLeft + 16;
-        this._minOffset = Math.min(0, h - 620);
+        /* 7 项菜单：首卡顶 96，第 7 卡底在 offset=0 时为 96+6*82+74=662 */
+        this._minOffset = rect ? Math.min(0, h - 686) : Math.min(0, h - 740);
         if (this.offsetY < this._minOffset) { this.offsetY = this._minOffset; }
         if (this.offsetY > 0) { this.offsetY = 0; }
         this.updateUI();
@@ -158,7 +159,7 @@ export default {
         this.listOpacity = Math.round(opOpen * opStart * 100) / 100;
         this.menuTop = Math.round(MENU_BASE_TOP + this.offsetY + 240 * this.startAni);
 
-        if (this.openIdx >= 0 && this.openIdx < 6) {
+        if (this.openIdx >= 0 && this.openIdx < 7) {
             var t = this.openAni;
             var bw = Math.round(ICON_SIZE + (this.width - ICON_SIZE) * t);
             var bh = Math.round(ICON_SIZE + (this.height - ICON_SIZE) * t);
@@ -304,8 +305,15 @@ export default {
             });
             return;
         }
-        var uris = ['', '', 'pages/wordbook/wordbook', 'pages/history/history', 'pages/settings/settings', 'pages/about/about'];
-        if (idx < 2 || idx > 5) { return; }
+        if (idx === 2) {
+            router.push({
+                uri: 'pages/exam_home/exam_home',
+                params: { openIdx: 2 }
+            });
+            return;
+        }
+        var uris = ['', '', '', 'pages/wordbook/wordbook', 'pages/history/history', 'pages/settings/settings', 'pages/about/about'];
+        if (idx < 3 || idx > 6) { return; }
         router.push({
             uri: uris[idx],
             params: { openIdx: idx }
@@ -322,6 +330,7 @@ export default {
     tap3() { this.openItem(3); },
     tap4() { this.openItem(4); },
     tap5() { this.openItem(5); },
+    tap6() { this.openItem(6); },
     noop() {},
 
     onswipe(e) {

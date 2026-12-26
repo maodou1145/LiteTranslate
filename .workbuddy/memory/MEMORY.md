@@ -6,11 +6,11 @@
 
 ## 工程与构建（DevEco 26.0.0.851 / API 26）
 - bundleName `com.yukino.dict.test`（签名时被 p7b 覆盖）；Ability 名 `default`。
-- 页面 10 个：index / home / search_word / show_word / wordbook / history / settings / about / keyboard_circle / keyboard_rect。
-- **主页（2026-12-25 NexusBox 风重写）**：非 `<list>`，div 灰卡（74px 高、间距 8px、`#3A3A3A`）靠 offsetY **无惯性** 1:1 平移；隐藏 slider `crownSlider` 接管表冠；方屏卡片顶满全宽408(left=0)，图标为 `common/menu/*.png` 透明底白线条（原版图标配色圆底已抠除，放大镜×2/书/文档/齿轮/i），路径须与 `common/openanim.js` `ICONS` 的 src 一致；过渡遮罩也用 `<image src={{openIconSrc}}>`（120→240px）。6 入口：0 英文查词、1 中文反查、2 笔记、3 历史、4 设置、5 关于。0/1 直达 `search_word` 一体候选搜索页（轻鸿风，点搜索框才跳键盘，done 带 `kwSubmit:'1'` 回填在下方弹候选列表，点候选进 show_word）。**联网翻译已彻底删除**（无 INTERNET 权限、无 netKw/fetch）。
+- 页面 12 个：index / home / search_word / show_word / wordbook / history / settings / about / keyboard_circle / keyboard_rect / exam_home / exam_list（后两个是 2026-12-26 新增考纲词库浏览页）。
+- **主页（2026-12-25 NexusBox 风重写）**：非 `<list>`，div 灰卡（74px 高、间距 8px、`#3A3A3A`）靠 offsetY **无惯性** 1:1 平移；隐藏 slider `crownSlider` 接管表冠；方屏卡片顶满全宽408(left=0)，图标为 `common/menu/*.png` 透明底白线条（原版图标配色圆底已抠除，放大镜×2/书/文档/齿轮/i），路径须与 `common/openanim.js` `ICONS` 的 src 一致；过渡遮罩也用 `<image src={{openIconSrc}}>`（120→240px）。7 入口：0 英文查词、1 中文反查、2 考纲词库、3 单词笔记、4 搜索历史、5 词典设置、6 关于词典。0/1 直达 `search_word` 一体候选搜索页（轻鸿风，点搜索框才跳键盘，done 带 `kwSubmit:'1'` 回填在下方弹候选列表，点候选进 show_word）。2 进 `exam_home`（8 类考纲分类）→ `exam_list`（按 `.idx` 每页 30 词浏览，点词进 show_word 详情）。**联网翻译已彻底删除**（无 INTERNET 权限、无 netKw/fetch）。
 - 键盘新增 `allowTypes` 面板白名单 + `wantType` 方向锁定（done 透传并 `$app.addAllParams`），空 allowTypes 兼容旧 4 面板循环。过渡：主页 `openAni` + 模块级 `RETURN_OPEN_IDX`（不回 `$app` 猜）回程缩回；6 个一级页用 `openanim.js` 去程遮罩（attachEnter 必须在 `common.clean()` 前）。
 - **路由铁律**：`common/router.js` 只在 params 非空时同步 `addAllParams`（空覆盖会冲掉 `common.writeMultiParams` 传的查询 result！）。
-- 词库：`rawfile/dictv5/en`（高考 A 库 11070）+ `en_b`（ECDICT 5 万）+ `dictv5/cn`（中文反查）+ `pinyinDictV5_20260416`。
+- 词库：`rawfile/dictv5/en`（高考 A 库 11070）+ `en_b`（109060 键，10.9 万+考纲补全，9.88MB）+ `dictv5/cn`（中文反查 94205 前缀键 2.8MB）+ `lemma/b0..b255.txt`（词形还原哈希桶 32435 条 565KB）+ `exam_lists/<tag>.txt|.idx`（8 类考纲词表分页索引）+ `pinyinDictV5_20260416`。生成器 `tools/gen_exam_vocab.py`（en_b 只加不减+补词性音标+lemma+词表）、`tools/gen_dict_cn.py`（cn）、`tools/gen_dict_v5.py`（en）。
 - 构建命令（必须 release，debug 不产 .bc）：
   `DEVECO_SDK_HOME="D:/DevEco Studio 26.0.0.851/DevEco Studio/sdk"`，PATH 加 `jbr/bin` 和 `tools/node`，
   `unset NODE_OPTIONS OHOS_BASE_SDK_HOME`，node 路径写 `D:/...` Windows 形式跑 `hvigorw.js --mode project -p product=default -p buildMode=release assembleApp --no-daemon`（勿接 head）。

@@ -1,0 +1,42 @@
+<stack class="eh-root" on:swipe="onSwipe">
+    <div class="eh-page">
+        <div class="eh-top-gap"></div>
+
+        <div class="eh-hdr" style="width: {{hdrWPct}}%;">
+            <input class="eh-back-btn" style="width: 52px; height: 52px;" grab:click="goHome"></input>
+            <text class="eh-hdr-title">考纲词库</text>
+            <div class="eh-hdr-space"></div>
+        </div>
+
+        <div class="eh-sub-bar" style="width: {{barWPct}}%;">
+            <text class="eh-sub">共 8 类词表 · 按词频从高到低</text>
+        </div>
+
+        <div class="eh-gap"></div>
+
+        <div class="eh-list-col" style="width: {{barWPct}}%; height: {{listHPct}}%;">
+            <image class="eh-shader-top" src="/common/menu/shader_top.png" style="width: {{listWPct}}%;"></image>
+            <list class="eh-list" ref="examList" style="width: {{listWPct}}%;">
+                <list-item class="eh-top-pad">
+                    <div class="eh-pad-box"></div>
+                </list-item>
+                <list-item for="{{exams}}" class="eh-item">
+                    <div class="eh-card" grab:click="onPickTag($idx)">
+                        <div class="eh-card-pad"></div>
+                        <text class="eh-card-title">{{$item.title}}</text>
+                        <text class="eh-card-count">{{$item.countText}}</text>
+                    </div>
+                </list-item>
+                <list-item class="eh-tail-pad">
+                    <div class="eh-pad-box"></div>
+                </list-item>
+            </list>
+            <image class="eh-shader-bot" src="/common/menu/shader.png" style="width: {{listWPct}}%;"></image>
+        </div>
+    </div>
+
+    <div show="{{openIdx>=0&&openAni<1}}" class="open-mask"
+         grab:click="openMaskNoop" grab:touchstart="openMaskNoop" grab:touchmove="openMaskNoop" grab:touchend="openMaskNoop">
+        <image src="{{openIconSrc}}" style="{{openIconImgStyle}}"></image>
+    </div>
+</stack>
