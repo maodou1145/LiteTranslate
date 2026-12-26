@@ -45,6 +45,7 @@ LEMMA_DIR = os.path.join(RAW, 'lemma')
 EXAM_LIST_DIR = os.path.join(RAW, 'exam_lists')
 
 DEFAULT_ZIP = r'H:\下载\ECDICT-master.zip'
+EXAMPLES_MAP = os.path.join(ROOT, 'tools', 'examples_map.json')
 EXAM_TAGS = ['zk', 'gk', 'cet4', 'cet6', 'ky', 'ielts', 'toefl', 'gre']
 EXAM_TAG_SET = set(EXAM_TAGS)
 LEMMA_BUCKETS = 256
@@ -115,11 +116,20 @@ def make_mean(tr):
     return s
 
 
-def make_val(word, row):
+def clean_ex(s):
+    s = str(s or '').replace('\r', ' ').replace('\n', ' ').replace('\t', ' ')
+    while '  ' in s:
+        s = s.replace('  ', ' ')
+    return clean(s)
+
+
+def make_val(word, row, example=None):
     ph = (row.get('phonetic') or '').strip()
     ph_s = ('[' + clean(ph) + ']') if ph else ''
+    ex = clean_ex(example.get('en', '')) if example else ''
+    tr = clean_ex(example.get('zh', '')) if example else ''
     return '|'.join(['A', clean(word), extract_pos(row.get('translation')), ph_s,
-                     make_mean(row.get('translation')), '', ''])
+                     make_mean(row.get('translation')), ex, tr])
 
 
 def from94(s):
@@ -189,6 +199,12 @@ def main():
     # 1. 读现有 en_b 全量键值（只加不减的基准）
     old_enb = read_existing_tree_kv(ENB_DIR)
     print('现有 en_b 键数：%d' % len(old_enb))
+
+    examples_map = {}
+    if os.path.isfile(EXAMPLES_MAP):
+        with io.open(EXAMPLES_MAP, encoding='utf-8') as fh:
+            examples_map = json.load(fh)
+        print('例句映射：%d 词（来自 examples_map.json）' % len(examples_map))
 
     best_row = {}              # nk -> (score, row) 全 ECDICT 最优行（给旧 en_b 补词性/音标）
     exam_rows = {}             # nk -> (score, display_word, row) 8 类考纲词条目
@@ -286,9 +302,34 @@ def main():
                 new_enb[nk] = '|'.join(parts)
                 patch_exam += 1
         else:
-            new_enb[nk] = make_val(disp_w, row)
+            new_enb[nk] = make_val(disp_w, row, examples_map.get(nk))
             add_exam += 1
     print('考纲新加入 en_b：%d 条，补充音标/词性：%d 条' % (add_exam, patch_exam))
+
+    # 给 en_b 里 ex 为空的词补 1 条例句（ex -> p[5]，tran -> p[6]）
+    fill_ex = 0
+    max_val_len = 0
+    for nk, raw in list(new_enb.items()):
+        parts = raw.split('|')
+        if len(parts) < 7:
+            continue
+        if (parts[5] or '').strip() or (parts[4] or '').strip() == '':
+            continue
+        exobj = examples_map.get(nk)
+        if not exobj:
+            continue
+        en = clean_ex(exobj.get('en', ''))
+        zh = clean_ex(exobj.get('zh', ''))
+        if not en or not zh:
+            continue
+        parts[5] = en
+        parts[6] = zh
+        new_enb[nk] = '|'.join(parts)
+        fill_ex += 1
+        vl = len(new_enb[nk].encode('utf-8'))
+        if vl > max_val_len:
+            max_val_len = vl
+    print('en_b 补例句：%d 条（补后最大取值约 %d B，上限 4096）' % (fill_ex, max_val_len))
 
     # 校验：旧键零丢失 + 8 类考纲单单词 100% 覆盖（en ∪ en_b）
     lost = [k for k in old_enb if k not in new_enb]

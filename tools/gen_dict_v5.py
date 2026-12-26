@@ -84,6 +84,21 @@ def clean(s):
     return s.strip()
 
 
+def clean_ex(s):
+    """例句字段专用：保留 '\\n' 分行（show_word 按 \\n 英中交替展示），去掉其它危险字符。"""
+    s = str(s or '')
+    s = s.replace(SEP_ENTRY, ' ').replace(SEP_OFFLEN, ' ')
+    s = s.replace('|', '｜').replace('\r', '\n').replace('\t', ' ')
+    lines = []
+    for ln in s.split('\n'):
+        ln = ln.strip()
+        while '  ' in ln:
+            ln = ln.replace('  ', ' ')
+        if ln:
+            lines.append(ln)
+    return '\n'.join(lines)
+
+
 def key_clean(s):
     """键：小写 + 去掉 V5 分隔符；非 BMP 字符（JS 会拆成两半）直接丢弃。"""
     out = []
@@ -268,7 +283,22 @@ def build_en():
                 break
         return rel
 
+    examples_map = {}
+    ep = os.path.join(ROOT, 'tools', 'examples_map.json')
+    if os.path.isfile(ep):
+        import json as _json
+        with io.open(ep, encoding='utf-8') as fh:
+            examples_map = _json.load(fh)
+        print('例句映射：%d 词' % len(examples_map))
+
+    def ex_split(s):
+        """A 库多句用全角 '；' 拼接 -> 改成 '\\n' 分行（show_word 按行英中交替展示）。"""
+        t = clean_ex(s)
+        segs = [x.strip() for x in t.replace('；', '\n').split('\n') if x.strip()]
+        return '\n'.join(segs[:2])
+
     pairs = []
+    a_fill_ex = 0
     for i, r in enumerate(a):
         w, part, phonetic, mean, ex, tran = r[0], r[1], r[2], r[3], r[4], r[5]
         if not phonetic:
@@ -276,9 +306,18 @@ def build_en():
         # ★ dic_b 实际是 dic_a 的「词+释义」简版（同样 11070 条、同样顺序），
         #   不是另一套短语库 ⇒ 关联短语必须按 **A 库顺序** 算，否则归一化合并后全丢。
         rel = collect_related(a, i, lambda x: x[0], lambda x: x[3], w.lower())
+        ex_s, tr_s = ex_split(ex), ex_split(tran)
+        if not ex_s:
+            exobj = examples_map.get(normalize_key(key_clean(w)))
+            if exobj:
+                ex_s = clean_ex(exobj.get('en', ''))
+                tr_s = clean_ex(exobj.get('zh', ''))
+                if ex_s:
+                    a_fill_ex += 1
         val = '|'.join(['A', clean(w), clean(part), clean(phonetic),
-                        clean(mean), clean(ex), clean(tran)] + rel)
+                        clean(mean), ex_s, tr_s] + rel)
         pairs.append((normalize_key(key_clean(w)), val))
+    print('A 库补例句 %d 条（原无例句从 examples_map 补）' % a_fill_ex)
 
     # B 库只补 A 库没有的键；其余被归一化合并（先到先得，A 库完整词条优先）
     for i, rec in enumerate(b):
