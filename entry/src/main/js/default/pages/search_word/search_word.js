@@ -176,7 +176,7 @@ export default {
         barWPct: 92,
         inputWPct: 70,
         btnWPct: 27,
-        frameHPct: 52,
+        bodyHPct: 58,
 
         headerTitle: '英文查词',
         placeholder: '输入英文单词',
@@ -267,15 +267,15 @@ export default {
     },
 
     applyPctLayout(rect) {
-        /* 容器尺寸全部百分比：父容器 width/height 100% + flex 居中，圆屏避开圆弧收窄 */
+        /* 外框容器百分比 + flex 居中；下方候选无外框，候选项固定 408px 宽居中顶满 */
         if (rect) {
             this.hdrWPct = 86;
             this.barWPct = 92;
-            this.frameHPct = 52;
+            this.bodyHPct = 58;
         } else {
             this.hdrWPct = 62;
             this.barWPct = 84;
-            this.frameHPct = 38.5;
+            this.bodyHPct = 60;
         }
         this.inputWPct = 70;
         this.btnWPct = 27;

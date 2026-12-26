@@ -25,11 +25,12 @@
 
         <div class="sw-gap2"></div>
 
-        <stack class="sw-cand-frame" style="width: {{barWPct}}%; height: {{frameHPct}}%;">
+        <!-- 无外层候选框：候选区直接铺在页面上，候选项 408px 宽由 flex 居中顶满 -->
+        <div class="sw-body" style="height: {{bodyHPct}}%;">
             <div if="{{showIdle}}" class="sw-state">
                 <image class="sw-idle-ic" src="/common/menu/search.png"></image>
                 <text class="sw-state-txt">{{idleTitle}}</text>
-                <text class="sw-state-sub">候选词会显示在这个框里</text>
+                <text class="sw-state-sub">候选词会直接显示在下方</text>
             </div>
 
             <div if="{{showLoading}}" class="sw-state">
@@ -53,7 +54,9 @@
                                 <text class="sw-item-title">{{$item.words}}</text>
                                 <text class="sw-item-sub">{{$item.sub}}</text>
                             </div>
-                            <image class="sw-item-arrow" src="/common/right.png"></image>
+                            <div class="sw-item-arrow-box">
+                                <image class="sw-item-arrow" src="/common/right.png"></image>
+                            </div>
                         </div>
                     </list-item>
                     <list-item class="sw-tail-pad">
@@ -75,7 +78,7 @@
                     </div>
                 </div>
             </div>
-        </stack>
+        </div>
     </div>
 
     <div show="{{openIdx>=0&&openAni<1}}" class="open-mask"

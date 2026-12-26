@@ -29,7 +29,7 @@
 
 .sw-gap2 {
     width: 100%;
-    height: 3%;
+    height: 1%;
 }
 
 .sw-hdr {
@@ -138,17 +138,11 @@
     text-align: center;
 }
 
-.sw-cand-frame {
-    border-radius: 26px;
-    background-color: #18ffffff;
-    border-top-width: 1px;
-    border-right-width: 1px;
-    border-bottom-width: 1px;
-    border-left-width: 1px;
-    border-top-color: #29ffffff;
-    border-right-color: #29ffffff;
-    border-bottom-color: #29ffffff;
-    border-left-color: #29ffffff;
+.sw-body {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
 }
 
 .sw-state {
@@ -207,30 +201,30 @@
 }
 
 .sw-list {
-    width: 100%;
-    height: 80%;
+    width: 408px;
+    height: 90%;
     background-color: transparent;
 }
 
 .sw-shader-top {
-    width: 100%;
-    height: 10%;
+    width: 408px;
+    height: 5%;
 }
 
 .sw-shader-bot {
-    width: 100%;
-    height: 10%;
+    width: 408px;
+    height: 5%;
 }
 
 .sw-top-pad {
     width: 100%;
-    height: 8px;
+    height: 4px;
     background-color: transparent;
 }
 
 .sw-tail-pad {
     width: 100%;
-    height: 20px;
+    height: 16px;
     background-color: transparent;
 }
 
@@ -240,37 +234,37 @@
 }
 
 .sw-item {
-    width: 100%;
-    height: 88px;
+    width: 408px;
+    height: 82px;
     background-color: transparent;
     justify-content: center;
     align-items: center;
 }
 
 .sw-item-inner {
-    width: 90%;
-    height: 80px;
-    border-radius: 40px;
-    background-color: #18ffffff;
+    width: 408px;
+    height: 76px;
+    border-radius: 20px;
+    background-color: #24ffffff;
     border-top-width: 1px;
     border-right-width: 1px;
     border-bottom-width: 1px;
     border-left-width: 1px;
-    border-top-color: #29ffffff;
-    border-right-color: #29ffffff;
-    border-bottom-color: #29ffffff;
-    border-left-color: #29ffffff;
+    border-top-color: #30ffffff;
+    border-right-color: #30ffffff;
+    border-bottom-color: #30ffffff;
+    border-left-color: #30ffffff;
     flex-direction: row;
     align-items: center;
 }
 
 .sw-item-pad {
-    width: 8%;
+    width: 6%;
     height: 10px;
 }
 
 .sw-item-txt-col {
-    width: 76%;
+    width: 80%;
     flex-direction: column;
     justify-content: center;
 }
@@ -295,10 +289,16 @@
     text-align: left;
 }
 
+.sw-item-arrow-box {
+    width: 14%;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
 .sw-item-arrow {
     width: 26px;
     height: 26px;
-    margin-left: 10px;
 }
 
 .sw-act-row {
