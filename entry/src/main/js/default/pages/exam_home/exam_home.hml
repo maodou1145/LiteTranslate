@@ -9,7 +9,7 @@
         </div>
 
         <div class="eh-sub-bar" style="width: {{barWPct}}%;">
-            <text class="eh-sub">共 8 类词表 · 按词频从高到低</text>
+            <text class="eh-sub">常考例文 + 8 类词表</text>
         </div>
 
         <div class="eh-gap"></div>
@@ -19,6 +19,13 @@
             <list class="eh-list" ref="examList" style="width: {{listWPct}}%;">
                 <list-item class="eh-top-pad">
                     <div class="eh-pad-box"></div>
+                </list-item>
+                <list-item class="eh-item">
+                    <div class="eh-card eh-card-special" grab:click="openSentences">
+                        <div class="eh-card-pad"></div>
+                        <text class="eh-card-title">常考例文</text>
+                        <text class="eh-card-count">{{sentenceCountText}}</text>
+                    </div>
                 </list-item>
                 <list-item for="{{exams}}" class="eh-item">
                     <div class="eh-card" grab:click="onPickTag($idx)">

@@ -1,0 +1,52 @@
+<stack class="es-root" on:swipe="onSwipe">
+    <div class="es-page">
+        <div class="es-top-gap"></div>
+
+        <div class="es-hdr" style="width: {{hdrWPct}}%;">
+            <input class="es-back-btn" style="width: 52px; height: 52px;" grab:click="goBack"></input>
+            <text class="es-hdr-title">常考例文</text>
+            <div class="es-hdr-space"></div>
+        </div>
+
+        <div class="es-sub-bar" style="width: {{barWPct}}%;">
+            <text class="es-sub">{{subText}}</text>
+        </div>
+
+        <div class="es-gap"></div>
+
+        <div class="es-list-col" style="width: {{barWPct}}%; height: {{listHPct}}%;">
+            <image class="es-shader-top" src="/common/menu/shader_top.png" style="width: {{listWPct}}%;"></image>
+            <list class="es-list" ref="sentList" style="width: {{listWPct}}%;">
+                <list-item class="es-top-pad">
+                    <div class="es-pad-box"></div>
+                </list-item>
+                <list-item for="{{items}}" class="es-item">
+                    <div class="es-card">
+                        <div class="es-card-head">
+                            <text class="es-kind" style="background-color: {{$item.kindBg}}; color: {{$item.kindColor}};">{{$item.kind}}</text>
+                            <text class="es-mark">{{$item.mark}}</text>
+                        </div>
+                        <text class="es-en">{{$item.en}}</text>
+                        <text class="es-zh">{{$item.zh}}</text>
+                    </div>
+                </list-item>
+                <list-item class="es-tail-pad">
+                    <div class="es-pad-box"></div>
+                </list-item>
+            </list>
+            <image class="es-shader-bot" src="/common/menu/shader.png" style="width: {{listWPct}}%;"></image>
+        </div>
+
+        <div class="es-nav" style="width: {{barWPct}}%;">
+            <div class="es-nav-btn" style="background-color: {{prevBg}};" grab:click="prevPage">
+                <text class="es-nav-txt" style="color: {{prevColor}};">上一页</text>
+            </div>
+            <text class="es-page-num">{{pageNum}} / {{pageCount}}</text>
+            <div class="es-nav-btn" style="background-color: {{nextBg}};" grab:click="nextPage">
+                <text class="es-nav-txt" style="color: {{nextColor}};">下一页</text>
+            </div>
+        </div>
+
+        <div class="es-bot-gap"></div>
+    </div>
+</stack>

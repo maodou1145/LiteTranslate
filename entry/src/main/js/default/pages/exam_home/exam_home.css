@@ -127,6 +127,14 @@
     align-items: center;
 }
 
+.eh-card-special {
+    background-color: #1f4a7a;
+    border-top-color: #4a8ad4;
+    border-right-color: #4a8ad4;
+    border-bottom-color: #4a8ad4;
+    border-left-color: #4a8ad4;
+}
+
 .eh-card-pad {
     width: 8%;
     height: 10px;

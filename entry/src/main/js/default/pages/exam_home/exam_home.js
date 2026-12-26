@@ -22,6 +22,7 @@ export default {
         listWPct: 92,
         listHPct: 66,
         exams: EXAMS,
+        sentenceCountText: '1664 条真题教材句',
 
         /* 去程过渡遮罩（与主页 openIdx=2 衔接） */
         openIdx: -1,
@@ -87,6 +88,14 @@ export default {
     },
 
     openMaskNoop() {},
+
+    openSentences() {
+        crown.off(this, 'examList');
+        router.push({
+            uri: 'pages/exam_sentences/exam_sentences',
+            params: { tag: 'all', title: '常考例文', total: 1664 }
+        });
+    },
 
     onPickTag(idx) {
         var item = this.exams[idx];

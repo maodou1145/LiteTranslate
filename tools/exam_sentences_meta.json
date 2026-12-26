@@ -1,0 +1,65 @@
+[
+  {
+    "tag": "all",
+    "count": 1664,
+    "pages": 84,
+    "bytes": 221378,
+    "idxBytes": 963
+  },
+  {
+    "tag": "zk",
+    "count": 308,
+    "pages": 16,
+    "bytes": 35763,
+    "idxBytes": 167
+  },
+  {
+    "tag": "gk",
+    "count": 772,
+    "pages": 39,
+    "bytes": 92288,
+    "idxBytes": 422
+  },
+  {
+    "tag": "cet4",
+    "count": 701,
+    "pages": 36,
+    "bytes": 85597,
+    "idxBytes": 388
+  },
+  {
+    "tag": "cet6",
+    "count": 697,
+    "pages": 35,
+    "bytes": 85496,
+    "idxBytes": 378
+  },
+  {
+    "tag": "ky",
+    "count": 709,
+    "pages": 36,
+    "bytes": 86261,
+    "idxBytes": 388
+  },
+  {
+    "tag": "ielts",
+    "count": 514,
+    "pages": 26,
+    "bytes": 62373,
+    "idxBytes": 278
+  },
+  {
+    "tag": "toefl",
+    "count": 546,
+    "pages": 28,
+    "bytes": 68095,
+    "idxBytes": 300
+  },
+  {
+    "tag": "gre",
+    "count": 204,
+    "pages": 11,
+    "bytes": 25312,
+    "idxBytes": 112
+  }
+]
