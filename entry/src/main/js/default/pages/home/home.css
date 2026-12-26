@@ -9,7 +9,7 @@
     background-color: #000000;
 }
 
-/* 全屏背景图（/common/background.png），压在菜单与遮罩之下，圆屏黑底兜底不露边 */
+/* 全屏背景图，压在菜单与遮罩之下，圆屏黑底兜底不露边 */
 .home-bg {
     left: 0;
     top: 0;
