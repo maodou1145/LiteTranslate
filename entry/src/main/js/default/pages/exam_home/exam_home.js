@@ -18,7 +18,6 @@ var EXAMS = [
 export default {
     data: {
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
-        timeBatteryStr: '',
         exams: EXAMS,
         sentenceCountText: '1664 条',
 
@@ -36,7 +35,6 @@ export default {
 
     onShow() {
         openanim.playEnter(this);
-        devui.show(this);
         this.armCrown();
         var self = this;
         if (this._armTimer) { clearTimeout(this._armTimer); }
@@ -47,7 +45,6 @@ export default {
         if (this._armTimer) { clearTimeout(this._armTimer); this._armTimer = null; }
         crown.off(this, 'examList');
         openanim.stop(this);
-        devui.hide(this);
     },
 
     onDestroy() {

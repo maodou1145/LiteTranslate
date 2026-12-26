@@ -77,7 +77,6 @@ export default {
         totalCount: history.length,
         moveY: -1,
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
-        timeBatteryStr: ''
     },
     onInit() {
         openanim.attachEnter(this);
@@ -94,7 +93,6 @@ export default {
     openMaskNoop() {},
     onShow() {
         this.rotation("list", true);
-        devui.show(this);
         if (this.moveY !== -1) {
             if (this.$refs.list.scrollBy) {
                 this.$refs.list.scrollBy({
@@ -107,7 +105,6 @@ export default {
     onHide() {
         openanim.stop(this);
         this.rotation("list", false);
-        devui.hide(this);
     },
     onDestroy() {
         openanim.stop(this);

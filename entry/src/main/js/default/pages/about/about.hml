@@ -5,10 +5,6 @@
         <text class="wait-text">加载中，请稍候</text>
     </div>
     <list class="list" ref="list" if="{{ isShow }}" on:swipe="handleSwipe" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
-        <list-item class="timeBatteryWrapper" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topMargin + 24}}px;">
-            <text class="text-30px timeBatteryStr">{{timeBatteryStr}}</text>
-        </list-item>
-
         <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
             <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
                 <text class="text-38px title-text ab-hdr-title">关于</text>

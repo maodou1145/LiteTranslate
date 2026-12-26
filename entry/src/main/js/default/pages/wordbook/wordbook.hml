@@ -2,10 +2,6 @@
     <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
     <!-- 一级：词性分组列表 -->
     <list class="list" ref="listPos" if="{{ !showWord }}" on:swipe="touchmove" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
-        <list-item class="timeBatteryWrapper" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topMargin + 24}}px;">
-            <text class="text-30px timeBatteryStr">{{timeBatteryStr}}</text>
-        </list-item>
-
         <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
             <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
                 <text class="text-38px title-text wb-hdr-title">单词笔记</text>
@@ -43,10 +39,6 @@
 
     <!-- 二级：当前词性下的单词列表 -->
     <list class="list" ref="listWord" if="{{ showWord }}" on:swipe="touchmove" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
-        <list-item class="timeBatteryWrapper" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topMargin + 24}}px;">
-            <text class="text-30px timeBatteryStr">{{timeBatteryStr}}</text>
-        </list-item>
-
         <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
             <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
                 <text class="text-38px title-text wb-hdr-title">{{ currentPos }}</text>

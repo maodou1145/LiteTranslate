@@ -201,7 +201,6 @@ export default {
         totalCount: wordbook.length,
         moveY: -1,
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
-        timeBatteryStr: ''
     },
     onInit() {
         openanim.attachEnter(this);
@@ -224,7 +223,6 @@ export default {
     },
     onShow() {
         this.rotation(this.listRef(), true);
-        devui.show(this);
         if (this.showWord && this.moveY !== -1) {
             if (this.$refs.listWord.scrollBy) {
                 this.$refs.listWord.scrollBy({
@@ -237,7 +235,6 @@ export default {
     onHide() {
         openanim.stop(this);
         this.rotation(this.listRef(), false);
-        devui.hide(this);
     },
     onDestroy() {
         openanim.stop(this);

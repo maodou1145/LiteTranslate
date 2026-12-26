@@ -75,7 +75,6 @@ export default {
         themeIndex: 0,
         isGt4: false,
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
-        timeBatteryStr: ''
     },
     onInit() {
         openanim.attachEnter(this);
@@ -169,12 +168,10 @@ export default {
         /* ★ 2026-11-15：原来会判断「是否从 search_keyboard 页回来」再直接进搜索设置。
          *   那个页面已经删除（config 里也没有、无人跳转），分支永远不成立，直接走列表。*/
         this.rotation(_ref.list, true);
-        devui.show(this);
         openanim.playEnter(this);
     },
     onHide() {
         openanim.stop(this);
-        devui.hide(this);
         crown.offAll(this, ['list', 'settings', 'theme', 'chineseCount', 'historyCount']);
     },
     onDestroy() {

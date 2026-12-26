@@ -21,7 +21,6 @@ export default {
         dialogHasQr: false,
         dialogHasText: false,
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
-        timeBatteryStr: ''
     },
     onInit() {
         openanim.attachEnter(this);
@@ -35,7 +34,6 @@ export default {
     openMaskNoop() {},
     onShow() {
         var self = this;
-        devui.show(this);
         setTimeout(function () {
             self.isShow = true;
             self.rotation(true);
@@ -44,7 +42,6 @@ export default {
     },
     onHide() {
         openanim.stop(this);
-        devui.hide(this);
         crown.off(this, 'list');
     },
     onDestroy() {

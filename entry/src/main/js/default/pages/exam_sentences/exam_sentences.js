@@ -88,7 +88,6 @@ export default {
         nextColor: '#ffffff',
 
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
-        timeBatteryStr: ''
     },
 
     onInit() {
@@ -133,13 +132,11 @@ export default {
     },
 
     onShow() {
-        devui.show(this);
         this.armCrownLater(100);
     },
 
     onHide() {
         crown.off(this, 'sentList');
-        devui.hide(this);
     },
 
     onDestroy() {
@@ -286,13 +283,23 @@ export default {
         this.later(function () { done(''); }, 4500);
     },
 
+    scrollTop() {
+        try {
+            if (this.$refs.sentList && this.$refs.sentList.scrollTo) {
+                this.$refs.sentList.scrollTo({ index: 0 });
+            }
+        } catch (e) {}
+    },
+
     prevPage() {
         if (this._pageLoading || this.pageIndex <= 0) { return; }
+        this.scrollTop();
         this.loadPage(this.pageIndex - 1);
     },
 
     nextPage() {
         if (this._pageLoading || this.pageIndex >= this.pageCount - 1) { return; }
+        this.scrollTop();
         this.loadPage(this.pageIndex + 1);
     },
 

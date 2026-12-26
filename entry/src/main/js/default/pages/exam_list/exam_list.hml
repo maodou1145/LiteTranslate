@@ -1,10 +1,6 @@
 <stack style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;" on:swipe="onSwipe">
     <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
-    <list class="el-list" ref="wordList" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.listH}}px;">
-        <list-item class="timeBatteryWrapper" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topMargin + 24}}px;">
-            <text class="text-30px timeBatteryStr">{{timeBatteryStr}}</text>
-        </list-item>
-
+    <list class="el-list" ref="wordList" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
         <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
             <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
                 <text class="text-38px title-text el-hdr-title">{{title}}</text>
@@ -27,16 +23,20 @@
             </div>
         </list-item>
 
-        <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
-    </list>
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
 
-    <div class="el-nav" style="top: {{uiSizes.navTop}}px; left: {{uiSizes.leftMargin}}px; width: {{uiSizes.uiWidth}}px;">
-        <div class="el-nav-btn" style="background-color: {{prevBg}};" on:click="prevPage">
-            <text class="el-nav-txt" style="color: {{prevColor}};">上一页</text>
-        </div>
-        <text class="el-page-num">{{pageNum}} / {{pageCount}}</text>
-        <div class="el-nav-btn" style="background-color: {{nextBg}};" on:click="nextPage">
-            <text class="el-nav-txt" style="color: {{nextColor}};">下一页</text>
-        </div>
-    </div>
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 84px; justify-content: center; background-color: transparent;">
+            <div class="el-nav" style="width: {{uiSizes.uiWidth}}px;">
+                <div class="el-nav-btn" style="background-color: {{prevBg}};" on:click="prevPage">
+                    <text class="el-nav-txt" style="color: {{prevColor}};">上一页</text>
+                </div>
+                <text class="el-page-num">{{pageNum}} / {{pageCount}}</text>
+                <div class="el-nav-btn" style="background-color: {{nextBg}};" on:click="nextPage">
+                    <text class="el-nav-txt" style="color: {{nextColor}};">下一页</text>
+                </div>
+            </div>
+        </list-item>
+
+        <list-item style="width: 0px; height: 24px; background-color: transparent;"></list-item>
+    </list>
 </stack>
