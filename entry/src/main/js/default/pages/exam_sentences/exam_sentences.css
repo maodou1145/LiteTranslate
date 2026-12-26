@@ -1,114 +1,24 @@
-.es-root {
-    width: 100%;
-    height: 100%;
-    background-color: #101011;
-}
+@import "../../common/devdemo.css";
 
-.es-page {
-    width: 100%;
-    height: 100%;
-    flex-direction: column;
-    align-items: center;
-    justify-content: flex-start;
-}
-
-.es-top-gap {
-    width: 100%;
-    height: 9%;
-}
-
-.es-hdr {
-    height: 50px;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.es-back-btn {
-    width: 52px;
-    height: 52px;
+.es-list {
     background-color: transparent;
-    border-radius: 0px;
-    background-image: url('/common/menu/input_back_52.png');
 }
 
 .es-hdr-title {
-    width: 64%;
-    height: 36px;
-    line-height: 36px;
-    font-size: 28px;
-    color: #ffffff;
-    text-align: center;
-}
-
-.es-hdr-space {
-    width: 52px;
-    height: 50px;
-}
-
-.es-sub-bar {
-    height: 26px;
-    justify-content: center;
-    align-items: center;
+    width: 240px;
+    text-align: left;
 }
 
 .es-sub {
-    width: 96%;
-    height: 24px;
-    line-height: 24px;
-    font-size: 15px;
-    color: #b3b3b8;
+    width: 310px;
     text-align: center;
 }
 
-.es-gap {
-    width: 100%;
-    height: 1%;
-}
-
-.es-list-col {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-}
-
-.es-list {
-    height: 100%;
-    background-color: transparent;
-}
-
-.es-top-pad {
-    width: 100%;
-    height: 4px;
-    background-color: transparent;
-}
-
-.es-tail-pad {
-    width: 100%;
-    height: 12px;
-    background-color: transparent;
-}
-
-.es-pad-box {
-    width: 100%;
-    height: 100%;
-}
-
-.es-item {
-    width: 100%;
-    height: 112px;
-    background-color: transparent;
-    justify-content: center;
-    align-items: center;
-}
-
 .es-card {
-    width: 100%;
-    height: 104px;
-    border-radius: 22px;
-    background-color: #26ffffff;
+    border-radius: 24px;
+    background-color: #22ffffff;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: flex-start;
 }
 
@@ -117,33 +27,34 @@
     height: 26px;
     flex-direction: row;
     align-items: center;
-    margin-top: 6px;
+    margin-top: 8px;
 }
 
 .es-kind {
-    width: 52px;
-    height: 22px;
-    line-height: 22px;
-    font-size: 14px;
+    width: 56px;
+    height: 24px;
+    line-height: 24px;
+    font-size: 16px;
     text-align: center;
-    border-radius: 11px;
+    border-radius: 12px;
     margin-left: 12px;
 }
 
 .es-mark {
-    width: 60%;
-    height: 22px;
-    line-height: 22px;
-    font-size: 14px;
-    color: #8c8c92;
-    margin-left: 10px;
+    width: 200px;
+    height: 24px;
+    line-height: 24px;
+    font-size: 16px;
+    color: #80ffffff;
+    margin-left: 8px;
     text-align: left;
+    text-overflow: ellipsis;
 }
 
 .es-en {
-    width: 92%;
-    font-size: 17px;
-    line-height: 22px;
+    width: 312px;
+    font-size: 22px;
+    line-height: 28px;
     color: #ffffff;
     margin-left: 12px;
     margin-top: 4px;
@@ -151,49 +62,44 @@
 }
 
 .es-zh {
-    width: 92%;
-    font-size: 15px;
-    line-height: 20px;
-    color: #b3b3b8;
+    width: 312px;
+    font-size: 20px;
+    line-height: 26px;
+    color: #b3ffffff;
     margin-left: 12px;
-    margin-top: 3px;
+    margin-top: 2px;
     text-overflow: ellipsis;
 }
 
 .es-nav {
-    height: 50px;
+    height: 64px;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    margin-top: 1%;
+    background-color: transparent;
 }
 
 .es-nav-btn {
-    width: 31%;
-    height: 46px;
-    border-radius: 23px;
+    width: 104px;
+    height: 64px;
+    border-radius: 32px;
     justify-content: center;
     align-items: center;
 }
 
 .es-nav-txt {
-    width: 90%;
-    height: 28px;
-    line-height: 28px;
-    font-size: 20px;
+    width: 92px;
+    height: 34px;
+    line-height: 34px;
+    font-size: 26px;
     text-align: center;
 }
 
 .es-page-num {
-    width: 36%;
-    height: 30px;
-    line-height: 30px;
-    font-size: 20px;
+    width: 110px;
+    height: 34px;
+    line-height: 34px;
+    font-size: 26px;
     color: #ffffff;
     text-align: center;
-}
-
-.es-bot-gap {
-    width: 100%;
-    height: 1%;
 }

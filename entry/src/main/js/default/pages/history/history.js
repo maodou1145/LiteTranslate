@@ -4,6 +4,7 @@ import storage from '@system.storage';
 import common from '../../common/common.js';
 import crown from '../../common/crown.js';
 import openanim from '../../common/openanim.js';
+import devui from '../../common/devui.js';
 
 let working_uri = "internal://app/history";
 let history = [];
@@ -75,14 +76,12 @@ export default {
         historyCount: 30,
         totalCount: history.length,
         moveY: -1,
-        RounderBackgroundValue: {
-            background: "transparent",
-            radius: 0
-        }
+        uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
+        timeBatteryStr: ''
     },
     onInit() {
         openanim.attachEnter(this);
-        this.getBackgroundSettings();
+        devui.attach(this);
         common.clean();
         storage.get({
             key: 'historyCount',
@@ -92,21 +91,10 @@ export default {
             }
         });
     },
-    getBackgroundSettings() {
-        storage.get({
-            key: 'RounderBackground',
-            default: '0',
-            success: (data) => {
-                if (data == '1') {
-                    this.RounderBackgroundValue.background = "rgb(36,36,36)";
-                    this.RounderBackgroundValue.radius = 75;
-                }
-            }
-        });
-    },
     openMaskNoop() {},
     onShow() {
         this.rotation("list", true);
+        devui.show(this);
         if (this.moveY !== -1) {
             if (this.$refs.list.scrollBy) {
                 this.$refs.list.scrollBy({
@@ -119,10 +107,22 @@ export default {
     onHide() {
         openanim.stop(this);
         this.rotation("list", false);
+        devui.hide(this);
     },
     onDestroy() {
         openanim.stop(this);
+        devui.destroy(this);
         history = null;
+    },
+    goHome() {
+        this.rotation("list", false);
+        var last = '';
+        try { last = router.getLastUri() || ''; } catch (e) {}
+        if (last.indexOf('home') !== -1) {
+            router.back();
+        } else {
+            router.replace({ uri: 'pages/home/home' });
+        }
     },
     showdetails(index, event) {
         var offset = -1;
@@ -130,7 +130,7 @@ export default {
             if (event.globalY < 160) offset += 1;
             if (event.globalY > 320) offset -= 1;
         }
-        let moveY = ((index + offset) * 160) + 100;
+        let moveY = ((index + offset) * 88) + 124;
         var isChinese = this.content[index].preview !== undefined;
         common.writeMultiParams({
             result: this.content[index],

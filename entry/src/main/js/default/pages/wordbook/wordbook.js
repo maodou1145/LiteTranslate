@@ -4,6 +4,7 @@ import common from '../../common/common.js';
 import storage from '@system.storage';
 import crown from '../../common/crown.js';
 import openanim from '../../common/openanim.js';
+import devui from '../../common/devui.js';
 
 let working_uri = "internal://app/wordbook";
 let wordbook = [];          // list.json 原始条目 [词,[首,次],type]
@@ -199,34 +200,31 @@ export default {
         showDialog: false,
         totalCount: wordbook.length,
         moveY: -1,
-        RounderBackgroundValue: {
-            background: "transparent",
-            radius: 0
-        },
+        uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
+        timeBatteryStr: ''
     },
     onInit() {
         openanim.attachEnter(this);
-        this.getBackgroundSettings();
+        devui.attach(this);
         common.clean();
-    },
-    getBackgroundSettings() {
-        storage.get({
-            key: 'RounderBackground',
-            default: '0',
-            success: (data) => {
-                if (data == '1') {
-                    this.RounderBackgroundValue.background = "rgb(36,36,36)";
-                    this.RounderBackgroundValue.radius = 75;
-                }
-            }
-        });
     },
     listRef() {
         return this.showWord ? 'listWord' : 'listPos';
     },
     openMaskNoop() {},
+    goHome() {
+        this.rotation('listPos', false);
+        var last = '';
+        try { last = router.getLastUri() || ''; } catch (e) {}
+        if (last.indexOf('home') !== -1) {
+            router.back();
+        } else {
+            router.replace({ uri: 'pages/home/home' });
+        }
+    },
     onShow() {
         this.rotation(this.listRef(), true);
+        devui.show(this);
         if (this.showWord && this.moveY !== -1) {
             if (this.$refs.listWord.scrollBy) {
                 this.$refs.listWord.scrollBy({
@@ -239,9 +237,11 @@ export default {
     onHide() {
         openanim.stop(this);
         this.rotation(this.listRef(), false);
+        devui.hide(this);
     },
     onDestroy() {
         openanim.stop(this);
+        devui.destroy(this);
         wordbook = null;
         all_notes = null;
         groups = null;
@@ -282,7 +282,7 @@ export default {
         }
         var note = this.groupWords[index];
         if (!note) return;
-        let moveY = ((index + offset) * 160) + 100;
+        let moveY = ((index + offset) * 88) + 124;
         common.writeMultiParams({
             result: note,
             searchType: note.type,

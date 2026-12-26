@@ -1,68 +1,104 @@
-<stack class="list">
+<stack style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;">
+    <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
     <!-- 一级：词性分组列表 -->
-    <div class="list" if="{{ !showWord }}">
-        <list class="list" ref="listPos" on:swipe="touchmove">
-            <list-item class="title-item">
-                <div class="title-item">
-                    <text class="title">单词笔记</text>
-                    <text class="title-tips">共{{ totalCount }}条</text>
+    <list class="list" ref="listPos" if="{{ !showWord }}" on:swipe="touchmove" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
+        <list-item class="timeBatteryWrapper" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topMargin + 24}}px;">
+            <text class="text-30px timeBatteryStr">{{timeBatteryStr}}</text>
+        </list-item>
+
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
+            <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
+                <text class="text-38px title-text wb-hdr-title">单词笔记</text>
+                <div on:click="goHome" class="roundBtn" style="left: {{uiSizes.uiWidth - 72}}px;">
+                    <image style="width: 44px; height: 44px;" src="/common/chevron_left-44px.png"></image>
                 </div>
-            </list-item>
-            <list-item class="item" for="{{ groups }}" grab:click="enterPos($idx)">
-                <div class="item background"
-                     style="background-color: {{ RounderBackgroundValue.background }};
-                            border-radius: {{ RounderBackgroundValue.radius }};">
-                    <text class="word">{{ $item.header }}</text>
-                    <text class="part_mean">{{ $item.count }} 词</text>
+            </stack>
+        </list-item>
+
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 40px; justify-content: center; background-color: transparent;">
+            <text class="text-30px text-gray wb-sub">共{{ totalCount }}条</text>
+        </list-item>
+
+        <list-item class="wb-item" for="{{ groups }}" on:click="enterPos($idx)">
+            <div class="wb-card" style="width: {{uiSizes.uiWidth}}px;">
+                <div class="wb-row">
+                    <text class="wb-word">{{ $item.header }}</text>
+                    <div class="wb-right">
+                        <text class="wb-count">{{ $item.count }} 词</text>
+                        <image class="wb-arrow" src="/common/chevron_right-30px-translucent.png"></image>
+                    </div>
                 </div>
-            </list-item>
-            <list-item class="empty-item" if="{{ totalCount === 0 }}">
-                <div class="empty-item">
-                    <image src="/common/noresult.png" class="no_result"></image>
-                    <text>还未收藏单词噢</text>
-                </div>
-            </list-item>
-            <list-item class="item" if="{{ !(totalCount === 0) }}" style="height: 80px;"></list-item>
-        </list>
-    </div>
+            </div>
+        </list-item>
+
+        <list-item if="{{ totalCount === 0 }}" style="width: {{uiSizes.screenWidth}}px; height: 240px; justify-content: center; background-color: transparent;">
+            <div class="wb-empty">
+                <image src="/common/noresult.png" class="no_result"></image>
+                <text class="wb-empty-txt">还未收藏单词噢</text>
+            </div>
+        </list-item>
+
+        <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
+    </list>
+
     <!-- 二级：当前词性下的单词列表 -->
-    <div class="list" if="{{ showWord }}">
-        <list class="list" ref="listWord" on:swipe="touchmove">
-            <list-item class="title-item">
-                <div class="title-item">
-                    <text class="title" @click="backToPos">◀ {{ currentPos }}</text>
-                    <text class="title-tips">共{{ groupWords.length }}条</text>
+    <list class="list" ref="listWord" if="{{ showWord }}" on:swipe="touchmove" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
+        <list-item class="timeBatteryWrapper" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topMargin + 24}}px;">
+            <text class="text-30px timeBatteryStr">{{timeBatteryStr}}</text>
+        </list-item>
+
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
+            <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
+                <text class="text-38px title-text wb-hdr-title">{{ currentPos }}</text>
+                <div on:click="backToPos" class="roundBtn" style="left: {{uiSizes.uiWidth - 72}}px;">
+                    <image style="width: 44px; height: 44px;" src="/common/chevron_left-44px.png"></image>
                 </div>
-            </list-item>
-            <list-item class="item" for="{{ groupWords }}" grab:click="showdetails($idx)" grab:longpress="handleDelete($idx)">
-                <div class="item background"
-                     style="background-color: {{ RounderBackgroundValue.background }};
-                            border-radius: {{ RounderBackgroundValue.radius }};">
-                    <text class="word">{{ $item.words }}</text>
-                    <text class="part_mean">{{ $item.showMean }}</text>
+            </stack>
+        </list-item>
+
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 40px; justify-content: center; background-color: transparent;">
+            <text class="text-30px text-gray wb-sub">共{{ groupWords.length }}条</text>
+        </list-item>
+
+        <list-item class="wb-item" for="{{ groupWords }}" on:click="showdetails($idx)" on:longpress="handleDelete($idx)">
+            <div class="wb-card" style="width: {{uiSizes.uiWidth}}px;">
+                <div class="wb-row">
+                    <text class="wb-word">{{ $item.words }}</text>
+                    <div class="wb-right">
+                        <text class="wb-count wb-mean">{{ $item.showMean }}</text>
+                        <image class="wb-arrow" src="/common/chevron_right-30px-translucent.png"></image>
+                    </div>
                 </div>
-            </list-item>
-            <list-item class="empty-item" if="{{ groupWords.length === 0 }}">
-                <div class="empty-item">
-                    <text>该词性暂无单词</text>
-                </div>
-            </list-item>
-            <list-item class="item" if="{{ !(groupWords.length === 0) }}" style="height: 80px;"></list-item>
-        </list>
-    </div>
+            </div>
+        </list-item>
+
+        <list-item if="{{ groupWords.length === 0 }}" style="width: {{uiSizes.screenWidth}}px; height: 200px; justify-content: center; background-color: transparent;">
+            <div class="wb-empty">
+                <text class="wb-empty-txt">该词性暂无单词</text>
+            </div>
+        </list-item>
+
+        <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
+    </list>
+
     <!-- 删除确认对话框 -->
-    <div class="dialog-root-container" grab:click="dialogClick" grab:swipe="dialogSwipe" if="{{ showDialog }}">
-        <div class="dialog-container" grab:click="doNotPropagation">
+    <div class="dialog-root-container" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;" on:click="dialogClick" on:swipe="dialogSwipe" if="{{ showDialog }}">
+        <div class="dialog-container" on:click="doNotPropagation">
             <text class="dialog-title">提示</text>
             <text class="dialog-text">确认从单词笔记删除该单词？</text>
             <div class="dialog-button-container">
-                <input type="button" style="background-color : #5EA1FF;" class="dialog-button" grab:click="exitDialog">取消</input>
-                <input type="button" style="margin-left : 12px; background-color : #E84026;" class="dialog-button" grab:click="confirmDelete">确认</input>
+                <div class="wb-dlg-btn wb-dlg-cancel" on:click="exitDialog">
+                    <text class="wb-dlg-txt">取消</text>
+                </div>
+                <div class="wb-dlg-btn wb-dlg-ok" on:click="confirmDelete">
+                    <text class="wb-dlg-txt">确认</text>
+                </div>
             </div>
         </div>
     </div>
+
     <div show="{{openIdx>=0&&openAni<1}}" class="open-mask"
-         grab:click="openMaskNoop" grab:touchstart="openMaskNoop" grab:touchmove="openMaskNoop" grab:touchend="openMaskNoop">
+         on:click="openMaskNoop" on:touchstart="openMaskNoop" on:touchmove="openMaskNoop" on:touchend="openMaskNoop">
         <image src="{{openIconSrc}}" style="{{openIconImgStyle}}"></image>
     </div>
 </stack>

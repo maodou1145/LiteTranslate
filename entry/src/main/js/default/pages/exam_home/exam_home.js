@@ -1,7 +1,7 @@
 import router from '../../common/router.js';
-import Device from '@system.device';
 import crown from '../../common/crown.js';
 import openanim from '../../common/openanim.js';
+import devui from '../../common/devui.js';
 
 /* 8 类考纲词表配置（词数与 tools/gen_exam_vocab.py 生成的 tools/exam_lists_meta.json 一致） */
 var EXAMS = [
@@ -17,12 +17,10 @@ var EXAMS = [
 
 export default {
     data: {
-        hdrWPct: 86,
-        barWPct: 92,
-        listWPct: 92,
-        listHPct: 66,
+        uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
+        timeBatteryStr: '',
         exams: EXAMS,
-        sentenceCountText: '1664 条真题教材句',
+        sentenceCountText: '1664 条',
 
         /* 去程过渡遮罩（与主页 openIdx=2 衔接） */
         openIdx: -1,
@@ -33,38 +31,12 @@ export default {
 
     onInit() {
         openanim.attachEnter(this);
-        var self = this;
-        this._isRect = true;
-        try {
-            Device.getInfo({
-                success: function (d) {
-                    var shape = d && d.screenShape ? String(d.screenShape) : '';
-                    var rect = (shape === 'rect');
-                    if (!shape) { rect = Number(d.screenHeight) > Number(d.screenWidth); }
-                    self._isRect = rect;
-                    self.applyPctLayout(rect);
-                },
-                fail: function () {}
-            });
-        } catch (e) {}
-    },
-
-    applyPctLayout(rect) {
-        if (rect) {
-            this.hdrWPct = 86;
-            this.barWPct = 92;
-            this.listWPct = 92;
-            this.listHPct = 66;
-        } else {
-            this.hdrWPct = 62;
-            this.barWPct = 86;
-            this.listWPct = 80;
-            this.listHPct = 58;
-        }
+        devui.attach(this);
     },
 
     onShow() {
         openanim.playEnter(this);
+        devui.show(this);
         this.armCrown();
         var self = this;
         if (this._armTimer) { clearTimeout(this._armTimer); }
@@ -75,12 +47,14 @@ export default {
         if (this._armTimer) { clearTimeout(this._armTimer); this._armTimer = null; }
         crown.off(this, 'examList');
         openanim.stop(this);
+        devui.hide(this);
     },
 
     onDestroy() {
         if (this._armTimer) { clearTimeout(this._armTimer); this._armTimer = null; }
         crown.off(this, 'examList');
         openanim.stop(this);
+        devui.destroy(this);
     },
 
     armCrown() {

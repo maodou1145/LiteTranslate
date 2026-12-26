@@ -1,45 +1,42 @@
-<stack class="el-root" on:swipe="onSwipe">
-    <div class="el-page">
-        <div class="el-top-gap"></div>
+<stack style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;" on:swipe="onSwipe">
+    <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
+    <list class="el-list" ref="wordList" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight - 76}}px;">
+        <list-item class="timeBatteryWrapper" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topMargin + 24}}px;">
+            <text class="text-30px timeBatteryStr">{{timeBatteryStr}}</text>
+        </list-item>
 
-        <div class="el-hdr" style="width: {{hdrWPct}}%;">
-            <input class="el-back-btn" style="width: 52px; height: 52px;" grab:click="goBack"></input>
-            <text class="el-hdr-title">{{title}}</text>
-            <div class="el-hdr-space"></div>
-        </div>
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
+            <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
+                <text class="text-38px title-text el-hdr-title">{{title}}</text>
+                <div on:click="goBack" class="roundBtn" style="left: {{uiSizes.uiWidth - 72}}px;">
+                    <image style="width: 44px; height: 44px;" src="/common/chevron_left-44px.png"></image>
+                </div>
+            </stack>
+        </list-item>
 
-        <div class="el-sub-bar" style="width: {{barWPct}}%;">
-            <text class="el-sub">{{subText}}</text>
-        </div>
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 44px; justify-content: center; background-color: transparent;">
+            <text class="text-30px text-gray el-sub">{{subText}}</text>
+        </list-item>
 
-        <div class="el-gap"></div>
-
-        <div class="el-list-col" style="width: {{barWPct}}%; height: {{listHPct}}%;">
-            <list class="el-list" ref="wordList" style="width: {{listWPct}}%;">
-                <list-item class="el-top-pad">
-                    <div class="el-pad-box"></div>
-                </list-item>
-                <list-item for="{{words}}" class="el-item">
-                    <div class="el-card" grab:click="onPickWord($idx)">
-                        <div class="el-card-pad"></div>
-                        <text class="el-card-no">{{$item.no}}</text>
-                        <text class="el-card-word">{{$item.w}}</text>
-                        <image class="el-card-arrow" src="/common/right.png"></image>
-                    </div>
-                </list-item>
-            </list>
-        </div>
-
-        <div class="el-nav" style="width: {{barWPct}}%;">
-            <div class="el-nav-btn" style="background-color: {{prevBg}};" grab:click="prevPage">
-                <text class="el-nav-txt" style="color: {{prevColor}};">上一页</text>
+        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px; height: 76px;" for="{{words}}">
+            <div on:click="onPickWord($idx)" class="interactiveCard-base el-card" style="width: {{uiSizes.uiWidth}}px; height: 64px;">
+                <div class="interactiveCard-row">
+                    <text class="text-30px interactiveCard-rowText el-card-word">{{$item.w}}</text>
+                    <text class="el-card-no">{{$item.no}}</text>
+                </div>
             </div>
-            <text class="el-page-num">{{pageNum}} / {{pageCount}}</text>
-            <div class="el-nav-btn" style="background-color: {{nextBg}};" grab:click="nextPage">
-                <text class="el-nav-txt" style="color: {{nextColor}};">下一页</text>
-            </div>
-        </div>
+        </list-item>
 
-        <div class="el-bot-gap"></div>
+        <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
+    </list>
+
+    <div class="el-nav" style="top: {{uiSizes.screenHeight - 72}}px; left: {{uiSizes.leftMargin}}px; width: {{uiSizes.uiWidth}}px;">
+        <div class="el-nav-btn" style="background-color: {{prevBg}};" on:click="prevPage">
+            <text class="el-nav-txt" style="color: {{prevColor}};">上一页</text>
+        </div>
+        <text class="el-page-num">{{pageNum}} / {{pageCount}}</text>
+        <div class="el-nav-btn" style="background-color: {{nextBg}};" on:click="nextPage">
+            <text class="el-nav-txt" style="color: {{nextColor}};">下一页</text>
+        </div>
     </div>
 </stack>

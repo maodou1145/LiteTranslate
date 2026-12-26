@@ -1,8 +1,8 @@
 import router from '../../common/router.js';
-import Device from '@system.device';
 import common from '../../common/common.js';
 import crown from '../../common/crown.js';
 import dictv5 from '../../common/dictv5.js';
+import devui from '../../common/devui.js';
 import storage from '@system.storage';
 
 var LIST_BASE = 'internal://app/rawfile/exam_lists/';
@@ -49,15 +49,13 @@ export default {
         subText: '正在加载词表…',
         picking: false,
 
-        prevBg: '#181818',
-        prevColor: '#666666',
-        nextBg: '#262626',
+        prevBg: '#33ffffff',
+        prevColor: '#66ffffff',
+        nextBg: '#22ffffff',
         nextColor: '#ffffff',
 
-        hdrWPct: 86,
-        barWPct: 92,
-        listWPct: 92,
-        listHPct: 64
+        uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
+        timeBatteryStr: ''
     },
 
     onInit() {
@@ -95,18 +93,7 @@ export default {
             LAST_PARAM_TOTAL = this.total;
         }
 
-        var rect = true;
-        try {
-            Device.getInfo({
-                success: function (d) {
-                    var shape = d && d.screenShape ? String(d.screenShape) : '';
-                    var r = (shape === 'rect');
-                    if (!shape) { r = Number(d.screenHeight) > Number(d.screenWidth); }
-                    self.applyPctLayout(r);
-                },
-                fail: function () {}
-            });
-        } catch (e) {}
+        devui.attach(this);
 
         if (!tagOk(this.tag)) {
             this.subText = '词表参数缺失，请返回重选';
@@ -138,17 +125,20 @@ export default {
     },
 
     onShow() {
+        devui.show(this);
         this.armCrownLater(100);
     },
 
     onHide() {
         crown.off(this, 'wordList');
+        devui.hide(this);
     },
 
     onDestroy() {
         this._destroyed = true;
         this.clearTimers();
         crown.off(this, 'wordList');
+        devui.destroy(this);
     },
 
     clearTimers() {
@@ -167,20 +157,6 @@ export default {
         if (!this._timerList) { this._timerList = []; }
         this._timerList.push(t);
         return t;
-    },
-
-    applyPctLayout(rect) {
-        if (rect) {
-            this.hdrWPct = 86;
-            this.barWPct = 92;
-            this.listWPct = 92;
-            this.listHPct = 63;
-        } else {
-            this.hdrWPct = 62;
-            this.barWPct = 86;
-            this.listWPct = 80;
-            this.listHPct = 56;
-        }
     },
 
     armCrownLater(ms) {
@@ -202,10 +178,10 @@ export default {
     refreshNavColors() {
         var first = this.pageIndex <= 0;
         var last = this.pageIndex >= this.pageCount - 1;
-        this.prevBg = first ? '#181818' : '#262626';
-        this.prevColor = first ? '#666666' : '#ffffff';
-        this.nextBg = last ? '#181818' : '#262626';
-        this.nextColor = last ? '#666666' : '#ffffff';
+        this.prevBg = first ? '#11ffffff' : '#22ffffff';
+        this.prevColor = first ? '#66ffffff' : '#ffffff';
+        this.nextBg = last ? '#11ffffff' : '#22ffffff';
+        this.nextColor = last ? '#66ffffff' : '#ffffff';
     },
 
     _loadIndex(cb) {

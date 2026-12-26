@@ -5,6 +5,7 @@ import app from '@system.app';
 import { KeepLight } from '../../common/Light.js';
 import crown from '../../common/crown.js';
 import openanim from '../../common/openanim.js';
+import devui from '../../common/devui.js';
 
 let toastTimeout = null;
 let _ref = {
@@ -72,10 +73,13 @@ export default {
         selectProcessName: "",
         colorList: [{name:"纸色",value:"#ffe2cbad",checked:true,textColor:"#000000"},{name:"黑色",value:"#000000",checked:false,textColor:"#F1F3F5"},{name:"白色",value:"#F1F3F5",checked:false,textColor:"#000000"}],
         themeIndex: 0,
-        isGt4: false
+        isGt4: false,
+        uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
+        timeBatteryStr: ''
     },
     onInit() {
         openanim.attachEnter(this);
+        devui.attach(this);
         this.isGt4 = app.setSwipeToDismiss != undefined;
         this.getBoolean("RounderBackground", "0");
         this.getBoolean("AutoSearch", "1");
@@ -165,11 +169,33 @@ export default {
         /* ★ 2026-11-15：原来会判断「是否从 search_keyboard 页回来」再直接进搜索设置。
          *   那个页面已经删除（config 里也没有、无人跳转），分支永远不成立，直接走列表。*/
         this.rotation(_ref.list, true);
-            openanim.playEnter(this);
+        devui.show(this);
+        openanim.playEnter(this);
     },
     onHide() {
         openanim.stop(this);
+        devui.hide(this);
         crown.offAll(this, ['list', 'settings', 'theme', 'chineseCount', 'historyCount']);
+    },
+    onDestroy() {
+        openanim.stop(this);
+        devui.destroy(this);
+        crown.offAll(this, ['list', 'settings', 'theme', 'chineseCount', 'historyCount']);
+    },
+    handleBack() {
+        this.rotation(_ref.list, false);
+        router.back();
+    },
+    backToMain() {
+        this.rotation(_ref.settings, false);
+        this.rotation(_ref.theme, false);
+        this.isShow.SearchSettings = false;
+        this.isShow.Theme = false;
+        var that = this;
+        setTimeout(function () {
+            that.isShow.Main = true;
+            that.rotation(_ref.list, true);
+        }, 50);
     },
     handleSwitchTheme(index) {
         if (index === this.themeIndex) return;
@@ -184,11 +210,7 @@ export default {
     handleBooleanChange(name) {
         this[name] = !this[name];
         this.writeStorage(name, toString(this[name]));
-        if (name === "RounderBackground") {
-            router.replace({
-                uri: "pages/settings/settings"
-            });
-        } else if (name === "AlwaysOn") {
+        if (name === "AlwaysOn") {
             KeepLight(this[name]);
         } else if (name === "SaveKeyboardWord" && !this[name]) {
             this.writeStorage("chinese", "");

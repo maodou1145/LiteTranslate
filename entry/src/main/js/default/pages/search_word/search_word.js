@@ -22,6 +22,7 @@ import { KeepLight } from '../../common/Light.js';
 import dictv5 from '../../common/dictv5.js';
 import crown from '../../common/crown.js';
 import openanim from '../../common/openanim.js';
+import devui from '../../common/devui.js';
 
 var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
 var DICT_EN_B_URI = 'internal://app/rawfile/dictv5/en_b';
@@ -172,11 +173,12 @@ export default {
         kwSubmit: '',
         moveY: -1,
 
-        /* UI 百分比容器参数（数字，HML 里拼 % 单位） */
-        hdrWPct: 86,
-        barWPct: 92,
-        inputWPct: 67,
-        bodyHPct: 58,
+        /* devdemo 风格界面参数（devui.attach 写入） */
+        uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
+        timeBatteryStr: '',
+        inputW: 194,
+        inputTxtW: 168,
+        stateH: 200,
 
         headerTitle: '英文查词',
         placeholder: '输入英文单词',
@@ -253,35 +255,35 @@ export default {
         });
 
         var self = this;
+        /* devdemo 界面：getInfo 取 windowWidth/windowHeight 算 uiSizes；形态仍只看 screenShape */
+        devui.attach(this, function (ui) { self.applyUiSizes(ui); });
         Device.getInfo({
             success: function (d) {
-                /* 只看 screenShape 判形态（getInfo 的宽高像素在部分设备/模拟器上不可信） */
                 var shape = d && d.screenShape ? String(d.screenShape) : '';
                 var rect = (shape === 'rect');
                 if (!shape) { rect = Number(d.screenHeight) > Number(d.screenWidth); }
                 self._isRect = rect;
-                self.applyPctLayout(rect);
             },
             fail: function () {}
         });
     },
 
-    applyPctLayout(rect) {
-        /* 外框容器百分比 + flex 居中；下方候选无外框，候选项固定 408px 宽居中顶满 */
-        if (rect) {
-            this.hdrWPct = 86;
-            this.barWPct = 92;
-            this.bodyHPct = 58;
-        } else {
-            this.hdrWPct = 62;
-            this.barWPct = 84;
-            this.bodyHPct = 60;
-        }
-        this.inputWPct = 67;
+    applyUiSizes(ui) {
+        /* 搜索条宽 uiWidth：输入框 = uiWidth - 110(搜索钮) - 12(间隙)；状态区高 = uiHeight - 96 - 72 - 44 */
+        var uiW = (ui && ui.uiWidth) ? Number(ui.uiWidth) : 336;
+        var uiH = (ui && ui.uiHeight) ? Number(ui.uiHeight) : 396;
+        var iw = uiW - 122;
+        if (iw < 120) { iw = 120; }
+        this.inputW = iw;
+        this.inputTxtW = iw - 26;
+        var sh = uiH - 96 - 72 - 44;
+        if (sh < 120) { sh = 120; }
+        this.stateH = sh;
     },
 
     onShow() {
         openanim.playEnter(this);
+        devui.show(this);
         this.armCrown();
     },
 
@@ -289,6 +291,7 @@ export default {
         this.stopSpin();
         crown.off(this, 'candList');
         openanim.stop(this);
+        devui.hide(this);
     },
 
     onDestroy() {
@@ -298,6 +301,7 @@ export default {
         KeepLight(false);
         crown.off(this, 'candList');
         openanim.stop(this);
+        devui.destroy(this);
     },
 
     openMaskNoop() {},

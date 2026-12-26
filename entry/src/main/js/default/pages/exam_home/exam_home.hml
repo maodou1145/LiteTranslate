@@ -1,44 +1,49 @@
-<stack class="eh-root" on:swipe="onSwipe">
-    <div class="eh-page">
-        <div class="eh-top-gap"></div>
+<stack style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;" on:swipe="onSwipe">
+    <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
+    <list class="eh-list" ref="examList" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
+        <list-item class="timeBatteryWrapper" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topMargin + 24}}px;">
+            <text class="text-30px timeBatteryStr">{{timeBatteryStr}}</text>
+        </list-item>
 
-        <div class="eh-hdr" style="width: {{hdrWPct}}%;">
-            <input class="eh-back-btn" style="width: 52px; height: 52px;" grab:click="goHome"></input>
-            <text class="eh-hdr-title">考纲词库</text>
-            <div class="eh-hdr-space"></div>
-        </div>
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
+            <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
+                <text class="text-38px title-text eh-hdr-title">考纲词库</text>
+                <div on:click="goHome" class="roundBtn" style="left: {{uiSizes.uiWidth - 72}}px;">
+                    <image style="width: 44px; height: 44px;" src="/common/chevron_left-44px.png"></image>
+                </div>
+            </stack>
+        </list-item>
 
-        <div class="eh-sub-bar" style="width: {{barWPct}}%;">
-            <text class="eh-sub">常考例文 + 8 类词表</text>
-        </div>
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 44px; justify-content: center; background-color: transparent;">
+            <text class="text-30px text-gray eh-sub">常考例文 + 8 类词表</text>
+        </list-item>
 
-        <div class="eh-gap"></div>
-
-        <div class="eh-list-col" style="width: {{barWPct}}%; height: {{listHPct}}%;">
-            <list class="eh-list" ref="examList" style="width: {{listWPct}}%;">
-                <list-item class="eh-top-pad">
-                    <div class="eh-pad-box"></div>
-                </list-item>
-                <list-item class="eh-item">
-                    <div class="eh-card eh-card-special" grab:click="openSentences">
-                        <div class="eh-card-pad"></div>
-                        <text class="eh-card-title">常考例文</text>
-                        <text class="eh-card-count">{{sentenceCountText}}</text>
+        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;">
+            <div on:click="openSentences" class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
+                <div class="interactiveCard-row">
+                    <text class="text-30px interactiveCard-rowText">常考例文</text>
+                    <div class="eh-row-right">
+                        <text class="eh-count">{{sentenceCountText}}</text>
+                        <image class="interactiveCard-actionIcon" src="/common/chevron_right-30px-translucent.png"></image>
                     </div>
-                </list-item>
-                <list-item for="{{exams}}" class="eh-item">
-                    <div class="eh-card" grab:click="onPickTag($idx)">
-                        <div class="eh-card-pad"></div>
-                        <text class="eh-card-title">{{$item.title}}</text>
-                        <text class="eh-card-count">{{$item.countText}}</text>
+                </div>
+            </div>
+        </list-item>
+
+        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;" for="{{exams}}">
+            <div on:click="onPickTag($idx)" class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
+                <div class="interactiveCard-row">
+                    <text class="text-30px interactiveCard-rowText">{{$item.title}}</text>
+                    <div class="eh-row-right">
+                        <text class="eh-count">{{$item.countText}}</text>
+                        <image class="interactiveCard-actionIcon" src="/common/chevron_right-30px-translucent.png"></image>
                     </div>
-                </list-item>
-                <list-item class="eh-tail-pad">
-                    <div class="eh-pad-box"></div>
-                </list-item>
-            </list>
-        </div>
-    </div>
+                </div>
+            </div>
+        </list-item>
+
+        <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
+    </list>
 
     <div show="{{openIdx>=0&&openAni<1}}" class="open-mask"
          grab:click="openMaskNoop" grab:touchstart="openMaskNoop" grab:touchmove="openMaskNoop" grab:touchend="openMaskNoop">

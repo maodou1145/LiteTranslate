@@ -1,20 +1,20 @@
+@import "../../common/devdemo.css";
+
 .list {
-    width: 100%;
-    height: 100%;
-    background-color: #101011;
+    background-color: transparent;
 }
 
 .container {
     width: 100%;
     height: 100%;
-    justify-content: flex-start;
+    justify-content: center;
     align-items: center;
     flex-direction: column;
-    background-color: #101011;
+    background-color: transparent;
 }
 
 .loading-container {
-    justify-content: center;
+    background-color: #101011;
 }
 
 .wait {
@@ -27,86 +27,138 @@
     font-size: 30px;
 }
 
-.title {
-    width: 100%;
-    font-size: 30px;
+.st-hdr-title {
+    width: 240px;
+    text-align: left;
+}
+
+.st-val {
+    width: 120px;
+    height: 30px;
+    line-height: 30px;
+    font-size: 24px;
+    color: #b3ffffff;
+    text-align: right;
+    margin-right: 24px;
+}
+
+.st-switch {
+    width: 64px;
+    height: 64px;
+    margin-right: 8px;
+}
+
+.st-theme-card {
+    padding-top: 17px;
+    padding-bottom: 17px;
+}
+
+.st-theme-left {
+    flex-direction: row;
+    align-items: center;
+    background-color: transparent;
+}
+
+.st-theme-dot {
+    width: 52px;
+    height: 52px;
+    border-radius: 26px;
+    justify-content: center;
+    align-items: center;
+    margin-left: 20px;
+}
+
+.st-theme-aa {
+    width: 40px;
+    height: 30px;
+    line-height: 30px;
+    font-size: 24px;
     text-align: center;
 }
 
-.title-tips {
-    color: rgb(128, 128, 128);
-    margin-top: -3px;
+.st-theme-name {
+    width: 120px;
+    margin-left: 14px;
+    text-align: left;
+}
+
+.st-theme-check {
+    width: 80px;
+    height: 30px;
+    line-height: 30px;
+    font-size: 24px;
+    text-align: right;
+    margin-right: 20px;
+}
+
+.st-preview {
+    width: 336px;
+    height: 200px;
+    border-radius: 24px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.st-preview-zh {
+    width: 300px;
+    height: 96px;
+    font-size: 26px;
+    margin-left: 18px;
+}
+
+.st-preview-en {
+    width: 300px;
+    height: 60px;
+    font-size: 22px;
+    margin-left: 18px;
+    margin-top: 8px;
+}
+
+.st-pick-title {
+    width: 300px;
+    height: 44px;
+    line-height: 44px;
+    font-size: 34px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.st-pick-tips {
+    width: 300px;
+    height: 30px;
+    line-height: 30px;
+    font-size: 24px;
+    color: #80ffffff;
+    text-align: center;
 }
 
 .select-view {
-    width: 100%;
-    /* 2026-11-11：250→240，给底部 96px 胶囊按钮留出完整空间（方屏 480 高） */
+    width: 300px;
     height: 240px;
     selected-font-size: 38px;
     font-size: 30px;
     selected-color: #5EA1FF;
-    margin-top: 5px;
+    margin-top: 4px;
 }
 
-/* ★ 自绘胶囊按钮（2026-11-11）：不再用 confirm.png 背景 —— 208 方屏上
-   input 的实际高度会被父容器撑开，338×96 的胶囊图被纵向拉伸成「碗形」。
-   纯色 + 圆角（取高度一半）在任何屏上都是标准跑道形。*/
-.button {
-    width: 338px;
-    height: 96px;
-    background-color: rgb(31, 113, 255);
-    border-radius: 48px;
+.st-ok-btn {
+    width: 288px;
+    height: 80px;
+    border-radius: 40px;
+    background-color: #22ffffff;
     justify-content: center;
     align-items: center;
-    margin-top: 9px;
+    margin-top: 8px;
 }
 
-.button-text {
-    width: 260px;
-    font-size: 38px;
-    color: #FFFFFF;
+.st-ok-txt {
+    width: 240px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 34px;
+    color: #ffffff;
     text-align: center;
-}
-
-.item {
-    width: 100%;
-    height: 150px;
-    justify-content: center;
-    align-items: center;
-}
-
-.background {
-    width: 400px;
-    height: 140px;
-    justify-content: flex-start;
-}
-
-.text_container {
-    height: 100%;
-    width: 260px;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    margin-left: 40px;
-}
-
-.settings_text {
-    font-size: 38px;
-    text-align: center;
-}
-
-.settings_tips {
-    color: rgb(128, 128, 128);
-}
-
-.switch {
-    height: 70px;
-    width: 70px;
-}
-
-.right {
-    width: 56px;
-    height: 56px;
 }
 
 .toast-container {
@@ -116,12 +168,6 @@
     border-radius: 48px;
     justify-content: center;
     align-items: center;
-}
-
-.toast-ani {
-    animation-delay: 60ms;
-    animation-duration: 250ms;
-    animation-timing-function: ease-in;
 }
 
 @keyframes appearIn {
@@ -139,143 +185,3 @@
         opacity: 0;
     }
 }
-
-.title-item {
-    width: 100%;
-    height: 70px;
-    align-items: flex-end;
-    margin-bottom: 5px;
-}
-
-.radio-item {
-    width: 100%;
-    height: 150px;
-    justify-content: center;
-    align-items: center;
-}
-
-.select-text-container {
-    width: 260px;
-    height: 120px;
-    justify-content: center;
-    align-items: center;
-    margin-left: 40px;
-    flex-direction: column;
-}
-
-.select-text {
-    font-size: 38px;
-    width: 220px;
-    text-align: center;
-}
-
-.select-tips {
-    margin-top: 2px;
-    color: gray;
-}
-
-.empty-item {
-    width: 100%;
-    height: 80px;
-}
-
-.radio {
-    width: 100px;
-    height: 100px;
-}
-
-.shadow {
-    width: 400px;
-    height: 80px;
-}
-
-.theme-item {
-    width: 100%;
-    height: 150px;
-    justify-content: center;
-    align-items: center;
-}
-
-.theme-color-background {
-    width: 100px;
-    height: 100px;
-    justify-content: center;
-    align-items: center;
-    background-color: #404040;
-    border-radius: 50px;
-    margin-left: 5px;
-    margin-right: 10px;
-}
-
-.theme-color-text {
-    font-size: 48px;
-}
-
-.theme-color {
-    width: 80px;
-    height: 80px;
-    border-radius: 40px;
-    justify-content: center;
-    align-items: center;
-}
-
-.theme-preview {
-    width: 100%;
-    height: 380px;
-    justify-content: flex-start;
-    align-items: center;
-    flex-direction: column;
-}
-
-.theme-preview-container {
-    width: 372px;
-    height: 235px;
-    justify-content: flex-start;
-    align-items: center;
-    flex-direction: column;
-    margin-top: 10px;
-    border-radius: 30px;
-    border-width: 3px;
-    border-color: #404040;
-}
-
-.theme-preview-text {
-    font-size: 30px;
-    margin-left: 10px;
-    margin-top: 12px;
-}
-
-.theme-preview-chinese {
-    width: 340px;
-    margin-top: 16px;
-}
-
-.theme-preview-english {
-    width: 340px;
-}
-
-.theme-preview-title {
-    margin-top: 20px;
-}
-
-.theme-name {
-    font-size: 38px;
-    width: 210px;
-    text-align: center;
-}
-
-.theme-radio {
-    width: 100px;
-    height: 100px;
-}
-
-.open-mask {
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    background-color: #000000;
-    justify-content: center;
-    align-items: center;
-}
-

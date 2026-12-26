@@ -1,8 +1,32 @@
 import router from '../../common/router.js';
 import common from '../../common/common.js';
-import Device from '@system.device';
 import crown from '../../common/crown.js';
 import dictv5 from '../../common/dictv5.js';
+import devui from '../../common/devui.js';
+import textlayout from '../../common/textlayout.js';
+
+/* 按字号缩放近似字符宽度，计算文本在固定宽度内的行数（不用正则） */
+function countRows(str, widthPx, fontPx) {
+    var src = String(str || '');
+    var scale = fontPx / 30;
+    var rows = 1;
+    var rowPx = 0;
+    for (var i = 0; i < src.length; i++) {
+        var code = src.charCodeAt(i);
+        if (code === 10 || code === 13) { rows++; rowPx = 0; continue; }
+        var px = textlayout.getCharPx(code) * scale;
+        if (rowPx + px <= widthPx) {
+            rowPx += px;
+        } else {
+            rowPx = px;
+            rows++;
+        }
+        if (code >= 0xD800 && code <= 0xDBFF) { i++; }
+    }
+    if (rows < 1) { rows = 1; }
+    if (rows > 4) { rows = 4; }
+    return rows;
+}
 
 var SENT_BASE = 'internal://app/rawfile/exam_sentences/';
 var PAGE_SIZE = 20;
@@ -58,15 +82,13 @@ export default {
         items: [],
         subText: '正在加载常考例文…',
 
-        prevBg: '#181818',
-        prevColor: '#666666',
-        nextBg: '#262626',
+        prevBg: '#11ffffff',
+        prevColor: '#66ffffff',
+        nextBg: '#22ffffff',
         nextColor: '#ffffff',
 
-        hdrWPct: 86,
-        barWPct: 92,
-        listWPct: 92,
-        listHPct: 62
+        uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
+        timeBatteryStr: ''
     },
 
     onInit() {
@@ -83,17 +105,7 @@ export default {
         this.title = String(this.title || '常考例文');
         this.total = Number(this.total) || 0;
 
-        try {
-            Device.getInfo({
-                success: function (d) {
-                    var shape = d && d.screenShape ? String(d.screenShape) : '';
-                    var r = (shape === 'rect');
-                    if (!shape) { r = Number(d.screenHeight) > Number(d.screenWidth); }
-                    self.applyPctLayout(r);
-                },
-                fail: function () {}
-            });
-        } catch (e) {}
+        devui.attach(this);
 
         if (!tagOk(this.tag)) { this.tag = 'all'; }
 
@@ -121,17 +133,20 @@ export default {
     },
 
     onShow() {
+        devui.show(this);
         this.armCrownLater(100);
     },
 
     onHide() {
         crown.off(this, 'sentList');
+        devui.hide(this);
     },
 
     onDestroy() {
         this._destroyed = true;
         this.clearTimers();
         crown.off(this, 'sentList');
+        devui.destroy(this);
     },
 
     clearTimers() {
@@ -149,20 +164,6 @@ export default {
         if (!this._timerList) { this._timerList = []; }
         this._timerList.push(t);
         return t;
-    },
-
-    applyPctLayout(rect) {
-        if (rect) {
-            this.hdrWPct = 86;
-            this.barWPct = 92;
-            this.listWPct = 92;
-            this.listHPct = 62;
-        } else {
-            this.hdrWPct = 62;
-            this.barWPct = 86;
-            this.listWPct = 80;
-            this.listHPct = 55;
-        }
     },
 
     armCrownLater(ms) {
@@ -184,10 +185,10 @@ export default {
     refreshNavColors() {
         var first = this.pageIndex <= 0;
         var last = this.pageIndex >= this.pageCount - 1;
-        this.prevBg = first ? '#181818' : '#262626';
-        this.prevColor = first ? '#666666' : '#ffffff';
-        this.nextBg = last ? '#181818' : '#262626';
-        this.nextColor = last ? '#666666' : '#ffffff';
+        this.prevBg = first ? '#11ffffff' : '#22ffffff';
+        this.prevColor = first ? '#66ffffff' : '#ffffff';
+        this.nextBg = last ? '#11ffffff' : '#22ffffff';
+        this.nextColor = last ? '#66ffffff' : '#ffffff';
     },
 
     _loadIndex(cb) {
@@ -246,13 +247,22 @@ export default {
                 var f = splitTab(line);
                 if (f.length < 4) { continue; }
                 var kind = trimStr(f[0]);
+                var enText = trimStr(f[1]);
+                var zhText = trimStr(f[2]);
+                var enRows = countRows(enText, 312, 22);
+                var zhRows = countRows(zhText, 312, 20);
+                var enH = enRows * 28;
+                var zhH = zhRows * 26;
                 list.push({
                     kind: kind,
                     kindBg: kind === '真题' ? '#0091ff' : '#3a6a3a',
                     kindColor: '#ffffff',
-                    en: trimStr(f[1]),
-                    zh: trimStr(f[2]),
-                    mark: trimStr(f[3])
+                    en: enText,
+                    zh: zhText,
+                    mark: trimStr(f[3]),
+                    enH: enH,
+                    zhH: zhH,
+                    cardH: 48 + enH + zhH
                 });
             }
             if (!list.length) {

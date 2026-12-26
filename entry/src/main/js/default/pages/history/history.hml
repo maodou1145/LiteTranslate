@@ -1,48 +1,62 @@
-<stack class="container">
-    <div class="list" if="true">
-        <list class="list" ref="list" on:swipe="touchmove">
-            <list-item class="title-item">
-                <div class="title-item">
-                    <text class="title">搜索历史</text>
-                    <text class="title-tips">共{{ totalCount }}条, 最多{{ historyCount }}条</text>
+<stack style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;">
+    <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
+    <list class="list" ref="list" on:swipe="touchmove" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
+        <list-item class="timeBatteryWrapper" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topMargin + 24}}px;">
+            <text class="text-30px timeBatteryStr">{{timeBatteryStr}}</text>
+        </list-item>
+
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
+            <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
+                <text class="text-38px title-text hs-hdr-title">搜索历史</text>
+                <div on:click="goHome" class="roundBtn" style="left: {{uiSizes.uiWidth - 72}}px;">
+                    <image style="width: 44px; height: 44px;" src="/common/chevron_left-44px.png"></image>
                 </div>
-            </list-item>
-            <list-item class="item" for="{{ content }}" grab:click="showdetails($idx)"
-                       grab:longpress="handleDelete($idx)">
-                <div class="text_container"
-                     style="background-color : {{ RounderBackgroundValue.background }};
-                             border-radius : {{ RounderBackgroundValue.radius }};">
-                    <text class="word">{{ $item.words }}</text>
-                    <text class="part_mean">{{ $item.showMean }}</text>
-                </div>
-            </list-item>
-            <list-item class="empty-item" if="{{ content.length === 0 }}">
-                <div class="empty-item">
-                    <image src="/common/noresult.png" class="no_result"></image>
-                    <text>暂无搜索记录</text>
-                </div>
-            </list-item>
-            <list-item if="{{ ! (content.length === 0) }}" class="item" style="height : 80px;"></list-item>
-        </list>
-    </div>
-    <div class="dialog-root-container" grab:click="dialogClick" grab:swipe="dialogSwipe" if="{{ showDialog }}">
-        <div class="dialog-container" grab:click="doNotPropagation">
+            </stack>
+        </list-item>
+
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 40px; justify-content: center; background-color: transparent;">
+            <text class="text-30px text-gray hs-sub">共{{ totalCount }}条 · 最多{{ historyCount }}条</text>
+        </list-item>
+
+        <list-item class="hs-item" for="{{ content }}" on:click="showdetails($idx)" on:longpress="handleDelete($idx)">
+            <div class="hs-card" style="width: {{uiSizes.uiWidth}}px;">
+                <text class="hs-word">{{ $item.words }}</text>
+                <text class="hs-mean">{{ $item.showMean }}</text>
+            </div>
+        </list-item>
+
+        <list-item if="{{ content.length === 0 }}" style="width: {{uiSizes.screenWidth}}px; height: 240px; justify-content: center; background-color: transparent;">
+            <div class="hs-empty">
+                <image src="/common/noresult.png" class="no_result"></image>
+                <text class="hs-empty-txt">暂无搜索记录</text>
+            </div>
+        </list-item>
+
+        <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
+    </list>
+
+    <div class="dialog-root-container" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;" on:click="dialogClick" on:swipe="dialogSwipe" if="{{ showDialog }}">
+        <div class="dialog-container" on:click="doNotPropagation">
             <text class="dialog-title">提示</text>
             <text class="dialog-text">确认从历史记录删除该单词？</text>
             <div class="dialog-button-container">
-                <input type="button" style="background-color : #5EA1FF;" class="dialog-button" grab:click="exitDialog">
-                    取消</input>
-                <input type="button" style="margin-left : 12px; background-color : #E84026;" class="dialog-button"
-                       grab:click="confirmDelete">确认</input>
+                <div class="hs-dlg-btn hs-dlg-cancel" on:click="exitDialog">
+                    <text class="hs-dlg-txt">取消</text>
+                </div>
+                <div class="hs-dlg-btn hs-dlg-ok" on:click="confirmDelete">
+                    <text class="hs-dlg-txt">确认</text>
+                </div>
             </div>
         </div>
     </div>
-    <div class="container" style="justify-content : center; align-items : center; flex-direction : column; background-color : black;" if="{{ showLoading }}">
+
+    <div class="hs-loading" if="{{ showLoading }}" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
         <image style="width : 108px; height : 100px;margin-bottom: 10px;" src="/common/wait.png"></image>
         <text>正在加载结果</text>
     </div>
+
     <div show="{{openIdx>=0&&openAni<1}}" class="open-mask"
-         grab:click="openMaskNoop" grab:touchstart="openMaskNoop" grab:touchmove="openMaskNoop" grab:touchend="openMaskNoop">
+         on:click="openMaskNoop" on:touchstart="openMaskNoop" on:touchmove="openMaskNoop" on:touchend="openMaskNoop">
         <image src="{{openIconSrc}}" style="{{openIconImgStyle}}"></image>
     </div>
 </stack>

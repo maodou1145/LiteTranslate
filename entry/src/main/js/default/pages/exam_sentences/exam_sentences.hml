@@ -1,50 +1,44 @@
-<stack class="es-root" on:swipe="onSwipe">
-    <div class="es-page">
-        <div class="es-top-gap"></div>
+<stack style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;" on:swipe="onSwipe">
+    <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
+    <list class="es-list" ref="sentList" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight - 76}}px;">
+        <list-item class="timeBatteryWrapper" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topMargin + 24}}px;">
+            <text class="text-30px timeBatteryStr">{{timeBatteryStr}}</text>
+        </list-item>
 
-        <div class="es-hdr" style="width: {{hdrWPct}}%;">
-            <input class="es-back-btn" style="width: 52px; height: 52px;" grab:click="goBack"></input>
-            <text class="es-hdr-title">常考例文</text>
-            <div class="es-hdr-space"></div>
-        </div>
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
+            <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
+                <text class="text-38px title-text es-hdr-title">常考例文</text>
+                <div on:click="goBack" class="roundBtn" style="left: {{uiSizes.uiWidth - 72}}px;">
+                    <image style="width: 44px; height: 44px;" src="/common/chevron_left-44px.png"></image>
+                </div>
+            </stack>
+        </list-item>
 
-        <div class="es-sub-bar" style="width: {{barWPct}}%;">
-            <text class="es-sub">{{subText}}</text>
-        </div>
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 44px; justify-content: center; background-color: transparent;">
+            <text class="text-30px text-gray es-sub">{{subText}}</text>
+        </list-item>
 
-        <div class="es-gap"></div>
-
-        <div class="es-list-col" style="width: {{barWPct}}%; height: {{listHPct}}%;">
-            <list class="es-list" ref="sentList" style="width: {{listWPct}}%;">
-                <list-item class="es-top-pad">
-                    <div class="es-pad-box"></div>
-                </list-item>
-                <list-item for="{{items}}" class="es-item">
-                    <div class="es-card">
-                        <div class="es-card-head">
-                            <text class="es-kind" style="background-color: {{$item.kindBg}}; color: {{$item.kindColor}};">{{$item.kind}}</text>
-                            <text class="es-mark">{{$item.mark}}</text>
-                        </div>
-                        <text class="es-en">{{$item.en}}</text>
-                        <text class="es-zh">{{$item.zh}}</text>
-                    </div>
-                </list-item>
-                <list-item class="es-tail-pad">
-                    <div class="es-pad-box"></div>
-                </list-item>
-            </list>
-        </div>
-
-        <div class="es-nav" style="width: {{barWPct}}%;">
-            <div class="es-nav-btn" style="background-color: {{prevBg}};" grab:click="prevPage">
-                <text class="es-nav-txt" style="color: {{prevColor}};">上一页</text>
+        <list-item for="{{items}}" style="width: {{uiSizes.screenWidth}}px; height: {{$item.cardH + 10}}px; justify-content: center; background-color: transparent;">
+            <div class="es-card" style="width: {{uiSizes.uiWidth}}px; height: {{$item.cardH}}px;">
+                <div class="es-card-head">
+                    <text class="es-kind" style="background-color: {{$item.kindBg}}; color: {{$item.kindColor}};">{{$item.kind}}</text>
+                    <text class="es-mark">{{$item.mark}}</text>
+                </div>
+                <text class="es-en" style="height: {{$item.enH}}px;">{{$item.en}}</text>
+                <text class="es-zh" style="height: {{$item.zhH}}px;">{{$item.zh}}</text>
             </div>
-            <text class="es-page-num">{{pageNum}} / {{pageCount}}</text>
-            <div class="es-nav-btn" style="background-color: {{nextBg}};" grab:click="nextPage">
-                <text class="es-nav-txt" style="color: {{nextColor}};">下一页</text>
-            </div>
-        </div>
+        </list-item>
 
-        <div class="es-bot-gap"></div>
+        <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
+    </list>
+
+    <div class="es-nav" style="top: {{uiSizes.screenHeight - 72}}px; left: {{uiSizes.leftMargin}}px; width: {{uiSizes.uiWidth}}px;">
+        <div class="es-nav-btn" style="background-color: {{prevBg}};" on:click="prevPage">
+            <text class="es-nav-txt" style="color: {{prevColor}};">上一页</text>
+        </div>
+        <text class="es-page-num">{{pageNum}} / {{pageCount}}</text>
+        <div class="es-nav-btn" style="background-color: {{nextBg}};" on:click="nextPage">
+            <text class="es-nav-txt" style="color: {{nextColor}};">下一页</text>
+        </div>
     </div>
 </stack>
