@@ -9,7 +9,7 @@
 
 import Vibrator from '@system.vibrator';
 import File from '@system.file';
-import Router from '@system.router';
+import router from '../../common/router.js';
 import Device from '@system.device';
 import lookupDict from '../../common/keyboard/lookupDictV5';
 import crown from '../../common/crown';
@@ -86,7 +86,7 @@ export default {
         // 跳转键盘时传入的配置参数
         /* ★ 已填本工程的默认值（与上游的唯一差异之一，另有 pyShadow 宽度）：
          *   `Router.replace` 的 **params 注入在部分设备/仿真器上会失效**，
-         *   届时这两个字段就是空串 → done() 里 `Router.replace({uri:''})` 什么都不发生，
+         *   届时这两个字段就是空串 → done() 里 `router.replace({uri:''})` 什么都不发生，
          *   表现为「输入完点确定没反应」。填上默认值即可兜底。*/
         targetPage:'/pages/search_word/search_word',    // 必填：输入完成后跳转的目标页面
         backPage:'/pages/home/home',      // 可选：输入为空时返回的页面
@@ -230,7 +230,7 @@ export default {
                 obj[this.targetKey]='';
                 if (this.wantType) { obj.wantType = this.wantType; }
                 try { $app.addAllParams(obj); } catch (e) {}
-                Router.replace({
+                router.replace({
                     uri:this.backPage?this.backPage:this.targetPage,
                     params:obj
                 });
@@ -290,7 +290,7 @@ export default {
         } catch(e) {};
         console.log('[LT] 键盘:完成 文本=[' + obj[this.targetKey] + '] -> 目标页 ' + this.targetPage);
         try { $app.addAllParams(obj); } catch (e) {}
-        Router.replace({
+        router.replace({
             uri:this.targetPage,
             params:obj
         });

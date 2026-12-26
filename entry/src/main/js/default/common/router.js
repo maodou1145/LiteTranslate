@@ -41,8 +41,11 @@ export default class router {
       if (globalApp && globalApp.addAllParams && obj && obj.params && Object.keys(obj.params).length > 0) {
          globalApp.addAllParams(obj.params);
       }
-      system_router.default.replace(obj);
+      /* ★ 2026-12-26：onPageChange 必须先于 replace —— 新页面 bundle 若在 replace 时
+       *   同步加载，它内联的 router 快照会抓 current_uri，晚设置就会抓到旧值，
+       *   导致后续 push/back 压错页面（详情页返回进键盘）。*/
       if (globalApp && globalApp.onPageChange) globalApp.onPageChange(obj.uri);
+      system_router.default.replace(obj);
    }
 
    /**
@@ -56,6 +59,8 @@ export default class router {
       if (globalApp && globalApp.addAllParams && obj && obj.params && Object.keys(obj.params).length > 0) {
          globalApp.addAllParams(obj.params);
       }
+      /* 同 push：先同步 current_uri 再导航 */
+      if (globalApp && globalApp.onPageChange) globalApp.onPageChange(uri);
       if (obj == undefined) {
          system_router.default.replace({
             uri: uri
@@ -66,7 +71,6 @@ export default class router {
             params: obj.params
          })
       }
-      if (globalApp && globalApp.onPageChange) globalApp.onPageChange(uri);
    }
 
    /**
