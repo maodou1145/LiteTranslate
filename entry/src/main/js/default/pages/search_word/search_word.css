@@ -1,11 +1,35 @@
 /*
- * search_word.css —— 轻鸿浏览器 search 风格一体候选搜索页（2026-12-26）
- * 顶栏圆玻璃返回钮 + 胶囊搜索框（点击跳键盘）+ 蓝色搜索钮 + 下方圆玻璃候选框。
+ * search_word.css —— 轻鸿风候选搜索页 · 百分比容器版（2026-12-26）
+ * 所有外框容器宽高一律百分比 + flex 居中，不写死 left/top 像素容器定位，
+ * 不依赖 Device.getInfo 的 screenWidth 像素值，方屏 408 / 圆屏 466 自动居中适配。
  */
 .sw-root {
-    left: 0;
-    top: 0;
+    width: 100%;
+    height: 100%;
     background-color: #000000;
+}
+
+.sw-page {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.sw-top-gap {
+    width: 100%;
+    height: 11%;
+}
+
+.sw-gap1 {
+    width: 100%;
+    height: 2%;
+}
+
+.sw-gap2 {
+    width: 100%;
+    height: 3%;
 }
 
 .sw-hdr {
@@ -38,6 +62,7 @@
 }
 
 .sw-hdr-title {
+    width: 60%;
     height: 38px;
     line-height: 38px;
     font-size: 30px;
@@ -50,15 +75,11 @@
     height: 52px;
 }
 
-.sw-body {
-    flex-direction: column;
-}
-
 .sw-bar {
-    height: 60px;
+    height: 56px;
     flex-direction: row;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
 }
 
 .sw-input {
@@ -76,10 +97,15 @@
     flex-direction: row;
     align-items: center;
     justify-content: flex-start;
-    padding-left: 20px;
+}
+
+.sw-pad-left {
+    width: 8%;
+    height: 10px;
 }
 
 .sw-input-txt {
+    width: 86%;
     height: 32px;
     line-height: 32px;
     font-size: 22px;
@@ -88,6 +114,7 @@
 }
 
 .sw-input-ph {
+    width: 86%;
     height: 32px;
     line-height: 32px;
     font-size: 20px;
@@ -95,7 +122,6 @@
 }
 
 .sw-search-btn {
-    width: 112px;
     height: 56px;
     background-color: #0091ff;
     border-radius: 28px;
@@ -104,7 +130,7 @@
 }
 
 .sw-search-btn-txt {
-    width: 100px;
+    width: 90%;
     height: 30px;
     line-height: 30px;
     font-size: 22px;
@@ -113,7 +139,6 @@
 }
 
 .sw-cand-frame {
-    margin-top: 22px;
     border-radius: 26px;
     background-color: #18ffffff;
     border-top-width: 1px;
@@ -124,11 +149,11 @@
     border-right-color: #29ffffff;
     border-bottom-color: #29ffffff;
     border-left-color: #29ffffff;
-    justify-content: center;
-    align-items: center;
 }
 
 .sw-state {
+    width: 100%;
+    height: 100%;
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -142,6 +167,7 @@
 }
 
 .sw-state-txt {
+    width: 88%;
     height: 36px;
     line-height: 36px;
     font-size: 26px;
@@ -150,6 +176,7 @@
 }
 
 .sw-state-sub {
+    width: 88%;
     height: 28px;
     line-height: 28px;
     font-size: 17px;
@@ -171,41 +198,58 @@
     left: 10px;
 }
 
-.sw-list-wrap {
+.sw-list-col {
+    width: 100%;
+    height: 100%;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
 }
 
 .sw-list {
-    left: 6px;
-    top: 2px;
+    width: 100%;
+    height: 80%;
     background-color: transparent;
 }
 
-.sw-top-pad {
-    height: 14px;
+.sw-shader-top {
+    width: 100%;
+    height: 10%;
 }
 
-.sw-top-pad-box {
-    height: 14px;
+.sw-shader-bot {
     width: 100%;
+    height: 10%;
+}
+
+.sw-top-pad {
+    width: 100%;
+    height: 8px;
+    background-color: transparent;
 }
 
 .sw-tail-pad {
-    height: 40px;
+    width: 100%;
+    height: 20px;
+    background-color: transparent;
 }
 
-.sw-tail-box {
-    height: 40px;
+.sw-pad-box {
     width: 100%;
+    height: 100%;
 }
 
 .sw-item {
-    height: 90px;
+    width: 100%;
+    height: 88px;
+    background-color: transparent;
+    justify-content: center;
+    align-items: center;
 }
 
 .sw-item-inner {
-    height: 84px;
+    width: 90%;
+    height: 80px;
     border-radius: 40px;
     background-color: #18ffffff;
     border-top-width: 1px;
@@ -216,13 +260,25 @@
     border-right-color: #29ffffff;
     border-bottom-color: #29ffffff;
     border-left-color: #29ffffff;
+    flex-direction: row;
+    align-items: center;
+}
+
+.sw-item-pad {
+    width: 8%;
+    height: 10px;
+}
+
+.sw-item-txt-col {
+    width: 76%;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .sw-item-title {
+    width: 100%;
     height: 30px;
     line-height: 30px;
-    left: 24px;
-    top: 12px;
     font-size: 22px;
     color: #ffffff;
     text-overflow: ellipsis;
@@ -230,10 +286,9 @@
 }
 
 .sw-item-sub {
+    width: 100%;
     height: 26px;
     line-height: 26px;
-    left: 24px;
-    top: 46px;
     font-size: 15px;
     color: #b3b3b8;
     text-overflow: ellipsis;
@@ -243,33 +298,20 @@
 .sw-item-arrow {
     width: 26px;
     height: 26px;
-    left: 308px;
-    top: 29px;
-}
-
-.sw-shader-top {
-    height: 48px;
-    left: 0px;
-    top: 0px;
-}
-
-.sw-shader-bot {
-    height: 48px;
-    left: 0px;
-    top: 218px;
+    margin-left: 10px;
 }
 
 .sw-act-row {
-    width: 344px;
+    width: 90%;
     height: 56px;
     flex-direction: row;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    margin-top: 20px;
+    margin-top: 18px;
 }
 
 .sw-act-btn {
-    width: 140px;
+    width: 44%;
     height: 52px;
     justify-content: center;
     align-items: center;
@@ -283,8 +325,6 @@
     border-right-color: #29ffffff;
     border-bottom-color: #29ffffff;
     border-left-color: #29ffffff;
-    margin-left: 8px;
-    margin-right: 8px;
 }
 
 .sw-primary {
@@ -296,7 +336,7 @@
 }
 
 .sw-act-txt {
-    width: 130px;
+    width: 90%;
     height: 28px;
     line-height: 28px;
     font-size: 20px;

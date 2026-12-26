@@ -1,61 +1,71 @@
-<stack class="sw-root" style="width: {{swW}}px; height: {{swH}}px;" on:swipe="onSwipe">
-    <div class="sw-hdr" style="left: {{padX}}px; top: {{hdrTop}}px; width: {{barW}}px;">
-        <div class="sw-hdr-btn" grab:click="goHome">
-            <image class="sw-back-img" src="/common/menu/ic_back.png"></image>
-        </div>
-        <text class="sw-hdr-title" style="width: {{hdrTitleW}}px;">{{headerTitle}}</text>
-        <div class="sw-hdr-space"></div>
-    </div>
+<stack class="sw-root" on:swipe="onSwipe">
+    <div class="sw-page">
+        <div class="sw-top-gap"></div>
 
-    <div class="sw-body" style="left: {{padX}}px; top: {{bodyTop}}px; width: {{barW}}px; height: {{bodyH}}px;">
-        <div class="sw-bar" style="width: {{barW}}px;">
-            <div class="sw-input" style="width: {{inputW}}px;" grab:click="openKeyboard">
-                <text if="{{query}}" class="sw-input-txt" style="width: {{inputInnerW}}px;">{{query}}</text>
-                <text else class="sw-input-ph" style="width: {{inputInnerW}}px;">{{placeholder}}</text>
+        <div class="sw-hdr" style="width: {{hdrWPct}}%;">
+            <div class="sw-hdr-btn" grab:click="goHome">
+                <image class="sw-back-img" src="/common/menu/ic_back.png"></image>
             </div>
-            <div class="sw-search-btn" grab:click="onSearchBtn">
+            <text class="sw-hdr-title">{{headerTitle}}</text>
+            <div class="sw-hdr-space"></div>
+        </div>
+
+        <div class="sw-gap1"></div>
+
+        <div class="sw-bar" style="width: {{barWPct}}%;">
+            <div class="sw-input" style="width: {{inputWPct}}%;" grab:click="openKeyboard">
+                <div class="sw-pad-left"></div>
+                <text if="{{query}}" class="sw-input-txt">{{query}}</text>
+                <text else class="sw-input-ph">{{placeholder}}</text>
+            </div>
+            <div class="sw-search-btn" style="width: {{btnWPct}}%;" grab:click="onSearchBtn">
                 <text class="sw-search-btn-txt">搜索</text>
             </div>
         </div>
 
-        <stack class="sw-cand-frame" style="width: {{barW}}px; height: {{areaH}}px;">
-            <div if="{{showIdle}}" class="sw-state" style="width: {{barW}}px; height: {{innerH}}px;">
+        <div class="sw-gap2"></div>
+
+        <stack class="sw-cand-frame" style="width: {{barWPct}}%; height: {{frameHPct}}%;">
+            <div if="{{showIdle}}" class="sw-state">
                 <image class="sw-idle-ic" src="/common/menu/search.png"></image>
-                <text class="sw-state-txt" style="width: {{barW - 24}}px;">{{idleTitle}}</text>
-                <text class="sw-state-sub" style="width: {{barW - 24}}px;">候选词会显示在这个框里</text>
+                <text class="sw-state-txt">{{idleTitle}}</text>
+                <text class="sw-state-sub">候选词会显示在这个框里</text>
             </div>
 
-            <div if="{{showLoading}}" class="sw-state" style="width: {{barW}}px; height: {{innerH}}px;">
+            <div if="{{showLoading}}" class="sw-state">
                 <stack class="sw-spin-box">
                     <image class="sw-sway" src="/common/menu/search.png" style="left: {{swayLeft}}px;"></image>
                 </stack>
-                <text class="sw-state-txt" style="width: {{barW - 24}}px;">正在查询…</text>
-                <text class="sw-state-sub" style="width: {{barW - 24}}px;">{{query}}</text>
+                <text class="sw-state-txt">正在查询…</text>
+                <text class="sw-state-sub">{{query}}</text>
             </div>
 
-            <stack if="{{showList}}" class="sw-list-wrap" style="width: {{barW}}px; height: {{innerH}}px;">
-                <list class="sw-list" style="width: {{barW - 12}}px; height: {{innerH - 4}}px;" ref="candList">
+            <div if="{{showList}}" class="sw-list-col">
+                <image class="sw-shader-top" src="/common/menu/shader_top.png"></image>
+                <list class="sw-list" ref="candList">
                     <list-item class="sw-top-pad">
-                        <div class="sw-top-pad-box"></div>
+                        <div class="sw-pad-box"></div>
                     </list-item>
                     <list-item for="{{items}}" class="sw-item">
-                        <stack class="sw-item-inner" style="width: {{barW - 22}}px;" grab:click="onPick($idx)">
-                            <text class="sw-item-title" style="width: {{barW - 96}}px;">{{$item.words}}</text>
-                            <text class="sw-item-sub" style="width: {{barW - 96}}px;">{{$item.sub}}</text>
-                            <image class="sw-item-arrow" src="/common/right.png" style="left: {{barW - 68}}px;"></image>
-                        </stack>
+                        <div class="sw-item-inner" grab:click="onPick($idx)">
+                            <div class="sw-item-pad"></div>
+                            <div class="sw-item-txt-col">
+                                <text class="sw-item-title">{{$item.words}}</text>
+                                <text class="sw-item-sub">{{$item.sub}}</text>
+                            </div>
+                            <image class="sw-item-arrow" src="/common/right.png"></image>
+                        </div>
                     </list-item>
                     <list-item class="sw-tail-pad">
-                        <div class="sw-tail-box"></div>
+                        <div class="sw-pad-box"></div>
                     </list-item>
                 </list>
-                <image class="sw-shader-top" style="width: {{barW}}px; left: 0px; top: 0px;" src="/common/menu/shader_top.png"></image>
-                <image class="sw-shader-bot" style="width: {{barW}}px; left: 0px; top: {{shaderBotTop}}px;" src="/common/menu/shader.png"></image>
-            </stack>
+                <image class="sw-shader-bot" src="/common/menu/shader.png"></image>
+            </div>
 
-            <div if="{{showEmpty}}" class="sw-state" style="width: {{barW}}px; height: {{innerH}}px;">
-                <text class="sw-state-txt" style="width: {{barW - 24}}px;">{{emptyTitle}}</text>
-                <text class="sw-state-sub" style="width: {{barW - 24}}px;">{{query}}</text>
+            <div if="{{showEmpty}}" class="sw-state">
+                <text class="sw-state-txt">{{emptyTitle}}</text>
+                <text class="sw-state-sub">{{query}}</text>
                 <div class="sw-act-row">
                     <div class="sw-act-btn sw-primary" grab:click="retrySearch">
                         <text class="sw-act-txt">重试</text>

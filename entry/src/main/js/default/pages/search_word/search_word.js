@@ -171,20 +171,12 @@ export default {
         kwSubmit: '',
         moveY: -1,
 
-        /* UI 状态 */
-        swW: 408,
-        swH: 480,
-        padX: 16,
-        hdrTop: 48,
-        hdrTitleW: 256,
-        bodyTop: 108,
-        bodyH: 372,
-        barW: 376,
-        inputW: 250,
-        inputInnerW: 214,
-        areaH: 266,
-        innerH: 260,
-        shaderBotTop: 212,
+        /* UI 百分比容器参数（数字，HML 里拼 % 单位） */
+        hdrWPct: 86,
+        barWPct: 92,
+        inputWPct: 70,
+        btnWPct: 27,
+        frameHPct: 52,
 
         headerTitle: '英文查词',
         placeholder: '输入英文单词',
@@ -263,31 +255,30 @@ export default {
         var self = this;
         Device.getInfo({
             success: function (d) {
-                var rect = (d.screenShape === 'rect') || (Number(d.screenHeight) > Number(d.screenWidth));
-                var w = Number(d.screenWidth) || 408;
-                if (rect && (w > 450 || w < 360)) { w = 408; }
-                var h = Number(d.screenHeight) || (rect ? 480 : 466);
+                /* 只看 screenShape 判形态（getInfo 的宽高像素在部分设备/模拟器上不可信） */
+                var shape = d && d.screenShape ? String(d.screenShape) : '';
+                var rect = (shape === 'rect');
+                if (!shape) { rect = Number(d.screenHeight) > Number(d.screenWidth); }
                 self._isRect = rect;
-                self.applyLayout(w, h, rect);
+                self.applyPctLayout(rect);
             },
             fail: function () {}
         });
     },
 
-    applyLayout(w, h, rect) {
-        this.swW = w;
-        this.swH = h;
-        this.barW = rect ? (w - 32) : (w - 84);
-        this.padX = Math.floor((w - this.barW) / 2);
-        this.hdrTitleW = this.barW - 120;
-        this.hdrTop = 48;
-        this.bodyTop = 108;
-        this.bodyH = h - this.bodyTop;
-        this.inputW = this.barW - 124;
-        this.inputInnerW = this.inputW - 32;
-        this.areaH = Math.max(180, h - this.bodyTop - 60 - 22 - 16);
-        this.innerH = this.areaH - 6;
-        this.shaderBotTop = this.innerH - 52;
+    applyPctLayout(rect) {
+        /* 容器尺寸全部百分比：父容器 width/height 100% + flex 居中，圆屏避开圆弧收窄 */
+        if (rect) {
+            this.hdrWPct = 86;
+            this.barWPct = 92;
+            this.frameHPct = 52;
+        } else {
+            this.hdrWPct = 62;
+            this.barWPct = 84;
+            this.frameHPct = 38.5;
+        }
+        this.inputWPct = 70;
+        this.btnWPct = 27;
     },
 
     onShow() {
