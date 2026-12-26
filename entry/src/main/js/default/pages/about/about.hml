@@ -41,7 +41,7 @@
         <list-item class="ab-big-wrap" style="width: {{uiSizes.screenWidth}}px; height: 338px;">
             <div class="ab-card-big" style="width: {{uiSizes.uiWidth}}px; height: 328px;">
                 <text class="ab-card-title">特别鸣谢</text>
-                <text class="ab-card-body" style="height: 238px;">@kqakqakqa：devdemo 界面与技术指导\n词典数据来源：ECDICT、open-learner-dict、KyleBing english-vocabulary、Tatoeba、Akiyama-sama</text>
+                <text class="ab-card-body" style="height: 238px;">devdemo、lookupDictV5：界面与词典引擎参考\n词典数据来源：ECDICT、open-learner-dict、KyleBing english-vocabulary、Tatoeba、Akiyama-sama</text>
             </div>
         </list-item>
 
