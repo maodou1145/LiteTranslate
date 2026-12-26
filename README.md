@@ -131,10 +131,9 @@ entry/src/main/
 - 词典数据基于 **ECDICT**（MIT）、高考 A 库（维克多）整理；
 - 例句来源：**open-learner-dict** v1.1.0（CC BY-SA 4.0）、**KyleBing/english-vocabulary**、
   **BNC_COCA_EN2CN**、**Tatoeba**、**Akiyama-sama/english-phrases**；
-- 界面参考：**hmlitewearable_devdemo**（kqakqakqa）与 **NexusBox**；
+- 界面与词典引擎参考：**devdemo** 与 **lookupDictV5**；
 - 本工程代码以 **MIT License** 开源（见 `LICENSE`）。
 
 ## 致谢
 
-- [kqakqakqa](https://github.com/kqakqakqa) — devdemo 界面与技术指导
 - 铁头耄耋 — 开发
