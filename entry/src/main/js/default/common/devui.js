@@ -19,6 +19,7 @@ function getUiSize(w, h) {
     if (w === 390 && h === 390) return [276, 276]; /* GT2-42mm */
     if (w === 454 && h === 454) return [336, 306]; /* GT2-46mm */
     if (w === 466 && h === 466) return [336, 306]; /* GT3 */
+    if (w === 466 && h === 480) return [336, 306]; /* 圆屏真机 getInfo 尺寸不可靠时的兜底 */
     if (h > w) return [Math.min(w - 16, 336), Math.min(h - 84, 396)];
     return [336, 306];
 }
@@ -29,14 +30,36 @@ function compute(w, h) {
     var s = getUiSize(W, H);
     var uiW = s[0];
     var uiH = s[1];
+    var topMargin = Math.round((H - uiH) / 2);
+    var navTop = topMargin + uiH - 64;
     return {
         screenWidth: W,
         screenHeight: H,
         uiWidth: uiW,
         uiHeight: uiH,
-        topMargin: Math.round((H - uiH) / 2),
-        leftMargin: Math.round((W - uiW) / 2)
+        topMargin: topMargin,
+        leftMargin: Math.round((W - uiW) / 2),
+        navTop: navTop,
+        listH: navTop
     };
+}
+
+function readNum(v) {
+    var n = Number(v);
+    return (n && n > 0) ? n : 0;
+}
+
+/* 圆屏：getInfo 的 windowWidth/windowHeight 在真机圆屏（466×466）上不可靠，
+ * 统一按方形处理：有值用 w×w，无值按 466×466 兜底 */
+function pickCircular(w) {
+    if (w && w > 0) { return [w, w]; }
+    return [466, 466];
+}
+
+/* 方屏：仅当 w 在 300~460 且 h>w 时信任上报尺寸，否则按 408×480 兜底 */
+function pickRect(w, h) {
+    if (w >= 300 && w <= 460 && h > w) { return [w, h]; }
+    return [408, 480];
 }
 
 function pad2(n) { return n < 10 ? '0' + n : '' + n; }
@@ -108,12 +131,38 @@ var devui = {
             Device.getInfo({
                 success: function (d) {
                     if (!d || ctx._devDead) { return; }
-                    var w = Number(d.windowWidth) || Number(d.screenWidth) || 408;
-                    var h = Number(d.windowHeight) || Number(d.screenHeight) || 480;
-                    ctx.uiSizes = compute(w, h);
+                    var shape = d.screenShape;
+                    var ww = readNum(d.windowWidth);
+                    var wh = readNum(d.windowHeight);
+                    var sw = readNum(d.screenWidth);
+                    var sh = readNum(d.screenHeight);
+                    var w = ww || sw;
+                    var h = wh || sh;
+                    var size;
+                    if (shape === 'circle') {
+                        size = pickCircular(w);
+                        ctx._devShape = 'circle';
+                    } else if (shape === 'rect') {
+                        size = pickRect(w, h);
+                        ctx._devShape = 'rect';
+                    } else if (w && h && (w === h || w > h)) {
+                        /* 无 screenShape：w===h 或 w>h 视为圆屏 */
+                        size = pickCircular(w);
+                        ctx._devShape = 'circle';
+                    } else {
+                        size = pickRect(w, h);
+                        ctx._devShape = 'rect';
+                    }
+                    ctx.uiSizes = compute(size[0], size[1]);
                     if (cb) { try { cb(ctx.uiSizes); } catch (e) {} }
                 },
-                fail: function () {}
+                fail: function () {
+                    if (!ctx || ctx._devDead) { return; }
+                    /* 拿不到 getInfo：方屏按 408×480，其余（含圆屏）按 466×466 兜底 */
+                    var fs = ctx._devShape === 'rect' ? [408, 480] : [466, 466];
+                    ctx.uiSizes = compute(fs[0], fs[1]);
+                    if (cb) { try { cb(ctx.uiSizes); } catch (e) {} }
+                }
             });
         } catch (e) {}
     },

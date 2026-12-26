@@ -15,6 +15,11 @@ export default {
         versionName: '',
         isShow: false,
         showQrDialog: false,
+        dialogTitle: '',
+        dialogQr: '',
+        dialogText: '',
+        dialogHasQr: false,
+        dialogHasText: false,
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, leftMargin: 36 },
         timeBatteryStr: ''
     },
@@ -29,10 +34,11 @@ export default {
     },
     openMaskNoop() {},
     onShow() {
+        var self = this;
         devui.show(this);
-        setTimeout(() => {
-            this.isShow = true;
-            this.rotation(true);
+        setTimeout(function () {
+            self.isShow = true;
+            self.rotation(true);
         }, 50);
         openanim.playEnter(this);
     },
@@ -47,6 +53,20 @@ export default {
         crown.off(this, 'list');
     },
     openSource() {
+        this.dialogTitle = '开源代码许可';
+        this.dialogQr = 'https://github.com/kqakqakqa/hmlitewareable_devdemo';
+        this.dialogText = '';
+        this.dialogHasQr = true;
+        this.dialogHasText = false;
+        this.rotation(false);
+        this.showQrDialog = true;
+    },
+    openPrivacy() {
+        this.dialogTitle = '隐私政策';
+        this.dialogQr = '';
+        this.dialogText = '《关于腕上词典与隐私的声明》：本应用为离线词典，不联网、不收集任何个人信息。';
+        this.dialogHasQr = false;
+        this.dialogHasText = true;
         this.rotation(false);
         this.showQrDialog = true;
     },
@@ -55,6 +75,11 @@ export default {
     },
     exitQrDialog() {
         this.showQrDialog = false;
+        this.dialogTitle = '';
+        this.dialogQr = '';
+        this.dialogText = '';
+        this.dialogHasQr = false;
+        this.dialogHasText = false;
         this.rotation(true);
     },
     doNotPropagation(event) {

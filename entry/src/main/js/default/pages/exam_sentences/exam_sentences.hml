@@ -1,6 +1,6 @@
 <stack style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;" on:swipe="onSwipe">
     <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
-    <list class="es-list" ref="sentList" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight - 76}}px;">
+    <list class="es-list" ref="sentList" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.listH}}px;">
         <list-item class="timeBatteryWrapper" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topMargin + 24}}px;">
             <text class="text-30px timeBatteryStr">{{timeBatteryStr}}</text>
         </list-item>
@@ -32,7 +32,7 @@
         <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
     </list>
 
-    <div class="es-nav" style="top: {{uiSizes.screenHeight - 72}}px; left: {{uiSizes.leftMargin}}px; width: {{uiSizes.uiWidth}}px;">
+    <div class="es-nav" style="top: {{uiSizes.navTop}}px; left: {{uiSizes.leftMargin}}px; width: {{uiSizes.uiWidth}}px;">
         <div class="es-nav-btn" style="background-color: {{prevBg}};" on:click="prevPage">
             <text class="es-nav-txt" style="color: {{prevColor}};">上一页</text>
         </div>

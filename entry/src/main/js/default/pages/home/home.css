@@ -9,16 +9,37 @@
     background-color: #000000;
 }
 
+/* 全屏背景图（/common/background.png），压在菜单与遮罩之下，圆屏黑底兜底不露边 */
+.home-bg {
+    left: 0;
+    top: 0;
+}
+
 .menu-col {
     flex-direction: column;
 }
 
+.menu-head {
+    height: 44px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+}
+
 .menu-title {
+    width: 128px;
     height: 44px;
     line-height: 44px;
     font-size: 28px;
     color: #FFFFFF;
     text-align: center;
+}
+
+.menu-title-icon {
+    width: 40px;
+    height: 40px;
+    margin-left: 8px;
 }
 
 .menu-card {

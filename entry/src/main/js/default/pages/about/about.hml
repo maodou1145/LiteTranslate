@@ -11,54 +11,79 @@
 
         <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
             <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
-                <text class="text-38px title-text ab-hdr-title">关于词典</text>
+                <text class="text-38px title-text ab-hdr-title">关于</text>
                 <div on:click="handleBack" class="roundBtn" style="left: {{uiSizes.uiWidth - 72}}px;">
                     <image style="width: 44px; height: 44px;" src="/common/chevron_left-44px.png"></image>
                 </div>
             </stack>
         </list-item>
 
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: 168px; justify-content: center; background-color: transparent;">
+        <list-item style="width: {{uiSizes.screenWidth}}px; height: 208px; justify-content: center; background-color: transparent;">
             <div class="ab-hero">
                 <image src="/common/icon.png" class="ab-icon"></image>
                 <text class="ab-name">腕上词典</text>
-                <text class="ab-ver">V{{ versionName }}</text>
+                <text class="ab-ver">v{{ versionName }}</text>
             </div>
         </list-item>
 
-        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;">
-            <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
-                <div class="interactiveCard-row">
-                    <text class="text-30px interactiveCard-rowText">作者</text>
-                    <text class="ab-val">铁头耄耋</text>
-                </div>
+        <list-item class="ab-row-wrap" style="width: {{uiSizes.screenWidth}}px; height: 110px;">
+            <div class="interactiveCard-base ab-row" style="width: {{uiSizes.uiWidth}}px;">
+                <text class="text-30px ab-row-label">版本号</text>
+                <text class="ab-val">v{{ versionName }}</text>
             </div>
         </list-item>
 
-        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;">
-            <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
-                <div class="interactiveCard-row">
-                    <text class="text-30px interactiveCard-rowText">使用引擎</text>
-                    <text class="ab-val">lookupDictV5</text>
-                </div>
+        <list-item class="ab-big-wrap" style="width: {{uiSizes.screenWidth}}px; height: 134px;">
+            <div class="ab-card-big" style="width: {{uiSizes.uiWidth}}px; height: 124px;">
+                <text class="ab-card-title">参与开发的人员</text>
+                <text class="ab-card-body" style="height: 34px;">@铁头耄耋：开发</text>
             </div>
         </list-item>
 
-        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;" on:click="openSource">
-            <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
-                <div class="interactiveCard-row">
-                    <text class="text-30px interactiveCard-rowText">使用开源项目</text>
-                    <image class="interactiveCard-actionIcon" src="/common/chevron_right-30px-translucent.png"></image>
-                </div>
+        <list-item class="ab-big-wrap" style="width: {{uiSizes.screenWidth}}px; height: 338px;">
+            <div class="ab-card-big" style="width: {{uiSizes.uiWidth}}px; height: 328px;">
+                <text class="ab-card-title">特别鸣谢</text>
+                <text class="ab-card-body" style="height: 238px;">@kqakqakqa：devdemo 界面与技术指导\n词典数据来源：ECDICT、open-learner-dict、KyleBing english-vocabulary、Tatoeba、Akiyama-sama</text>
+            </div>
+        </list-item>
+
+        <list-item class="ab-big-wrap" style="width: {{uiSizes.screenWidth}}px; height: 270px;">
+            <div class="ab-card-big" style="width: {{uiSizes.uiWidth}}px; height: 260px;">
+                <text class="ab-card-title">更新日志</text>
+                <text class="ab-card-body" style="height: 170px;">v3.0.0 高考版：新增考纲词库（初高中、四六级、考研、雅思、托福、GRE）、常考例文、中文反查、扩展词库</text>
+            </div>
+        </list-item>
+
+        <list-item class="ab-row-wrap" style="width: {{uiSizes.screenWidth}}px; height: 110px;" on:click="openSource">
+            <div class="interactiveCard-base ab-row" style="width: {{uiSizes.uiWidth}}px;">
+                <text class="text-30px ab-row-label">开源代码许可</text>
+                <image class="ab-arrow" src="/common/right.png"></image>
+            </div>
+        </list-item>
+
+        <list-item class="ab-row-wrap" style="width: {{uiSizes.screenWidth}}px; height: 110px;" on:click="openPrivacy">
+            <div class="interactiveCard-base ab-row" style="width: {{uiSizes.uiWidth}}px;">
+                <text class="text-30px ab-row-label">隐私政策</text>
+                <image class="ab-arrow" src="/common/right.png"></image>
             </div>
         </list-item>
 
         <list-item style="width: 0px; height: {{uiSizes.topMargin - 40}}px; background-color: transparent;"></list-item>
+        <list-item style="width: 0px; height: 60px; background-color: transparent;"></list-item>
     </list>
 
     <div class="dialog-root-container" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;" on:click="dialogClick" on:swipe="dialogSwipe" if="{{ showQrDialog }}">
-        <div class="qr-container" on:click="doNotPropagation" on:swipe="dialogSwipe">
-            <qrcode class="qrcode" value="https://github.com/kqakqakqa/hmlitewareable_devdemo"></qrcode>
+        <div class="ab-dlg" if="{{ dialogHasQr }}" on:click="doNotPropagation" on:swipe="dialogSwipe">
+            <text class="ab-dlg-title">{{ dialogTitle }}</text>
+            <div class="qr-container">
+                <qrcode class="qrcode" value="{{ dialogQr }}"></qrcode>
+            </div>
+            <text class="ab-dlg-cap">hmlitewareable-devdemo</text>
+        </div>
+        <div class="ab-dlg ab-dlg-text" if="{{ dialogHasText }}" on:click="doNotPropagation" on:swipe="dialogSwipe">
+            <text class="ab-dlg-title">{{ dialogTitle }}</text>
+            <text class="ab-dlg-body">{{ dialogText }}</text>
+            <text class="ab-dlg-cap">点击任意处关闭</text>
         </div>
     </div>
 

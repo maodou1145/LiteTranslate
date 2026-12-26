@@ -1,6 +1,11 @@
-<stack class="container" on:touchstart="touchStart" on:touchmove="touchMove" on:touchend="touchEnd" on:swipe="onswipe">
+<stack class="container" style="width: {{width}}px; height: {{height}}px;" on:touchstart="touchStart" on:touchmove="touchMove" on:touchend="touchEnd" on:swipe="onswipe">
+    <image class="home-bg" src="/common/background.png" style="width: {{width}}px; height: {{height}}px;"></image>
+
     <div class="menu-col" style="top: {{menuTop}};left: {{menuLeft}};width: {{barW}};opacity: {{listOpacity}};">
-        <text class="menu-title" style="width: {{barW}};">腕上词典</text>
+        <div class="menu-head" style="width: {{barW}}px;">
+            <text class="menu-title" style="width: 128px;">腕上词典</text>
+            <image class="menu-title-icon" src="/common/icon.png"></image>
+        </div>
 
         <div class="menu-card" style="width: {{barW}};" on:click="tap0">
             <image class="icon-img" src="/common/menu/search.png"></image>

@@ -118,12 +118,13 @@
             </stack>
         </list-item>
 
-        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;" on:click="handleBooleanChange('ExtDict')">
-            <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
-                <div class="interactiveCard-row">
+        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px; height: 148px;" on:click="handleBooleanChange('ExtDict')">
+            <div class="interactiveCard-base st-ext-card" style="width: {{uiSizes.uiWidth}}px;">
+                <div class="interactiveCard-row st-ext-row">
                     <text class="text-30px interactiveCard-rowText">扩展词库</text>
                     <switch class="st-switch" checked="{{ ExtDict }}"></switch>
                 </div>
+                <text class="st-ext-tip" style="width: {{uiSizes.uiWidth - 24}}px;">主库查不到时自动查</text>
             </div>
         </list-item>
 
@@ -186,25 +187,29 @@
         <list-item style="width: 0px; height: {{uiSizes.topMargin - 40}}px; background-color: transparent;"></list-item>
     </list>
 
-    <stack class="container" if="{{ isShow.chineseCount }}" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;" on:swipe="countSwipe">
-        <text class="st-pick-title">设置上限值</text>
-        <text class="st-pick-tips">值越低，性能越好</text>
-        <picker-view class="select-view" ref="chineseCount" type="text" range="{{ chineseRange }}"
-                     selected="{{ defaultIndex }}" on:change="selectChange">
-        </picker-view>
-        <div class="st-ok-btn" on:click="confirmSelect">
-            <text class="st-ok-txt" on:click="confirmSelect">确定</text>
+    <stack class="container" if="{{ isShow.chineseCount }}" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;" on:swipe="countSwipe">
+        <div class="st-pick-wrap" style="left: {{uiSizes.leftMargin}}px; top: 0px; width: {{uiSizes.uiWidth}}px; height: {{uiSizes.screenHeight}}px;">
+            <text class="st-pick-title">设置上限值</text>
+            <text class="st-pick-tips">值越低，性能越好</text>
+            <picker-view class="select-view" ref="chineseCount" type="text" range="{{ chineseRange }}"
+                         selected="{{ defaultIndex }}" on:change="selectChange">
+            </picker-view>
+            <div class="st-ok-btn" on:click="confirmSelect">
+                <text class="st-ok-txt" on:click="confirmSelect">确定</text>
+            </div>
         </div>
     </stack>
 
-    <stack class="container" if="{{ isShow.historyCount }}" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;" on:swipe="countSwipe">
-        <text class="st-pick-title">设置上限值</text>
-        <text class="st-pick-tips">值越低，性能越好</text>
-        <picker-view class="select-view" ref="historyCount" type="text" range="{{ historyRange }}"
-                     selected="{{ defaultIndex }}" on:change="selectChange">
-        </picker-view>
-        <div class="st-ok-btn" on:click="confirmSelect">
-            <text class="st-ok-txt" on:click="confirmSelect">确定</text>
+    <stack class="container" if="{{ isShow.historyCount }}" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;" on:swipe="countSwipe">
+        <div class="st-pick-wrap" style="left: {{uiSizes.leftMargin}}px; top: 0px; width: {{uiSizes.uiWidth}}px; height: {{uiSizes.screenHeight}}px;">
+            <text class="st-pick-title">设置上限值</text>
+            <text class="st-pick-tips">值越低，性能越好</text>
+            <picker-view class="select-view" ref="historyCount" type="text" range="{{ historyRange }}"
+                         selected="{{ defaultIndex }}" on:change="selectChange">
+            </picker-view>
+            <div class="st-ok-btn" on:click="confirmSelect">
+                <text class="st-ok-txt" on:click="confirmSelect">确定</text>
+            </div>
         </div>
     </stack>
 

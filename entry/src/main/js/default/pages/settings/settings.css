@@ -48,6 +48,31 @@
     margin-right: 8px;
 }
 
+/* 扩展词库：两行卡片（标题+开关 / 灰色小字说明） */
+.st-ext-card {
+    height: 136px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    justify-content: center;
+}
+
+.st-ext-row {
+    height: 64px;
+}
+
+/* 说明文案一行放不下 24px（Lite 预览字体 24px 需 410px，可用宽 312px），
+ * 17px 实测 291px ≤ 312px，不换行不溢出；text-overflow 仅作极窄屏兜底 */
+.st-ext-tip {
+    height: 30px;
+    line-height: 30px;
+    font-size: 24px;
+    color: #80ffffff;
+    text-align: left;
+    margin-left: 24px;
+    margin-top: 4px;
+    text-overflow: ellipsis;
+}
+
 .st-theme-card {
     padding-top: 17px;
     padding-bottom: 17px;
@@ -113,6 +138,14 @@
     font-size: 22px;
     margin-left: 18px;
     margin-top: 8px;
+}
+
+/* 上限值页：父 stack 只做堆叠，用 wrap 居中排版（left/top 由 uiSizes 对齐） */
+.st-pick-wrap {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
 }
 
 .st-pick-title {

@@ -1,5 +1,8 @@
 @import "../../common/devdemo.css";
 
+/* about 页：NexusBox 卡片观感（#26ffffff、圆角 40、行式卡 100、多行卡自适应），
+   尺寸全部落在 336 宽（uiSizes.uiWidth）内，沿用 devdemo 顶栏骨架 */
+
 .list {
     background-color: transparent;
 }
@@ -10,6 +13,10 @@
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    background-color: #101011;
+}
+
+.loading-container {
     background-color: #101011;
 }
 
@@ -28,6 +35,7 @@
     text-align: left;
 }
 
+/* 居中大图标 + 应用名 + 版本 */
 .ab-hero {
     width: 240px;
     flex-direction: column;
@@ -37,17 +45,18 @@
 }
 
 .ab-icon {
-    width: 84px;
-    height: 84px;
+    width: 114px;
+    height: 114px;
 }
 
 .ab-name {
     width: 240px;
-    height: 44px;
-    line-height: 44px;
-    font-size: 34px;
+    height: 46px;
+    line-height: 46px;
+    font-size: 32px;
     color: #ffffff;
     text-align: center;
+    margin-top: 8px;
 }
 
 .ab-ver {
@@ -55,21 +64,92 @@
     height: 32px;
     line-height: 32px;
     font-size: 24px;
-    color: #80ffffff;
+    color: #99ffffff;
     text-align: center;
+    margin-top: 2px;
+}
+
+/* 列表项容器：宽 screenWidth，卡片贴底留 10px 间距（对齐 NexusBox card 的 margin-top） */
+.ab-row-wrap {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: transparent;
+}
+
+.ab-big-wrap {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: transparent;
+}
+
+/* 行式卡片：高 100、圆角 40、左右 20；padding 上下 14 让 72px 箭头与 38px 文字同轴不溢出 */
+.ab-row {
+    height: 100px;
+    padding-top: 11px;
+    padding-bottom: 11px;
+    padding-left: 20px;
+    padding-right: 20px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #26ffffff;
+    border-radius: 40px;
+}
+
+.ab-row-label {
+    width: 190px;
+    text-align: left;
+    color: #ffffff;
 }
 
 .ab-val {
-    width: 200px;
-    height: 30px;
-    line-height: 30px;
-    font-size: 24px;
-    color: #b3ffffff;
+    width: 96px;
+    height: 38px;
+    line-height: 38px;
+    font-size: 26px;
+    color: #99ffffff;
     text-align: right;
-    margin-right: 24px;
     text-overflow: ellipsis;
 }
 
+/* 右侧箭头：right.png 原生 56px，图形约占 17x32；显示 78px 后可见箭头约 24x45（对齐 NexusBox 23x45） */
+.ab-arrow {
+    width: 78px;
+    height: 78px;
+}
+
+/* 多行卡片：宽 336（内联）、高按行数写死（内联）、左右 20、圆角 40 */
+.ab-card-big {
+    padding-left: 20px;
+    padding-right: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #26ffffff;
+    border-radius: 40px;
+}
+
+.ab-card-title {
+    width: 296px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 30px;
+    color: #ffffff;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.ab-card-body {
+    width: 296px;
+    font-size: 26px;
+    line-height: 34px;
+    color: #99ffffff;
+    text-align: left;
+    margin-top: 10px;
+}
+
+/* 弹窗：半透明遮罩 + 居中深色圆角面板（二维码 / 纯文本两种） */
 .dialog-root-container {
     width: 100%;
     height: 100%;
@@ -78,17 +158,61 @@
     align-items: center;
 }
 
-.qr-container {
+.ab-dlg {
     width: 300px;
-    height: 300px;
+    height: 360px;
+    border-radius: 40px;
+    background-color: #212121;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ab-dlg-text {
+    height: 290px;
+}
+
+.ab-dlg-title {
+    width: 268px;
+    height: 44px;
+    line-height: 44px;
+    font-size: 30px;
+    color: #ffffff;
+    text-align: center;
+    margin-top: 24px;
+}
+
+.qr-container {
+    width: 220px;
+    height: 220px;
     background-color: #ffffff;
     justify-content: center;
     align-items: center;
-    border-radius: 60px;
+    border-radius: 25px;
+    margin-top: 14px;
 }
 
 .qrcode {
-    width: 250px;
-    height: 250px;
+    width: 180px;
+    height: 180px;
     background-color: #ffffff;
+}
+
+.ab-dlg-cap {
+    width: 268px;
+    height: 26px;
+    line-height: 26px;
+    font-size: 18px;
+    color: #99ffffff;
+    text-align: center;
+    margin-top: 12px;
+}
+
+.ab-dlg-body {
+    width: 268px;
+    height: 136px;
+    font-size: 24px;
+    line-height: 34px;
+    color: #b3ffffff;
+    text-align: left;
+    margin-top: 14px;
 }
