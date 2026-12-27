@@ -38,7 +38,8 @@ storage.get({
 });
 
 var historyCount = 30;
-var chineseCount = 8;
+var chineseCount = 4;
+var CN_PAGE_SIZE = 6;
 var chineseCurrentCount = 0;
 var chinesePendingWriteCount = 0;
 var chineseWaitingForWrites = false;
@@ -51,17 +52,17 @@ storage.get({
 });
 
 /* ★ 2026-12-27：settings 改完「中文搜索上限」返回后页面可能复用已加载的 JS 包，
- *   模块级 storage.get 只在首次加载时跑一次 ⇒ 上限一直停在旧值 8。
- *   每次 onInit 重新读一次存储，确保修改立即生效（范围 4~12，与 settings 一致）。*/
+ *   模块级 storage.get 只在首次加载时跑一次 ⇒ 上限一直停在旧值。
+ *   每次 onInit 重新读一次存储，确保修改立即生效（范围 2~16，默认 4，与 settings 一致）。*/
 function loadChineseCount() {
     storage.get({
         key: 'chineseCount',
-        default: '8',
+        default: '4',
         success: function (data) {
             var v = Number(data);
-            if (!(v > 0)) { v = 8; }
-            if (v < 4) { v = 4; }
-            if (v > 12) { v = 12; }
+            if (!(v > 0)) { v = 4; }
+            if (v < 2) { v = 2; }
+            if (v > 16) { v = 16; }
             chineseCount = v;
         }
     });
@@ -107,10 +108,17 @@ function saveSearchState(ctx) {
     for (var i = 0; i < src.length; i++) {
         items.push({ words: src[i].words, sub: src[i].sub });
     }
+    var cnAll = [];
+    var allSrc = ctx.cnAllItems || [];
+    for (var j = 0; j < allSrc.length; j++) {
+        cnAll.push({ words: allSrc[j].words, sub: allSrc[j].sub });
+    }
     writeSavedState({
         dir: LAST_DIR,
         query: String(ctx.query || ''),
         items: items,
+        cnAll: cnAll,
+        cnPage: Number(ctx.cnPage) || 0,
         state: LAST_STATE,
         full: LAST_FULL_OBJ || null
     });
@@ -244,6 +252,16 @@ export default {
         items: [],
         swayLeft: 10,
 
+        /* 中文候选分页：每页最多 6 条，上限控制总条数（2~16） */
+        cnAllItems: [],
+        cnPage: 0,
+        cnPageSize: 6,
+        cnTotalPages: 1,
+        cnPageText: '1/1',
+        cnShowPager: false,
+        cnHasPrev: false,
+        cnHasNext: false,
+
         /* 去程过渡遮罩（openanim.js） */
         openIdx: -1,
         openAni: 0,
@@ -323,12 +341,16 @@ export default {
                 /* 从键盘取消 / 详情页返回：恢复上次输入与候选，不重新查 */
                 var rq = '';
                 var rit = [];
+                var rall = [];
+                var rpage = 0;
                 var rst = 'idle';
                 var rfull = null;
                 if (saved) {
                     rq = String(saved.query || '');
                     rst = String(saved.state || 'idle');
                     if (saved.items && saved.items.length) { rit = saved.items.slice(0); }
+                    if (saved.cnAll && saved.cnAll.length) { rall = saved.cnAll.slice(0); }
+                    rpage = Number(saved.cnPage) || 0;
                     rfull = saved.full || null;
                 } else {
                     rq = LAST_QUERY;
@@ -342,8 +364,11 @@ export default {
                 that.query = rq;
                 that.searchWord = rq;
                 that.items = rit;
+                that.cnAllItems = rall;
+                that.cnPage = rpage;
                 if (rst === 'results' && rit.length > 0) {
-                    that.applyUiState('results');
+                    if (rall.length > 0) { that.applyChinesePage(); }
+                    else { that.applyUiState('results'); }
                 } else if (rst === 'empty' && rq) {
                     that.applyUiState('empty');
                 } else {
@@ -504,6 +529,13 @@ export default {
         this.items = [];
         LAST_ITEMS = [];
         LAST_FULL_OBJ = null;
+        this.cnAllItems = [];
+        this.cnPage = 0;
+        this.cnShowPager = false;
+        this.cnTotalPages = 1;
+        this.cnPageText = '1/1';
+        this.cnHasPrev = false;
+        this.cnHasNext = false;
         /* 新搜索作废旧搜索的词形联想回调（见 searchEnglishCompleted 的 gen 守卫） */
         this._formsGen = (this._formsGen || 0) + 1;
         this.applyUiState('loading');
@@ -540,6 +572,45 @@ export default {
             LAST_ITEMS = [];
             this.applyUiState('empty');
         }
+    },
+
+    /* 中文候选分页：每页最多 6 条，超过上限才出「上一页 / 下一页」（划到列表底可见） */
+    applyChinesePage() {
+        var all = this.cnAllItems || [];
+        var total = Math.ceil(all.length / CN_PAGE_SIZE);
+        if (total < 1) { total = 1; }
+        this.cnTotalPages = total;
+        if (this.cnPage < 0) { this.cnPage = 0; }
+        if (this.cnPage >= total) { this.cnPage = total - 1; }
+        var start = this.cnPage * CN_PAGE_SIZE;
+        var page = [];
+        for (var i = start; i < all.length && page.length < CN_PAGE_SIZE; i++) {
+            page.push(all[i]);
+        }
+        this.cnShowPager = total > 1;
+        this.cnHasPrev = this.cnPage > 0;
+        this.cnHasNext = this.cnPage < total - 1;
+        this.cnPageText = (this.cnPage + 1) + '/' + total;
+        this.finishResultItems(page);
+    },
+    cnPrevPage() {
+        if (!this.cnHasPrev) { return; }
+        this.cnPage--;
+        this.applyChinesePage();
+        this.scrollCandTop();
+    },
+    cnNextPage() {
+        if (!this.cnHasNext) { return; }
+        this.cnPage++;
+        this.applyChinesePage();
+        this.scrollCandTop();
+    },
+    scrollCandTop() {
+        try {
+            if (this.$refs && this.$refs.candList && this.$refs.candList.scrollTo) {
+                this.$refs.candList.scrollTo({ index: 0 });
+            }
+        } catch (e) {}
     },
 
     searchWordProcess() {
@@ -738,7 +809,9 @@ export default {
             preview = preview + ', ' + arr[j].words;
         }
         chineseResult.preview = preview;
-        this.finishResultItems(arr);
+        this.cnAllItems = arr.slice(0);
+        this.cnPage = 0;
+        this.applyChinesePage();
         this.recordIntoChineseHistory(function () {});
     },
 

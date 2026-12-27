@@ -70,6 +70,17 @@
                     <text class="multi-part-mean">{{ $item.showMean }}</text>
                 </div>
             </list-item>
+            <list-item if="{{ inner.multiShowPager }}" class="multi-pager-item" style="width: 100%;">
+                <div class="multi-pager-row">
+                    <div class="multi-pager-btn" grab:click="multiPrevPage">
+                        <text class="multi-pager-txt" style="opacity: {{inner.multiHasPrev ? 1 : 0.35}};">上一页</text>
+                    </div>
+                    <text class="multi-pager-info">{{ inner.multiPageText }}</text>
+                    <div class="multi-pager-btn" grab:click="multiNextPage">
+                        <text class="multi-pager-txt" style="opacity: {{inner.multiHasNext ? 1 : 0.35}};">下一页</text>
+                    </div>
+                </div>
+            </list-item>
             <list-item class="multi-item" style="width: 100%;" @click="chineseSearchAgain">
                 <div class="multi-item background"
                      style="flex-direction: row; margin-left: 0px;

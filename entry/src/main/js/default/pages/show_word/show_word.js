@@ -65,11 +65,19 @@ export default {
         inner: {
             longTextHeight: 400,
             overFlowHeight: 200,
-            chineseCount: 8,
+            chineseCount: 4,
             chineseTotalCount: 0,
             isMulti: false,
             isSaved: false,
             multiContent: [],
+            multiAll: [],
+            multiPage: 0,
+            multiPageSize: 6,
+            multiTotalPages: 1,
+            multiPageText: '1/1',
+            multiShowPager: false,
+            multiHasPrev: false,
+            multiHasNext: false,
             sections: [],
             index: 0,
             isLoading: false
@@ -215,15 +223,19 @@ export default {
         this.inner.chineseTotalCount = this.result.data.length;
         storage.get({
             key: 'chineseCount',
-            default: '8',
+            default: '4',
             success: (data) => {
                 var v = Number(data);
-                if (!(v > 0)) { v = 8; }
-                if (v > 12) { v = 12; }
+                if (!(v > 0)) { v = 4; }
+                if (v < 2) { v = 2; }
+                if (v > 16) { v = 16; }
                 this.inner.chineseCount = v;
             }
         });
         this.inner.multiContent = [];
+        this.inner.multiAll = [];
+        this.inner.multiPage = 0;
+        this.inner.multiShowPager = false;
         this.inner.index = 0;
         /* ★ 2026-12-20：优先用 result.items（候选 + 中文释义预览随参数带过来），
          *   不再依赖 history 候选 stub 文件是否写成功（真机中文子目录 mkdir/写文件可能失败）。
@@ -236,15 +248,55 @@ export default {
                 if (sm.length > 36) { sm = sm.substring(0, 36) + '...'; }
                 arr.push({ words: preset[i].words, showMean: sm });
             }
-            this.inner.multiContent = arr;
+            this.inner.multiAll = arr;
             this.inner.chineseTotalCount = arr.length;
             this.inner.index = arr.length;
+            this.applyMultiPage();
             return;
         }
         this.loadMultiBatch(0);
     },
+    /* 中文多词结果分页：每页最多 6 条，超过一页才显示上下页（列表底部） */
+    applyMultiPage() {
+        var all = this.inner.multiAll || [];
+        var total = Math.ceil(all.length / this.inner.multiPageSize);
+        if (total < 1) { total = 1; }
+        this.inner.multiTotalPages = total;
+        if (this.inner.multiPage < 0) { this.inner.multiPage = 0; }
+        if (this.inner.multiPage >= total) { this.inner.multiPage = total - 1; }
+        var start = this.inner.multiPage * this.inner.multiPageSize;
+        var page = [];
+        for (var i = start; i < all.length && page.length < this.inner.multiPageSize; i++) {
+            page.push(all[i]);
+        }
+        this.inner.multiContent = page;
+        this.inner.multiShowPager = total > 1;
+        this.inner.multiHasPrev = this.inner.multiPage > 0;
+        this.inner.multiHasNext = this.inner.multiPage < total - 1;
+        this.inner.multiPageText = (this.inner.multiPage + 1) + '/' + total;
+    },
+    multiPrevPage() {
+        if (!this.inner.multiHasPrev) { return; }
+        this.inner.multiPage--;
+        this.applyMultiPage();
+        this.scrollMultiTop();
+    },
+    multiNextPage() {
+        if (!this.inner.multiHasNext) { return; }
+        this.inner.multiPage++;
+        this.applyMultiPage();
+        this.scrollMultiTop();
+    },
+    scrollMultiTop() {
+        try {
+            if (this.$refs && this.$refs.multi && this.$refs.multi.scrollTo) {
+                this.$refs.multi.scrollTo({ index: 0 });
+            }
+        } catch (e) {}
+    },
     finishMultiLoad() {
-        this.inner.chineseTotalCount = this.inner.multiContent.length;
+        this.inner.chineseTotalCount = this.inner.multiAll.length;
+        this.applyMultiPage();
     },
     loadMultiBatch(startIndex) {
         let maxCount = this.inner.chineseCount;
@@ -293,7 +345,7 @@ export default {
         };
         let checkDone = () => {
             if (loaded >= batchCount) {
-                this.inner.multiContent.push.apply(this.inner.multiContent, batchItems);
+                this.inner.multiAll.push.apply(this.inner.multiAll, batchItems);
                 batchItems = null;
                 let nextStart = startIndex + batchCount;
                 if (nextStart < totalLen && nextStart < maxCount) {

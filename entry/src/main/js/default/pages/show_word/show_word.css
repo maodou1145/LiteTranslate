@@ -241,3 +241,45 @@
       opacity: 0;
    }
 }
+
+/* 中文多词结果上下页翻页条（一页最多 6 条，划到列表底部可见） */
+.multi-pager-item {
+    width: 100%;
+    height: 84px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: transparent;
+}
+.multi-pager-row {
+    width: 336px;
+    height: 64px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: transparent;
+}
+.multi-pager-btn {
+    width: 110px;
+    height: 56px;
+    border-radius: 20px;
+    background-color: #22ffffff;
+    justify-content: center;
+    align-items: center;
+}
+.multi-pager-txt {
+    width: 96px;
+    height: 36px;
+    line-height: 36px;
+    font-size: 24px;
+    color: #ffffff;
+    text-align: center;
+}
+.multi-pager-info {
+    width: 80px;
+    height: 36px;
+    line-height: 36px;
+    font-size: 24px;
+    color: #b3ffffff;
+    text-align: center;
+}

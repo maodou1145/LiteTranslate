@@ -57,6 +57,17 @@
                     </div>
                 </div>
             </list-item>
+            <list-item if="{{cnShowPager}}" class="sw-pager-item" style="width: 100%;">
+                <div class="sw-pager-row" style="width: {{cardW}}px;">
+                    <div class="sw-pager-btn" grab:click="cnPrevPage">
+                        <text class="sw-pager-txt" style="opacity: {{cnHasPrev ? 1 : 0.35}};">上一页</text>
+                    </div>
+                    <text class="sw-pager-info">{{cnPageText}}</text>
+                    <div class="sw-pager-btn" grab:click="cnNextPage">
+                        <text class="sw-pager-txt" style="opacity: {{cnHasNext ? 1 : 0.35}};">下一页</text>
+                    </div>
+                </div>
+            </list-item>
             <list-item class="sw-tail"></list-item>
         </list>
     </div>

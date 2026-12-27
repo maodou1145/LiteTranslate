@@ -45,7 +45,7 @@ export default {
         ExtDict: true,
         dictType: 0,
         historyCount: 30,
-        chineseCount: 8,
+        chineseCount: 4,
         toast: {
             show: false,
             width: 0,
@@ -53,8 +53,8 @@ export default {
             text: ""
         },
         historyRange: [10,20,30,40,50,60,70,80],
-        /* 一次中文桶扫描最多 12 个词，故上限范围 4~12；值即所见 */
-        chineseRange: [4, 6, 8, 10, 12],
+        /* 中文反查上限：默认 4、最少 2、最多 16（索引已重建为每键 16 候选）；值即所见 */
+        chineseRange: [2, 4, 6, 8, 10, 12, 14, 16],
         defaultIndex: 0,
         selectProcessName: "",
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
@@ -94,16 +94,16 @@ export default {
             }
         });
     },
-    /* 旧版存过 20/40/300 这类超出能力范围的值 ⇒ 读出来先夹到 4~12 */
+    /* 上限 2~16，默认 4 */
     getChineseCount() {
         storage.get({
             key: 'chineseCount',
-            default: '8',
+            default: '4',
             success: (data) => {
                 var v = Number(data);
-                if (!(v > 0)) { v = 8; }
-                if (v > 12) { v = 12; }
-                if (v < 4) { v = 4; }
+                if (!(v > 0)) { v = 4; }
+                if (v < 2) { v = 2; }
+                if (v > 16) { v = 16; }
                 this.chineseCount = v;
             }
         });

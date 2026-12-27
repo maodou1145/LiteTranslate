@@ -229,6 +229,49 @@
     height: 30px;
 }
 
+.sw-pager-item {
+    width: 100%;
+    height: 84px;
+    background-color: transparent;
+    justify-content: center;
+    align-items: center;
+}
+
+.sw-pager-row {
+    height: 64px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: transparent;
+}
+
+.sw-pager-btn {
+    width: 110px;
+    height: 56px;
+    border-radius: 20px;
+    background-color: #22ffffff;
+    justify-content: center;
+    align-items: center;
+}
+
+.sw-pager-txt {
+    width: 96px;
+    height: 36px;
+    line-height: 36px;
+    font-size: 24px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.sw-pager-info {
+    width: 80px;
+    height: 36px;
+    line-height: 36px;
+    font-size: 24px;
+    color: #b3ffffff;
+    text-align: center;
+}
+
 .sw-tail {
     width: 100%;
     height: 24px;
