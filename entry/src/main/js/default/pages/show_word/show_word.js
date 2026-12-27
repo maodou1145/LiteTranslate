@@ -511,10 +511,10 @@ export default {
         try {
             $app.getData(function (d) { d = d || {}; d.formsWord = word; $app.saveData(d); });
         } catch (e) {}
-        router.push({
-            uri: 'pages/forms/forms',
-            params: { word: word }
-        });
+        /* ★ 不传 params：common/router.push 的 addAllParams 会整体替换 $app 全局参数，
+         *   一旦传 {word} 就会把 show_word 依赖的 result 冲掉，返回时显示「搜索无结果」。
+         *   单词只存 $app.formsWord，由 forms 页读取；返回时 replaceParams 仍是原 result。*/
+        router.push({ uri: 'pages/forms/forms' });
     },
     searchAgain() {
         this.rotation("main", false, false);
