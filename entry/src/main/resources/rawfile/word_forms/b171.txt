@@ -49,4 +49,5 @@ tasty|r=tastier|t=tastiest
 understood|p=understood|d=understood
 upbringing|s=upbringings
 vacuole|s=vacuoles
+vivisectionist|s=vivisectionists
 wharfinger|s=wharfingers

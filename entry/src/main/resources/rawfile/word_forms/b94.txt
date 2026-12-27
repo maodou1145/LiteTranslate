@@ -9,6 +9,7 @@ cisternae|s=cisternae
 complainant|s=complainants
 completist|s=completists
 cricketer|s=cricketers
+departmentalise|d=departmentalised
 episteme|s=epistemes
 film-set|s=film-sets
 food|s=foods
@@ -26,6 +27,7 @@ molyneaux|s=molyneaux
 multilateral|s=multilaterals
 neoplasia|s=neoplasias
 niggler|s=nigglers
+non-occurrence|s=non-occurrences
 nuclease|s=nucleases
 objectivist|s=objectivists
 paint|s=paints|3=paints|p=painted|d=painted|i=painting
@@ -38,6 +40,7 @@ samba|3=sambas|p=sambaed|d=sambaed|i=sambaing
 sampan|s=sampans
 sauri|s=sauri
 solemnize|3=solemnizes|p=solemnized|d=solemnized|i=solemnizing
+standard-bearer|s=standard-bearers
 strumming|i=strumming
 tenner|s=tenners
 terran|s=terrans

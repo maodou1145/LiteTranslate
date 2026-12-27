@@ -5,6 +5,7 @@ bigotry|s=bigotries
 bureaucratized|p=bureaucratized
 chartist|s=chartists
 consult|3=consults|p=consulted|d=consulted|i=consulting
+counter-melody|s=counter-melodies
 dangling|i=dangling
 ddl|s=ddls
 decerebrate|3=decerebrates|p=decerebrated|d=decerebrated|i=decerebrating
@@ -17,6 +18,7 @@ eruptive|s=eruptives
 fabulist|s=fabulists
 farming|i=farming
 field-note|s=field-notes
+foot-passenger|s=foot-passengers
 hoard|s=hoards|3=hoards|p=hoarded|d=hoarded|i=hoarding
 homodimer|s=homodimers
 illocution|s=illocutions

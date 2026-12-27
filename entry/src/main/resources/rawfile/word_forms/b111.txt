@@ -22,6 +22,7 @@ gossip|s=gossips|3=gossips|p=gossipped|d=gossipped|i=gossiping
 hand|s=hands|3=hands|p=handed|d=handed|i=handing
 imperialist|s=imperialists
 inscribe|3=inscribes|p=inscribed|d=inscribed|i=inscribing
+interferogram|s=interferograms
 jasmine|s=jasmines
 mammoth|s=mammoths
 martyr|s=martyrs|3=martyrs|p=martyred|d=martyred|i=martyring
@@ -39,6 +40,7 @@ sinking|s=sinkings|i=sinking
 stillwater|s=stillwaters
 subsystem|s=subsystems
 tancred|p=tancred
+underplanting|s=underplantings
 vell|s=vells
 venatione|s=venationes
 winterize|3=winterizes|p=winterized|d=winterized|i=winterizing

@@ -3,6 +3,7 @@ admired|p=admired|d=admired
 apartment|s=apartments
 birching|i=birching
 bobbin|s=bobbins
+broker-dealer|s=broker-dealers
 button|s=buttons|3=buttons|p=buttoned|d=buttoned|i=buttoning
 cave-dweller|s=cave-dwellers
 collision|s=collisions

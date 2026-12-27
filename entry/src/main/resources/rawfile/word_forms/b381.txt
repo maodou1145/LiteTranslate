@@ -4,6 +4,7 @@ celebrated|p=celebrated|d=celebrated
 clattering|i=clattering
 colonizer|s=colonizers
 comb-jelly|s=comb-jellies
+cuban-american|s=cuban-americans
 defile|s=defiles|3=defiles|p=defiled|d=defiled|i=defiling
 dunite|s=dunites
 elaborated|p=elaborated|d=elaborated

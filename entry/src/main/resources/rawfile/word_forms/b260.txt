@@ -19,6 +19,7 @@ korean|s=koreans
 lahar|s=lahars
 leper|s=lepers
 liberated|p=liberated|d=liberated
+materialisation|s=materialisations
 modernism|s=modernisms
 overboil|d=overboiled|i=overboiling
 palimpsest|s=palimpsests

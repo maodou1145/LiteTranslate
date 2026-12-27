@@ -23,6 +23,7 @@ pantaloons|s=pantaloons
 recriminate|3=recriminates|p=recriminated|d=recriminated|i=recriminating
 regulate|3=regulates|p=regulated|d=regulated|i=regulating
 ritualist|s=ritualists
+running-board|s=running-boards
 saltpan|s=saltpans
 settler|s=settlers
 slavering|s=slaverings|i=slavering

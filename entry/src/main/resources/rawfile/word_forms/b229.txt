@@ -1,5 +1,6 @@
 banger|s=bangers
 baptistery|s=baptisteries
+bed-and-breakfast|s=bed-and-breakfasts
 brower|s=browers
 caballero|s=caballeros
 caravanner|s=caravanners
@@ -19,6 +20,7 @@ haveli|s=havelis
 helichrysum|s=helichrysums
 librate|s=librates|3=librates|p=librated|d=librated|i=librating
 lunette|s=lunettes
+merry-go-round|s=merry-go-rounds
 porsch|s=porsches
 respected|p=respected|d=respected
 roundness|s=roundnesses

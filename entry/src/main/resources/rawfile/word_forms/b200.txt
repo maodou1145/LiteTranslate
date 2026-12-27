@@ -37,3 +37,4 @@ variability|s=variabilities
 warhead|s=warheads
 wearying|i=wearying
 welf|s=welfs
+word-processor|s=word-processors

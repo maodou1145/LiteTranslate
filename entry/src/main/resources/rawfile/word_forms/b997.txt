@@ -30,6 +30,7 @@ omelette|s=omelettes
 parched|d=parched
 pilcher|s=pilchers
 quack|s=quacks|3=quacks|p=quacked|d=quacked|i=quacking
+quasi-contract|s=quasi-contracts
 rulebook|s=rulebooks
 shader|s=shaders
 shark|s=sharks|3=sharks|p=sharked|d=sharked|i=sharking

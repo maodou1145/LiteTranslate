@@ -23,8 +23,10 @@ instill|3=instills|p=instilled|d=instilled|i=instilling
 jacking|i=jacking
 lipocyte|s=lipocytes
 lunge|s=lunges|3=lunges|p=lunged|d=lunged|i=lungeing
+mass-movement|s=mass-movements
 metastasise|d=metastasised|i=metastasising
 mollusc|s=molluscs
+multi-billionaire|s=multi-billionaires
 nine-pin|s=nine-pins
 opsonize|3=opsonizes|p=opsonized|d=opsonized|i=opsonizing
 paladin|s=paladins

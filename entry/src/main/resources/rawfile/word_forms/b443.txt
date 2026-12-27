@@ -1,11 +1,13 @@
 begonia|s=begonias
 boh|s=bohs
+buckminsterfullerene|s=buckminsterfullerenes
 campina|s=campinas
 catalina|s=catalinas
 congratulate|3=congratulates|p=congratulated|d=congratulated|i=congratulating
 crocodilian|s=crocodilians
 cross-strait|s=cross-straits
 define|3=defines|p=defined|d=defined|i=defining
+demythologizing|i=demythologizing
 drugging|s=druggings|i=drugging
 electroblot|p=electroblotted|d=electroblotted|i=electroblotting
 frontispiece|s=frontispieces
@@ -15,6 +17,7 @@ milled|p=milled
 mouthing|s=mouthings|i=mouthing
 ni|s=ni
 pecan|s=pecans
+phosphoinositide|s=phosphoinositides
 playground|s=playgrounds
 playoff|s=playoffs
 pooled|p=pooled|d=pooled
@@ -26,5 +29,6 @@ strongyle|s=strongyles
 tailfin|s=tailfins
 telework|d=teleworked|i=teleworking
 tent-peg|s=tent-pegs
+trinucleotide|s=trinucleotides
 try|s=tries|3=tries|p=tried|d=tried|i=trying
 tutzing|r=tutzinger

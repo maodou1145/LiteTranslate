@@ -22,6 +22,7 @@ emollient|s=emollients
 enchanting|i=enchanting
 exosphere|s=exospheres
 filippi|s=filippi
+fire-watching|i=fire-watching
 footfall|s=footfalls
 foss|s=fosses|3=fosses|p=fossed
 gaud|s=gauds
@@ -40,6 +41,7 @@ outsource|3=outsources|p=outsourced|d=outsourced|i=outsourcing
 overcrowding|i=overcrowding
 pointy|r=pointier
 possessor|s=possessors
+premultiplication|s=premultiplications
 ramrod|s=ramrods|p=ramrodded|d=ramrodded
 salt-cellar|s=salt-cellars
 seise|p=seised|d=seised

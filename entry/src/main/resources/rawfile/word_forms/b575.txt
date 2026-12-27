@@ -1,6 +1,7 @@
 armlet|s=armlets
 bargainer|s=bargainers
 beautify|3=beautifies|p=beautified|d=beautified|i=beautifying
+blood-pressure|s=blood-pressures
 bonding|i=bonding
 consign|3=consigns|p=consigned|d=consigned|i=consigning
 defalcate|3=defalcates|p=defalcated|d=defalcated|i=defalcating

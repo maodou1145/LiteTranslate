@@ -25,6 +25,7 @@ lameduck|p=lameducked|d=lameducked|i=lameducking
 luo|s=luos
 mixing|s=mixings|i=mixing
 multihull|s=multihulls
+nationalising|i=nationalising
 non-owner|s=non-owners
 offering|s=offerings|i=offering
 overman|p=overmanned|d=overmanned|i=overmanning
@@ -47,6 +48,7 @@ speckling|s=specklings|i=speckling
 spike|s=spikes|3=spikes|p=spiked|d=spiked|i=spiking
 subsidize|3=subsidizes|p=subsidized|d=subsidized|i=subsidizing
 superscript|s=superscripts
+support-service|s=support-services
 tendon|s=tendons|p=tendoned
 thug|s=thugs|i=thugging
 uren|s=urens

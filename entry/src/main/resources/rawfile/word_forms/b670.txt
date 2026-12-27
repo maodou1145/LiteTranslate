@@ -22,6 +22,7 @@ heretic|s=heretics
 inutile|s=inutiles
 jouster|s=jousters
 kingpin|s=kingpins
+lamellibranch|s=lamellibranchs
 lauding|i=lauding
 ligure|s=ligures
 loose|3=looses|p=loosed|d=loosed|i=loosing
@@ -30,8 +31,10 @@ moggie|s=moggies
 mtrna|s=mtrnas
 occupied|p=occupied|d=occupied
 off-print|s=off-prints
+postmultiplying|i=postmultiplying
 reissued|p=reissued|d=reissued
 retro|s=retros
+review-article|s=review-articles
 revoked|p=revoked|d=revoked
 roadworker|s=roadworkers
 shirtsleeve|s=shirtsleeves|p=shirtsleeved

@@ -3,6 +3,7 @@ arrestant|s=arrestants
 assart|s=assarts|d=assarted
 barmaid|s=barmaids|i=barmaiding
 biotype|s=biotypes
+body-snatcher|s=body-snatchers
 bozo|s=bozos
 buffet|s=buffets|3=buffets|p=buffeted|d=buffetted|i=buffeting
 carita|s=caritas

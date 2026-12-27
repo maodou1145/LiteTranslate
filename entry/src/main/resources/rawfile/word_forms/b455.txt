@@ -7,6 +7,7 @@ bot|s=bots|3=bots|i=botting
 box-file|s=box-files
 brooking|s=brookings
 calle|s=calles
+campanologist|s=campanologists
 circulation|s=circulations
 computation|s=computations
 co-owner|s=co-owners
@@ -20,10 +21,12 @@ grate|s=grates|3=grates|p=grated|d=grated|i=grating
 growth|s=growths
 heini|s=heini
 inquiry|s=inquiries
+institutionalist|s=institutionalists
 kopje|s=kopjes
 lavender|s=lavenders
 listen|3=listens|p=listened|d=listened|i=listening
 memoirist|s=memoirists
+mexican-american|s=mexican-americans
 neutral|s=neutrals
 nominator|s=nominators
 nu|s=nus|r=nuer

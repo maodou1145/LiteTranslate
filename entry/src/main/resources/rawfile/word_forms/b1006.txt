@@ -5,6 +5,7 @@ brandreth|3=brandreth
 catheter|s=catheters
 chase|s=chases|3=chases|p=chased|d=chased|i=chasing
 co-starring|i=co-starring
+counter-example|s=counter-examples
 curtailment|s=curtailments
 duetting|i=duetting
 ease|3=eases|p=eased|d=eased|i=easing
@@ -27,6 +28,7 @@ schooling|i=schooling
 sporting|i=sporting
 steinberger|s=steinbergers
 subnetwork|s=subnetworks
+terrace-house|s=terrace-houses
 topographic|s=topographics
 transect|s=transects|3=transects|p=transected|d=transected|i=transecting
 tubercle|s=tubercles

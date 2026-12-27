@@ -5,6 +5,7 @@ controlled|p=controlled|d=controlled
 coxite|s=coxites
 district|s=districts|3=districts|p=districted|d=districted|i=districting
 doddy|s=doddies
+electromyogram|s=electromyograms
 epidural|s=epidurals
 etherize|3=etherizes|p=etherized|d=etherized|i=etherizing
 famine|s=famines

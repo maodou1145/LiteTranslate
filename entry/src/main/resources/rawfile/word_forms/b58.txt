@@ -41,5 +41,6 @@ stimulus|s=stimuli
 tonneaux|s=tonneaux
 tyrant|s=tyrants
 uhm|i=uhming
+under-utilize|d=under-utilized|i=under-utilizing
 whodunnit|s=whodunnits
 yellowhammer|s=yellowhammers

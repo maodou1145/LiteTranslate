@@ -8,6 +8,7 @@ cathect|d=cathected|i=cathecting
 coalitionist|s=coalitionists
 come|3=comes|p=came|d=come|i=coming
 concertante|s=concertantes
+counter-balanced|p=counter-balanced|d=counter-balanced
 coverlet|s=coverlets
 detectorist|s=detectorists
 deuterostome|s=deuterostomes

@@ -20,6 +20,7 @@ macro-system|s=macro-systems
 miffed|p=miffed
 nubian|s=nubians
 pacifist|s=pacifists
+piston-engine|s=piston-engines
 presence|s=presences
 reflective|s=reflectives
 remedial|s=remedials

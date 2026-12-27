@@ -26,6 +26,7 @@ postbox|s=postboxes
 professed|p=professed|d=professed
 professorship|s=professorships
 rarebit|s=rarebits
+scrophulariaceae|s=scrophulariaceae
 sculpt|3=sculpts|p=sculpted|d=sculpted|i=sculpting
 skellig|s=skelligs
 soft-solder|3=soft-solders|p=soft-soldered|d=soft-soldered|i=soft-soldering

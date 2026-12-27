@@ -5,6 +5,7 @@ brickwork|s=brickworks|i=brickworking
 carding|s=cardings|i=carding
 chaung|p=chaung|i=chaunging
 copier|s=copiers
+counter-order|s=counter-orders
 curatorship|s=curatorships
 debase|3=debases|p=debased|d=debased|i=debasing
 embellished|p=embellished|d=embellished
@@ -21,6 +22,7 @@ linklater|s=linklaters
 lobworm|s=lobworms
 lychee|s=lychees
 microplate|s=microplates
+middle-of-the-roader|s=middle-of-the-roaders
 multi-pack|s=multi-packs
 nutty|s=nutties
 pandit|s=pandits

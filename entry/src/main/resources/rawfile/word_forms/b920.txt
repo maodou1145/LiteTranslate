@@ -19,6 +19,7 @@ havering|s=haverings|i=havering
 inadvertency|s=inadvertencies
 insight|s=insights
 klystron|s=klystrons
+non-communist|s=non-communists
 optoelectronic|s=optoelectronics
 outspan|3=outspans|p=outspanned|d=outspanned|i=outspanning
 plea|s=pleas
@@ -26,6 +27,7 @@ preserved|p=preserved|d=preserved
 rattlesnake|s=rattlesnakes|3=rattlesnakes
 re-import|p=re-imported|d=re-imported
 role-mapping|s=role-mappings
+sense-experience|s=sense-experiences
 sulphite|s=sulphites
 suntanned|p=suntanned|d=suntanned
 tae|s=taes

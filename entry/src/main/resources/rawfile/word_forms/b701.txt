@@ -38,7 +38,7 @@ sorted|p=sorted|d=sorted
 standard|s=standards
 strata|s=stratas
 stretching|i=stretching
-subcomponent|s=subcomponents
+sub-component|s=sub-components
 surveyor|s=surveyors
 tilt|s=tilts|3=tilts|p=tilted|d=tilted|i=tilting
 wham|3=whams|p=whammed|d=whammed|i=whamming

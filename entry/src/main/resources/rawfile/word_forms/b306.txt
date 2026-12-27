@@ -1,5 +1,6 @@
 akroyd|s=akroyds
 baron|s=barons
+blood-relationship|s=blood-relationships
 borer|s=borers
 broad-bean|s=broad-beans
 burdock|s=burdocks
@@ -15,6 +16,7 @@ instillation|s=instillations
 jani|s=jani
 kopek|s=kopeks
 loincloth|s=loincloths
+misappropriated|d=misappropriated
 mouthwatering|i=mouthwatering
 neuregulin|s=neuregulins
 nuit|s=nuits

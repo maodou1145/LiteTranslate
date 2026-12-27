@@ -24,6 +24,8 @@ malawian|s=malawians
 mandate|s=mandates|3=mandates|p=mandated|d=mandated|i=mandating
 mature|3=matures|p=matured|d=matured|i=maturing|r=maturer
 memorized|p=memorized
+native-speaker|s=native-speakers
+nominalization|s=nominalizations
 oligarchy|s=oligarchies
 patentee|s=patentees
 presupposed|p=presupposed|d=presupposed

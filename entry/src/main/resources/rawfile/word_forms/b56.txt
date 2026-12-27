@@ -24,6 +24,7 @@ merge|3=merges|p=merged|d=merged|i=merging
 microsecond|s=microseconds
 mimi|s=mimi
 ocelli|s=ocelli
+photocomposition|d=photocompositioned
 porridge|s=porridges
 reduplicate|3=reduplicates|p=reduplicated|d=reduplicated|i=reduplicating
 regularize|3=regularizes|p=regularized|d=regularized|i=regularizing

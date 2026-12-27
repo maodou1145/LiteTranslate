@@ -31,6 +31,7 @@ nova|s=novas
 observation|s=observations
 pato|s=patos
 pleasant|r=pleasanter|t=pleasantest
+public-service|s=public-services
 quicky|s=quickies
 rank|s=ranks|3=ranks|p=ranked|d=ranked|i=ranking
 regroup|s=regroups|3=regroups|p=regrouped|d=regrouped|i=regrouping

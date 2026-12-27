@@ -1,3 +1,4 @@
+achievement-oriented|p=achievement-oriented
 bactericide|s=bactericides
 bimbo|s=bimbos
 bohemian|s=bohemians
@@ -5,12 +6,15 @@ brawler|s=brawlers
 bushland|s=bushlands
 capstone|s=capstones
 card-reader|s=card-readers
+catastrophize|i=catastrophizing
 comintern|s=cominterns
 commentate|3=commentates|p=commentated|d=commentated|i=commentating
+court-martial|s=court-martials|3=court-martials|p=court-martialed|d=court-martialled|i=court-martialling
 crossbar|s=crossbars
 desertion|s=desertions
 elmer|s=elmers
 emit|s=emits|3=emits|p=emitted|d=emitted|i=emitting
+fellow-passenger|s=fellow-passengers
 gale|s=gales
 heminge|s=heminges|3=heminges
 inconsistency|s=inconsistencies
@@ -33,6 +37,7 @@ scenery|s=sceneries
 shepherding|i=shepherding
 sodomy|s=sodomies
 strangeness|s=strangenesses
+sub-environment|s=sub-environments
 twitch|s=twitches|3=twitches|p=twitched|d=twitched|i=twitching
 veneer|s=veneers|3=veneers|p=veneered|d=veneered|i=veneering
 weatherbeaten|d=weatherbeaten

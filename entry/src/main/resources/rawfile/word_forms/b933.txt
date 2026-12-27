@@ -6,6 +6,7 @@ castrated|p=castrated|d=castrated
 clogged|d=clogged
 cork|s=corks|3=corks|p=corked|d=corked|i=corking
 demographic|s=demographics
+demythologise|i=demythologising
 dissociation|s=dissociations
 elucidation|s=elucidations
 exopterygote|s=exopterygotes
@@ -15,6 +16,7 @@ foundationalism|s=foundationalisms
 glide|s=glides|3=glides|p=glided|d=glided|i=gliding
 glitterati|s=glitterati
 hamstring|s=hamstrings|3=hamstrings|p=hamstrung|d=hamstrung|i=hamstringing
+heart-to-heart|s=heart-to-hearts
 import|s=imports|3=imports|p=imported|d=imported|i=importing
 incorrect|3=incorrects
 ligging|i=ligging

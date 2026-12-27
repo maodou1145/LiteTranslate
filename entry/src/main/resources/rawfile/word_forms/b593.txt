@@ -7,8 +7,11 @@ arb|s=arbs
 breach|s=breaches|3=breaches|p=breached|d=breached|i=breaching
 call-off|s=call-offs
 canter|s=canters|3=cants|p=cantered|d=cantered|i=cantering
+cholangiocarcinoma|s=cholangiocarcinomas
 clai|s=clai
+consulting-room|s=consulting-rooms
 cragged|p=cragged
+demisemiquaver|s=demisemiquavers
 disappointment|s=disappointments
 estonian|s=estonians
 evade|3=evades|p=evaded|d=evaded|i=evading

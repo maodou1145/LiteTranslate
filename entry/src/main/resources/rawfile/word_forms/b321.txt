@@ -26,6 +26,7 @@ pampering|i=pampering
 participation|s=participations
 pin-curl|s=pin-curls
 pompon|s=pompons
+post-impressionist|s=post-impressionists
 questionaire|s=questionaires
 reamplify|p=reamplified|d=reamplified
 reciprocated|p=reciprocated|d=reciprocated

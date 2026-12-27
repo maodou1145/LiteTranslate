@@ -9,6 +9,7 @@ carting|i=carting
 characterisation|s=characterisations
 clipping|s=clippings|i=clipping
 corroboree|s=corroborees
+cytogeneticist|s=cytogeneticists
 discharge|s=discharges|3=discharges|p=discharged|d=discharged|i=discharging
 display|s=displays|3=displays|p=displayed|d=displayed|i=displaying
 distraction|s=distractions
@@ -28,9 +29,11 @@ mnemonic|s=mnemonics
 overhear|3=overhears|p=overheard|d=overheard|i=overhearing
 perambulate|3=perambulates|p=perambulated|d=perambulated|i=perambulating
 politicize|3=politicizes|p=politicized|d=politicized|i=politicizing
+power-struggle|s=power-struggles
 roof-light|s=roof-lights
 sapphire|s=sapphires|3=sapphires
 scalper|s=scalpers
+semi-finalist|s=semi-finalists
 sloughing|i=sloughing
 smithe|d=smithed
 snip|s=snips|3=snips|p=snipped|d=snipped|i=snipping

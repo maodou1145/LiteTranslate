@@ -9,10 +9,12 @@ contained|p=contained|d=contained
 counting|s=countings|i=counting
 cratering|i=cratering
 cv|s=cvs
+encyclopaedist|s=encyclopaedists
 enwrap|3=enwraps|p=enwrapped|d=enwrapped|i=enwrapping
 facsimile|s=facsimiles
 firestorm|s=firestorms
 fly|s=flies|3=flies|p=flew|d=flown|i=flying
+great-grandma|s=great-grandmas
 high-top|s=high-tops
 incarnate|3=incarnates|p=incarnated|d=incarnated|i=incarnating
 loathe|3=loathes|p=loathed|d=loathed|i=loathing

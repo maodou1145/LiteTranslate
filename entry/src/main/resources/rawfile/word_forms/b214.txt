@@ -16,6 +16,7 @@ gra|s=gras
 improvement|s=improvements
 invalided|p=invalided
 khamenei|s=khamenei
+monoplacophoran|s=monoplacophorans
 pagoda|s=pagodas
 persecutor|s=persecutors
 programmer|s=programmers
@@ -31,6 +32,7 @@ smithy|s=smithies
 stealthy|r=stealthier
 stop-cock|s=stop-cocks
 tea-party|s=tea-parties
+thirty-second|s=thirty-seconds
 traduce|3=traduces|p=traduced|d=traduced|i=traducing
 translated|p=translated|d=translated
 tree-trunk|s=tree-trunks

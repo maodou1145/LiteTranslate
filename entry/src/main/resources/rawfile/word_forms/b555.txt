@@ -27,6 +27,7 @@ occluded|p=occluded|d=occluded
 onlooker|s=onlookers
 patchouli|s=patchouli
 pni|s=pni
+printing-house|s=printing-houses
 recluse|s=recluses|3=recluses
 redemption|s=redemptions
 repetiteur|s=repetiteurs

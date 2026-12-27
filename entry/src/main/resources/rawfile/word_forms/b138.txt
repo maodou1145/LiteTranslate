@@ -9,11 +9,13 @@ bloating|i=bloating
 blow-lamp|s=blow-lamps
 bravo|s=bravos
 broadened|d=broadened
+centre-forward|s=centre-forwards
 chequebook|s=chequebooks|i=chequebooking
 cognition|s=cognitions
 corporatist|s=corporatists
 crab-apple|s=crab-apples
 decorating|i=decorating
+depersonalised|p=depersonalised|d=depersonalised
 disgorged|p=disgorged|d=disgorged
 dn|s=dns
 dogged|p=dogged|d=dogged

@@ -24,6 +24,7 @@ ova|s=ova
 plante|s=plantes
 plier|s=pliers
 ponytail|s=ponytails|3=ponytails
+pressure-group|s=pressure-groups
 prog|s=progs|p=progged
 radioisotope|s=radioisotopes
 reorientate|3=reorientates|p=reorientated|d=reorientated|i=reorientating

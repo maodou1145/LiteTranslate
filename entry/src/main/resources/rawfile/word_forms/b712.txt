@@ -1,6 +1,7 @@
 bataille|s=batailles
 boni|s=boni
 camblet|s=camblets
+changing-room|s=changing-rooms
 chondrite|s=chondrites
 colegio|s=colegios
 contouring|i=contouring
@@ -28,6 +29,7 @@ noi|s=noi
 observed|p=observed|d=observed
 pairing|s=pairings|i=pairing
 philippic|s=philippics
+profit-taking|i=profit-taking
 rifle|s=rifles|3=rifles|p=rifled|d=rifled|i=rifling
 roofline|s=rooflines
 semifinal|s=semifinals

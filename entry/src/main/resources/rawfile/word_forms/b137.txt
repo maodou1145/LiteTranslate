@@ -2,6 +2,7 @@ adio|s=adios
 arbitrage|s=arbitrages|3=arbitrages|p=arbitraged|d=arbitraged|i=arbitraging
 bel|s=bels
 bulldoze|3=bulldozes|p=bulldozed|d=bulldozed|i=bulldozing
+cigarette-end|s=cigarette-ends
 claret|s=clarets
 controllable|s=controllables
 denude|3=denudes|p=denuded|d=denuded|i=denuding
@@ -27,6 +28,7 @@ opencast|i=opencasting
 oxcart|s=oxcarts
 penalty|s=penalties
 philander|3=philanders|p=philandered|d=philandered|i=philandering
+pseudolymphoma|s=pseudolymphomas
 quiddity|s=quiddities
 roughing|i=roughing
 sani|s=sani

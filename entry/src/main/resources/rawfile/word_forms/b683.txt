@@ -40,5 +40,6 @@ stockinged|p=stockinged|d=stockinged
 teamster|s=teamsters
 va|s=vas
 vanity|s=vanities
+watering-hole|s=watering-holes
 whimsicality|s=whimsicalities
 yodelling|i=yodelling

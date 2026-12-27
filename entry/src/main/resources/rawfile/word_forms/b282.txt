@@ -5,6 +5,7 @@ butterwort|s=butterworts
 dicker|s=dickers|3=dickers|p=dickered|d=dickered|i=dickering
 duergar|s=duergars
 engrossed|p=engrossed|d=engrossed
+ethnomethodologist|s=ethnomethodologists
 even|3=evens|p=evened|d=evened|i=evening
 excited|p=excited|d=excited
 ferry|s=ferries|3=ferries|p=ferried|d=ferried|i=ferrying
@@ -34,6 +35,7 @@ nightspot|s=nightspots
 overspent|p=overspent|d=overspent
 patinated|p=patinated
 pech|3=peches
+positionality|s=positionalities
 quarrelling|i=quarrelling
 racetrack|s=racetracks
 reciprocal|s=reciprocals

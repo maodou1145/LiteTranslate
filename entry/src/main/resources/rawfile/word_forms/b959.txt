@@ -17,6 +17,8 @@ foregrounding|s=foregroundings|i=foregrounding
 gammy|s=gammies
 gest|i=gesting
 gia|s=gias
+glycoalkaloid|s=glycoalkaloids
+inconsistence|s=inconsistences
 intervening|i=intervening
 mallard|s=mallards
 marginalising|i=marginalising
@@ -36,4 +38,5 @@ rainmaking|i=rainmaking
 regal|s=regals
 spleen|s=spleens
 tbm|s=tbms
+value-orientation|s=value-orientations
 worlder|s=worlders

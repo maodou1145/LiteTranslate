@@ -29,6 +29,7 @@ rusted|p=rusted|d=rusted
 salter|s=salters
 sexualised|d=sexualised
 skinny-dip|3=skinny-dips|p=skinny-dipped|d=skinny-dipped|i=skinny-dipping
+steam-generator|s=steam-generators
 superannuate|3=superannuates|p=superannuated|d=superannuated|i=superannuating
 triploid|s=triploids
 unquote|3=unquotes

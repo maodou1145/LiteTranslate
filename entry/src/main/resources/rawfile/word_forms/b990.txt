@@ -18,6 +18,7 @@ dismantling|s=dismantlings|i=dismantling
 doorcase|s=doorcases
 engaging|i=engaging
 environs|s=environs
+equipotential|s=equipotentials
 examining|i=examining
 factoid|s=factoids
 fermenter|s=fermenters
@@ -41,10 +42,12 @@ pentad|s=pentads
 pepsinogen|s=pepsinogens
 polychromed|p=polychromed
 prerogative|s=prerogatives
+re-examination|s=re-examinations
 reformation|s=reformations
 reprimand|s=reprimands|3=reprimands|p=reprimanded|d=reprimanded|i=reprimanding
 repulsed|p=repulsed|d=repulsed
 scuffle|s=scuffles|3=scuffles|p=scuffled|d=scuffled|i=scuffling
+self-recrimination|s=self-recriminations
 shard|s=shards
 toad|s=toads|3=toads
 uniting|i=uniting

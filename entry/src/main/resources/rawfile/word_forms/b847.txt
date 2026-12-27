@@ -32,6 +32,7 @@ new-product|s=new-products
 noodle|s=noodles|3=noodles|p=noodled|i=noodling
 patien|s=patiens
 plotting|i=plotting
+radio-telescope|s=radio-telescopes
 recognised|p=recognised|d=recognised
 ruritanian|s=ruritanians
 seclusion|s=seclusions

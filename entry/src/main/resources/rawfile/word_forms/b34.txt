@@ -20,6 +20,7 @@ ladder|s=ladders|3=ladders|p=laddered|d=laddered|i=laddering
 marquee|s=marquees
 murmuring|s=murmurings|i=murmuring
 nazi|s=nazis
+out-performance|p=out-performanced
 pate|s=pates
 poor|r=poorer|t=poorest
 pressed|p=pressed|d=pressed

@@ -22,7 +22,7 @@ over-achieve|i=over-achieving
 permeate|s=permeates|3=permeates|p=permeated|d=permeated|i=permeating
 proselyte|s=proselytes
 pub|s=pubs
-redecorating|i=redecorating
+re-decorating|i=re-decorating
 remand|s=remands|3=remands|p=remanded|d=remanded|i=remanding
 reopen|3=reopens|p=reopened|d=reopened|i=reopening
 salut|s=saluts

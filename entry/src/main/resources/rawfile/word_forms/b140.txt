@@ -31,6 +31,7 @@ mortgagor|s=mortgagors
 narrowminded|p=narrowminded
 neanderthal|s=neanderthals
 non-arrival|s=non-arrivals
+north-easterner|s=north-easterners
 paten|3=patens
 polysyllable|s=polysyllables|3=polysyllables
 sand-dune|s=sand-dunes

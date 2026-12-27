@@ -27,6 +27,7 @@ mosher|s=moshers
 neta|s=netas
 palmier|s=palmiers
 provoked|p=provoked|d=provoked
+quarter-point|s=quarter-points
 savour|3=savours|p=savoured|d=savoured|i=savouring
 science|s=sciences
 sexist|s=sexists

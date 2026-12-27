@@ -3,6 +3,7 @@ apartheid|s=apartheids
 battle-line|s=battle-lines
 case-file|s=case-files
 coenzyme|s=coenzymes
+counter-change|s=counter-changes
 crooner|s=crooners
 cross-term|s=cross-terms
 disbeliever|3=disbelievers
@@ -20,6 +21,7 @@ indent|s=indents|3=indents|p=indented|d=indented|i=indenting
 lab-coat|s=lab-coats
 maculate|3=maculates|p=maculated|d=maculated|i=maculating
 malthusian|s=malthusians
+mother-of-pearl|s=mother-of-pearls
 objectified|p=objectified
 pewterer|s=pewterers
 pop-up|s=pop-ups
@@ -33,6 +35,8 @@ sparge|3=sparges|p=sparged|d=sparged|i=sparging
 talk|s=talks|3=talks|p=talked|d=talked|i=talking
 tarry|3=tarries|p=tarried|d=tarried|i=tarrying
 transfusion|s=transfusions
+vice-chancellor|s=vice-chancellors
 village|s=villages
 vivo|s=vivos
+wood-engraving|s=wood-engravings
 yo-yo|s=yo-yos

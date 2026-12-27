@@ -5,6 +5,7 @@ blissed|d=blissed
 compatriot|s=compatriots
 concentrator|s=concentrators
 crap|s=craps|3=craps|p=crapped|d=crapped|i=crapping|r=crapper
+cross-purpose|s=cross-purposes|3=cross-purposes
 cult-figure|s=cult-figures
 deterge|3=deterges|p=deterged|d=deterged|i=deterging
 devised|p=devised

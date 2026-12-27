@@ -34,11 +34,13 @@ repeater|s=repeaters
 researcher|s=researchers
 rouser|s=rousers
 sandpaper|3=sandpapers|p=sandpapered|d=sandpapered|i=sandpapering
+self-evaluation|s=self-evaluations
 send|3=sends|p=sent|d=sent|i=sending
 sower|s=sowers
 sprinting|i=sprinting
 steeple|s=steeples|p=steepled|i=steepling
 takeoff|s=takeoffs
+toggle-switch|s=toggle-switches
 unfolding|i=unfolding
 unloving|i=unloving
 zero-rate|s=zero-rates

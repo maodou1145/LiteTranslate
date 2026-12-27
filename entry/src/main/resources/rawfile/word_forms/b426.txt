@@ -24,12 +24,14 @@ mouth-organ|s=mouth-organs
 mw|s=mws
 nation-state|s=nation-states
 nive|s=nives
+non-representative|s=non-representatives
 ounce|s=ounces
 predicative|s=predicatives
 pygmy|s=pygmies
 robin|s=robins
 run-on|s=run-ons
 sample|s=samples|3=samples|p=sampled|d=sampled|i=sampling
+sentimentalized|d=sentimentalized
 silliness|s=sillinesses
 strake|s=strakes|3=strakes|d=straked
 swoon|s=swoons|3=swoons|p=swooned|d=swooned|i=swooning

@@ -5,6 +5,7 @@ botanise|p=botanised|i=botanising
 cae|s=cae
 cartel|s=cartels
 celebrate|3=celebrates|p=celebrated|d=celebrated|i=celebrating
+chloromethane|s=chloromethanes
 copyright|s=copyrights|3=copyrights|p=copyrighted|d=copyrighted|i=copyrighting
 cubbyhole|s=cubbyholes
 cuming|s=cumings

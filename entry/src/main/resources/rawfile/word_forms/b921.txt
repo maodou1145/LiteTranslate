@@ -3,6 +3,7 @@ anglican|s=anglicans
 bank-clerk|s=bank-clerks
 clade|s=clades
 consejo|s=consejos
+contextualist|s=contextualists
 delamination|s=delaminations
 divertor|s=divertors
 drifting|i=drifting
@@ -27,6 +28,8 @@ sea-stack|s=sea-stacks
 sixpence|s=sixpences
 skateboarder|s=skateboarders
 stale|s=stales|3=stales|p=staled|d=staled|i=staling|r=staler|t=stalest
+standing-stone|s=standing-stones
+stiff-upper-lip|s=stiff-upper-lips
 sweeten|3=sweetens|p=sweetened|d=sweetened|i=sweetening
 taco|s=tacos
 taf|s=tafs

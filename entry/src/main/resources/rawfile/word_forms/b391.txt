@@ -14,6 +14,7 @@ goal-line|s=goal-lines
 gout|s=gouts|p=gouted
 graining|i=graining
 ground|s=grounds|3=grinds|p=grounded|d=grounded|i=grinding
+house-trained|d=house-trained
 kitten|s=kittens|3=kittens|p=kittened|d=kittened|i=kittening
 licensor|s=licensors
 lonely|r=lonelier|t=loneliest
@@ -27,6 +28,7 @@ satiety|s=satieties
 soc|s=socs
 sprinkling|s=sprinklings|i=sprinkling
 superordinate|s=superordinates|3=superordinates|p=superordinated|d=superordinated|i=superordinating
+telerecording|i=telerecording
 teraflop|s=teraflops
 trajectory|s=trajectories
 unsporting|i=unsporting

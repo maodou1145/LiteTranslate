@@ -10,6 +10,7 @@ commercialised|d=commercialised
 cornland|s=cornlands
 cottage|s=cottages
 crupper|s=cruppers
+devolutionist|s=devolutionists
 disaggregated|p=disaggregated
 dissonance|s=dissonances
 dra|s=dras
@@ -20,6 +21,7 @@ fornicate|3=fornicates|p=fornicated|d=fornicated|i=fornicating
 gabble|3=gabbles|p=gabbled|d=gabbled|i=gabbling
 handset|s=handsets|3=handsets|i=handsetting
 herding|i=herding
+hyperparasite|s=hyperparasites
 immunologist|s=immunologists
 orian|s=orians
 pil|s=pils|3=pils

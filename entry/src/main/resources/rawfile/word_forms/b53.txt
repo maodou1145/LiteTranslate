@@ -21,10 +21,12 @@ frasne|s=frasnes
 frisk|3=frisks|p=frisked|d=frisked|i=frisking
 grisette|s=grisettes
 haberdasher|s=haberdashers
+heterostracan|s=heterostracans
 ice-bucket|s=ice-buckets
 lifestyle|s=lifestyles
 lighted|p=lighted|d=lighted
 llama|s=llamas
+meeting-point|s=meeting-points
 mobilising|i=mobilising
 moorman|s=moormen
 negative|s=negatives|3=negatives|p=negatived|d=negatived|i=negativing

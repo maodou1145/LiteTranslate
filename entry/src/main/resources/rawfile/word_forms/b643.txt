@@ -8,6 +8,7 @@ caponize|3=caponizes|p=caponized|d=caponized|i=caponizing
 capturing|i=capturing
 concerti|s=concerti
 croc|s=crocs
+cross-holding|s=cross-holdings
 crossruff|3=crossruffs|p=crossruffed|d=crossruffed|i=crossruffing
 deep-freeze|s=deep-freezes
 defraud|3=defrauds|p=defrauded|d=defrauded|i=defrauding
@@ -27,6 +28,7 @@ oversleep|3=oversleeps|p=overslept|d=overslept|i=oversleeping
 ovoid|s=ovoids
 photomural|s=photomurals
 pumice|s=pumices|3=pumices|p=pumiced|d=pumiced|i=pumicing
+record-keeper|s=record-keepers
 re-offending|i=re-offending
 roof-beam|s=roof-beams
 ruf|s=rufs

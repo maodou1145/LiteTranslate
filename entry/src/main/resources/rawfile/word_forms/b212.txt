@@ -18,6 +18,7 @@ gin-palace|s=gin-palaces
 hammerman|s=hammermen
 hesitation|s=hesitations
 holy|s=holies|r=holier|t=holiest
+hostage-taker|s=hostage-takers
 hummel|s=hummels
 iva|s=ivas
 knock|s=knocks|3=knocks|p=knocked|d=knocked|i=knocking
@@ -27,6 +28,7 @@ memba|s=membas
 oaf|s=oafs
 obstruent|s=obstruents
 over|s=overs
+over-represent|d=over-represented
 panick|p=panicked|d=panicked
 pep-pill|s=pep-pills
 petard|s=petards|i=petarding

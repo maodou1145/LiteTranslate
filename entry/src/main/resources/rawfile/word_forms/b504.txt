@@ -47,6 +47,7 @@ raised|p=raised|d=raised
 readout|s=readouts|3=readouts
 refasten|p=refastened|d=refastened
 seedsman|s=seedsmen
+self-reproach|s=self-reproaches
 solicitor|s=solicitors
 submerge|s=submerges|3=submerges|p=submerged|d=submerged|i=submerging
 sweetened|d=sweetened

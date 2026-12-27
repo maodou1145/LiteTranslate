@@ -30,6 +30,7 @@ ossuary|s=ossuaries
 peer|s=peers|3=peers|p=peered|d=peered|i=peering
 petrologist|s=petrologists
 pond-weed|s=pond-weeds
+pro-carcinogen|s=pro-carcinogens
 pussycat|s=pussycats
 seepage|s=seepages
 take-up|s=take-ups

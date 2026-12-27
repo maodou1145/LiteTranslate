@@ -1,10 +1,12 @@
 adamski|s=adamski
 adapt|3=adapts|p=adapted|d=adapted|i=adapting
+aircraft-carrier|s=aircraft-carriers
 blazon|s=blazons|3=blazons|p=blazoned|d=blazoned|i=blazoning
 boatswain|s=boatswains
 cementing|i=cementing
 chelator|s=chelators
 childrearing|i=childrearing
+demythologising|i=demythologising
 derelict|s=derelicts
 donut|s=donuts
 fairbairn|s=fairbairns|3=fairbairns

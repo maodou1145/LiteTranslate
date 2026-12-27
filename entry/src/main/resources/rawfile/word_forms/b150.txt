@@ -13,6 +13,7 @@ faceted|p=faceted
 film-viewer|s=film-viewers
 flitch|s=flitches
 greenbul|s=greenbuls
+hydrocharitaceae|s=hydrocharitaceae
 imping|i=impinging
 incarnation|s=incarnations
 iodize|3=iodizes|p=iodized|d=iodized|i=iodizing
@@ -33,7 +34,9 @@ prokaryote|s=prokaryotes
 rearranging|i=rearranging
 rei|s=rei
 rhythm|s=rhythms
+scaremongering|i=scaremongering
 spangle|s=spangles|3=spangles|p=spangled|d=spangled|i=spangling
+spreadsheeting|i=spreadsheeting
 stationmaster|s=stationmasters
 tailboard|s=tailboards
 telescreen|s=telescreens

@@ -38,5 +38,6 @@ suyo|s=suyos
 swingometer|s=swingometers
 toll-bar|s=toll-bars
 trustee|s=trustees
+ultracentrifuge|s=ultracentrifuges|3=ultracentrifuges|p=ultracentrifuged|d=ultracentrifuged|i=ultracentrifuging
 vulva|s=vulvas
 whizz|3=whizzes|p=whizzed|d=whizzed|i=whizzing

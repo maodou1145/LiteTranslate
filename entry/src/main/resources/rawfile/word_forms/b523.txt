@@ -1,4 +1,5 @@
 allocator|s=allocators
+anticholinergic|s=anticholinergics
 assurer|s=assurers
 botched|p=botched
 car-key|s=car-keys

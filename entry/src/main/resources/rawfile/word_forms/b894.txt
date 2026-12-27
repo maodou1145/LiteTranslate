@@ -1,5 +1,6 @@
 ablution|s=ablutions
 accoutrement|s=accoutrements
+air-conditioner|s=air-conditioners
 altaian|s=altaians
 aquamarine|s=aquamarines
 ballyrag|3=ballyrags|p=ballyragged|d=ballyragged|i=ballyragging
@@ -29,6 +30,7 @@ rotation|s=rotations
 sabotaged|p=sabotaged
 snowfall|s=snowfalls
 spooner|s=spooners
+sticking-point|s=sticking-points
 streak|s=streaks|3=streaks|p=streaked|d=streaked|i=streaking
 streamliner|s=streamliners
 strutting|i=strutting

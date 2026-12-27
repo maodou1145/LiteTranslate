@@ -22,6 +22,7 @@ ipx|s=ipxs
 kampuchean|s=kampucheans
 luddite|s=luddites
 mummy|s=mummies
+neurofilament|s=neurofilaments
 oligopolist|s=oligopolists
 primacy|s=primacies
 prophetess|s=prophetesses
@@ -33,6 +34,7 @@ recycled|d=recycled
 sander|s=sanders
 scarring|i=scarring
 scop|s=scops|3=scops
+sub-government|s=sub-governments
 technicality|s=technicalities
 tethered|d=tethered
 toppling|i=toppling

@@ -3,6 +3,7 @@ bachelor|s=bachelors
 ballyhoo|3=ballyhoos|p=ballyhooed|d=ballyhooed|i=ballyhooing
 bearing|s=bearings|i=bearing
 connective|s=connectives
+conventionalist|s=conventionalists
 couch|s=couches|3=couches|p=couched|d=couched|i=couching
 counter-blow|s=counter-blows
 crystallization|s=crystallizations
@@ -43,5 +44,6 @@ telefoto|s=telefotos
 time-fuse|s=time-fuses
 tintack|s=tintacks
 toyboy|s=toyboys
+unserviceability|s=unserviceabilities
 water-rat|s=water-rats
 wellhead|s=wellheads

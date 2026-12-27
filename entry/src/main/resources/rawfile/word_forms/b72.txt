@@ -17,6 +17,7 @@ groupuscule|s=groupuscules
 guesthouse|s=guesthouses
 hoo|i=hooing
 horseshoe|s=horseshoes|3=horseshoes|p=horseshoed|d=horseshoed|i=horseshoeing
+ibm-compatible|s=ibm-compatibles
 jacana|s=jacanas
 junk|s=junks|3=junks|p=junked|d=junked|i=junking|r=junker
 midpoint|s=midpoints

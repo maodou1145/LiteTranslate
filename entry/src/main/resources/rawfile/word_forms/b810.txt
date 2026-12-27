@@ -5,6 +5,7 @@ bernhard|s=bernhards
 bleached|d=bleached
 cheapening|i=cheapening
 commutation|s=commutations
+composing-room|s=composing-rooms
 compromised|p=compromised|d=compromised
 depoliticise|p=depoliticised|d=depoliticised
 depreciate|s=depreciates|3=depreciates|p=depreciated|d=depreciated|i=depreciating
@@ -37,6 +38,7 @@ roan|s=roans
 runnel|s=runnels|i=runnelling
 signer|s=signers
 supergiant|s=supergiants
+super-saturate|d=super-saturated
 throttle|s=throttles|3=throttles|p=throttled|d=throttled|i=throttling
 tram|s=trams|3=trams|p=trammed|d=trammed|i=tramming
 trespasser|s=trespassers

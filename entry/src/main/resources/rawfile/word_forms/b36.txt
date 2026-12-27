@@ -2,11 +2,13 @@ abbe|3=abbes
 accession|s=accessions|3=accessions|p=accessioned|d=accessioned|i=accessioning
 ballot|s=ballots|3=ballots|p=balloted|d=balloted|i=balloting
 beef|s=beefs|3=beefs|p=beefed|d=beefed|i=beefing
+between-subject|s=between-subjects
 bridle|s=bridles|3=bridles|p=bridled|d=bridled|i=bridling
 brochette|s=brochettes
 brochure|s=brochures
 cocktail|s=cocktails
 deformed|d=deformed
+developmentalist|s=developmentalists
 dissolute|s=dissolutes
 driven|d=driven
 foraminifer|s=foraminifers
@@ -31,4 +33,5 @@ swinging|i=swinging
 totten|d=totten
 trio|s=trios
 tropical|s=tropicals
+weighing-scale|s=weighing-scales
 windmill|s=windmills

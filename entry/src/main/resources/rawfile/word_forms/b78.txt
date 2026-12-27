@@ -28,6 +28,7 @@ postdate|3=postdates|p=postdated|d=postdated|i=postdating
 resonance|s=resonances
 sculptor|s=sculptors
 seine|s=seines|3=seines|p=seined|d=seined|i=seining
+single-strand|d=single-stranded
 slav|s=slavs
 snack|s=snacks|3=snacks|p=snacked|d=snacked|i=snacking
 sneaking|s=sneakings

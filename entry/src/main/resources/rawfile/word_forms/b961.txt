@@ -1,3 +1,4 @@
+agro-industry|s=agro-industries
 ambusher|s=ambushers
 arson|s=arsons
 blunderbuss|s=blunderbusses
@@ -24,8 +25,10 @@ mendelian|s=mendelians
 mentor|s=mentors|3=mentors|p=mentored|d=mentored|i=mentoring
 mui|s=mui
 naturalist|s=naturalists
+neo-keynesian|s=neo-keynesians
 own-brand|s=own-brands
 paean|s=paeans
+platyhelminth|s=platyhelminths
 porting|i=porting
 promontory|s=promontories
 racer|s=racers

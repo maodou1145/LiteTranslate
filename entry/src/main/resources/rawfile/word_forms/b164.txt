@@ -1,6 +1,7 @@
 aimed|p=aimed|d=aimed
 bovid|s=bovids
 coal-pit|s=coal-pits
+concrete-mixer|s=concrete-mixers
 coupled|p=coupled|d=coupled
 demerit|s=demerits
 doped|p=doped
@@ -17,9 +18,11 @@ magnox|s=magnoxes
 mailer|s=mailers
 malingerer|s=malingerers
 mediocre|s=mediocres
+metabisulphite|s=metabisulphites
 newcome|s=newcomes
 nomination|s=nominations
 operator|s=operators
+out-of-towner|s=out-of-towners
 penny|s=pennies
 promoted|d=promoted
 retractor|s=retractors

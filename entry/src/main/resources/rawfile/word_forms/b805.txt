@@ -30,6 +30,7 @@ izanagi|s=izanagi
 knobble|s=knobbles|p=knobbled|d=knobbled|i=knobbling
 misdoubt|3=misdoubts
 obscure|3=obscures|p=obscured|d=obscured|i=obscuring|r=obscurer
+paralinguistic|s=paralinguistics
 penetrating|i=penetrating
 porker|s=porkers
 prepay|3=prepays|p=prepaid|d=prepaid|i=prepaying

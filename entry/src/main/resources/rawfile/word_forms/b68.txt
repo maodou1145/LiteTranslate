@@ -10,6 +10,8 @@ deadhead|s=deadheads|i=deadheading
 decoder|s=decoders|3=decoders
 dimmed|p=dimmed
 disagreeing|i=disagreeing
+documentalist|s=documentalists
+fructification|s=fructifications
 garotter|s=garotters
 gigabyte|s=gigabytes
 grilling|i=grilling
@@ -20,6 +22,7 @@ katydid|s=katydids
 licensee|s=licensees
 maker|s=makers
 mayorship|s=mayorships
+neo-malthusian|s=neo-malthusians
 nethercott|s=nethercotts
 photochemical|s=photochemicals
 primula|s=primulas
@@ -35,3 +38,4 @@ sub-program|s=sub-programs
 tale-teller|s=tale-tellers
 tiddler|s=tiddlers
 ufologist|s=ufologists
+weight-watcher|s=weight-watchers

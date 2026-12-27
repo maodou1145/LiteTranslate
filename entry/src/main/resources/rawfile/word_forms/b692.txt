@@ -21,11 +21,13 @@ infusorian|s=infusorians
 larking|i=larking
 lecturer|s=lecturers
 mid-latitude|s=mid-latitudes
+pattern-maker|s=pattern-makers
 philo|s=philos
 placate|3=placates|p=placated|d=placated|i=placating
 plasticize|3=plasticizes|p=plasticized|d=plasticized|i=plasticizing
 potency|s=potencies
 probed|d=probed
+pupil-teacher|s=pupil-teachers
 replace|3=replaces|p=replaced|d=replaced|i=replacing
 revolt|s=revolts|3=revolts|p=revolted|d=revolted|i=revolting
 saccade|s=saccades|3=saccades

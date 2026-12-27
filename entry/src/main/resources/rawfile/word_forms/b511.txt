@@ -16,6 +16,7 @@ fyr|s=fyrs
 gear-change|s=gear-changes
 greening|i=greening
 grief|s=griefs
+half-sovereign|s=half-sovereigns
 hand-grenade|s=hand-grenades
 heavyweight|s=heavyweights
 heritage|s=heritages
@@ -41,6 +42,7 @@ repellant|s=repellants
 seizing|i=seizing
 sellotape|p=sellotaped|d=sellotaped|i=sellotaping
 sheetflood|s=sheetfloods
+street-market|s=street-markets
 stricture|s=strictures|p=strictured|i=stricturing
 tallboy|s=tallboys
 thermoset|s=thermosets

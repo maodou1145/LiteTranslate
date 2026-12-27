@@ -10,6 +10,7 @@ ethnographer|s=ethnographers
 forme|s=formes
 galvanized|d=galvanized
 gob-stopper|s=gob-stoppers
+inter-company|s=inter-companies
 irritation|s=irritations
 kindly|r=kindlier
 lego|s=legos
@@ -26,6 +27,7 @@ proline|s=prolines
 rap|s=raps|3=raps|p=rapped|d=rapped|i=rapping
 raping|i=raping
 seconder|s=seconders
+self-consciousness|s=self-consciousnesses
 shake-up|s=shake-ups
 simplicity|s=simplicities
 sombrero|s=sombreros

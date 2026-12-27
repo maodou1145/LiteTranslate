@@ -24,6 +24,7 @@ kimberlite|s=kimberlites
 lowing|s=lowings|i=lowing
 lunch-hour|s=lunch-hours
 meddling|s=meddlings|i=meddling
+melting-point|s=melting-points
 midget|s=midgets
 minimum|s=minima
 plated|d=plated

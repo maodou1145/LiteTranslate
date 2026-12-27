@@ -18,6 +18,7 @@ notable|s=notables|3=notables
 novia|s=novias
 obstetrician|s=obstetricians
 participle|s=participles
+physiognomist|s=physiognomists
 preconceived|p=preconceived
 print|s=prints|3=prints|p=printed|d=printed|i=printing
 pro|s=pros
@@ -27,6 +28,7 @@ repairman|s=repairmen
 resinate|3=resinates|p=resinated|d=resinated|i=resinating
 rounded|p=rounded|d=rounded
 standby|s=standbys
+trestle-table|s=trestle-tables
 vc|s=vcs
 wander|3=wanders|p=wandered|d=wandered|i=wandering
 wood|s=woods

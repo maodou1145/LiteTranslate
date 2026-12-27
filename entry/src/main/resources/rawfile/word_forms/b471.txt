@@ -21,6 +21,7 @@ nightgown|s=nightgowns
 orientated|d=orientated
 papier|s=papiers
 porosity|s=porosities
+re-instatement|s=re-instatements
 rillette|s=rillettes
 rot|s=rots|3=rots|p=rotted|d=rotted|i=rotting
 scold|s=scolds|3=scolds|p=scolded|d=scolded|i=scolding

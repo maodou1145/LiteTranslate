@@ -26,6 +26,7 @@ leg|s=legs
 meaty|r=meatier
 motorcycling|i=motorcycling
 mouldy|t=mouldiest
+nightclubbing|i=nightclubbing
 non-response|s=non-responses
 oboist|s=oboists
 odle|i=odling
@@ -33,6 +34,7 @@ outdrew|p=outdrew
 parsonage|s=parsonages
 pish|p=pished
 plush|r=plusher|t=plushest
+power-structure|s=power-structures
 rehabilitate|3=rehabilitates|p=rehabilitated|d=rehabilitated|i=rehabilitating
 reprographic|s=reprographics
 responsibility|s=responsibilities

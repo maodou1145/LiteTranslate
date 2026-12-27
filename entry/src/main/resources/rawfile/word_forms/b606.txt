@@ -17,8 +17,10 @@ legislate|3=legislates|p=legislated|d=legislated|i=legislating
 life-peer|s=life-peers
 miniature|s=miniatures
 mispronunciation|s=mispronunciations
+one-stop-shop|s=one-stop-shops
 poult|s=poults
 rebaptize|p=rebaptized|d=rebaptized
+reconstructing|i=reconstructing
 renminbi|s=renminbi
 sea-kayak|s=sea-kayaks
 silt|s=silts|3=silts|p=silted|d=silted|i=silting

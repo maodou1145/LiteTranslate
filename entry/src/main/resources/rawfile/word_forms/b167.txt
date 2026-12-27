@@ -14,6 +14,7 @@ elamite|s=elamites
 etude|s=etudes
 fellow|s=fellows
 flattered|p=flattered|d=flattered
+freedom-fighter|s=freedom-fighters
 gsvq|s=gsvqs
 habitat|s=habitats
 impostor|s=impostors

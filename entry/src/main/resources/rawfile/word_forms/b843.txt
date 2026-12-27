@@ -35,6 +35,7 @@ sickly|d=sicklied|r=sicklier|t=sickliest
 soloist|s=soloists
 stait|s=staits
 stupefied|p=stupefied
+twenty-fourth|s=twenty-fourths
 unicum|s=unicums
 unlatch|p=unlatched|i=unlatching
 unlearn|3=unlearns|p=unlearnt|d=unlearnt|i=unlearning

@@ -14,6 +14,7 @@ edit|s=edits|3=edits|p=edited|d=edited|i=editing
 elder|s=elders|r=elder
 fuzzy|s=fuzzies|r=fuzzier|t=fuzziest
 geographer|s=geographers
+immunostaining|i=immunostaining
 inhume|3=inhumes|p=inhumed|d=inhumed|i=inhuming
 intersex|s=intersexes|i=intersexing
 lawbreaker|s=lawbreakers
@@ -27,14 +28,18 @@ opposition|s=oppositions
 out-drink|i=out-drinking
 perborate|s=perborates
 precedence|s=precedences
+rationalising|i=rationalising
 recite|3=recites|p=recited|d=recited|i=reciting
 reiteration|s=reiterations
 reside|3=resides|p=resided|d=resided|i=residing
 sand-clock|s=sand-clocks
+self-improvement|s=self-improvements
 sinkful|s=sinkfuls
 snorkelling|i=snorkelling
 thread|s=threads|3=threads|p=threaded|d=threaded|i=threading
 throughway|s=throughways
 torque|s=torques
+trisaccharide|s=trisaccharides
 vibrissae|s=vibrissae
 volition|s=volitions
+white-knuckle|p=white-knuckled

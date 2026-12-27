@@ -16,6 +16,7 @@ hallucinate|s=hallucinates|3=hallucinates|p=hallucinated|d=hallucinated|i=halluc
 intercorrelation|s=intercorrelations
 jeep|s=jeeps
 joyrider|s=joyriders
+level-crossing|s=level-crossings
 maximizer|s=maximizers
 nare|s=nares
 navvy|s=navvies|i=navvying
@@ -29,6 +30,7 @@ rena|s=renas
 rive|3=rives|p=rived|d=riven|i=riving
 rumination|s=ruminations
 rump|s=rumps
+self-justification|s=self-justifications
 shitload|s=shitloads
 speeded|d=speeded
 teleost|s=teleosts

@@ -9,6 +9,7 @@ certificate|s=certificates|3=certificates|p=certificated|d=certificated|i=certif
 coal|s=coals|3=coals|p=coaled|d=coaled|i=coaling
 college|s=colleges
 copulate|s=copulates|3=copulates|p=copulated|d=copulated|i=copulating
+cross-fertilise|3=cross-fertilises
 declass|p=declassed|d=declassed
 duccio|s=duccios
 ecologist|s=ecologists

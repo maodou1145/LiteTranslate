@@ -18,6 +18,7 @@ notarize|3=notarizes|p=notarized|d=notarized|i=notarizing
 pater|s=paters
 picket|s=pickets|3=pickets|p=picketed|d=picketted|i=picketing
 rec|s=recs|d=recced
+redetermination|s=redeterminations
 rever|s=revers|3=revers|p=revered|d=revered|i=revering
 seatbelt|s=seatbelts
 shoveler|s=shovelers

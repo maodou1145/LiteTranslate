@@ -1,5 +1,6 @@
 academic|s=academics
 agm|s=agms
+bass-baritone|s=bass-baritones
 bin|s=bins|3=bins|p=binned|d=binned|i=binning
 bitt|3=bitts
 blessing|s=blessings|i=blessing
@@ -27,6 +28,7 @@ isotherm|s=isotherms
 jarmy|s=jarmies
 jetting|i=jetting
 khazar|s=khazars
+nonuniformity|s=nonuniformities
 permeated|d=permeated
 pilau|s=pilaus
 place|s=places|3=places|p=placed|d=placed|i=placing

@@ -1,3 +1,4 @@
+actor-manager|s=actor-managers
 allowance|s=allowances|3=allowances|p=allowanced|d=allowanced|i=allowancing
 anglo-nubian|s=anglo-nubians
 asci|s=asci
@@ -37,6 +38,8 @@ sch|s=schs
 serveuse|s=serveuses
 spurge|i=spurging
 statesman|s=statesmen
+steel-casting|s=steel-castings
+street-corner|s=street-corners
 studied|p=studied|d=studied
 submit|3=submits|p=submitted|d=submitted|i=submitting
 subtitle|s=subtitles|3=subtitles|p=subtitled|d=subtitled|i=subtitling

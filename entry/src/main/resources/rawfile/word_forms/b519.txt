@@ -7,6 +7,7 @@ blick|i=blicking
 bravado|s=bravados
 broach|s=broaches|3=broaches|p=broached|d=broached|i=broaching
 bucking|i=bucking
+decision-making|i=decision-making
 delimiter|s=delimiters
 dent|s=dents|3=dents|p=dented|d=dented|i=denting
 discussant|s=discussants

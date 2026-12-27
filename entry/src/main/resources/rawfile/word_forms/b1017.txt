@@ -32,6 +32,7 @@ no-man|s=no-mans
 numbering|i=numbering
 palindrome|s=palindromes
 poker|s=pokers
+pontification|s=pontifications
 promenade|s=promenades|3=promenades|p=promenaded|d=promenaded|i=promenading
 quarrier|s=quarriers
 rarify|3=rarifies|p=rarified|d=rarified|i=rarifying
@@ -54,3 +55,4 @@ vivify|3=vivifies|p=vivified|d=vivified|i=vivifying
 wallet|s=wallets
 waxwing|s=waxwings
 weep|3=weeps|p=wept|d=wept|i=weeping
+zingiberaceae|s=zingiberaceae

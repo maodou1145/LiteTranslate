@@ -33,7 +33,10 @@ refinancing|s=refinancings|i=refinancing
 repose|s=reposes|3=reposes|p=reposed|d=reposed|i=reposing
 running-mate|s=running-mates
 slit|s=slits|3=slits|p=slit|d=slit|i=slitting
+south-easterly|s=south-easterlies
+stromatoporoid|s=stromatoporoids
 sub-level|s=sub-levels
+sunday-school|s=sunday-schools
 supercool|d=supercooled|i=supercooling
 thermopylae|s=thermopylae
 tomcat|s=tomcats

@@ -27,5 +27,6 @@ storme|s=stormes
 unbe|i=unbeing
 undeceive|3=undeceives|p=undeceived|d=undeceived|i=undeceiving
 underexpose|3=underexposes|p=underexposed|d=underexposed|i=underexposing
+underspending|s=underspendings|i=underspending
 unobservable|s=unobservables
 wot|s=wots|3=wot

@@ -42,8 +42,10 @@ stalagmite|s=stalagmites
 stockpot|s=stockpots
 swirl|s=swirls|3=swirls|p=swirled|d=swirled|i=swirling
 telomere|s=telomeres
+territorialize|3=territorializes|p=territorialized|d=territorialized|i=territorializing
 trooper|s=troopers
 valiant|s=valiants
 vivisection|s=vivisections
 wear|3=wears|p=wore|d=worn|i=wearing
+weightlifting|i=weightlifting
 zircon|s=zircons

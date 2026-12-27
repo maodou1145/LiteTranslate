@@ -2,6 +2,7 @@ accrual|s=accruals
 amble|s=ambles|3=ambles|p=ambled|d=ambled|i=ambling
 anaphor|s=anaphors
 anhui|s=anhui
+anti-federalist|s=anti-federalists
 auto|s=autos
 backslap|s=backslaps|3=backslappes|p=backslapped|d=backslapped|i=backslapping
 blackleg|s=blacklegs|3=blacklegs|p=blacklegged|d=blacklegged|i=blacklegging
@@ -31,6 +32,7 @@ maigret|s=maigrets
 mediated|p=mediated
 molin|s=molins
 overblanket|s=overblankets
+pathomechanism|s=pathomechanisms
 postpon|i=postponing
 proclaim|3=proclaims|p=proclaimed|d=proclaimed|i=proclaiming
 publicising|i=publicising

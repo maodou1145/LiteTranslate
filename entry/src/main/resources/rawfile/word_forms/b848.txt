@@ -36,9 +36,11 @@ spat|s=spats|3=spats|p=spatted|d=spatted|i=spatting
 stockyard|s=stockyards
 subcontracting|i=subcontracting
 supernumerary|s=supernumeraries
+swimming-bath|s=swimming-baths
 taildragger|s=taildraggers
 towline|s=towlines
 trooping|i=trooping
 twinkly|t=twinkliest
 tycoon|s=tycoons
 unbending|i=unbending
+under-represent|i=under-representing

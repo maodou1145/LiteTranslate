@@ -19,6 +19,7 @@ floater|s=floaters
 foll|d=folled
 four-way|s=four-ways
 gascon|s=gascons
+great-grandparent|s=great-grandparents
 haile|s=hailes
 hamburger|s=hamburgers
 imprint|s=imprints|3=imprints|p=imprinted|d=imprinted|i=imprinting

@@ -27,7 +27,7 @@ raising|s=raisings|i=raising
 rinse|s=rinses|3=rinses|p=rinsed|d=rinsed|i=rinsing
 soroptimist|s=soroptimists
 sub-circuit|s=sub-circuits
-subcommunity|s=subcommunities
+sub-community|s=sub-communities
 sweetening|i=sweetening
 talkshow|s=talkshows
 twentysomething|s=twentysomethings

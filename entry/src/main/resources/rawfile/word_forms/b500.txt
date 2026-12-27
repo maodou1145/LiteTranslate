@@ -17,10 +17,12 @@ dump|s=dumps|3=dumps|p=dumped|d=dumped|i=dumping
 excrete|3=excretes|p=excreted|d=excreted|i=excreting
 figuration|s=figurations
 gunning|i=gunning
+laughter-line|s=laughter-lines
 ldl|s=ldls
 loved-one|s=loved-ones
 machinate|3=machinates|p=machinated|d=machinated|i=machinating
 materialise|3=materialises|p=materialised|d=materialised|i=materialising
+mid-afternoon|s=mid-afternoons
 mortared|p=mortared
 nibble|s=nibbles|3=nibbles|p=nibbled|d=nibbled|i=nibbling
 pay-day|s=pay-days

@@ -6,6 +6,7 @@ canonry|s=canonries
 cantrail|s=cantrails
 chatterer|s=chatterers
 conjuncture|s=conjunctures
+counter-ideology|s=counter-ideologies
 decommissioning|i=decommissioning
 delaminate|d=delaminated|i=delaminating
 denazify|3=denazifies|p=denazified|d=denazified|i=denazifying

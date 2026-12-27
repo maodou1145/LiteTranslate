@@ -26,6 +26,7 @@ rose-hip|s=rose-hips
 scrunch|s=scrunches|3=scrunches|p=scrunched|d=scrunched|i=scrunching
 sniping|s=snipings
 splint|s=splints|3=splints|p=splinted|d=splinted|i=splinting
+tape-recorder|s=tape-recorders
 tempered|p=tempered|d=tempered
 tie-clip|s=tie-clips
 tie-dye|s=tie-dyes|3=tie-dyes|p=tie-dyed|d=tie-dyed|i=tie-dyeing

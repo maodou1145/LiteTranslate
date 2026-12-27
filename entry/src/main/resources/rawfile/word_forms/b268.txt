@@ -27,6 +27,7 @@ offend|3=offends|p=offended|d=offended|i=offending
 ordinate|s=ordinates|p=ordinated|i=ordinating
 pea|s=peas
 phosphatase|s=phosphatases
+regionalisation|s=regionalisations
 ric|s=rics
 shooter|s=shooters
 sizzling|i=sizzling
@@ -38,3 +39,4 @@ technology|s=technologies
 thicket|s=thickets
 titan|s=titans
 titled|d=titled
+turbo-alternator|s=turbo-alternators

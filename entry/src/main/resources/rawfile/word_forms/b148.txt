@@ -16,11 +16,13 @@ history|s=histories
 jongleur|s=jongleurs
 legitimizing|i=legitimizing
 marshalling|i=marshalling
+picture-gallery|s=picture-galleries
 pleurite|s=pleurites
 posh|d=poshed|r=posher|t=poshest
 reg|s=regs
 sanitaria|s=sanitarias
 scummy|t=scummiest
+self-monitoring|i=self-monitoring
 sinusoid|s=sinusoids
 slow-worm|s=slow-worms
 spatialized|p=spatialized

@@ -32,6 +32,7 @@ period|s=periods
 perversity|s=perversities
 prelist|d=prelisted|i=prelisting
 reefer|s=reefers
+re-engineered|d=re-engineered
 rehash|s=rehashes|3=rehashes|p=rehashed|d=rehashed|i=rehashing
 scaring|i=scaring
 screenprint|s=screenprints|p=screenprinted

@@ -28,3 +28,4 @@ triumph|s=triumphs|3=triumphs|p=triumphed|d=triumphed|i=triumphing
 unfulfilling|i=unfulfilling
 verderer|s=verderers
 witching|i=witching
+work-attitude|s=work-attitudes

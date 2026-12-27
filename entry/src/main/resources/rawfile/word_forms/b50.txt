@@ -10,6 +10,7 @@ chrysler|s=chryslers
 coin-op|s=coin-ops
 containment|s=containments
 conurbation|s=conurbations
+counter-culture|s=counter-cultures
 detained|d=detained
 diatribe|s=diatribes
 doppelganger|s=doppelgangers|3=doppelgangers
@@ -21,6 +22,7 @@ half-pint|s=half-pints
 hydrogenate|3=hydrogenates|p=hydrogenated|d=hydrogenated|i=hydrogenating
 lamented|p=lamented
 madwoman|s=madwomen
+mispronounced|p=mispronounced
 mooch|s=mooches|3=mooches|p=mooched|d=mooched|i=mooching
 new-town|s=new-towns
 persh|i=pershing

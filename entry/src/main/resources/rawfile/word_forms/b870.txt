@@ -36,6 +36,7 @@ scouring|s=scourings|i=scouring
 sector|s=sectors
 shiite|s=shiites
 shoving|i=shoving
+troop-carrier|s=troop-carriers
 trope|s=tropes
 uar|s=uars
 wet|s=wets|3=wets|p=wet|d=wet|i=wetting|r=wetter|t=wettest

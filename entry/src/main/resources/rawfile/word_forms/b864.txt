@@ -33,6 +33,8 @@ natter|3=natters|p=nattered|d=nattered|i=nattering
 nich|s=niches|p=niched
 noon|s=noons
 pampered|p=pampered
+pedestrianise|d=pedestrianised|i=pedestrianising
+phyto-oestrogen|s=phyto-oestrogens
 prom|s=proms
 reformulated|d=reformulated
 retracted|p=retracted

@@ -45,6 +45,7 @@ saler|s=salers
 sanctify|3=sanctifies|p=sanctified|d=sanctified|i=sanctifying
 saurian|s=saurians
 shanghai|3=shanghais|p=shanghaied|d=shanghaied|i=shanghaiing
+single-mother|s=single-mothers
 stotty|s=stotties
 subcommand|s=subcommands
 tabling|i=tabling

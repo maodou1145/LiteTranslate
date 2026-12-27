@@ -19,6 +19,7 @@ jumper|s=jumpers
 leftover|s=leftovers
 nack|s=nacks|p=nacked|d=nacked
 orderly|s=orderlies
+over-regulate|p=over-regulated|d=over-regulated
 peek|s=peeks|3=peeks|p=peeked|d=peeked|i=peeking
 phonate|3=phonates|p=phonated|d=phonated|i=phonating
 portable|s=portables

@@ -1,3 +1,4 @@
+action-sequence|s=action-sequences
 backscatter|p=backscattered|d=backscattered|i=backscattering
 banyan|s=banyans
 batik|s=batiks

@@ -19,6 +19,7 @@ froth|s=froths|3=froths|p=frothed|d=frothed|i=frothing
 fuchsia|s=fuchsias
 gilly|s=gillies|p=gillied|i=gillying
 inhale|3=inhales|p=inhaled|d=inhaled|i=inhaling
+internationalised|d=internationalised
 intervention|s=interventions
 kinsman|s=kinsmen
 languish|s=languishes|3=languishes|p=languished|d=languished|i=languishing
@@ -27,7 +28,9 @@ maund|s=maunds
 milliamp|s=milliamps
 modifier|s=modifiers
 moraceae|s=moraceae
+over-reacting|i=over-reacting
 pensione|s=pensiones
+psychoacoustic|s=psychoacoustics
 rack|s=racks|3=racks|p=racked|d=racked|i=racking
 reappearance|s=reappearances
 sculpting|i=sculpting

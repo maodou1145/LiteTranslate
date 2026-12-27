@@ -15,6 +15,7 @@ insurrection|s=insurrections
 messrs|s=messrs
 minicell|s=minicells
 molestation|s=molestations
+neanderthaler|s=neanderthalers
 occluder|s=occluders
 olympic|s=olympics
 outland|s=outlands
@@ -22,6 +23,7 @@ overlapping|i=overlapping
 perceive|3=perceives|p=perceived|d=perceived|i=perceiving
 personae|s=personae
 quickstep|s=quicksteps|3=quicksteps|p=quickstepped|d=quickstepped|i=quickstepping
+resting-place|s=resting-places
 roust|p=rousted|d=rousted
 sensitise|3=sensitises|p=sensitised|d=sensitised|i=sensitising
 shim|s=shims|3=shims|p=shimmed|d=shimmed|i=shimming
@@ -32,4 +34,5 @@ sublessee|s=sublessees
 trailblazing|i=trailblazing
 treated|p=treated|d=treated
 tuxedo|s=tuxedos
+video-recorder|s=video-recorders
 window-ledge|s=window-ledges

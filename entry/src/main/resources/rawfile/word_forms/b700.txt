@@ -15,9 +15,11 @@ glenoid|s=glenoids
 grantee|s=grantees
 impediment|s=impediments
 indulgence|s=indulgences
+leader-writer|s=leader-writers
 leakage|s=leakages
 leaning|s=leanings|i=leaning
 office|s=offices
+palaeolatitude|s=palaeolatitudes
 plaque|s=plaques
 polyethylene|s=polyethylenes
 projector|s=projectors

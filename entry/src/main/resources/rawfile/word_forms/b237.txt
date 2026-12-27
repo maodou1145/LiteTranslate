@@ -6,8 +6,11 @@ bombed-out|s=bombed-outs
 cell-count|s=cell-counts
 cobbler|s=cobblers
 crosser|s=crossers
+deposit-taker|s=deposit-takers
+dispute-settlement|s=dispute-settlements
 eider|s=eiders
 elizabethan|s=elizabethans
+fire-extinguisher|s=fire-extinguishers
 formulated|d=formulated
 freeport|s=freeports
 gratified|p=gratified|d=gratified

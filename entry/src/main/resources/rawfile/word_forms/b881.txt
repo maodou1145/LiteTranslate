@@ -26,6 +26,7 @@ imposter|s=imposters
 industrialist|s=industrialists
 iridologist|s=iridologists
 leech|s=leeches|3=leeches|p=leeched|d=leeched|i=leeching
+loop-the-loop|s=loop-the-loops
 malevolence|s=malevolences
 mussy|s=mussies
 non-sexist|s=non-sexists
@@ -41,6 +42,7 @@ skipping|i=skipping
 sprain|s=sprains|3=sprains|p=sprained|d=sprained|i=spraining
 sprocket|s=sprockets
 stavanger|s=stavangers
+subcontracted|p=subcontracted
 subvert|3=subverts|p=subverted|d=subverted|i=subverting
 transmitter|s=transmitters
 wallah|s=wallahs

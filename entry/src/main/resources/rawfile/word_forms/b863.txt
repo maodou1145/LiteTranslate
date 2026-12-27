@@ -17,6 +17,7 @@ dweller|s=dwellers
 fess|d=fessed
 flipping|i=flipping
 footslog|3=footslogs|p=footslogged|d=footslogged|i=footslogging
+hydroxyl-radical|s=hydroxyl-radicals
 ioniser|s=ionisers
 landau|s=landaus
 landmass|s=landmasses

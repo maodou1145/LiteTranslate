@@ -8,6 +8,7 @@ essence|s=essences
 gerrymandering|i=gerrymandering
 glaciate|3=glaciates|p=glaciated|d=glaciated|i=glaciating
 hardhat|s=hardhats
+head-in-the-sand|s=head-in-the-sands
 indexing|i=indexing
 nifty|t=niftiest
 non-reader|s=non-readers
@@ -18,6 +19,7 @@ palm-tree|s=palm-trees
 plait|s=plaits|3=plaits|p=plaited|d=plaited|i=plaiting
 planetary|s=planetaries
 polyunsaturated|p=polyunsaturated|d=polyunsaturated
+psychocentric|s=psychocentrics
 quadricep|s=quadriceps
 returnee|s=returnees
 reverser|s=reversers

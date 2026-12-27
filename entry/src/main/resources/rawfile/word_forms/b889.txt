@@ -22,8 +22,10 @@ maned|p=maned
 meerkat|s=meerkats|3=meerkats
 monitored|p=monitored|d=monitored
 multiprocessor|s=multiprocessors
+over-borrowing|i=over-borrowing
 piccolo|s=piccolos
 piss-head|s=piss-heads
+preadolescent|s=preadolescents
 publicized|d=publicized
 sensationalized|d=sensationalized
 shoji|s=shoji

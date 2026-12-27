@@ -16,6 +16,7 @@ dissected|p=dissected|d=dissected
 distiller|s=distillers
 dogmatize|3=dogmatizes|p=dogmatized|d=dogmatized|i=dogmatizing
 dynasty|s=dynasties
+electrophorese|p=electrophoresed|d=electrophoresed
 equip|3=equips|p=equipped|d=equipped|i=equipping
 fibber|s=fibbers
 flirtation|s=flirtations
@@ -40,7 +41,9 @@ presser|s=pressers
 replaced|p=replaced|d=replaced
 reverberating|i=reverberating
 rhythmic|s=rhythmics
+scene-stealer|s=scene-stealers
 scraped|p=scraped|d=scraped
+secretary-general|s=secretary-generals
 sulci|s=sulci
 superglue|s=superglues|p=superglued|d=superglued
 swearing|i=swearing

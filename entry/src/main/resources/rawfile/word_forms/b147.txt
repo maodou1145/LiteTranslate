@@ -10,10 +10,12 @@ decomposed|d=decomposed
 decrement|s=decrements|p=decremented|d=decremented|i=decrementing
 detest|3=detests|p=detested|d=detested|i=detesting
 digression|s=digressions
+disentangling|i=disentangling
 dowry|s=dowries
 embargo|s=embargos|3=embargoes|p=embargoed|d=embargoed|i=embargoing
 finish|s=finishes|3=finishes|p=finished|d=finished|i=finishing
 gasometer|s=gasometers
+gut-wrenching|i=gut-wrenching
 half-cycle|s=half-cycles
 hangers-on|s=hangers-on
 hogshead|s=hogsheads
@@ -39,6 +41,7 @@ pritchett|s=pritchetts
 reboard|p=reboarded|d=reboarded|i=reboarding
 ref|s=refs
 scruff|s=scruffs|p=scruffed|d=scruffed|i=scruffing
+semi-manufacture|s=semi-manufactures|3=semi-manufactures
 slaveship|s=slaveships
 spokesman|s=spokesmen
 stipend|s=stipends

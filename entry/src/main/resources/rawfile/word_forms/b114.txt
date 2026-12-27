@@ -32,6 +32,7 @@ oxyhydroxide|s=oxyhydroxides
 panegyric|s=panegyrics
 pore|s=pores|3=pores|p=pored|d=pored|i=poring
 pubber|s=pubbers
+public-affair|s=public-affairs
 railhead|s=railheads
 reminder|s=reminders
 retainer|s=retainers

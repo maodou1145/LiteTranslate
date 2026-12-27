@@ -17,6 +17,7 @@ isolating|i=isolating
 lemma|s=lemmas
 loot|3=loots|p=looted|d=looted|i=looting
 mense|s=menses
+non-conformance|s=non-conformances
 opi|s=opi
 parry|s=parries|3=parries|p=parried|d=parried|i=parrying
 potpourri|s=potpourris
@@ -34,6 +35,7 @@ scratching|s=scratchings|i=scratching
 scriber|s=scribers
 signal|s=signals|3=signals|p=signalled|d=signalled|i=signalling
 sintered|p=sintered
+social-service|s=social-services
 society|s=societies
 systematist|s=systematists
 tarsier|s=tarsiers

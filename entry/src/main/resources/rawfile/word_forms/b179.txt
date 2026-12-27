@@ -9,6 +9,7 @@ coffee-break|s=coffee-breaks
 contested|p=contested|d=contested
 corer|s=corers
 crackle|s=crackles|3=crackles|p=crackled|d=crackled|i=crackling
+cross-platform|s=cross-platforms
 dappling|s=dapplings|i=dappling
 diversion|s=diversions
 draughtproof|p=draughtproofed|d=draughtproofed|i=draughtproofing
@@ -26,6 +27,8 @@ hypersensitivity|s=hypersensitivities
 ill-feeling|s=ill-feelings
 immortal|s=immortals
 invective|s=invectives
+knife-carrier|s=knife-carriers
+lance-corporal|s=lance-corporals
 marraine|s=marraines
 meadow-grass|s=meadow-grasses
 nestled|p=nestled

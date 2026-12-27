@@ -8,10 +8,11 @@ braham|s=brahams
 calathea|s=calatheas
 decompress|3=decompresses|p=decompressed|d=decompressed|i=decompressing
 defrost|3=defrosts|p=defrosted|d=defrosted|i=defrosting
+deoxyribonucleotide|s=deoxyribonucleotides
 de-program|p=de-programmed|d=de-programmed
 dicot|s=dicots
 dispersant|s=dispersants
-electronvolt|s=electronvolts
+electron-volt|s=electron-volts
 eure|s=eures
 frightening|i=frightening
 groome|s=groomes

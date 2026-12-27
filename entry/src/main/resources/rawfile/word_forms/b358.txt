@@ -20,6 +20,7 @@ irritated|p=irritated|d=irritated
 keratinocyte|s=keratinocytes
 keystone|s=keystones
 liege|s=lieges
+life-experience|s=life-experiences
 man-month|s=man-months
 missing|i=missing
 paeony|s=paeonies
@@ -30,6 +31,7 @@ saladin|s=saladins
 schoolman|s=schoolmen
 screenshot|s=screenshots
 sna|s=snas
+soil-nutrient|s=soil-nutrients
 steeplechase|s=steeplechases|p=steeplechased|i=steeplechasing
 surprising|i=surprising
 travesty|s=travesties|3=travesties|p=travestied|d=travestied|i=travestying

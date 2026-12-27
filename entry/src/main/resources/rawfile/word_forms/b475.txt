@@ -11,11 +11,13 @@ claimed|p=claimed|d=claimed
 cremate|3=cremates|p=cremated|d=cremated|i=cremating
 daube|s=daubes
 decreasing|s=decreasings|i=decreasing
+desulfovibrio|s=desulfovibrios
 dowsing|i=dowsing
 fire-alarm|s=fire-alarms
 frisch|s=frisches
 gile|s=giles
 glamour|s=glamours
+grammar-school|s=grammar-schools
 haloed|d=haloed
 insulator|s=insulators
 in-tray|s=in-trays
@@ -37,6 +39,7 @@ rootle|3=rootles|p=rootled|d=rootled|i=rootling
 sasine|s=sasines
 secularize|3=secularizes|p=secularized|d=secularized|i=secularizing
 silty|r=siltier
+standardising|i=standardising
 stopper|s=stoppers|3=stoppers|p=stoppered|d=stoppered|i=stoppering
 suspended|p=suspended|d=suspended
 takeover|s=takeovers

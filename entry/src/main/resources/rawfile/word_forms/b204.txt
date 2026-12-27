@@ -16,6 +16,7 @@ doxy|s=doxies
 drachma|s=drachmas
 droplet|s=droplets
 elmhirst|s=elmhirsts
+entity-identifier|s=entity-identifiers
 europeanise|p=europeanised|d=europeanised
 ex-addict|s=ex-addicts
 exhumed|d=exhumed

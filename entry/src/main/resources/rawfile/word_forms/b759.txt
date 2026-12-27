@@ -9,6 +9,7 @@ dingle|s=dingles
 exasperating|i=exasperating
 exist|3=exists|p=existed|d=existed|i=existing
 frit|s=frits
+half-and-half|s=half-and-halfs
 idea|s=ideas
 inspector|s=inspectors
 junket|s=junkets|3=junkets|p=junketed|d=junketed|i=junketing

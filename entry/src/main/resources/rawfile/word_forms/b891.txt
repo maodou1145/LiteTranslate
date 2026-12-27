@@ -34,5 +34,6 @@ theatricality|s=theatricalities
 toolbar|s=toolbars
 transfused|d=transfused
 traum|s=traums
+trench-system|s=trench-systems
 waddington|s=waddingtons
 wean|3=weans|p=weaned|d=weaned|i=weaning

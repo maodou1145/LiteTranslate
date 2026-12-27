@@ -3,6 +3,8 @@ bean|s=beans
 bracero|s=braceros
 change|s=changes|3=changes|p=changed|d=changed|i=changing
 communicating|i=communicating
+counter-charge|s=counter-charges
+counter-subject|s=counter-subjects
 cramming|i=cramming
 daiquiri|s=daiquiri
 dancing|i=dancing

@@ -7,6 +7,7 @@ bulge|s=bulges|3=bulges|p=bulged|d=bulged|i=bulging
 circ|s=circs
 clitoridectomy|s=clitoridectomies
 corinthian|s=corinthians
+customer-service|s=customer-services
 dna|s=dnas
 end-cap|s=end-caps
 faith-healer|s=faith-healers
@@ -17,6 +18,7 @@ inspiring|i=inspiring
 interrogative|s=interrogatives
 landscaper|s=landscapers
 montage|s=montages
+motor-vehicle|s=motor-vehicles
 notched|p=notched|d=notched
 oink|s=oinks|3=oinks|p=oinked|d=oinked|i=oinking
 olympian|s=olympians

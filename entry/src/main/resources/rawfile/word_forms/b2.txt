@@ -35,6 +35,7 @@ overflow|s=overflows|3=overflows|p=overflowed|d=overflowed|i=overflowing
 pitchfork|s=pitchforks|3=pitchforks|p=pitchforked|d=pitchforked|i=pitchforking
 principe|s=principes
 prosecuted|p=prosecuted|d=prosecuted
+quasi-monopoly|s=quasi-monopolies
 re-provision|p=re-provisioned
 responder|s=responders
 serb|s=serbs

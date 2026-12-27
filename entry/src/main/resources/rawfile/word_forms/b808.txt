@@ -5,6 +5,7 @@ chauvinist|s=chauvinists
 cohabitee|s=cohabitees
 colonised|d=colonised
 day-labourer|s=day-labourers
+divisionalized|p=divisionalized
 dpmi|s=dpmi
 drag-line|s=drag-lines
 jeer|s=jeers|3=jeers|p=jeered|d=jeered|i=jeering

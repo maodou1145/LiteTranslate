@@ -11,6 +11,7 @@ cursing|s=cursings|i=cursing
 darwinian|s=darwinians
 docking|s=dockings|i=docking
 downer|s=downers
+electro-acoustic|s=electro-acoustics
 excruciator|s=excruciators
 firehose|s=firehoses|i=firehosing
 focalize|3=focalizes|p=focalized|d=focalized|i=focalizing
@@ -40,7 +41,7 @@ presage|3=presages|p=presaged|d=presaged|i=presaging
 purify|3=purifies|p=purified|d=purified|i=purifying
 readapt|i=readapting
 re-equipping|i=re-equipping
-rephotograph|p=rephotographed|i=rephotographing
+re-photograph|p=re-photographed|d=re-photographed|i=re-photographing
 sexologist|s=sexologists
 smurf|s=smurfs
 special-need|s=special-needs

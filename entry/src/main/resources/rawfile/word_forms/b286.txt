@@ -19,6 +19,7 @@ hussar|s=hussars|3=hussars
 idealised|p=idealised|d=idealised
 ig|s=igs
 inaccuracy|s=inaccuracies
+internationalized|d=internationalized
 joggle|s=joggles|3=joggles|p=joggled|d=joggled|i=joggling
 laggard|s=laggards
 life-event|s=life-events

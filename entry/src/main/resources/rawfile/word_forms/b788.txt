@@ -29,6 +29,7 @@ raver|s=ravers
 regards|s=regards
 right-winger|s=right-wingers
 riveting|i=riveting
+safety-assessment|s=safety-assessments
 savaging|i=savaging
 screw-hole|s=screw-holes
 serbian|s=serbians

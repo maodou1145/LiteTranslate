@@ -8,6 +8,7 @@ cepheid|s=cepheids
 collate|3=collates|p=collated|d=collated|i=collating
 contruct|d=contructed
 coupon|s=coupons
+cross-question|p=cross-questioned|d=cross-questioned
 deathblow|s=deathblows
 dither|s=dithers|3=dithers|p=dithered|d=dithered|i=dithering
 entanglement|s=entanglements
@@ -25,6 +26,7 @@ nanny|s=nannies|d=nannied|i=nannying
 neap|s=neaps
 nefertiti|s=nefertiti
 peddar|s=peddars
+postmultiplication|s=postmultiplications
 profiling|i=profiling
 propagandize|3=propagandizes|p=propagandized|d=propagandized|i=propagandizing
 queasy|r=queasier
@@ -33,6 +35,7 @@ reactivate|3=reactivates|p=reactivated|d=reactivated|i=reactivating
 rheologist|s=rheologists
 rinsing|s=rinsings|i=rinsing
 shamrock|s=shamrocks
+shoulder-width|s=shoulder-widths
 subassembly|s=subassemblies
 unremember|i=unremembering
 uplift|s=uplifts|3=uplifts|p=uplifted|d=uplifted|i=uplifting

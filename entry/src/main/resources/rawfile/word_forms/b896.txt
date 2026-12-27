@@ -14,7 +14,7 @@ demoniac|s=demoniacs
 disfluency|s=disfluencies
 disheartened|p=disheartened|d=disheartened
 disorder|s=disorders|3=disorders|p=disordered|d=disordered|i=disordering
-flamethrower|s=flamethrowers
+flame-thrower|s=flame-throwers
 flyposter|s=flyposters
 glamourpuss|s=glamourpusses
 hunter|s=hunters

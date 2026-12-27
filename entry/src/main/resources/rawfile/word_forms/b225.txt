@@ -11,6 +11,7 @@ ditcher|s=ditchers
 dropping|s=droppings|i=dropping
 exegete|s=exegetes|3=exegetes
 explode|3=explodes|p=exploded|d=exploded|i=exploding
+fellow-citizen|s=fellow-citizens
 fige|s=figes
 forked|p=forked|d=forked
 gasket|s=gaskets
@@ -24,6 +25,7 @@ performing|i=performing
 phagemid|s=phagemids
 pillow|s=pillows|3=pillows|p=pillowed|d=pillowed|i=pillowing
 plot|s=plots|3=plots|p=plotted|d=plotted|i=plotting
+post-interview|s=post-interviews
 reporter|s=reporters
 rotifer|s=rotifers
 shear|s=shears|3=shears|p=sheared|d=shorn|i=shearing

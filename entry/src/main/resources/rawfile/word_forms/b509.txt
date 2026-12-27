@@ -45,3 +45,4 @@ tort|s=torts|3=torts
 traffic|3=traffics|p=trafficked|d=trafficked|i=trafficking
 turcoman|s=turcomans
 uproot|3=uproots|p=uprooted|d=uprooted|i=uprooting
+window-shutter|s=window-shutters

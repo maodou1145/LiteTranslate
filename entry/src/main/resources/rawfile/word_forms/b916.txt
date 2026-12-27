@@ -7,6 +7,7 @@ aquarist|s=aquarists
 beechwood|s=beechwoods
 benison|s=benisons
 carotid|s=carotids
+circumambulate|3=circumambulates|p=circumambulated|d=circumambulated|i=circumambulating
 city-dweller|s=city-dwellers
 co-driver|s=co-drivers
 crampon|s=crampons|p=cramponed
@@ -26,6 +27,7 @@ lacing|s=lacings|i=lacing
 l-driver|s=l-drivers
 magazine|s=magazines
 mesomorph|s=mesomorphs
+multiple-unit|s=multiple-units
 outlaw|s=outlaws|3=outlaws|p=outlawed|d=outlawed|i=outlawing
 placebo|s=placebos
 pomade|s=pomades|3=pomades|p=pomaded|d=pomaded|i=pomading

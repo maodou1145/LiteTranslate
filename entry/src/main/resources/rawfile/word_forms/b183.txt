@@ -1,4 +1,5 @@
 affiliated|p=affiliated|d=affiliated
+better-trained|r=better-trained
 canticle|s=canticles
 commanding|i=commanding
 crown|s=crowns|3=crowns|p=crowned|d=crowned|i=crowning
@@ -7,6 +8,7 @@ drawing-pin|s=drawing-pins
 earthmover|s=earthmovers
 eyepatch|s=eyepatches
 fisticuff|s=fisticuffs|3=fisticuffs|i=fisticuffing
+fonctionnaire|s=fonctionnaires
 gasp|s=gasps|3=gasps|p=gasped|d=gasped|i=gasping
 gullying|i=gullying
 hidey-hole|s=hidey-holes

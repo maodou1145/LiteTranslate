@@ -34,7 +34,7 @@ synapse|s=synapses|3=synapses|i=synapsing
 syndicalist|s=syndicalists
 tabulation|s=tabulations
 trade-in|s=trade-ins
-underperform|3=underperforms|p=underperformed|d=underperformed|i=underperforming
+under-perform|p=under-performed|d=under-performed|i=under-performing
 usg|3=usgs
 whitehead|s=whiteheads|p=whiteheaded
 winer|s=winers

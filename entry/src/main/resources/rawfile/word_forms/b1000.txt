@@ -1,6 +1,7 @@
 adorn|3=adorns|p=adorned|d=adorned|i=adorning
 antiparticle|s=antiparticles
 batten|s=battens|3=battens|p=battened|d=battened|i=battening
+battering-ram|s=battering-rams
 bowr|i=bowring
 cellist|s=cellists
 collare|p=collared|d=collared|i=collaring
@@ -38,6 +39,7 @@ reductivist|s=reductivists
 reinvest|3=reinvests|p=reinvested|d=reinvested|i=reinvesting
 snowcem|d=snowcemmed
 speculator|s=speculators
+station-building|s=station-buildings
 teddy|s=teddies
 ton-mile|s=ton-miles
 tonsure|s=tonsures|3=tonsures|p=tonsured|d=tonsured|i=tonsuring

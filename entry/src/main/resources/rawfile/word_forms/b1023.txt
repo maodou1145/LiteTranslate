@@ -22,8 +22,10 @@ jower|s=jowers|3=jowers
 legume|s=legumes|3=legumes
 limber|s=limbers|3=limbers|p=limbered|d=limbered|i=limbering
 misadvise|3=misadvises|p=misadvised|d=misadvised|i=misadvising
+mucopolysaccharide|s=mucopolysaccharides
 overlock|p=overlocked|d=overlocked|i=overlocking
 pahlavi|s=pahlavi
+pre-conference|s=pre-conferences
 propound|3=propounds|p=propounded|d=propounded|i=propounding
 reassembled|p=reassembled
 recognisance|s=recognisances

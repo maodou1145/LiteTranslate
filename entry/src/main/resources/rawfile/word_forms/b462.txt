@@ -15,8 +15,10 @@ hollowed|p=hollowed
 knit|s=knits|3=knits|p=knit|d=knitted|i=knitting
 longbow|s=longbows
 manure|s=manures|3=manures|p=manured|d=manured|i=manuring
+marshalling-yard|s=marshalling-yards
 masculinity|s=masculinities
 merseysider|s=merseysiders
+minirhizotron|s=minirhizotrons
 miseducate|d=miseducated|i=miseducating
 mismatch|s=mismatches|3=mismatches|p=mismatched|d=mismatched|i=mismatching
 mobster|s=mobsters

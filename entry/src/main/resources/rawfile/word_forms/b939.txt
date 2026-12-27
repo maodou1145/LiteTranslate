@@ -11,11 +11,13 @@ failsafe|s=failsafes
 fault-block|s=fault-blocks
 fron|s=frons
 game-bird|s=game-birds
+gyrostabiliser|s=gyrostabilisers
 inveigle|3=inveigles|p=inveigled|d=inveigled|i=inveigling
 josephite|s=josephites
 jump-jet|s=jump-jets
 luce|s=luces
 psychodynamic|s=psychodynamics
+risk-decision|s=risk-decisions
 roller-blind|s=roller-blinds
 salvager|s=salvagers
 snitch|3=snitches|p=snitched|d=snitched|i=snitching

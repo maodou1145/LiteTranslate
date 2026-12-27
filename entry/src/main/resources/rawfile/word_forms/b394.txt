@@ -7,6 +7,7 @@ crossbow|s=crossbows|3=crossbows
 delocalize|3=delocalizes|p=delocalized|d=delocalized|i=delocalizing
 drive|s=drives|3=drives|p=drove|d=driven|i=driving
 eating|i=eating
+electronegativity|s=electronegativities
 extinguish|3=extinguishes|p=extinguished|d=extinguished|i=extinguishing
 failure|s=failures
 flanking|i=flanking
@@ -35,5 +36,6 @@ rival|s=rivals|3=rivals|p=rivalled|d=rivalled|i=rivalling
 swag|s=swags|3=swags|p=swagged|d=swagged|i=swagging
 swagger|s=swaggers|3=swaggers|p=swaggered|d=swaggered|i=swaggering
 taxed|p=taxed|d=taxed
+transjordanian|s=transjordanians
 verbal|s=verbals
 viper|s=vipers

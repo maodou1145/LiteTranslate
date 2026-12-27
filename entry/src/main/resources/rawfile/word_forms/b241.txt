@@ -15,6 +15,7 @@ glittering|s=glitterings|i=glittering
 indexed|p=indexed|d=indexed
 lamellae|s=lamellae
 layering|s=layerings|i=layering
+linguistician|s=linguisticians
 mineola|s=mineolas
 moravian|s=moravians
 muddler|s=muddlers
@@ -23,6 +24,7 @@ proofer|s=proofers
 reprogram|p=reprogrammed|d=reprogrammed|i=reprogramming
 rigidify|3=rigidifies|p=rigidified|d=rigidified|i=rigidifying
 sea-crossing|s=sea-crossings
+self-perception|s=self-perceptions
 shaper|s=shapers
 skidding|i=skidding
 solenoid|s=solenoids

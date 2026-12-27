@@ -27,13 +27,16 @@ mist|s=mists|3=mists|p=misted|d=misted|i=misting
 newsflash|s=newsflashes
 over-layer|s=over-layers
 pastorate|s=pastorates
+proletarianize|p=proletarianized|d=proletarianized|i=proletarianizing
 proletariat|s=proletariats
 quizzing|i=quizzing
 rentier|s=rentiers
 rewrap|3=rewraps|p=rewrapped|d=rewrapped
+scarification|s=scarifications
 six-footer|s=six-footers
 sleuth|s=sleuths|3=sleuths|p=sleuthed|d=sleuthed|i=sleuthing
 substrata|s=substrata
 supermarine|s=supermarines
 supra|s=supras
+tachistoscope|s=tachistoscopes
 wonton|s=wontons

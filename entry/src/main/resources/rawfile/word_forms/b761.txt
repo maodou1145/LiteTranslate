@@ -17,7 +17,9 @@ homage|s=homages
 laurel|s=laurels
 leopard|s=leopards
 lobotomise|p=lobotomised|d=lobotomised|i=lobotomising
+master-builder|s=master-builders
 mathematician|s=mathematicians
+mollycoddling|i=mollycoddling
 octamer|s=octamers
 out-of-bound|s=out-of-bounds|3=out-of-bounds
 placemat|s=placemats
@@ -26,6 +28,7 @@ realtor|s=realtors
 serenade|s=serenades|3=serenades|p=serenaded|d=serenaded|i=serenading
 shuffle|s=shuffles|3=shuffles|p=shuffled|d=shuffled|i=shuffling
 sintering|i=sintering
+sub-objective|s=sub-objectives
 sulfur|3=sulfurs|p=sulfured|d=sulfured|i=sulfuring
 totem-pole|s=totem-poles
 touch-type|3=touch-types|p=touch-typed|d=touch-typed|i=touch-typing
@@ -33,3 +36,4 @@ traffic-jam|s=traffic-jams
 typology|s=typologies
 vesper|s=vespers
 wave|s=waves|3=waves|p=waved|d=waved|i=waving
+wonder-worker|s=wonder-workers

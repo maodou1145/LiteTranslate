@@ -27,6 +27,7 @@ operculum|s=operculums
 overheat|s=overheats|3=overheats|p=overheated|d=overheated|i=overheating
 peddler|s=peddlers
 photo-booth|s=photo-booths
+pitter-patter|3=pitter-patters|p=pitter-pattered|d=pitter-pattered|i=pitter-pattering
 pontiff|s=pontiffs
 psychometric|s=psychometrics
 raftsman|s=raftsmen
@@ -45,9 +46,11 @@ sirloin|s=sirloins
 strolling|i=strolling
 stylized|d=stylized
 sub-classify|d=sub-classified
+thought-provoking|i=thought-provoking
 thunderhead|s=thunderheads
 tulle|s=tulles
 ultramontane|s=ultramontanes
+under-qualified|d=under-qualified
 whiskey|s=whiskeys
 whitened|d=whitened
 wren|s=wrens

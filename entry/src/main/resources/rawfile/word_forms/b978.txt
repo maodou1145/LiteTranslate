@@ -33,6 +33,7 @@ monogrammed|d=monogrammed
 nappe|s=nappes
 officiate|3=officiates|p=officiated|d=officiated|i=officiating
 peat-bog|s=peat-bogs
+point-to-pointer|s=point-to-pointers
 provocateur|s=provocateurs
 rabbit-hutch|s=rabbit-hutches
 responsory|s=responsories

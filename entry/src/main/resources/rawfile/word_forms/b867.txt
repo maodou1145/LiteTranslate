@@ -20,9 +20,11 @@ leak|s=leaks|3=leaks|p=leaked|d=leaked|i=leaking
 lorrain|s=lorrains
 moisturizer|s=moisturizers
 nick|s=nicks|3=nicks|p=nicked|d=nicked|i=nicking
+non-programmer|s=non-programmers
 pituitary|s=pituitaries
 postlethwaite|s=postlethwaites
 prop|s=props|3=props|p=propped|d=propped|i=propping
+propagandizing|i=propagandizing
 rag-doll|s=rag-dolls
 reworked|p=reworked|d=reworked
 shooting|s=shootings|i=shooting

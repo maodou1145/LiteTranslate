@@ -39,6 +39,7 @@ repealed|p=repealed|d=repealed
 roti|s=roti
 schist|s=schists
 seater|s=seaters
+sensationalise|p=sensationalised|d=sensationalised|i=sensationalising
 substantive|s=substantives
 terpenoid|s=terpenoids
 tone|s=tones|3=tones|p=toned|d=toned|i=toning

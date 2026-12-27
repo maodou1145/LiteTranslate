@@ -19,6 +19,7 @@ evaluating|i=evaluating
 evert|3=everts|p=everted|d=everted|i=everting
 feedstuff|s=feedstuffs|3=feedstuffs
 fondness|s=fondnesses
+fridge-freezer|s=fridge-freezers
 glioblastoma|s=glioblastomas
 hogget|s=hoggets|3=hoggets
 hypnotist|s=hypnotists

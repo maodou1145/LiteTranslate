@@ -26,6 +26,7 @@ ranker|s=rankers
 shatter|3=shatters|p=shattered|d=shattered|i=shattering
 spiller|s=spillers
 standoff|s=standoffs
+sub-machine-gun|s=sub-machine-guns
 troupe|s=troupes
 verdict|s=verdicts
 womaniser|s=womanisers

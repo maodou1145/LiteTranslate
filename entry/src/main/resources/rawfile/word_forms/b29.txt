@@ -33,6 +33,7 @@ result|s=results|3=results|p=resulted|d=resulted|i=resulting
 retrenchment|s=retrenchments
 rightsize|i=rightsizing
 scuderi|s=scuderi
+sentence-type|s=sentence-types
 sidekick|s=sidekicks
 sinologist|s=sinologists
 threadworm|s=threadworms

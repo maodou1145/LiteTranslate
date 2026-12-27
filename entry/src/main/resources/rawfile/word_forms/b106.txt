@@ -3,6 +3,7 @@ alkanol|s=alkanols
 apprise|3=apprises|p=apprised|d=apprised|i=apprising
 backbreaking|i=backbreaking
 bateman|s=batemen
+cholangioscopy|s=cholangioscopies
 cm|s=cms
 coelurosaur|s=coelurosaurs|3=coelurosaurs
 collier|s=colliers
@@ -17,10 +18,12 @@ fuggy|r=fuggier
 gigot|s=gigots
 honor|s=honors|3=honors|p=honored|d=honored|i=honoring
 intermingle|3=intermingles|p=intermingled|d=intermingled|i=intermingling
+inter-university|s=inter-universities
 lumberjack|s=lumberjacks|i=lumberjacking
 martinet|s=martinets
 menacing|i=menacing
 microbead|s=microbeads
+organ-builder|s=organ-builders
 over-read|i=over-reading
 pettifog|3=pettifogs|p=pettifogged|d=pettifogged|i=pettifogging
 pinnace|s=pinnaces

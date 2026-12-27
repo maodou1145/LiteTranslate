@@ -7,6 +7,7 @@ bloodlust|i=bloodlusting
 budgeted|p=budgeted|d=budgeted
 cant|s=cants|p=canted|d=canted|i=canting|r=canter
 catastrophe|s=catastrophes
+civil-liberty|s=civil-liberties
 claystone|s=claystones
 cleanup|s=cleanups
 commode|s=commodes
@@ -42,4 +43,5 @@ sunfish|s=sunfishes|p=sunfished
 tippet|s=tippets
 transceiver|s=transceivers
 underquote|3=underquotes|p=underquoted|d=underquoted|i=underquoting
+value-judgement|s=value-judgements
 zeo|s=zeos

@@ -14,7 +14,7 @@ enthalpy|s=enthalpies
 envision|3=envisions|p=envisioned|d=envisioned|i=envisioning
 fuzzy-wuzzy|s=fuzzy-wuzzies
 glimmering|s=glimmerings
-globetrotter|s=globetrotters
+globe-trotter|s=globe-trotters
 grindstone|s=grindstones
 headsail|s=headsails
 hutchin|s=hutchins

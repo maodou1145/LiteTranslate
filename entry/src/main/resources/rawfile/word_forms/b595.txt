@@ -11,6 +11,7 @@ churchman|s=churchmen
 classroom|s=classrooms
 conquer|3=conquers|p=conquered|d=conquered|i=conquering
 debug|3=debugs|p=debugged|d=debugged|i=debugging
+deprofessionalise|d=deprofessionalised|i=deprofessionalising
 disorganized|p=disorganized
 disorient|s=disorients|3=disorients|p=disoriented|d=disoriented|i=disorienting
 fenced|p=fenced
@@ -23,6 +24,7 @@ knuckle|s=knuckles|3=knuckles|p=knuckled|d=knuckled|i=knuckling
 leaf-bud|s=leaf-buds
 lengthy|r=lengthier|t=lengthiest
 light-year|s=light-years
+nanocomposite|s=nanocomposites
 neaten|3=neatens|p=neatened|d=neatened|i=neatening
 neurotic|s=neurotics
 phalangist|s=phalangists
@@ -36,6 +38,7 @@ rumper|s=rumpers
 selectorate|s=selectorates
 sf|s=sfs
 soften|3=softens|p=softened|d=softened|i=softening
+sounding-board|s=sounding-boards
 stipulate|3=stipulates|p=stipulated|d=stipulated|i=stipulating
 tail-feather|s=tail-feathers
 wormhole|s=wormholes

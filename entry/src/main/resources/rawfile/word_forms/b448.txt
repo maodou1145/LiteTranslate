@@ -3,6 +3,7 @@ azalea|s=azaleas
 blickle|i=blickling
 bom|s=boms
 centroid|s=centroids
+chimney-sweeper|s=chimney-sweepers
 crewed|p=crewed
 cry-baby|s=cry-babies
 dialectic|s=dialectics

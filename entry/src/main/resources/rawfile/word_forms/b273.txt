@@ -20,6 +20,7 @@ peeter|3=peeters
 photoprotein|s=photoproteins
 piety|s=pieties
 play-through|s=play-throughs
+printing-office|s=printing-offices
 prostration|s=prostrations
 queue|s=queues|3=queues|p=queued|d=queued|i=queuing
 rampart|s=ramparts|3=ramparts

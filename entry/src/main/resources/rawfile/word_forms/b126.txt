@@ -20,6 +20,7 @@ hydrophone|s=hydrophones
 indult|s=indults
 ish|p=ished
 knowledge|s=knowledges
+machine-pistol|s=machine-pistols
 menai|s=menai
 misjudgement|s=misjudgements
 passer|s=passers

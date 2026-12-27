@@ -33,6 +33,7 @@ mascara|s=mascaras
 medicate|3=medicates|p=medicated|d=medicated|i=medicating
 orison|s=orisons
 packager|s=packagers
+polyacetylene|s=polyacetylenes
 preamble|s=preambles
 propounder|s=propounders
 reaggregate|s=reaggregates|3=reaggregates|p=reaggregated|d=reaggregated|i=reaggregating
@@ -42,6 +43,7 @@ repaired|p=repaired|d=repaired
 retouch|3=retouches|p=retouched|d=retouched|i=retouching
 riband|s=ribands
 sacking|s=sackings|i=sacking
+self-conception|s=self-conceptions
 stateroom|s=staterooms
 stelae|s=stelae
 talent|s=talents

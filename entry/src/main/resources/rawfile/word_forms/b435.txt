@@ -5,6 +5,7 @@ clumping|i=clumping
 convert|s=converts|3=converts|p=converted|d=converted|i=converting
 curtsey|s=curtseys|p=curtseyed|i=curtseying
 euc|s=eucs
+geiger-counter|s=geiger-counters
 gianluigi|s=gianluigi
 grasp|3=grasps|p=grasped|d=grasped|i=grasping
 gusting|i=gusting
@@ -17,11 +18,13 @@ phospholipid|s=phospholipids
 ploughmen|s=ploughmens
 possibility|s=possibilities
 predated|p=predated|d=predated
+predesignated|p=predesignated
 proclamation|s=proclamations
 purine|s=purines
 recapture|s=recaptures|3=recaptures|p=recaptured|d=recaptured|i=recapturing
 ryman|s=rymans
 samma|s=sammas
+sentence-fragment|s=sentence-fragments
 shunter|s=shunters
 supporting|i=supporting
 tramper|s=trampers

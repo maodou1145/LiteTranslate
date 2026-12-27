@@ -18,6 +18,7 @@ internationalist|s=internationalists
 jink|s=jinks|p=jinked|i=jinking
 lipsticked|d=lipsticked
 lisson|s=lissons
+non-linearity|s=non-linearities
 non-system|s=non-systems
 nsa|s=nsas
 partying|i=partying
@@ -29,6 +30,7 @@ re-elect|p=re-elected|d=re-elected|i=re-electing
 regicide|s=regicides
 renumber|p=renumbered|d=renumbered|i=renumbering
 rung|s=rungs
+shock-absorber|s=shock-absorbers
 slave-owner|s=slave-owners
 synth|s=synths
 systematic|s=systematics

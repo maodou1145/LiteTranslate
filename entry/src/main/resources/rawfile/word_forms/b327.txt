@@ -20,6 +20,7 @@ grille|s=grilles
 hewer|s=hewers
 hopp|3=hopps
 ingot|s=ingots
+latitudinarian|s=latitudinarians
 looted|p=looted
 newsline|s=newslines
 pavior|s=paviors
@@ -32,8 +33,10 @@ re-sel|i=re-selling
 restitute|3=restitutes|p=restituted|d=restituted|i=restituting
 ruined|p=ruined|d=ruined
 saddle|s=saddles|3=saddles|p=saddled|d=saddled|i=saddling
+speech-community|s=speech-communities
 stead|s=steads|i=steading
 stem-cutting|s=stem-cuttings
+student-teacher|s=student-teachers
 sweetness|s=sweetnesses
 tob|s=tobs
 traveler|s=travelers

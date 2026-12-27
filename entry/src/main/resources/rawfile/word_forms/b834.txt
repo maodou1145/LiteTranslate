@@ -1,4 +1,5 @@
 accumulated|p=accumulated|d=accumulated
+afro-american|s=afro-americans
 alexei|s=alexei
 apron|s=aprons
 battlefield|s=battlefields

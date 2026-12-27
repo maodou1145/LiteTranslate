@@ -27,6 +27,7 @@ nemesia|s=nemesias
 nominal|s=nominals
 platitude|s=platitudes
 pour|3=pours|p=poured|d=poured|i=pouring
+pre-raphaelite|s=pre-raphaelites
 python|s=pythons
 quadrupling|i=quadrupling
 reprocess|s=reprocesses|3=reprocesses|p=reprocessed|d=reprocessed|i=reprocessing

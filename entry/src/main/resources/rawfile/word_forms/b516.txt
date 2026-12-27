@@ -37,6 +37,7 @@ panel|s=panels|3=panels|p=panelled|d=panelled|i=panelling
 pesci|s=pesci
 prostate|s=prostates
 pt|s=pts
+reader-response|s=reader-responses
 regionalism|s=regionalisms
 repel|3=repels|p=repelled|d=repelled|i=repelling
 rude|r=ruder|t=rudest
@@ -47,4 +48,5 @@ suede|s=suedes
 suggestion|s=suggestions
 swee|i=sweeing
 title-holder|s=title-holders
+washing-machine|s=washing-machines
 zulu|s=zulus

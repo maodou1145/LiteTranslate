@@ -20,12 +20,14 @@ flatmate|s=flatmates
 framework|s=frameworks
 gentile|s=gentiles
 impair|3=impairs|p=impaired|d=impaired|i=impairing
+jack-in-the-box|s=jack-in-the-boxes
 lolloping|i=lolloping
 loughlin|s=loughlins
 malian|s=malians
 metamorphose|s=metamorphoses|3=metamorphoses|p=metamorphosed|d=metamorphosed|i=metamorphosing
 oil-rig|s=oil-rigs
 perfuse|3=perfuses|p=perfused|d=perfused|i=perfusing
+property-owner|s=property-owners
 quibble|s=quibbles|3=quibbles|p=quibbled|d=quibbled|i=quibbling
 rabbinate|s=rabbinates
 recantation|s=recantations

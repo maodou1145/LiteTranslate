@@ -2,12 +2,14 @@ actor|s=actors
 agrochemical|s=agrochemicals
 amputated|p=amputated
 anointing|i=anointing
+asset-stripper|s=asset-strippers
 attempting|i=attempting
 birdcage|s=birdcages
 borrow|3=borrows|p=borrowed|d=borrowed|i=borrowing
 circus|s=circuses
 cooker|s=cookers
 cse|s=cses
+double-figure|s=double-figures
 elwell|s=elwells
 erotica|s=erotica
 exhalation|s=exhalations
@@ -15,6 +17,7 @@ interlayer|s=interlayers
 interlinked|d=interlinked
 laughingstock|s=laughingstocks
 laugh-line|s=laugh-lines
+malariologist|s=malariologists
 marking|s=markings|i=marking
 melanocyte|s=melanocytes
 orbital|s=orbitals

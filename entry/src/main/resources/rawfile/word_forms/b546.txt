@@ -11,6 +11,7 @@ eliminate|3=eliminates|p=eliminated|d=eliminated|i=eliminating
 fault|s=faults|3=faults|p=faulted|d=faulted|i=faulting
 fender|s=fenders|p=fendered
 flowline|s=flowlines
+great-grandmother|s=great-grandmothers
 hydroxide|s=hydroxides
 java|s=javas
 jay|s=jays

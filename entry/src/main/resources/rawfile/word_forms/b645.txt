@@ -1,6 +1,7 @@
 aggregated|d=aggregated
 anchorman|s=anchormen
 asw|s=asws|3=asws
+battle-cruiser|s=battle-cruisers
 binding|s=bindings|i=binding
 bold|r=bolder|t=boldest
 cannonade|s=cannonades|3=cannonades|p=cannonaded|d=cannonaded|i=cannonading
@@ -26,6 +27,7 @@ krait|s=kraits
 leeder|s=leeders
 lib|s=libs|i=libbing
 lipping|s=lippings
+microsequence|i=microsequencing
 mid-year|s=mid-years
 misdate|3=misdates|p=misdated|d=misdated|i=misdating
 misquote|s=misquotes|3=misquotes|p=misquoted|d=misquoted|i=misquoting

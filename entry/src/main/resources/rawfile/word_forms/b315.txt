@@ -6,6 +6,7 @@ cardiac|s=cardiacs
 chalice|s=chalices
 chapped|p=chapped
 chooser|s=choosers
+chromodynamic|s=chromodynamics
 clocker|s=clockers
 commix|3=commixes|p=commixed|d=commixed|i=commixing
 development|s=developments

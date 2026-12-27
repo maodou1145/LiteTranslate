@@ -1,7 +1,9 @@
+agribusinessman|s=agribusinessmen
 albertan|s=albertans
 ancester|s=ancesters
 chasuble|s=chasubles
 chouse|3=chouses|p=choused|d=choused|i=chousing
+circuit-board|s=circuit-boards
 consistory|s=consistories
 conspire|s=conspires|3=conspires|p=conspired|d=conspired|i=conspiring
 continued|p=continued|d=continued
@@ -20,6 +22,7 @@ ironstone|s=ironstones
 lack|3=lacks|p=lacked|d=lacked|i=lacking
 monotype|s=monotypes
 nosey-parker|s=nosey-parkers
+organometallic|s=organometallics
 overdub|s=overdubs|3=overdubs|p=overdubbed|i=overdubbing
 pan|s=pans|3=pans|p=panned|d=panned|i=panning
 pentagram|s=pentagrams

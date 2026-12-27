@@ -7,6 +7,7 @@ cheapo|s=cheapos
 chichi|s=chichi
 chickpea|s=chickpeas
 col|s=cols
+conceptualising|i=conceptualising
 convenor|s=convenors
 copulin|s=copulins
 cyclop|s=cyclops|3=cyclops
@@ -20,6 +21,7 @@ folli|s=follis
 frenchman|s=frenchmen
 girocheque|s=girocheques
 goody-goody|s=goody-goodies
+grants-in-aid|s=grants-in-aid
 gravestone|s=gravestones
 half-time|s=half-times
 happening|s=happenings|i=happening

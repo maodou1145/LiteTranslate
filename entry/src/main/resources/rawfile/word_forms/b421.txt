@@ -17,6 +17,7 @@ factorize|3=factorizes|p=factorized|d=factorized|i=factorizing
 farmhand|s=farmhands
 francophile|s=francophiles
 gorging|s=gorgings|i=gorging
+grain-boundary|s=grain-boundaries
 honour|s=honours|3=honours|p=honoured|d=honoured|i=honouring
 indrawn|d=indrawn
 infinitude|s=infinitudes
@@ -37,6 +38,7 @@ sidearm|s=sidearms
 squalor|s=squalors
 stili|s=stili
 time-waster|s=time-wasters
+twenty-second|s=twenty-seconds
 vestibule|s=vestibules|d=vestibuled
 watchfulness|s=watchfulnesses
 wrongdoer|s=wrongdoers

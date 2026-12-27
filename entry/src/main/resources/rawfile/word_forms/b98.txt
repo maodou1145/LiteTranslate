@@ -28,8 +28,10 @@ lubrication|s=lubrications
 mallory|s=mallorys
 mint|s=mints|3=mints|p=minted|d=minted|i=minting
 moody|s=moodys|r=moodier|t=moodiest
+multithreaded|p=multithreaded
 non-person|s=non-persons
 obuchi|s=obuchi
+operationalized|d=operationalized
 outlined|p=outlined|d=outlined
 petechiae|s=petechiae
 pussyfoot|3=pussyfoots|p=pussyfooted|d=pussyfooted|i=pussyfooting
@@ -42,6 +44,7 @@ stoneware|s=stonewares
 streaming|i=streaming
 sublimated|p=sublimated
 swain|s=swains
+telephone-call|s=telephone-calls
 thinner|s=thinners
 typewriting|i=typewriting
 wagonload|s=wagonloads

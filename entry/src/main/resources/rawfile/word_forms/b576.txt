@@ -20,7 +20,9 @@ pawpaw|s=pawpaws
 planking|i=planking
 pop-eye|s=pop-eyes
 redecorate|3=redecorates|p=redecorated|d=redecorated|i=redecorating
+romanticizing|i=romanticizing
 scoop|s=scoops|3=scoops|p=scooped|d=scooped|i=scooping
+self-restraint|s=self-restraints
 shit|s=shits|3=shits|p=shitted|d=shitted|i=shitting
 softener|s=softeners
 sub|s=subs|3=subs|p=subbed|d=subbed|i=subbing

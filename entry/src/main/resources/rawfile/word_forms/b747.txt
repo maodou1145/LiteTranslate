@@ -13,6 +13,7 @@ fixator|s=fixators
 force|s=forces|3=forces|p=forced|d=forced|i=forcing
 hetero|s=heteros
 hoop-skirt|s=hoop-skirts
+hunting-field|s=hunting-fields
 inventoried|p=inventoried
 jaywalk|3=jaywalks|p=jaywalked|d=jaywalked|i=jaywalking
 leander|3=leanders

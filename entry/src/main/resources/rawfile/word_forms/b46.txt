@@ -6,6 +6,7 @@ basic|s=basics
 beep|s=beeps|3=beeps|p=beeped|d=beeped|i=beeping
 boyz|s=boyz
 cdo|s=cdos
+constitutionalize|3=constitutionalizes|p=constitutionalized|d=constitutionalized|i=constitutionalizing
 corrective|s=correctives
 dichotomise|p=dichotomised|d=dichotomised
 digitise|s=digitises|3=digitises|d=digitised|i=digitising
@@ -32,6 +33,7 @@ oversubscribed|p=oversubscribed|d=oversubscribed
 own-brander|s=own-branders
 painkilling|i=painkilling
 playing|s=playings|i=playing
+point-of-sale|s=point-of-sales
 preoccupation|s=preoccupations
 principal|s=principals
 ragged|p=ragged|d=ragged

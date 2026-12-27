@@ -1,7 +1,9 @@
 adsorbate|s=adsorbates
 alum|s=alums
 amateur|s=amateurs
+autoradiogram|s=autoradiograms
 bab|s=babs
+balance-sheet|s=balance-sheets
 breadcrumb|s=breadcrumbs|p=breadcrumbed
 bristletail|s=bristletails
 brougham|s=broughams

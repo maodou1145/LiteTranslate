@@ -8,6 +8,7 @@ blood-cell|s=blood-cells
 blowout|s=blowouts
 b-picture|s=b-pictures
 cartoonist|s=cartoonists
+cassette-recorder|s=cassette-recorders
 chaff|s=chaffs|3=chaffs|p=chaffed|d=chaffed|i=chaffing
 clat|i=clatting
 cohere|3=coheres|p=cohered|d=cohered|i=cohering
@@ -43,6 +44,7 @@ republic|s=republics
 riot|s=riots|3=riots|p=rioted|d=rioted|i=rioting
 roll-neck|s=roll-necks
 selective|s=selectives
+shrinkwrapped|p=shrinkwrapped
 subpool|s=subpools
 teal|s=teals
 traducer|s=traducers

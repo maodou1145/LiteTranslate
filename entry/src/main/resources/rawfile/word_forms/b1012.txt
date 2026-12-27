@@ -24,9 +24,12 @@ grison|s=grisons
 guile|s=guiles
 hand-towel|s=hand-towels
 hypothecated|p=hypothecated
+immunodiagnostic|s=immunodiagnostics
 limewash|p=limewashed|d=limewashed|i=limewashing
 line|s=lines|3=lines|p=lined|d=lined|i=lining
 manic|s=manics
+methodologist|s=methodologists
+neuromodulator|s=neuromodulators
 punching|i=punching
 puzzler|s=puzzlers
 reflectorize|3=reflectorizes|p=reflectorized|d=reflectorized|i=reflectorizing

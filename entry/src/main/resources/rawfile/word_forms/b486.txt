@@ -1,6 +1,7 @@
 absolutize|3=absolutizes|d=absolutized
 acclimation|s=acclimations
 afforce|p=afforced|d=afforced
+anglo-catholic|s=anglo-catholics
 asphodel|s=asphodels
 assembly|s=assemblies
 caption|s=captions|3=captions|p=captioned|d=captioned|i=captioning
@@ -9,6 +10,7 @@ cept|i=cepting
 chromophore|s=chromophores
 dumb|p=dumbed|i=dumbing|r=dumber|t=dumbest
 ensign|s=ensigns|3=ensigns
+fellow-creature|s=fellow-creatures
 genital|s=genitals
 godwit|s=godwits
 hagfish|s=hagfishes
@@ -22,6 +24,7 @@ mesa|s=mesas
 microbrewery|s=microbreweries
 ou|t=ouest
 perusal|s=perusals
+post-structuralism|s=post-structuralisms
 racegoer|s=racegoers
 restated|p=restated|d=restated
 retold|p=retold|d=retold

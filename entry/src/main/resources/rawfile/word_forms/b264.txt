@@ -7,7 +7,9 @@ byte|s=bytes
 calorifier|s=calorifiers
 chalker|s=chalkers
 check|s=checks|3=checks|p=checked|d=checked|i=checking
+chemoattractant|s=chemoattractants
 coaching|i=coaching
+cross-referencing|i=cross-referencing
 ecclesiastic|s=ecclesiastics
 ex-spouse|s=ex-spouses
 forestal|p=forestalled|d=forestalled|i=forestalling
@@ -21,6 +23,7 @@ loiterer|s=loiterers
 morph|s=morphs|3=morphs|p=morphed|d=morphed|i=morphing
 outgass|s=outgasses|3=outgasses|d=outgassed|i=outgassing
 periphery|s=peripheries
+phosphoprotein|s=phosphoproteins
 prolonged|p=prolonged|d=prolonged
 pteraspid|s=pteraspids
 pube|s=pubes

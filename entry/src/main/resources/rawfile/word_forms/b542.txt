@@ -4,6 +4,7 @@ antagonist|s=antagonists
 believer|s=believers
 cobweb|s=cobwebs|p=cobwebbed
 conspirator|s=conspirators
+counter-attacking|i=counter-attacking
 cto|s=ctos
 deteriorated|p=deteriorated
 engine-house|s=engine-houses

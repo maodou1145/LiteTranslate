@@ -6,7 +6,9 @@ backbreak|i=backbreaking
 canzonet|s=canzonets
 castigation|s=castigations
 chiff-chaff|s=chiff-chaffs
+circumvallate|3=circumvallates|p=circumvallated|d=circumvallated|i=circumvallating
 congress|s=congresses
+conventionalize|3=conventionalizes|p=conventionalized|d=conventionalized|i=conventionalizing
 crumpet|s=crumpets
 dataset|s=datasets
 delimitate|3=delimits|p=delimited|d=delimited|i=delimiting
@@ -30,6 +32,7 @@ lambast|3=lambasts|p=lambasted|d=lambasted|i=lambasting
 lawman|s=lawmen
 lurve|3=lurves
 maidenhead|s=maidenheads
+middle-manager|s=middle-managers
 oil-drum|s=oil-drums
 overarching|i=overarching
 packed|p=packed|d=packed

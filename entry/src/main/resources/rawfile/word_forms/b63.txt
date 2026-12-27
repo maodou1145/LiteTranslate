@@ -6,6 +6,7 @@ construe|s=construes|3=construes|p=construed|d=construed|i=construing
 coquet|3=coquets|p=coquetted|d=coquetted|i=coquetting
 creature|s=creatures
 crystallised|p=crystallised
+deaccessioning|i=deaccessioning
 drought|s=droughts
 eaux|s=eaux
 engagement|s=engagements
@@ -28,6 +29,7 @@ needlecase|s=needlecases
 nephelinite|s=nephelinites
 olmo|s=olmos
 outsail|3=outsails|p=outsailed|d=outsailed|i=outsailing
+over-watering|i=over-watering
 paster|s=pasters
 patrolled|p=patrolled
 rbo|s=rbos

@@ -13,6 +13,7 @@ cybernetic|s=cybernetics
 daguerreotype|s=daguerreotypes
 divertimento|s=divertimentos
 dogmatic|s=dogmatics
+drinking-fountain|s=drinking-fountains
 eidetiker|s=eidetikers
 enclave|s=enclaves
 exterior|s=exteriors

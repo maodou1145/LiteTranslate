@@ -1,3 +1,4 @@
+anthropomorphise|d=anthropomorphised
 application|s=applications
 archers|s=archers
 atoning|i=atoning
@@ -23,18 +24,21 @@ haul|s=hauls|3=hauls|p=hauled|d=hauled|i=hauling
 hawaiian|s=hawaiians
 illustration|s=illustrations
 laid|p=laid|d=laid
+lighthouseman|s=lighthousemen
 mad|s=mads|r=madder|t=maddest
 mileto|s=miletos
 obsequy|s=obsequies
 outcropping|s=outcroppings
 pipe-bomb|s=pipe-bombs
 prate|3=prates|p=prated|d=prated|i=prating|r=prater
+pre-pubescent|s=pre-pubescents
 pyramid|s=pyramids|3=pyramids|p=pyramided|d=pyramided|i=pyramiding
 rebadge|p=rebadged|d=rebadged|i=rebadging
 resident|s=residents
 seaport|s=seaports
 spasmolytic|s=spasmolytics
 spume|s=spumes|3=spumes|p=spumed|d=spumed|i=spuming
+starting-point|s=starting-points
 steam|s=steams|3=steams|p=steamed|d=steamed|i=steaming
 sub-pattern|s=sub-patterns
 synchronize|3=synchronizes|p=synchronized|d=synchronized|i=synchronizing

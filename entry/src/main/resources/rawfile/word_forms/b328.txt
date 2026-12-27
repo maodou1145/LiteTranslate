@@ -6,6 +6,7 @@ brancepeth|3=brancepeth
 campsite|s=campsites
 cenotaph|s=cenotaphs
 chromatogram|s=chromatograms
+circumnavigator|s=circumnavigators
 colligate|3=colligates|p=colligated|d=colligated|i=colligating
 dalle|s=dalles
 dominating|i=dominating

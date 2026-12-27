@@ -12,6 +12,7 @@ downturn|s=downturns|p=downturned
 enure|3=enures|p=enured|d=enured|i=enuring
 exam|s=exams
 godlet|s=godlets
+hydrochlorofluorocarbon|s=hydrochlorofluorocarbons
 isla|s=islas
 mealie|s=mealies
 misinterpretation|s=misinterpretations

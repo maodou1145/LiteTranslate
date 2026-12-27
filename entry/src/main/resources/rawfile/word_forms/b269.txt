@@ -13,6 +13,7 @@ coombe|s=coombes
 cruel|r=crueller|t=cruellest
 cutinize|3=cutinizes|p=cutinized|d=cutinized|i=cutinizing
 disorderly|s=disorderlies
+festival-goer|s=festival-goers
 foaming|s=foamings|i=foaming
 golder|s=golders
 grocery|s=groceries

@@ -27,6 +27,7 @@ mean|3=means|p=meant|d=meant|i=meaning
 monocot|s=monocots
 monstrosity|s=monstrosities
 mum|s=mums
+neo-conservative|s=neo-conservatives
 n-gram|s=n-grams
 paget|s=pagets
 paraglide|i=paragliding

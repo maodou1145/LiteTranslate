@@ -1,8 +1,10 @@
+anglo-canadian|s=anglo-canadians
 aquarian|s=aquarians
 attracted|p=attracted|d=attracted
 bulbul|s=bulbuls
 carousel|s=carousels
 choked|p=choked|d=choked
+circumstantiate|3=circumstantiates|p=circumstantiated|d=circumstantiated|i=circumstantiating
 counterbalance|s=counterbalances|3=counterbalances|p=counterbalanced|d=counterbalanced|i=counterbalancing
 decade|s=decades
 dislocate|3=dislocates|p=dislocated|d=dislocated|i=dislocating
@@ -14,6 +16,7 @@ epitomize|3=epitomizes|p=epitomized|d=epitomized|i=epitomizing
 eroding|i=eroding
 footnote|s=footnotes|3=footnotes|p=footnoted|d=footnoted|i=footnoting
 gasifier|s=gasifiers
+gathering-place|s=gathering-places
 headhunter|s=headhunters
 juice|s=juices
 mat|s=mats|3=mats|p=matted|d=matted|i=matting

@@ -32,6 +32,7 @@ piped|p=piped|d=piped
 pretty|r=prettier|t=prettiest
 quadriplegic|s=quadriplegics
 quatrefoil|s=quatrefoils
+reaction-time|s=reaction-times
 redefined|p=redefined|d=redefined
 role|s=roles
 scruple|s=scruples|3=scruples|p=scrupled|d=scrupled|i=scrupling

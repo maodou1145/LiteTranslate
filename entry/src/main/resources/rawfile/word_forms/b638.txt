@@ -4,8 +4,10 @@ asp|s=asps
 beachcombing|i=beachcombing
 bifocal|s=bifocals
 blackball|3=blackballs|p=blackballed|d=blackballed|i=blackballing
+chemoreceptor|s=chemoreceptors
 coated|p=coated|d=coated
 creosoted|p=creosoted
+documentarist|s=documentarists
 donzel|s=donzels
 efface|3=effaces|p=effaced|d=effaced|i=effacing
 enterocyte|s=enterocytes

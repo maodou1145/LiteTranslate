@@ -36,6 +36,7 @@ side-product|s=side-products
 solemnity|s=solemnities
 standout|s=standouts
 storey|s=storeys|p=storeyed
+ticket-holder|s=ticket-holders
 trawl|s=trawls|3=trawls|p=trawled|d=trawled|i=trawling
 treason|s=treasons
 udg|s=udgs

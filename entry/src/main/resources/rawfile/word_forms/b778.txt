@@ -7,8 +7,10 @@ bisect|3=bisects|p=bisected|d=bisected|i=bisecting
 carvery|s=carveries
 caucus|3=caucuses|p=caucused|d=caucused|i=caucusing
 condensate|s=condensates
+debenture-holder|s=debenture-holders
 depositary|s=depositaries
 desire|s=desires|3=desires|p=desired|d=desired|i=desiring
+eating-disorder|s=eating-disorders
 fae|s=fae
 firebombing|s=firebombings|i=firebombing
 frear|s=frears|3=frears
@@ -17,6 +19,7 @@ grimy|r=grimier
 h-bomb|s=h-bombs
 heuristic|s=heuristics
 hosier|s=hosiers
+interest-rate|s=interest-rates
 legislator|s=legislators
 litre|s=litres
 locked|p=locked|d=locked

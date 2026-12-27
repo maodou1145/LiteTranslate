@@ -10,6 +10,7 @@ fock|i=focking
 fractal|s=fractals
 geber|s=gebers
 harangue|s=harangues|3=harangues|p=harangued|d=harangued|i=haranguing
+interconnector|s=interconnectors
 leigh|s=leighs
 lilac|s=lilacs
 mailbag|s=mailbags

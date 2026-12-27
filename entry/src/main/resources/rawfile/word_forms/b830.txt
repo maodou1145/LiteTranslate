@@ -11,6 +11,7 @@ crud|s=cruds
 drool|s=drools|3=drools|p=drooled|d=drooled|i=drooling
 fiord|s=fiords
 fuddy-duddy|s=fuddy-duddies
+globe-trotting|i=globe-trotting
 haddock|s=haddocks
 helm|s=helms|d=helmed|i=helming
 lettuce|s=lettuces
@@ -37,6 +38,7 @@ survival|s=survivals
 sylph|s=sylphs
 tablature|s=tablatures
 test-rig|s=test-rigs
+under-dressed|d=under-dressed
 underplate|i=underplating
 understock|3=understocks|p=understocked|d=understocked|i=understocking
 undertrial|s=undertrials

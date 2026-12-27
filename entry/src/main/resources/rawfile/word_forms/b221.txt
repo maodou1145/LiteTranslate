@@ -40,4 +40,5 @@ sputtering|s=sputterings
 stethoscope|s=stethoscopes
 supplant|s=supplants|3=supplants|p=supplanted|d=supplanted|i=supplanting
 thyme|s=thymes
+two-years-old|s=two-years-olds
 velocity|s=velocities

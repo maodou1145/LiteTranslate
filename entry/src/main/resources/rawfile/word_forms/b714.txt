@@ -6,6 +6,7 @@ carboxyl|s=carboxyls
 circumcision|s=circumcisions
 clef|s=clefs
 commissioned|p=commissioned|d=commissioned
+creepy-crawly|s=creepy-crawlies
 damsel|s=damsels
 duopoly|s=duopolies
 electrolyte|s=electrolytes
@@ -13,9 +14,13 @@ energise|s=energises|3=energises|p=energised|d=energised|i=energising
 fishing-boat|s=fishing-boats
 fuse-box|s=fuse-boxes
 gad|3=gads|p=gadded|d=gadded|i=gadding
+higher-priced|r=higher-priced
 homicide|s=homicides
+hypercorrection|s=hypercorrections
+interbreeding|i=interbreeding
 kerb-crawler|s=kerb-crawlers
 laparotomy|s=laparotomies
+lichenologist|s=lichenologists
 life-jacket|s=life-jackets
 lightning|s=lightnings
 monocyte|s=monocytes

@@ -1,6 +1,7 @@
 bestrew|3=bestrews|p=bestrewed|d=bestrewn|i=bestrewing
 bing|s=bings|3=bings|i=binging
 buffer|s=buffers|3=buffers|p=buffered|d=buffered|i=buffering
+cephalochordate|s=cephalochordates
 cineaste|s=cineastes
 comcast|p=comcast
 cross|s=crosses|3=crosses|p=crossed|d=crossed|i=crossing
@@ -28,6 +29,7 @@ satisfier|s=satisfiers
 seaway|s=seaways
 starting|s=startings|i=starting
 street-sign|s=street-signs
+thought-content|s=thought-contents
 transcend|3=transcends|p=transcended|d=transcended|i=transcending
 transitional|s=transitionals
 vertigo|s=vertigos

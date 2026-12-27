@@ -3,11 +3,13 @@ asdic|s=asdics
 atran|s=atrans
 bidi|s=bidis
 cathedral|s=cathedrals
+charity-school|s=charity-schools
 comm|s=comms
 companion|s=companions|3=companions|p=companioned|d=companioned|i=companioning
 conifer|s=conifers
 cornetti|s=cornetti
 co-trustee|s=co-trustees
+disarticulate|3=disarticulates|p=disarticulated|d=disarticulated|i=disarticulating
 exactitude|s=exactitudes
 exaltedness|s=exaltednesses
 expensed|d=expensed
@@ -29,6 +31,7 @@ prosimian|s=prosimians
 repertory|s=repertories
 riparian|s=riparians
 seasider|s=seasiders
+silversmithing|i=silversmithing
 sowar|s=sowars
 stitch-up|s=stitch-ups
 tablecloth|s=tablecloths

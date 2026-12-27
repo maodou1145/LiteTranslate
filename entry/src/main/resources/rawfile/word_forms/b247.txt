@@ -1,5 +1,6 @@
 affiance|3=affiances|p=affianced|d=affianced|i=affiancing
 barrique|s=barriques
+black-marketeer|s=black-marketeers
 bonapartist|s=bonapartists
 bonker|s=bonkers
 book-jacket|s=book-jackets
@@ -30,11 +31,13 @@ proletarian|s=proletarians
 quizmaster|s=quizmasters
 rationale|s=rationales
 rejuvenator|s=rejuvenators
+self-revelation|s=self-revelations
 side-road|s=side-roads
 snowman|s=snowmen
 timber|s=timbers|p=timbered|d=timbered
 treetop|s=treetops
 trichome|s=trichomes
 trusted|p=trusted|d=trusted
+unenterprising|i=unenterprising
 varnish|s=varnishes|3=varnishes|p=varnished|d=varnished|i=varnishing
 zeppelin|s=zeppelins

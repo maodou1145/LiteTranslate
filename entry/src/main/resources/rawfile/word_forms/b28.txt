@@ -5,6 +5,7 @@ bribe|s=bribes|3=bribes|p=bribed|d=bribed|i=bribing
 champagne|s=champagnes
 desktop|s=desktops
 dilettante|s=dilettanti
+false-positive|s=false-positives
 flutter|s=flutters|3=flutters|p=fluttered|d=fluttered|i=fluttering
 gla|s=glas
 goujon|s=goujons

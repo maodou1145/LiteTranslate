@@ -3,6 +3,7 @@ attainer|s=attainers
 bushman|s=bushmen
 cama|s=camas
 carlist|s=carlists
+counter-accusation|s=counter-accusations
 cryptogam|s=cryptogams
 de-seed|p=de-seeded
 diorite|s=diorites
@@ -30,7 +31,9 @@ open-topper|s=open-toppers
 osier|s=osiers
 palpebrate|3=palpebrates|p=palpebrated|d=palpebrated|i=palpebrating
 parenthetical|s=parentheticals
+process-server|s=process-servers
 rebreathe|p=rebreathed
+record-player|s=record-players
 re-educate|p=re-educated|d=re-educated|i=re-educating
 ricci|s=ricci
 roof-tree|s=roof-trees

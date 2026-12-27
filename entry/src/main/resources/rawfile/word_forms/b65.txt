@@ -9,6 +9,7 @@ brick|s=bricks|d=bricked|i=bricking
 bumblebee|s=bumblebees
 congest|s=congests|3=congests|p=congested|d=congested|i=congesting
 copycat|s=copycats
+counter-pressure|s=counter-pressures
 cowl|s=cowls|3=cowls|p=cowled|d=cowled|i=cowling
 diyer|s=diyers
 eie|s=eies|i=eying

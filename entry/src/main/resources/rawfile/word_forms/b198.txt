@@ -3,6 +3,7 @@ babi|s=babi
 bosanquet|s=bosanquets
 brain-teaser|s=brain-teasers
 butty|s=butties
+compartmentalised|p=compartmentalised|d=compartmentalised
 disarranged|d=disarranged
 ecology|s=ecologies
 fette|s=fettes
@@ -23,6 +24,7 @@ numbing|i=numbing
 parch|s=parches|3=parches|p=parched|d=parched|i=parching
 partaken|d=partaken
 pommel|s=pommels|3=pommels|p=pommelled|d=pommelled|i=pommelling
+pre-admission|s=pre-admissions
 preformed|d=preformed
 prostatectomy|s=prostatectomies
 pulsate|s=pulsates|3=pulsates|p=pulsated|d=pulsated|i=pulsating

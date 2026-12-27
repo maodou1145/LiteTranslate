@@ -29,6 +29,7 @@ shallow|s=shallows|3=shallows|p=shallowed|d=shallowed|i=shallowing|r=shallower|t
 slipover|s=slipovers
 small-area|s=small-areas
 soliloquize|3=soliloquizes|p=soliloquized|d=soliloquized|i=soliloquizing
+sphincterotome|s=sphincterotomes
 stretchy|s=stretchies
 superlative|s=superlatives
 suppressed|p=suppressed|d=suppressed

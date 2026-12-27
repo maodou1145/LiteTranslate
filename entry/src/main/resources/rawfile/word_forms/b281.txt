@@ -2,6 +2,7 @@ beddoe|s=beddoes
 butterfat|s=butterfats
 cassock|s=cassocks|p=cassocked
 centime|s=centimes
+chromatophore|s=chromatophores
 copper|s=coppers|3=coppers|p=coppered|d=coppered|i=coppering
 dilated|p=dilated
 doodle|s=doodles|3=doodles|p=doodled|d=doodled|i=doodling
@@ -31,6 +32,7 @@ purged|p=purged|d=purged
 quagmire|s=quagmires
 rip|s=rips|3=rips|p=ripped|d=ripped|i=ripping
 scratched|p=scratched|d=scratched
+self-appraisal|s=self-appraisals
 straying|i=straying
 stunted|p=stunted|d=stunted
 toki|s=toki

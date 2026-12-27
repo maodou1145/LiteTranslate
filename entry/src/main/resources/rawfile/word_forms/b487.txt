@@ -6,6 +6,7 @@ bellyful|s=bellyfuls
 blue-pencil|3=blue-pencils|p=blue-pencilled|d=blue-pencilled|i=blue-pencilling
 campion|s=campions
 clerihew|s=clerihews
+collectivized|p=collectivized
 confront|3=confronts|p=confronted|d=confronted|i=confronting
 cooked|p=cooked|d=cooked
 daydream|s=daydreams|3=daydreams'|p=daydreamed|d=day-dreamed|i=daydreaming

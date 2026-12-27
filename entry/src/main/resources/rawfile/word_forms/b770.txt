@@ -23,6 +23,7 @@ oppress|3=oppresses|p=oppressed|d=oppressed|i=oppressing
 outpoint|3=outpoints|p=outpointed|d=outpointed|i=outpointing
 overburden|3=overburdens|p=overburdened|d=overburdened|i=overburdening
 popularise|p=popularised|d=popularised|i=popularising
+positive-image|s=positive-images
 postmaster|s=postmasters
 privatization|s=privatizations
 pug|s=pugs|i=pugging

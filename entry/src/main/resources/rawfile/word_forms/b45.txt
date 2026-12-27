@@ -1,4 +1,5 @@
 actualise|p=actualised|d=actualised|i=actualising
+anthraquinone|s=anthraquinones
 backpacker|s=backpackers
 barga|s=bargas
 cactus|s=cacti
@@ -24,12 +25,13 @@ osred|p=osred
 outgrown|d=outgrown
 patrician|s=patricians
 perturbed|p=perturbed|d=perturbed
+re-enforcement|s=re-enforcements
 resume|s=resumes|3=resumes|p=resumed|d=resumed|i=resuming
 sacrist|s=sacrists
 slide-rule|s=slide-rules
 spooked|p=spooked|d=spooked
 streamer|s=streamers
-subdirectory|s=subdirectories
+sub-directory|s=sub-directories
 summit|s=summits
 tacking|i=tacking
 typewriter|s=typewriters

@@ -10,8 +10,10 @@ emcee|s=emcees|3=emcees|p=emceed|d=emceed|i=emceeing
 hardcase|s=hardcases
 hat|s=hats|3=hats|p=hatted|d=hatted|i=hatting
 icu|s=icus
+intellectualise|d=intellectualised|i=intellectualising
 intens|r=intenser|t=intensest
 keyboarding|i=keyboarding
+lacedaemonian|s=lacedaemonians
 lix|3=lixs
 measuring|i=measuring
 missed|p=missed|d=missed

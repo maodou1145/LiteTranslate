@@ -39,6 +39,7 @@ seduce|3=seduces|p=seduced|d=seduced|i=seducing
 sequestrant|s=sequestrants
 sworl|s=sworls
 tangut|s=tanguts
+trihalomethane|s=trihalomethanes
 turkoman|s=turkomans
 vowel|s=vowels
 wherry|s=wherries

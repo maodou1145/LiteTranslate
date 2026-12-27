@@ -1,5 +1,6 @@
 adjoin|3=adjoins|p=adjoined|d=adjoined|i=adjoining
 anthropometric|s=anthropometrics
+anti-imperialist|s=anti-imperialists
 authorising|i=authorising
 belorussian|s=belorussians
 carter|s=carters
@@ -25,9 +26,11 @@ pawel|s=pawels
 phenomenologist|s=phenomenologists
 place-kick|s=place-kicks|3=place-kicks|p=place-kicked|d=place-kicked|i=place-kicking
 ponding|i=ponding
+race-relation|s=race-relations
 raki|s=raki
 reveal|3=reveals|p=revealed|d=revealed|i=revealing
 roader|s=roaders
+rough-and-tumble|s=rough-and-tumbles
 sacramental|s=sacramentals
 scholia|s=scholia
 secured|p=secured|d=secured

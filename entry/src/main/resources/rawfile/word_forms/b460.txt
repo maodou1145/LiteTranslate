@@ -10,6 +10,7 @@ cutout|s=cutouts
 decipher|3=deciphers|p=deciphered|d=deciphered|i=deciphering
 drabble|d=drabbled
 exit-door|s=exit-doors
+fighter-bomber|s=fighter-bombers
 foot-pedal|s=foot-pedals
 frisbee|s=frisbees|i=frisbeeing
 fruit-juice|s=fruit-juices

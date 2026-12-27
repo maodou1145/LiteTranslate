@@ -4,6 +4,7 @@ appoggiatura|s=appoggiaturas
 azerbaijani|s=azerbaijanis
 bitterroot|s=bitterroots
 brahm|s=brahms
+cash-register|s=cash-registers
 chlorine|s=chlorines
 conjunction|s=conjunctions
 contender|s=contenders
@@ -41,6 +42,7 @@ sipp|s=sipps
 stylist|s=stylists
 subjugate|3=subjugates|p=subjugated|d=subjugated|i=subjugating
 tented|p=tented
+thought-experiment|s=thought-experiments
 unban|i=unbanning
 verifier|s=verifiers
 yelling|i=yelling

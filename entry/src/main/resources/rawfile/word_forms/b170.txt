@@ -8,6 +8,7 @@ constricted|d=constricted
 dapper|s=dappers
 deposition|s=depositions
 descend|3=descends|p=descended|d=descended|i=descending
+driving-licence|s=driving-licences
 drowning|s=drownings|i=drowning
 drumstick|s=drumsticks
 dynamo|s=dynamos

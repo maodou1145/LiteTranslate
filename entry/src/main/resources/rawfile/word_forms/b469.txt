@@ -39,6 +39,7 @@ slinking|i=slinking
 suntan|s=suntans|p=suntanned|d=suntanned|i=suntanning
 tobacco|s=tobaccos
 tst|p=tsted|i=tsting
+under-manager|s=under-managers
 v-neck|s=v-necks
 wingspan|s=wingspans
 yung|p=yung|d=yung

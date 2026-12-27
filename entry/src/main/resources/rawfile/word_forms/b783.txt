@@ -3,12 +3,14 @@ addiction|s=addictions
 afflict|3=afflicts|p=afflicted|d=afflicted|i=afflicting
 binomial|s=binomials
 budge|3=budges|p=budged|d=budged|i=budging
+churchmanship|s=churchmanships
 cologne|s=colognes
 comp|s=comps|i=comping
 contemporary|s=contemporaries
 convoluted|p=convoluted|d=convoluted
 cordyline|s=cordylines
 crank|s=cranks|3=cranks|p=cranked|d=cranked|i=cranking
+dialectologist|s=dialectologists
 distanced|d=distanced
 double-cross|d=double-crossed
 drapery|s=draperies
@@ -25,6 +27,7 @@ interplant|p=interplanted|d=interplanted
 kersey|s=kerseys
 lullaby|s=lullabies
 mansion|s=mansions
+multifilament|s=multifilaments
 odeon|s=odeons
 oss|s=osses
 paki|s=paki
@@ -41,6 +44,7 @@ souvenir|s=souvenirs
 spool|s=spools|3=spools|p=spooled|d=spooled|i=spooling
 supplementary|s=supplementaries
 surroundings|s=surroundings
+tape-recording|s=tape-recordings
 tuft|s=tufts|i=tufting
 waterscape|i=waterscaping
 wheatear|s=wheatears

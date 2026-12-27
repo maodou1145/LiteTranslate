@@ -21,6 +21,8 @@ half-timer|s=half-timers
 hobbit|s=hobbits|3=hobbits
 hot-key|s=hot-keys
 hyperbole|s=hyperboles
+inconvenienced|d=inconvenienced
+interconversion|s=interconversions
 justification|s=justifications
 keeper|s=keepers
 knuckleduster|s=knuckledusters
@@ -33,6 +35,7 @@ neighbor|s=neighbors|3=neighbors|p=neighbored|d=neighbored|i=neighboring
 oration|s=orations
 perming|i=perming
 phrenologist|s=phrenologists
+polyphosphate|s=polyphosphates
 positron|s=positrons
 preheated|p=preheated
 privatize|3=privatizes|p=privatized|d=privatized|i=privatizing
@@ -44,6 +47,7 @@ remmed|d=remmed
 retrace|3=retraces|p=retraced|d=retraced|i=retracing
 scallop|s=scallops|3=scallops|p=scalloped|d=scalloped|i=scalloping
 sierra|s=sierras
+single-parent|s=single-parents
 skein|s=skeins
 skirted|p=skirted
 snowdrop|s=snowdrops

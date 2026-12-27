@@ -18,6 +18,7 @@ gardening|i=gardening
 glow|s=glows|3=glows|p=glowed|d=glowed|i=glowing
 glueing|s=glueings
 gopher|s=gophers
+handicraftsman|s=handicraftsmen
 handwriting|s=handwritings
 hawk|s=hawks|3=hawks|p=hawked|d=hawked|i=hawking
 imprisonment|s=imprisonments
@@ -42,5 +43,7 @@ soi|s=soi
 spellchecker|s=spellcheckers
 spinny|s=spinnys
 subpopulation|s=subpopulations
+supersaturation|s=supersaturations
 surgeon|s=surgeons
 sybarite|s=sybarites
+wing-commander|s=wing-commanders

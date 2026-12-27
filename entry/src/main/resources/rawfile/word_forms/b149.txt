@@ -1,6 +1,7 @@
 almoravid|s=almoravids
 aryan|s=aryans
 banditti|s=banditti
+clothes-horse|s=clothes-horses
 dy|s=dys
 excell|3=excells
 exercising|i=exercising
@@ -27,11 +28,13 @@ respond|3=responds|p=responded|d=responded|i=responding
 scallywag|s=scallywags
 scandinavian|s=scandinavians
 sea-level|s=sea-levels
+semi-professional|s=semi-professionals
 sgi|s=sgi
 sickness|s=sicknesses
 sketchbook|s=sketchbooks
 skylight|s=skylights
 skyline|s=skylines|d=skylined
+soft-commission|s=soft-commissions
 strathspey|s=strathspeys
 syllabify|3=syllabifies|p=syllabified|d=syllabified|i=syllabifying
 toga|s=togas
@@ -39,4 +42,5 @@ transcode|d=transcoded|i=transcoding
 undersign|3=undersigns|p=undersigned|d=undersigned|i=undersigning
 unfroze|p=unfroze
 wallcovering|s=wallcoverings|i=wallcovering
+waste-product|s=waste-products
 workspace|s=workspaces

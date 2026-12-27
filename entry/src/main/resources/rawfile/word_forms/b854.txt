@@ -8,6 +8,7 @@ char|s=chars|3=chars|p=charred|d=charred|i=charring
 chorizo|s=chorizos
 column|s=columns
 complainer|s=complainers
+cross-country|s=cross-countries
 curried|p=curried
 cursor|s=cursors
 diatom|s=diatoms
@@ -17,6 +18,7 @@ enslaved|p=enslaved|d=enslaved
 entrap|3=entraps|p=entrapped|d=entrapped|i=entrapping
 ex-smoker|s=ex-smokers
 filly|s=fillies
+flibbertigibbet|s=flibbertigibbets
 force-land|3=force-lands|p=force-landed|d=force-landed|i=force-landing
 freedom|s=freedoms
 frizzle|3=frizzles|p=frizzled|d=frizzled|i=frizzling
@@ -45,6 +47,7 @@ rtma|s=rtmas
 saddened|d=saddened
 snowy|s=snowys|t=snowiest
 stormer|s=stormers
+subject-heading|s=subject-headings
 sweetheart|s=sweethearts
 syncopate|3=syncopates|p=syncopated|d=syncopated|i=syncopating
 villi|s=villi

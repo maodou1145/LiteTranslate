@@ -1,4 +1,5 @@
 apophyse|s=apophyses
+authenticator|s=authenticators
 barone|s=barones
 bullhead|s=bullheads|p=bullheaded
 ciggy|s=ciggies
@@ -20,6 +21,7 @@ jew-baiter|s=jew-baiters
 joky|r=jokier|t=jokiest
 kicker|s=kickers
 lioniser|s=lionisers
+nine-to-fiver|s=nine-to-fivers
 overlook|3=overlooks|p=overlooked|d=overlooked|i=overlooking
 paeon|s=paeons
 philosophise|s=philosophises|p=philosophised|i=philosophising
@@ -34,6 +36,7 @@ snog|s=snogs|3=snogs|p=snogged|d=snogged|i=snogging
 spraygun|p=spraygunned|d=spraygunned
 spread|s=spreads|3=spreads|p=spread|d=spread|i=spreading
 structure|s=structures|3=structures|p=structured|d=structured|i=structuring
+talent-spotter|s=talent-spotters
 upsurge|s=upsurges
 warble|s=warbles|3=warbles|p=warbled|d=warbled|i=warbling
 winking|i=winking

@@ -2,6 +2,7 @@ acid|s=acids
 aea|s=aeas
 afterthought|s=afterthoughts
 anatomise|3=anatomises|p=anatomised
+assimilationist|s=assimilationists
 astounded|p=astounded|d=astounded
 bedsit|s=bedsits|3=bedsits|i=bedsitting
 behaviour|s=behaviours
@@ -9,6 +10,7 @@ bemuse|3=bemuses|p=bemused|d=bemused|i=bemusing
 birthright|s=birthrights
 blodge|s=blodges|p=blodged
 cannulate|p=cannulated|d=cannulated|i=cannulating
+carboxypeptidase|s=carboxypeptidases
 carthorse|s=carthorses
 ceiling|s=ceilings
 chandelier|s=chandeliers

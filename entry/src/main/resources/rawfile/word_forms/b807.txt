@@ -21,6 +21,7 @@ imbrication|s=imbrications
 importune|3=importunes|p=importuned|d=importuned|i=importuning
 laputan|s=laputans
 lense|s=lenses|p=lensed|i=lensing
+macro-structure|s=macro-structures
 micelle|s=micelles
 mugged|p=mugged|d=mugged
 officiant|s=officiants
@@ -29,6 +30,7 @@ packeted|p=packeted
 parasite|s=parasites
 passive|s=passives
 pogo|i=pogoing
+premonstratensian|s=premonstratensians
 reckoner|s=reckoners
 refreshing|i=refreshing
 ridger|s=ridgers

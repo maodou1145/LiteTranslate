@@ -32,6 +32,7 @@ mur|s=murs
 physique|s=physiques
 polanyi|s=polanyi
 reprisal|s=reprisals
+rumour-monger|s=rumour-mongers
 salmonella|s=salmonellas
 side-chain|s=side-chains
 snap|s=snaps|3=snaps|p=snapped|d=snapped|i=snapping

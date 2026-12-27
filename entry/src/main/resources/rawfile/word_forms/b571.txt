@@ -17,11 +17,14 @@ formalist|s=formalists
 giggle|s=giggles|3=giggles|p=giggled|d=giggled|i=giggling
 hasher|s=hashers
 hotfoot|3=hotfoots|p=hotfooted|d=hotfooted|i=hotfooting
+immunophenotype|s=immunophenotypes
 meeting|s=meetings|i=meeting
 mid-part|s=mid-parts
 nestorian|s=nestorians
+object-relation|s=object-relations
 personalise|3=personalises|p=personalised|d=personalised|i=personalising
 picturing|s=picturings|i=picturing
+requisitioned|p=requisitioned|d=requisitioned
 scandalised|p=scandalised|d=scandalised
 seamy|r=seamier
 speeding|i=speeding

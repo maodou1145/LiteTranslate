@@ -33,3 +33,4 @@ station|s=stations|3=stations|p=stationed|d=stationed|i=stationing
 subregion|s=subregions
 tomogram|s=tomograms
 wife-beater|s=wife-beaters
+word-boundary|s=word-boundaries

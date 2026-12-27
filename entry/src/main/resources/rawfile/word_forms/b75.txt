@@ -7,6 +7,7 @@ chiel|s=chiels
 cockchafer|s=cockchafers
 conservatory|s=conservatories
 contravener|s=contraveners
+counter-indemnity|s=counter-indemnities
 digitizer|s=digitizers
 discrepancy|s=discrepancies
 dismount|3=dismounts|p=dismounted|d=dismounted|i=dismounting

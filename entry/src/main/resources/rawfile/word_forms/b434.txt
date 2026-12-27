@@ -27,6 +27,7 @@ outcross|d=outcrossed|i=outcrossing
 oxygenated|p=oxygenated|d=oxygenated
 pipi|s=pipi
 puller|s=pullers
+quadruplicate|3=quadruplicates|p=quadruplicated|d=quadruplicated|i=quadruplicating
 railroad|s=railroads|3=railroads|p=railroaded|d=railroaded|i=railroading
 relent|s=relents|3=relents|p=relented|d=relented|i=relenting
 roped|p=roped|d=roped

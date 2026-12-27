@@ -1,4 +1,5 @@
 acro|s=acros
+anagrammatize|3=anagrammatizes|p=anagrammatized|d=anagrammatized|i=anagrammatizing
 annual|s=annuals
 backstroke|3=backstrokes|p=backstroked|d=backstroked|i=backstroking
 blossoming|i=blossoming

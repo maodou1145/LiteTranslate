@@ -13,6 +13,7 @@ denigrate|3=denigrates|p=denigrated|d=denigrated|i=denigrating
 depleted|d=depleted
 eggshell|s=eggshells|3=eggshells
 fairway|s=fairways
+fish-and-chip|s=fish-and-chips
 flap-pocket|s=flap-pockets
 fly-fish|3=fly-fishes|p=fly-fished|d=fly-fished|i=fly-fishing
 foiled|d=foiled
@@ -36,6 +37,7 @@ mump|3=mumps
 nasal|s=nasals
 occupation|s=occupations
 perceived|p=perceived|d=perceived
+prison-officer|s=prison-officers
 refinement|s=refinements
 releaser|s=releasers
 resourcing|i=resourcing

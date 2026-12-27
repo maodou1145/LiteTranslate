@@ -1,5 +1,6 @@
 agv|s=agvs
 arcade|s=arcades|d=arcaded|i=arcading
+argyranthemum|s=argyranthemums
 bely|p=belied|d=belied|i=belying
 bringing|i=bringing
 britisher|s=britishers

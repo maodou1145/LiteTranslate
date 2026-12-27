@@ -1,4 +1,5 @@
 absolve|3=absolves|p=absolved|d=absolved|i=absolving
+acanthocephalan|s=acanthocephalans
 arrondissement|s=arrondissements
 baba|s=babas
 blender|s=blenders

@@ -11,6 +11,7 @@ disliked|p=disliked|d=disliked
 doover|3=doovers
 empiricist|s=empiricists
 engorge|3=engorges|p=engorged|d=engorged|i=engorging
+epigrammatist|s=epigrammatists
 exempt|3=exempts|p=exempted|d=exempted|i=exempting
 froing|s=froings|i=froing
 fruit-fly|s=fruit-flies
@@ -28,9 +29,11 @@ limo|s=limos
 lodge|s=lodges|3=lodges|p=lodged|d=lodged|i=lodging
 midfielder|s=midfielders
 pathological|s=pathologicals
+performance-indicator|s=performance-indicators
 perpetuate|3=perpetuates|p=perpetuated|d=perpetuated|i=perpetuating
 pitched|p=pitched|d=pitched
 profane|3=profanes|p=profaned|d=profaned|i=profaning
+psychoanalyse|s=psychoanalyses|3=psychoanalyses|p=psychoanalysed|d=psychoanalysed|i=psychoanalysing
 quadruple|3=quadruples|p=quadrupled|d=quadrupled|i=quadrupling
 radionuclide|s=radionuclides
 screenwriter|s=screenwriters

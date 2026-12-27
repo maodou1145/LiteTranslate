@@ -37,6 +37,7 @@ roben|s=robens
 sass|3=sasses|p=sassed|d=sassed|i=sassing
 shaman|s=shamen
 shitting|i=shitting
+shopping-basket|s=shopping-baskets
 singalong|s=singalongs
 summings-up|s=summings-up
 swaddled|p=swaddled

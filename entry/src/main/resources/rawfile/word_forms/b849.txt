@@ -7,11 +7,13 @@ coot|s=coots
 decimal|s=decimals
 ectopic|s=ectopics
 focking|i=focking
+foraminiferan|s=foraminiferans
 gastronome|s=gastronomes
 geo|s=geos
 haemodynamic|s=haemodynamics
 individualist|s=individualists
 interlaced|d=interlaced
+interlacement|s=interlacements
 ionised|d=ionised
 jackboot|s=jackboots
 landplane|s=landplanes
@@ -22,6 +24,7 @@ mora|s=moras
 non-profit|s=non-profits
 office-block|s=office-blocks
 overturn|3=overturns|p=overturned|d=overturned|i=overturning
+quasi-partnership|s=quasi-partnerships
 slither|s=slithers|3=slithers|p=slithered|d=slithered|i=slithering
 suffix|s=suffixes|3=suffixes|p=suffixed|d=suffixed|i=suffixing
 synthesise|s=synthesises|3=synthesises|p=synthesised|d=synthesised|i=synthesising

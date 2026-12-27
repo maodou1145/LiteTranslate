@@ -6,7 +6,7 @@ gen_word_forms.py —— 英文单词「联想」词形变化库（2026-12-26）
 数据源：ECDICT-master/ecdict.csv 的 exchange 字段
   exchange 形如 `p:was/3:is/d:been/i:being`，key 含义：
     s 复数 / 3 三单 / p 过去式 / d 过去分词 / i 现在分词(ing) / r 比较级 / t 最高级
-产出：entry/src/main/resources/rawfile/word_forms/b0.txt .. b255.txt
+产出：entry/src/main/resources/rawfile/word_forms/b0.txt .. b1023.txt（1024 桶）
   每行 `原形|s=复数|3=三单|p=过去式|d=过去分词|i=现在分词|r=比较级|t=最高级`（缺的项省略）
   按原形归一化键（小写去 - ' 空格）做 256 桶，哈希与 dictv5.js lemmaBucketOf 一致：
     h = (h * 31 + ord(ch)) & 0xFF
@@ -114,13 +114,11 @@ def main():
                 continue
             rk = min(num(row.get('frq')) or 10 ** 9, num(row.get('bnc')) or 10 ** 9)
             tag = row.get('tag') or ''
-            if rk > 60000 and not tag and len(w) > 12:
-                continue
             forms = parse_exchange(ex)
             if not forms:
                 continue
-            prev = rows.get(nk)
             score = rk - (20000 if tag else 0)
+            prev = rows.get(nk)
             if prev is None or score < prev[0]:
                 rows[nk] = (score, w.lower(), forms)
 
@@ -134,7 +132,7 @@ def main():
             if fl:
                 segs.append(k + '=' + ','.join(fl[:3]))
         line = '|'.join(segs)
-        if len(line.encode('utf-8')) > 200:
+        if len(line.encode('utf-8')) > 260:
             continue
         buckets[bucket_of(nk)].append((nk, line))
 

@@ -17,6 +17,7 @@ galvanize|3=galvanizes|p=galvanized|d=galvanized|i=galvanizing
 greying|i=greying
 high-power|p=high-powered
 infective|s=infectives
+interpellated|p=interpellated
 kung|p=kung|d=kung
 marque|s=marques
 monosyllable|s=monosyllables|3=monosyllables
@@ -28,6 +29,7 @@ pat|s=pats|3=pats|p=patted|d=patted|i=patting
 pentstemon|s=pentstemons
 plenary|s=plenaries
 promotion|s=promotions
+rationalizing|i=rationalizing
 reducing|i=reducing
 reshuffling|i=reshuffling
 rev|s=revs|3=revs|p=revved|d=revved|i=revving
@@ -36,6 +38,7 @@ shovel|s=shovels|3=shovels|p=shovelled|d=shovelled|i=shovelling
 sideman|s=sidemen
 sidestep|s=sidesteps|3=sidesteps|p=sidestepped|d=sidestepped|i=sidestepping
 small-scale|s=small-scales
+steeplechasing|i=steeplechasing
 stope|s=stopes|3=stopes|i=stoping
 techy|s=techies
 unlash|3=unlashes|p=unlashed|d=unlashed|i=unlashing

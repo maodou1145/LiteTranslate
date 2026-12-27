@@ -4,9 +4,10 @@ boson|s=bosons
 calcite|s=calcites
 championship|s=championships
 cinderella|s=cinderellas
+class-division|s=class-divisions
 cobra|s=cobras
 coolie|s=coolies
-coproduction|s=coproductions
+co-production|s=co-productions
 cure|s=cures|3=cures|p=cured|d=cured|i=curing
 dago|s=dagos
 deciding|i=deciding

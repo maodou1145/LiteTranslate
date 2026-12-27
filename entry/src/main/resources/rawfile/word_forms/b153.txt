@@ -32,6 +32,7 @@ overwinter|3=overwinters|p=overwintered|d=overwintered|i=overwintering
 pelycosaur|s=pelycosaurs
 pgce|s=pgces
 presentment|s=presentments
+pro-vice-chancellor|s=pro-vice-chancellors
 pullover|s=pullovers
 rollercoaster|s=rollercoasters
 safe-haven|s=safe-havens

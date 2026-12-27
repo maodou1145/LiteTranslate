@@ -8,6 +8,7 @@ cantonment|s=cantonments
 cope|3=copes|p=coped|d=coped|i=coping
 cosmid|s=cosmids
 coulomb|s=coulombs
+counter-offensive|s=counter-offensives
 deltoid|s=deltoids
 dismantle|3=dismantles|p=dismantled|d=dismantled|i=dismantling
 drive-by|s=drive-bys
@@ -21,6 +22,7 @@ funicular|s=funiculars
 fuse|s=fuses|3=fuses|p=fused|d=fused|i=fusing
 galleried|p=galleried
 goblet|s=goblets
+good-for-nothing|s=good-for-nothings
 kilo|s=kilos
 lymphoblast|s=lymphoblasts
 ministership|s=ministerships
@@ -42,5 +44,6 @@ summoning|s=summonings|i=summoning
 sunshade|s=sunshades
 unite|3=unites|p=united|d=united|i=uniting
 vacillate|3=vacillates|p=vacillated|d=vacillated|i=vacillating
+vacuum-cleaner|s=vacuum-cleaners
 vodka|s=vodkas
 wowser|s=wowsers

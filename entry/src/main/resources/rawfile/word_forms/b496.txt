@@ -10,6 +10,7 @@ boneshaker|s=boneshakers
 bugle-horn|s=bugle-horns
 carucate|s=carucates
 certiorari|s=certiorari
+character-witness|s=character-witnesses
 comet|s=comets
 conceived|p=conceived|d=conceived
 crossbench|s=crossbenches
@@ -31,12 +32,14 @@ mfi|s=mfi
 montane|r=montaner
 movie-house|s=movie-houses
 multimeter|s=multimeters
+non-homosexual|s=non-homosexuals
 nonsmoker|s=nonsmokers
 overlearn|p=overlearned|d=overlearned|i=overlearning
 oystercatcher|s=oystercatchers
 peculation|s=peculations
 piri|s=piri
 psychogeriatric|s=psychogeriatrics
+rabble-rouser|s=rabble-rousers
 repress|s=represses|3=represses|p=repressed|d=repressed|i=repressing
 rile|3=riles|p=riled|d=riled|i=riling
 rudder|s=rudders|3=rudders|i=ruddering

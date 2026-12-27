@@ -1,4 +1,5 @@
 agency|s=agencies
+archimandrite|s=archimandrites
 arginine|s=arginines
 assaulting|i=assaulting
 bad|r=worse|t=worst
@@ -21,6 +22,7 @@ jetliner|s=jetliners
 kinematic|s=kinematics
 livelihood|s=livelihoods
 loaded|p=loaded|d=loaded
+machicolation|s=machicolations
 microdot|s=microdots|3=microdots
 monophysite|s=monophysites
 pastorale|s=pastorales

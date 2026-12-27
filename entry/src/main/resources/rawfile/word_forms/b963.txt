@@ -2,6 +2,7 @@ admitting|i=admitting
 adrenal|s=adrenals
 a-level|s=a-levels|d=a-levelled
 bankrupt|s=bankrupts|3=bankrupts|p=bankrupted|d=bankrupted|i=bankrupting
+best-of-three|t=best-of-three
 bow-wave|s=bow-waves
 cannelloni|s=cannelloni
 crate|s=crates|3=crates|p=crated|d=crated|i=crating
@@ -33,9 +34,12 @@ pansy|s=pansies|i=pansying
 partita|s=partitas
 polling|i=polling
 protist|s=protists
+psychopharmacologist|s=psychopharmacologists
 refutation|s=refutations
 roote|s=rootes|3=rootes
+self-generated|p=self-generated
 self-starter|s=self-starters
+ship-chandler|s=ship-chandlers
 side-lane|s=side-lanes
 slogger|s=sloggers
 stamp|s=stamps|3=stamps|p=stamped|d=stamped|i=stamping

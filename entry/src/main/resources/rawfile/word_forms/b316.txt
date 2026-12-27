@@ -1,5 +1,6 @@
 aid|s=aids|3=aids|p=aided|d=aided|i=aiding
 amelioration|s=ameliorations
+burial-ground|s=burial-grounds
 carpenter|s=carpenters|3=carpenters|p=carpentered|d=carpentered|i=carpentering
 carteret|s=carterets
 chime|s=chimes|3=chimes|p=chimed|d=chimed|i=chiming
@@ -25,6 +26,7 @@ loading|s=loadings|i=loading
 mollycoddle|3=mollycoddles|p=mollycoddled|d=mollycoddled|i=mollycoddling
 oscillogram|s=oscillograms
 piggy-bank|s=piggy-banks
+pre-tensioner|s=pre-tensioners
 reptilian|s=reptilians
 rescind|s=rescinds|3=rescinds|p=rescinded|d=rescinded|i=rescinding
 shah|s=shahs

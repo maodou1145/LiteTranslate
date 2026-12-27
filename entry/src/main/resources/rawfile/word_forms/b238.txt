@@ -7,6 +7,7 @@ blurry|t=blurriest
 bodhran|s=bodhrans
 breadboard|i=breadboarding
 concertize|3=concertizes|p=concertized|d=concertized|i=concertizing
+counter-proposal|s=counter-proposals
 deer|i=deering
 destabilize|3=destabilizes|p=destabilized|d=destabilized|i=destabilizing
 dissolving|i=dissolving
@@ -22,6 +23,7 @@ highjacker|s=highjackers
 indigenize|d=indigenized
 legionary|s=legionaries
 mayfly|s=mayflies
+multi-machine|s=multi-machines
 oba|s=obas
 outpost|s=outposts|p=outposted
 overemphasize|3=overemphasizes|p=overemphasized|d=overemphasized|i=overemphasizing
@@ -32,6 +34,7 @@ rightist|s=rightists
 seahorse|s=seahorses|3=seahorses
 shapely|t=shapeliest
 signified|s=signifieds|3=signifieds|p=signified|d=signified
+sisters-in-law|s=sisters-in-law
 skimping|i=skimping
 slant|s=slants|3=slants|p=slanted|d=slanted|i=slanting
 sphincter|s=sphincters

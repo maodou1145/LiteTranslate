@@ -26,8 +26,10 @@ mullion|s=mullions|p=mullioned
 oligopoly|s=oligopolies
 oo|s=oos
 oratory|s=oratories
+over-stocking|i=over-stocking
 schmooze|3=schmoozes|p=schmoozed|d=schmoozed|i=schmoozing
 scrooge|s=scrooges|p=scrooged
+semi-finished|p=semi-finished
 semitone|s=semitones
 tartar|s=tartars
 tongued|d=tongued

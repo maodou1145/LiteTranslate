@@ -34,6 +34,7 @@ plasterer|s=plasterers
 prizegiving|s=prizegivings
 radiographer|s=radiographers
 scumbag|s=scumbags
+sedimentologist|s=sedimentologists
 snarl|s=snarls|3=snarls|p=snarled|d=snarled|i=snarling
 sparse|r=sparser|t=sparsest
 spinney|s=spinneys

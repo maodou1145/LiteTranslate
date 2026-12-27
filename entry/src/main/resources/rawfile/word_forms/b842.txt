@@ -4,6 +4,7 @@ chaetognath|s=chaetognaths
 chopstick|s=chopsticks
 coaming|s=coamings|i=coaming
 commercial|s=commercials
+containerised|p=containerised
 cop-out|s=cop-outs
 cranky|r=crankier
 crossword|s=crosswords
@@ -13,7 +14,9 @@ enshroud|3=enshrouds|p=enshrouded|d=enshrouded|i=enshrouding
 handler|s=handlers
 homeland|s=homelands
 inauguration|s=inaugurations
+language-game|s=language-games
 lithographic|s=lithographics
+micro-instruction|s=micro-instructions
 middle-age|s=middle-ages
 morsel|s=morsels
 nickel|s=nickels|3=nickels|p=nickelled|d=nickelled|i=nickelling

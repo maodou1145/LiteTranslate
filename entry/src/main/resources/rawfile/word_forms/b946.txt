@@ -12,6 +12,7 @@ ecotopian|s=ecotopians
 elector|s=electors
 esperantist|s=esperantists
 fane|s=fanes
+fifty-something|s=fifty-somethings
 fir-cone|s=fir-cones
 flocculate|s=flocculates|3=flocculates|p=flocculated|d=flocculated|i=flocculating
 folivore|s=folivores

@@ -13,6 +13,7 @@ creative|s=creatives
 decan|s=decans
 dehumanise|3=dehumanises|p=dehumanised|d=dehumanised|i=dehumanising
 dhal|s=dhals
+disafforested|p=disafforested
 disbelief|s=disbeliefs
 dispersal|s=dispersals
 edn|s=edns
@@ -33,7 +34,9 @@ moirae|s=moirae
 motif|s=motifs
 nyman|s=nymans
 palpitating|i=palpitating
+passenger-mile|s=passenger-miles
 piddling|i=piddling
+re-investigation|s=re-investigations
 salaam|s=salaams|3=salaams|p=salaamed|d=salaamed|i=salaaming
 sandal|s=sandals
 sidelamp|s=sidelamps|3=sidelamps

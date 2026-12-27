@@ -18,6 +18,7 @@ diplomatist|s=diplomatists
 endotherm|s=endotherms
 evenki|s=evenkis
 expendable|s=expendables
+fellow-traveller|s=fellow-travellers
 fire-engine|s=fire-engines
 haji|s=haji
 herm|s=herms|3=herms
@@ -27,6 +28,7 @@ moustachio|s=moustachios
 mudbank|s=mudbanks
 optical|s=opticals
 panama|s=panamas
+parallelepiped|s=parallelepipeds
 pary|s=parys
 plosive|s=plosives
 pong|s=pongs|3=pongs
@@ -47,4 +49,5 @@ upheaval|s=upheavals
 uprating|s=upratings|i=uprating
 utilitarian|s=utilitarians
 wapiti|s=wapiti
+well-ventilated|p=well-ventilated
 whirr|s=whirrs|3=whirs|p=whirred|d=whirred|i=whirring

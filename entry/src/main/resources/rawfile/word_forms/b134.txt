@@ -1,5 +1,6 @@
 accumulator|s=accumulators
 ach|s=aches|3=aches
+bed-sitting-room|s=bed-sitting-rooms
 bei|s=bei
 biopolymer|s=biopolymers
 braw|t=brawest
@@ -21,7 +22,9 @@ icefall|s=icefalls
 kumi|s=kumi
 leaseholder|s=leaseholders
 mangle|s=mangles|3=mangles|p=mangled|d=mangled|i=mangling
+methylxanthine|s=methylxanthines
 motive|s=motives
+orthophosphate|s=orthophosphates
 osteostracan|s=osteostracans
 overweary|3=overwearies|p=overwearied|d=overwearied|i=overwearying
 packer|s=packers

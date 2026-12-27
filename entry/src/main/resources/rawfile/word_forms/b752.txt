@@ -21,6 +21,7 @@ doin|i=doin
 dusky|r=duskier
 emerging|i=emerging
 epigraph|s=epigraphs
+feeding-stuff|s=feeding-stuffs
 flocked|p=flocked
 greener|s=greeners
 half-year|s=half-years

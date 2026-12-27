@@ -22,6 +22,7 @@ reeded|p=reeded
 retarded|p=retarded|d=retarded
 roadwork|s=roadworks
 sclerite|s=sclerites
+stable-companion|s=stable-companions
 street-door|s=street-doors
 stringing|s=stringings|i=stringing
 trademark|s=trademarks|i=trademarking

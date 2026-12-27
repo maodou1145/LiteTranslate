@@ -10,6 +10,7 @@ book|s=books|3=books|p=booked|d=booked|i=booking
 brachiopod|s=brachiopods
 breastplate|s=breastplates
 brun|s=bruns
+charcoal-burner|s=charcoal-burners
 coli|s=coli
 flare-up|s=flare-ups
 flood-land|s=flood-lands
@@ -32,10 +33,12 @@ pull-out|s=pull-outs
 redeveloped|p=redeveloped
 re-fire|d=re-fired
 rough-cut|s=rough-cuts
+self-referral|s=self-referrals
 sling|s=slings|3=slings|p=slung|d=slung|i=slinging
 somme|s=sommes
 staying|i=staying
 straggler|s=stragglers
+stratofortress|s=stratofortresses
 surprise|s=surprises|3=surprises|p=surprised|d=surprised|i=surprising
 toothpick|s=toothpicks|d=toothpicked
 underpass|s=underpasses

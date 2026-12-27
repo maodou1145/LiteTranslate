@@ -38,6 +38,7 @@ skeleton|s=skeletons
 slain|s=slains|d=slain
 spathe|s=spathes
 squaw|s=squaws
+starting-block|s=starting-blocks
 stripe|s=stripes|3=stripes|p=striped|d=striped|i=striping
 superstar|s=superstars
 tamer|s=tamers

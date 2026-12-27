@@ -5,9 +5,11 @@ caller|s=callers
 cartridge|s=cartridges
 claver|s=clavers|3=clavers|p=clavered|d=clavered|i=clavering
 clutton|s=cluttons
+crime-fighter|s=crime-fighters
 dah|s=dahs
 distort|3=distorts|p=distorted|d=distorted|i=distorting
 explaining|i=explaining
+expostulation|s=expostulations
 filoplume|s=filoplumes
 gloop|i=glooping
 gloxinia|s=gloxinias

@@ -7,6 +7,7 @@ desaturation|s=desaturations
 dewi|s=dewi
 engineering|i=engineering
 entrenchment|s=entrenchments
+familiarising|i=familiarising
 fan|s=fans|3=fans|p=fanned|d=fanned|i=fanning
 gco|s=gcos
 goal|s=goals
@@ -31,6 +32,7 @@ snout|s=snouts|i=snouting
 spadefoot|s=spadefoots
 sported|p=sported
 storekeeper|s=storekeepers
+textile-worker|s=textile-workers
 tickling|i=tickling
 twiddler|s=twiddlers
 worm|s=worms|3=worms|p=wormed|d=wormed|i=worming

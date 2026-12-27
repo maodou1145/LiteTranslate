@@ -22,10 +22,13 @@ madrigal|s=madrigals
 matchstick|s=matchsticks
 multilevel|d=multilevelled
 multinational|s=multinationals
+necessitating|i=necessitating
+over-extension|s=over-extensions
 overweighted|p=overweighted|d=overweighted
 oz|s=ozs
 paedophile|s=paedophiles
 perfusate|s=perfusates
+polybutadiene|s=polybutadienes
 polydiene|s=polydienes
 postgraduate|s=postgraduates
 pot-house|s=pot-houses

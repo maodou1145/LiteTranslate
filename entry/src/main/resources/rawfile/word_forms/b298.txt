@@ -12,6 +12,7 @@ deskwork|s=deskworks
 dimitri|s=dimitri
 exhaust|s=exhausts|3=exhausts|p=exhausted|d=exhausted|i=exhausting
 fatality|s=fatalities
+free-marketeer|s=free-marketeers
 frustrate|3=frustrates|p=frustrated|d=frustrated|i=frustrating
 handicapping|i=handicapping
 hate|3=hates|p=hated|d=hated|i=hating

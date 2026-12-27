@@ -13,6 +13,7 @@ flavonoid|s=flavonoids
 folk-devil|s=folk-devils
 gemmule|s=gemmules
 guideline|s=guidelines
+haemoglobinopathy|s=haemoglobinopathies
 hari|s=hari
 hypocrisy|s=hypocrisies
 lifeline|s=lifelines
@@ -20,6 +21,7 @@ loan|s=loans|3=loans|p=loaned|d=loaned|i=loaning
 lobber|s=lobbers
 magnetite|s=magnetites
 materialised|p=materialised
+moving-picture|s=moving-pictures
 nibbled|p=nibbled
 nonentity|s=nonentities
 olmsted|p=olmsted
@@ -34,6 +36,7 @@ riffle|s=riffles|3=riffles|p=riffled|d=riffled|i=riffling
 run-in|s=run-ins
 shell-burst|s=shell-bursts
 shipbuilding|i=shipbuilding
+thank-offering|s=thank-offerings
 transfection|s=transfections
 trethowan|s=trethowans
 turret|s=turrets

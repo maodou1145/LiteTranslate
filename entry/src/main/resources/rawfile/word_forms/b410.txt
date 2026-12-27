@@ -22,8 +22,10 @@ limited|p=limited|d=limited
 luncheon|s=luncheons
 lysine|s=lysines
 mg|s=mgs
+microfilament|s=microfilaments
 nitrogenize|3=nitrogenizes|p=nitrogenized|d=nitrogenized|i=nitrogenizing
 oil-spill|s=oil-spills
+owner-manager|s=owner-managers
 plus|s=pluses
 proffer|3=proffers|p=proffered|d=proffered|i=proffering
 raze|3=razes|p=razed|d=razed|i=razing
@@ -36,4 +38,5 @@ sov|s=sovs|3=sovs
 ta-ta|s=ta-tas
 toon|s=toons
 trump|s=trumps|3=trumps|p=trumped|d=trumped|i=trumping
+value-position|s=value-positions
 whimpering|s=whimperings|i=whimpering

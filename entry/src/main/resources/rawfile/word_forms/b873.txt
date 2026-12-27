@@ -16,11 +16,13 @@ marginalized|p=marginalized
 marxism|s=marxisms
 mecca|s=meccas
 mesopotamian|s=mesopotamians
+nonconforming|i=nonconforming
 originating|i=originating
 parakeet|s=parakeets
 popova|s=popovas
 p-wave|s=p-waves
 roving|s=rovings|i=roving
+semi-consonant|s=semi-consonants
 shank|s=shanks|3=shanks|p=shanked|d=shanked|i=shanking
 shattering|i=shattering
 shaved|p=shaved|d=shaved

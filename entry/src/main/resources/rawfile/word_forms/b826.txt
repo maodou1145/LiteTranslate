@@ -1,11 +1,14 @@
+air-freshener|s=air-fresheners
 approaching|i=approaching
 batch|s=batches|3=batches|p=batched|d=batched|i=batching
 bleed|3=bleeds|p=bled|d=bled|i=bleeding
 brush|s=brushes|3=brushes|p=brushed|d=brushed|i=brushing
 catalysed|d=catalysed
 catkin|s=catkins
+cattle-rancher|s=cattle-ranchers
 chettiar|s=chettiars
 clip-joint|s=clip-joints
+computer-service|s=computer-services
 conjecture|s=conjectures|3=conjectures|p=conjectured|d=conjectured|i=conjecturing
 craftman|s=craftmen
 cuteness|s=cutenesses
@@ -30,6 +33,7 @@ pwa|s=pwas
 rarefaction|s=rarefactions
 reassure|3=reassures|p=reassured|d=reassured|i=reassuring
 rune|s=runes|i=runing
+scandal-monger|s=scandal-mongers
 seafront|s=seafronts
 ski-slope|s=ski-slopes
 sortie|s=sorties

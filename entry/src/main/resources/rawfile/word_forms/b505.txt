@@ -12,6 +12,7 @@ csi|s=csi
 delimited|p=delimited
 deluded|p=deluded
 discoloured|p=discoloured|d=discoloured
+discountenance|s=discountenances|3=discountenances|p=discountenanced|d=discountenanced|i=discountenancing
 doting|i=doting
 drawing-room|s=drawing-rooms
 drug-addict|s=drug-addicts

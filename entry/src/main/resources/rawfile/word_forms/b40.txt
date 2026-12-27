@@ -6,6 +6,7 @@ bugbear|s=bugbears
 camphorate|3=camphorates|p=camphorated|d=camphorated|i=camphorating
 chalcidian|s=chalcidians
 copywriter|s=copywriters
+data-processor|s=data-processors
 deluge|s=deluges|3=deluges|p=deluged|d=deluged|i=deluging
 derby|s=derbies
 desmosome|s=desmosomes

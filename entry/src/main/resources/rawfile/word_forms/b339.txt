@@ -45,6 +45,7 @@ studded|p=studded
 sub-goal|s=sub-goals
 tome|s=tomes
 ton|s=tons|i=toning|r=tonner
+treatment-room|s=treatment-rooms
 trunked|d=trunked
 tsui|s=tsui
 water-closet|s=water-closets

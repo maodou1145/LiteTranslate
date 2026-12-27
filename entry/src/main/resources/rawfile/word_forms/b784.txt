@@ -2,6 +2,7 @@ adventure|s=adventures|3=adventures|p=adventured|d=adventured|i=adventuring
 archlute|s=archlutes
 authorise|3=authorises|p=authorised|d=authorised|i=authorising
 barded|p=barded
+belief-system|s=belief-systems
 braque|s=braques
 card|s=cards|3=cards|p=carded|d=carded|i=carding
 caregiver|s=caregivers
@@ -19,6 +20,7 @@ implode|s=implodes|3=implodes|p=imploded|d=imploded|i=imploding
 insulation|s=insulations
 interleukin|s=interleukins
 mid-iron|s=mid-irons
+misrepresented|p=misrepresented
 molluscan|s=molluscans
 mor|s=mors
 nieman|s=niemen

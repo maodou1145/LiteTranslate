@@ -6,6 +6,7 @@ chute|s=chutes|3=chutes|p=chuted|d=chuted|i=chuting
 conc|s=concs
 concolor|s=concolors
 contrasted|p=contrasted|d=contrasted
+cross-examine|3=cross-examines|i=cross-examining
 diaper|s=diapers|p=diapered
 dishearten|3=disheartens|p=disheartened|d=disheartened|i=disheartening
 double-act|s=double-acts
@@ -18,10 +19,13 @@ gyve|s=gyves
 hack|s=hacks|3=hacks|p=hacked|d=hacked|i=hacking
 heathen|s=heathens
 hiss|s=hisses|3=hisses|p=hissed|d=hissed|i=hissing
+interdigitate|s=interdigitates|i=interdigitating
 intertwine|3=intertwines|p=intertwined|d=intertwined|i=intertwining
 kinased|d=kinased
+labyrinthodont|s=labyrinthodonts
 legatee|s=legatees
 millwright|s=millwrights
+non-essential|s=non-essentials
 oppressed|p=oppressed|d=oppressed
 organized|p=organized|d=organized
 ovary|s=ovaries

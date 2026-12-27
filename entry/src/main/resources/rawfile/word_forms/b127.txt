@@ -7,6 +7,7 @@ beb|s=bebs
 beverage|s=beverages
 charabanc|s=charabancs
 chiver|s=chivers|3=chivers
+chromoprotein|s=chromoproteins
 cropped|p=cropped|d=cropped
 dc|s=dcs
 did|s=dids
@@ -17,6 +18,7 @@ eke|3=ekes
 estivate|3=estivates|p=estivated|d=estivated|i=estivating
 ethnicity|s=ethnicities
 footwork|s=footworks
+half-equation|s=half-equations
 handout|s=handouts
 hellene|s=hellenes
 honourable|s=honourables
@@ -37,6 +39,7 @@ spirituality|s=spiritualities
 synchronism|s=synchronisms
 tensioner|s=tensioners
 thwing|i=thwing
+video-monitor|s=video-monitors
 violet|s=violets
 watchcase|s=watchcases
 wellington|s=wellingtons

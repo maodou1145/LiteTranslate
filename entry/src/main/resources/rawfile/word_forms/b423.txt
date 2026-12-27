@@ -1,6 +1,7 @@
 alienee|s=alienees
 aliquot|s=aliquots|3=aliquots
 alr|p=alred
+apolipoprotein|s=apolipoproteins
 archivist|s=archivists
 art-form|s=art-forms
 baillif|s=baillifs

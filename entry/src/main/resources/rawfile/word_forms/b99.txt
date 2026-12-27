@@ -17,12 +17,14 @@ criminal|s=criminals
 damiani|s=damiani
 decimalize|3=decimalizes|p=decimalized|d=decimalized|i=decimalizing
 disintegrate|3=disintegrates|p=disintegrated|d=disintegrated|i=disintegrating
+dressing-table|s=dressing-tables
 formed|p=formed|d=formed
 gigaflop|s=gigaflops
 glebe|s=glebes
 head-shaking|s=head-shakings
 iofc|s=iofcs
 launderette|s=launderettes
+light-middleweight|s=light-middleweights
 overflying|i=overflying
 over-gear|d=over-geared|i=over-gearing
 overheated|p=overheated|d=overheated
@@ -31,6 +33,7 @@ pillaging|s=pillagings|i=pillaging
 polka|s=polkas|3=polkas|p=polkaed|d=polkaed|i=polkaing
 ranched|p=ranched
 satisfy|3=satisfies|p=satisfied|d=satisfied|i=satisfying
+sensation-seeker|s=sensation-seekers
 smithii|s=smithii
 spine|s=spines
 supercharger|s=superchargers

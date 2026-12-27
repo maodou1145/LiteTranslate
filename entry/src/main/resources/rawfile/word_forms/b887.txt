@@ -1,6 +1,7 @@
 bioengineer|p=bioengineered|i=bioengineering
 bonfire|s=bonfires
 canopied|p=canopied|d=canopied
+christadelphian|s=christadelphians
 demotion|s=demotions
 doing|s=doings
 domineering|i=domineering

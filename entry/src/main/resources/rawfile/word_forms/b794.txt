@@ -9,6 +9,7 @@ commute|3=commutes|p=commuted|d=commuted|i=commuting
 cruncher|s=crunchers
 debauch|s=debauches|3=debauches|p=debauched|d=debauched|i=debauching
 degrease|3=degreases|p=degreased|d=degreased|i=degreasing
+depersonalise|d=depersonalised|i=depersonalising
 disgorge|3=disgorges|p=disgorged|d=disgorged|i=disgorging
 emblem|s=emblems
 extend|3=extends|p=extended|d=extended|i=extending

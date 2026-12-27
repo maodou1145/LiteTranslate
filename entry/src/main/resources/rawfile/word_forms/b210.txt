@@ -1,6 +1,7 @@
 assembled|p=assembled|d=assembled
 beringed|p=beringed
 blastoid|s=blastoids
+bottle-washer|s=bottle-washers
 campaigning|i=campaigning
 collocate|s=collocates|3=collocates|p=collocated|d=collocated|i=collocating
 commove|3=commoves|p=commoved|d=commoved|i=commoving
@@ -27,6 +28,7 @@ melding|i=melding
 microlight|s=microlights
 mob-cap|s=mob-caps
 mongoloid|s=mongoloids
+near-drowning|s=near-drownings
 neurosurgeon|s=neurosurgeons
 organism|s=organisms
 parodied|p=parodied
@@ -42,7 +44,7 @@ rood|s=roods|3=roods
 rosary|s=rosaries
 rose-bed|s=rose-beds
 scutter|s=scutters|p=scuttered|d=scuttered|i=scuttering
-shillyshally|3=shilly-shallies|p=shillyshallied|d=shilly-shallied|i=shilly-shallying
+shilly-shally|i=shilly-shallying
 soule|s=soules
 sovereign|s=sovereigns
 spellbinder|s=spellbinders

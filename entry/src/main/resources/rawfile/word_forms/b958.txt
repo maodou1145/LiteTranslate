@@ -11,6 +11,7 @@ covey|s=coveys
 deioniser|s=deionisers
 dibble|3=dibbles|p=dibbled|d=dibbled|i=dibbling
 encrust|3=encrusts|p=encrusted|d=encrusted|i=encrusting
+environment-friendly|r=environment-friendlier
 extol|3=extols|p=extolled|d=extolled|i=extolling
 fishplate|s=fishplates
 flatty|s=flatties
@@ -24,6 +25,7 @@ laying|i=laying
 lewthwaite|s=lewthwaites
 lobelia|s=lobelias
 martial|s=martials|p=martialled
+non-specialist|s=non-specialists
 parachuting|i=parachuting
 powderpuff|s=powderpuffs
 quirk|s=quirks|p=quirked|i=quirking

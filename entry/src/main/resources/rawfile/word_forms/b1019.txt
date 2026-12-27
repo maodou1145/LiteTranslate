@@ -7,6 +7,7 @@ canal|s=canals|3=canals|p=canalled|d=canalled|i=canalling
 delink|p=delinked|i=delinking
 dependant|s=dependants
 disembowel|3=disembowels|p=disembowelled|d=disembowelled|i=disembowelling
+dressing-case|s=dressing-cases
 fairytale|s=fairytales
 floated|p=floated
 frequenter|s=frequenters

@@ -8,6 +8,7 @@ corral|s=corrals|3=corrals|p=corralled|d=corralled|i=corralling
 depolarize|3=depolarizes|p=depolarized|d=depolarized|i=depolarizing
 dramatization|s=dramatizations
 flashback|s=flashbacks
+floorcovering|s=floorcoverings|i=floorcovering
 fluorochrome|s=fluorochromes
 grubber|s=grubbers
 hairy|s=hairies|r=hairier|t=hairiest
@@ -17,6 +18,7 @@ intumesce|3=intumesces|p=intumesced|d=intumesced|i=intumescing
 lapsed|p=lapsed|d=lapsed
 lutheran|s=lutherans
 mauling|s=maulings|i=mauling
+microfilariae|s=microfilariae
 mistranslate|3=mistranslates|p=mistranslated|d=mistranslated|i=mistranslating
 parvenu|s=parvenus
 prefiguration|s=prefigurations
@@ -30,5 +32,5 @@ side-table|s=side-tables
 sim|s=sims|3=sims
 smoke-signal|s=smoke-signals
 torpedo-boat|s=torpedo-boats
-trainspotter|s=trainspotters|3=trainspotters
+train-spotter|s=train-spotters
 uncloak|3=uncloaks|p=uncloaked|d=uncloaked|i=uncloaking

@@ -18,13 +18,16 @@ defuse|3=defuses|p=defused|d=defused|i=defusing
 differentiated|p=differentiated|d=differentiated
 diffuse|3=diffuses|p=diffused|d=diffused|i=diffusing
 domini|s=domini
+earnings-related|p=earnings-related
 figment|s=figments
 fracture|s=fractures|3=fractures|p=fractured|d=fractured|i=fracturing
 fulfilling|i=fulfilling
 hamster|s=hamsters
 industrialise|3=industrialises|p=industrialised|d=industrialised|i=industrialising
 lout|s=louts|i=louting
+machine-gunner|s=machine-gunners
 m-way|s=m-ways
+orthogonalise|3=orthogonalises|p=orthogonalised|d=orthogonalised
 outworn|d=outworn
 pilgrim|s=pilgrims
 polyrhythm|s=polyrhythms

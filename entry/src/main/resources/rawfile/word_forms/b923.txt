@@ -22,6 +22,7 @@ overgrowth|s=overgrowths
 portrait|s=portraits
 retina|s=retinas
 seclude|3=secludes|p=secluded|d=secluded|i=secluding
+self-immolation|s=self-immolations
 sequin|s=sequins|p=sequinned|d=sequinned
 sporulate|3=sporulates|p=sporulated|d=sporulated|i=sporulating
 sung|d=sung

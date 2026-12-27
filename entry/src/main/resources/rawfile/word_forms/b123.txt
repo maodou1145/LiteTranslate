@@ -7,6 +7,7 @@ cosmonaut|s=cosmonauts
 cropland|s=croplands
 croup|s=croups
 croupier|s=croupiers
+crowd-pleaser|s=crowd-pleasers
 dihedral|s=dihedrals
 discordance|s=discordances
 gaiety|s=gaieties
@@ -15,6 +16,7 @@ grain|s=grains|3=grains|p=grained|d=grained|i=graining
 housebuilder|s=housebuilders
 inhaler|s=inhalers
 leandro|s=leandros
+non-alcoholic|s=non-alcoholics
 non-employee|s=non-employees
 orderer|s=orderers
 outer|s=outers
@@ -22,6 +24,7 @@ overwatch|s=overwatches
 pensioner|s=pensioners
 quantification|s=quantifications
 quirky|r=quirkier|t=quirkiest
+record-breaker|s=record-breakers
 renaming|s=renamings|i=renaming
 retranslate|i=retranslating
 rheumatologist|s=rheumatologists
@@ -34,6 +37,7 @@ stargazer|s=stargazers
 telerecord|p=telerecorded|i=telerecording
 tho|s=thos
 toff|s=toffs|3=toffs
+under-determine|3=under-determines|d=under-determined
 vacancy|s=vacancies
 video|s=videos|i=videoing
 wanking|i=wanking

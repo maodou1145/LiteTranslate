@@ -2,6 +2,7 @@ accreditation|s=accreditations
 anticipated|p=anticipated|d=anticipated
 bow-window|s=bow-windows
 bracketing|i=bracketing
+candle-snuffer|s=candle-snuffers
 cirsium|s=cirsiums
 clergywoman|s=clergywomen
 customised|p=customised|d=customised
@@ -24,7 +25,9 @@ narrowed|p=narrowed|d=narrowed
 ottoman|s=ottomans
 paying|i=paying
 plaything|s=playthings
+pseudo-variable|s=pseudo-variables
 psoralen|s=psoralens
+psychobiologist|s=psychobiologists
 roadman|s=roadmen
 rosetti|s=rosetti
 scrapbook|s=scrapbooks

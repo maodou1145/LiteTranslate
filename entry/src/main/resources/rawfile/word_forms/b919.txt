@@ -7,6 +7,7 @@ breaded|p=breaded
 chateaux|s=chateaux
 crone|s=crones
 datebook|s=datebooks
+dwelling-place|s=dwelling-places
 ecu|s=ecus
 egocentricity|s=egocentricities
 envoy|s=envoys
@@ -21,6 +22,7 @@ lyophilize|3=lyophilizes|p=lyophilized|d=lyophilized|i=lyophilizing
 numskull|s=numskulls
 oxley|s=oxleys
 palapa|s=palapas
+pamphleteering|i=pamphleteering
 polanski|s=polanski
 recollect|3=recollects|p=recollected|d=recollected|i=recollecting
 refined|p=refined|d=refined

@@ -1,5 +1,6 @@
 army|s=armies
 bingeing|i=bingeing
+brother-in-law|s=brother-in-laws
 cafe|s=cafes
 chemist|s=chemists
 circumcised|d=circumcised

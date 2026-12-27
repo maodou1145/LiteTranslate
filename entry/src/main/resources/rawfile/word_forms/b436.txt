@@ -6,6 +6,7 @@ copyhold|s=copyholds
 cornered|p=cornered|d=cornered
 crochet|3=crochets|p=crocheted|d=crocheted|i=crocheting
 cyclamen|s=cyclamens
+dehydrogenation|s=dehydrogenations
 demolition|s=demolitions
 dinner-party|s=dinner-parties
 dobro|s=dobros

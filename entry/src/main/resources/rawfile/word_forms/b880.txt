@@ -43,6 +43,7 @@ salvia|s=salvias
 sawbill|s=sawbills
 scumbling|i=scumbling
 secern|3=secerns|p=secerned|d=secerned|i=secerning
+self-questioning|s=self-questionings
 shelter-belt|s=shelter-belts
 spooned|p=spooned
 strangler|s=stranglers

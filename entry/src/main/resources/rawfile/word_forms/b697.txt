@@ -6,6 +6,7 @@ avenging|i=avenging
 bias|3=biases|p=biased|d=biased|i=biassing
 bildungsroman|s=bildungsromans
 bluster|s=blusters|3=blusters|p=blustered|d=blustered|i=blustering
+cross-referenced|p=cross-referenced
 curmudgeon|s=curmudgeons
 debark|3=debarks|p=debarked|d=debarked|i=debarking
 dining|i=dining
@@ -30,6 +31,7 @@ powder|s=powders|3=powders|p=powdered|d=powdered|i=powdering
 refreshment|s=refreshments
 ruina|s=ruinas
 singleminded|p=singleminded
+sister-in-law|s=sister-in-laws
 slattern|s=slatterns
 stockinger|s=stockingers
 subdivide|3=subdivides|p=subdivided|d=subdivided|i=subdividing

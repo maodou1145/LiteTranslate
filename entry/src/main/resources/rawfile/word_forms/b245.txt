@@ -4,6 +4,7 @@ backhanded|p=backhanded|d=backhanded
 bikini-top|s=bikini-tops
 blockade|s=blockades|3=blockades|p=blockaded|d=blockaded|i=blockading
 bowdlerize|3=bowdlerizes|p=bowdlerized|d=bowdlerized|i=bowdlerizing
+breeding-ground|s=breeding-grounds
 certifier|s=certifiers
 copyist|s=copyists
 costing|s=costings|i=costing
@@ -31,6 +32,7 @@ primrose|s=primroses
 profound|r=profounder|t=profoundest
 pullman|s=pullmans
 rarefy|3=rarefies|p=rarefied|d=rarefied|i=rarefying
+re-registered|p=re-registered|d=re-registered
 revealing|s=revealings|i=revealing
 story|s=stories
 stroking|i=stroking

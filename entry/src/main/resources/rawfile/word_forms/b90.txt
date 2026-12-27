@@ -17,11 +17,13 @@ guaranteeing|i=guaranteeing
 hackle|s=hackles|3=hackles|p=hackled|d=hackled|i=hackling
 impede|3=impedes|p=impeded|d=impeded|i=impeding
 inamorata|s=inamoratas
+information-flow|s=information-flows
 insensitivity|s=insensitivities
 irc|s=ircs
 kell|i=kelling
 leeboard|s=leeboards
 love-scene|s=love-scenes
+neo-expressionist|s=neo-expressionists
 non-metal|s=non-metals
 optimizing|i=optimizing
 outshining|i=outshining

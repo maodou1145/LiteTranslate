@@ -1,4 +1,5 @@
 air-jet|s=air-jets
+cattle-lifter|s=cattle-lifters
 compunction|s=compunctions
 count|s=counts|3=counts|p=counted|d=counted|i=counting
 craftswoman|s=craftswomen
@@ -17,8 +18,10 @@ flighted|p=flighted
 fox-hunter|s=fox-hunters
 gaullist|s=gaullists
 gier|s=giers
+haplochromine|s=haplochromines|3=haplochromines
 harnessed|p=harnessed|d=harnessed
 headway|s=headways
+holstein-friesian|s=holstein-friesians
 human-right|s=human-rights
 ideal-type|s=ideal-types
 inundation|s=inundations
@@ -26,9 +29,11 @@ jame|s=james|3=james
 karabiner|s=karabiners
 keyring|s=keyrings|i=keyring
 lobule|s=lobules
+major-general|s=major-generals
 marooned|p=marooned|d=marooned
 merchandiser|s=merchandisers
 metre|s=metres
+minichromosome|s=minichromosomes
 nab|s=nabs|3=nabs|p=nabbed|d=nabbed|i=nabbing
 ped|r=pedder
 pika|s=pikas
@@ -42,6 +47,7 @@ redding|s=reddings
 robbery|s=robberies
 samoed|s=samoeds
 sandbar|s=sandbars
+school-leaver|s=school-leavers
 semi-opaque|s=semi-opaques
 sixer|s=sixers
 sound|s=sounds|3=sounds|p=sounded|d=sounded|i=sounding|r=sounder

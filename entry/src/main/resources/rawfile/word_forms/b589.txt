@@ -21,8 +21,10 @@ imposition|s=impositions
 keg|s=kegs|3=kegs|i=kegging
 labialize|3=labializes|p=labialized|d=labialized|i=labializing
 midinette|s=midinettes
+mothers-in-law|s=mothers-in-law
 pol|s=pols
 punched|p=punched|d=punched
+roller-skating|i=roller-skating
 sepulchre|s=sepulchres
 sketchy|r=sketchier|t=sketchiest
 sprog|s=sprogs

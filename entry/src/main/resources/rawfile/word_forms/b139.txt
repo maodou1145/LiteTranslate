@@ -1,7 +1,9 @@
 acm|s=acms
+antispasmodic|s=antispasmodics
 applier|s=appliers
 bolide|s=bolides|3=bolides
 braided|d=braided
+chain-smoking|i=chain-smoking
 changeroom|s=changerooms
 chronograph|s=chronographs
 clerval|s=clervals
@@ -36,5 +38,6 @@ shuffled|p=shuffled|d=shuffled
 smoothy|s=smoothies
 stool|s=stools|3=stools|p=stooled|d=stooled|i=stooling
 taki|s=taki
+time-signature|s=time-signatures
 valour|s=valours
 wield|3=wields|p=wielded|d=wielded|i=wielding

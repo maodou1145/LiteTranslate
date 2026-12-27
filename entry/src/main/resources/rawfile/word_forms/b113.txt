@@ -5,6 +5,8 @@ bombard|s=bombards|3=bombards|p=bombarded|d=bombarded|i=bombarding
 buffalo|s=buffalos|3=buffalos|p=buffaloed|d=buffaloed|i=buffaloing
 bullseye|s=bullseyes
 capillary|s=capillaries
+co-belligerent|s=co-belligerents
+compartmented|p=compartmented
 crumbling|i=crumbling
 ct|s=cts
 dissolve|3=dissolves|p=dissolved|d=dissolved|i=dissolving
@@ -29,6 +31,7 @@ rancher|s=ranchers
 rasher|s=rashers
 recumbent|s=recumbents
 repetition|s=repetitions
+short-distance|s=short-distances
 solidify|3=solidifies|p=solidified|d=solidified|i=solidifying
 somersault|s=somersaults|3=somersaults|p=somersaulted|d=somersaulted|i=somersaulting
 spinet|s=spinets

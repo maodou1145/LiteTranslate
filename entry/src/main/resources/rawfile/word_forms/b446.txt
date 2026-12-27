@@ -30,6 +30,7 @@ peaked|p=peaked|d=peaked
 peelite|s=peelites
 pin-tuck|s=pin-tucks
 plastique|s=plastiques
+project-manage|3=project-manages
 semicircle|s=semicircles
 sensation|s=sensations
 skidder|s=skidders

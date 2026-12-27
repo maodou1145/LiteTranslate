@@ -40,3 +40,5 @@ stirrup|s=stirrups
 towel|s=towels|3=towels|p=towelled|d=towelled|i=towelling
 treadle|s=treadles|3=treadles|p=treadled|d=treadled|i=treadling
 unleashed|p=unleashed
+vice-secretary|s=vice-secretaries
+water-chestnut|s=water-chestnuts

@@ -23,10 +23,12 @@ perfector|s=perfectors
 pericle|s=pericles
 pratfall|s=pratfalls
 procurement|s=procurements
+pronunciamento|s=pronunciamentos
 recasting|s=recastings|i=recasting
 repackaging|s=repackagings|i=repackaging
 reseal|3=reseals|p=resealed|d=resealed|i=resealing
 retort|s=retorts|3=retorts|p=retorted|d=retorted|i=retorting
+rugger-bugger|s=rugger-buggers
 secret|s=secrets
 sequestrate|3=sequestrates|p=sequestrated|d=sequestrated|i=sequestrating
 snuffling|s=snufflings

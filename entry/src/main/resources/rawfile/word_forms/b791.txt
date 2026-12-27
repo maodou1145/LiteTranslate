@@ -21,6 +21,7 @@ low-fi|s=low-fi
 menaced|p=menaced|d=menaced
 mope|s=mopes|3=mopes|p=moped|d=moped|i=moping
 moy|s=moys
+post-feminist|s=post-feminists
 salvo|s=salvos
 scholl|s=scholls
 scourging|i=scourging
@@ -31,3 +32,4 @@ terrifying|i=terrifying
 topspin|s=topspins
 torpedo|s=torpedos|3=torpedos|p=torpedoed|d=torpedoed|i=torpedoing
 tripping|s=trippings
+windscreen-wiper|s=windscreen-wipers

@@ -25,6 +25,7 @@ dreaming|s=dreamings|i=dreaming
 dues|s=dues
 dumbell|s=dumbells
 educated|p=educated|d=educated
+filing-cabinet|s=filing-cabinets
 fingernail|s=fingernails
 hi-jacked|d=hi-jacked
 homebuilt|s=homebuilts|3=homebuilts
@@ -45,6 +46,7 @@ rutting|i=rutting
 savant|s=savants
 shoddy|r=shoddier|t=shoddiest
 smithing|i=smithing
+spear-carrier|s=spear-carriers
 starred|p=starred
 tautonym|s=tautonyms
 tepee|s=tepees

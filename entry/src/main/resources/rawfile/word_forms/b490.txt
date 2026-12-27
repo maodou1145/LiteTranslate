@@ -28,6 +28,7 @@ oy|s=oys|r=oyer
 pigsty|s=pigsties
 preclude|3=precludes|p=precluded|d=precluded|i=precluding
 preprint|s=preprints|p=preprinted|d=preprinted
+quarter-light|s=quarter-lights
 quich|s=quiches
 rebid|s=rebids|i=rebidding
 rhine|s=rhines

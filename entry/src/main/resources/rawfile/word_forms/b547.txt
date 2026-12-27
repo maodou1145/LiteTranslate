@@ -3,8 +3,10 @@ agglutinate|3=agglutinates|p=agglutinated|d=agglutinated|i=agglutinating
 aneurysma|s=aneurysmas
 apr|s=aprs
 bagging|s=baggings|i=bagging
+brigadier-general|s=brigadier-generals
 centralising|i=centralising
 danger|s=dangers
+de-differentiated|d=de-differentiated
 definitive|s=definitives|3=definitives
 dementing|i=dementing
 disinfect|3=disinfects|p=disinfected|d=disinfected|i=disinfecting

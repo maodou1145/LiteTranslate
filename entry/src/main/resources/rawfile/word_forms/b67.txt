@@ -1,5 +1,6 @@
 aac|s=aacs
 abductee|s=abductees
+anti-arrhythmic|s=anti-arrhythmics
 antille|s=antilles
 be|3=is|p=was|d=been|i=being
 blimming|i=blimming
@@ -15,6 +16,7 @@ customize|3=customizes|p=customized|d=customized|i=customizing
 dissever|3=dissevers|p=dissevered|d=dissevered|i=dissevering
 distill|3=distills|p=distilled|d=distilled|i=distilling
 eurypterid|s=eurypterids
+filter-feeder|s=filter-feeders
 foppery|s=fopperies
 inca|s=incas
 jewel|s=jewels|3=jewels|p=jewelled|d=jewelled|i=jewelling

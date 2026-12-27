@@ -8,6 +8,7 @@ codifier|s=codifiers
 cognize|3=cognizes|p=cognized|d=cognized|i=cognizing
 cura|s=curas
 despoiler|s=despoilers
+haematologist|s=haematologists
 haemophilia|s=haemophilias
 hologram|s=holograms
 kyat|s=kyats

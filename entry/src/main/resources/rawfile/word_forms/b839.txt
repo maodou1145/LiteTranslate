@@ -25,6 +25,7 @@ ineptitude|s=ineptitudes
 involved|p=involved|d=involved
 kabuki|s=kabuki
 king-cup|s=king-cups
+landing-stage|s=landing-stages
 lovey|s=loveys
 namer|s=namers
 nation|s=nations

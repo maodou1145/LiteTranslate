@@ -14,6 +14,7 @@ iim|3=iims
 lawmaking|i=lawmaking
 livebearer|s=livebearers
 lop|s=lops|3=lops|p=lopped|d=lopped|i=lopping
+mezzo-soprano|s=mezzo-sopranos
 motoring|i=motoring
 networked|d=networked
 oast-house|s=oast-houses

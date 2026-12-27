@@ -41,6 +41,7 @@ replacement|s=replacements
 retard|3=retards|p=retarded|d=retarded|i=retarding
 ridgeback|s=ridgebacks
 salaud|3=salauds
+splinter-group|s=splinter-groups
 straitlaced|p=straitlaced
 suburban|s=suburbans
 tailored|p=tailored|d=tailored

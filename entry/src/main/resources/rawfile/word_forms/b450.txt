@@ -11,6 +11,7 @@ coaly|s=coalies
 deaminize|3=deaminizes|p=deaminized|d=deaminized|i=deaminizing
 drey|s=dreys
 eternize|3=eternizes|p=eternized|d=eternized|i=eternizing
+farm-labourer|s=farm-labourers
 fella|s=fellas
 groom|s=grooms|3=grooms|p=groomed|d=groomed|i=grooming
 grubstake|3=grubstakes|p=grubstaked|d=grubstaked|i=grubstaking
@@ -21,6 +22,7 @@ jibe|s=jibes|3=jibes|p=jibed|d=jibed|i=jibing
 maltreat|3=maltreats|p=maltreated|d=maltreated|i=maltreating
 marine|s=marines
 overdressed|d=overdressed
+photomicroscope|s=photomicroscopes
 possession|s=possessions
 reoccupy|p=reoccupied|d=reoccupied|i=reoccupying
 reversed|p=reversed|d=reversed

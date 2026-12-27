@@ -26,6 +26,7 @@ house-martin|s=house-martins
 install|3=installs|p=installed|d=installed|i=installing
 kerbstone|s=kerbstones
 labourite|s=labourites
+labour-relation|s=labour-relations
 lap|s=laps|3=laps|p=lapped|d=lapped|i=lapping
 masculinise|d=masculinised|i=masculinising
 neapolitan|s=neapolitans

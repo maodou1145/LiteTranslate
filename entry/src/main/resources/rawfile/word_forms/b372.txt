@@ -1,6 +1,7 @@
 anthologist|s=anthologists
 appress|p=appressed|d=appressed
 attemper|3=attempers|p=attempered|d=attempered|i=attempering
+audiocassette|s=audiocassettes
 bodice|s=bodices|p=bodiced
 breed|s=breeds|3=breeds|p=bred|d=bred|i=breeding
 brim|s=brims|3=brims|p=brimmed|d=brimmed|i=brimming

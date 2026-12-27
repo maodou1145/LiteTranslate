@@ -20,6 +20,7 @@ jabir|s=jabirs
 lagged|p=lagged|d=lagged
 lassi|s=lassi
 mancunian|s=mancunians
+peace-offering|s=peace-offerings
 proceeding|s=proceedings|i=proceeding
 put-in|s=put-ins
 re-discount|d=re-discounted|i=re-discounting

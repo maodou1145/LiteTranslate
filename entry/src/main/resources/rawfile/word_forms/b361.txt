@@ -25,6 +25,7 @@ periwig|s=periwigs|3=periwigs
 pressurised|p=pressurised|d=pressurised
 prevalence|s=prevalences
 princess|s=princesses
+pseudo-operation|s=pseudo-operations
 ramekin|s=ramekins
 slavophile|s=slavophiles
 somite|s=somites

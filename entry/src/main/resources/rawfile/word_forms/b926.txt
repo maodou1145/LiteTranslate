@@ -23,6 +23,7 @@ lech|i=leching
 mainframer|s=mainframers
 marshal|s=marshals|3=marshals|p=marshalled|d=marshalled|i=marshalling
 maundering|s=maunderings
+monochromator|s=monochromators
 mystified|p=mystified|d=mystified
 parametrize|d=parametrized
 privet|s=privets

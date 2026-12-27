@@ -35,6 +35,8 @@ seamed|p=seamed|d=seamed
 sequel|s=sequels
 sidecar|s=sidecars
 subclone|s=subclones
+superpipeline|p=superpipelined
 tacho|s=tachos
+up-and-coming|s=up-and-comings
 viewing|s=viewings|i=viewing
 warrant|s=warrants|3=warrants|p=warranted|d=warranted|i=warranting

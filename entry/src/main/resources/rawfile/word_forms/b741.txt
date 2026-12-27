@@ -1,4 +1,5 @@
 a-come|i=a-coming
+aminosalicylate|s=aminosalicylates
 appraisal|s=appraisals
 arrestee|s=arrestees
 ayer|s=ayers
@@ -6,10 +7,12 @@ baseplate|s=baseplates
 bellied|p=bellied
 beneficiary|s=beneficiaries
 bigot|s=bigots|3=bigots
+brandenburger|s=brandenburgers
 chortle|s=chortles|3=chortles|p=chortled|d=chortled|i=chortling
 cole|s=coles
 dipstick|s=dipsticks
 drowner|s=drowners
+fellow-worker|s=fellow-workers
 floozy|s=floozies
 forcep|s=forceps|3=forceps
 fruity|r=fruitier|t=fruitiest

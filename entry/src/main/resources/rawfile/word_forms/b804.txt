@@ -1,6 +1,7 @@
 acetyl|s=acetyls
 advertising|i=advertising
 aerator|s=aerators
+aminoacyl-trna|s=aminoacyl-trnas
 antacid|s=antacids
 apposed|d=apposed
 autobiography|s=autobiographies
@@ -28,6 +29,7 @@ ingestion|s=ingestions
 kinglet|s=kinglets
 liberian|s=liberians
 lost|p=lost|d=lost
+macro-language|s=macro-languages
 mummery|s=mummerys
 mythmaker|s=mythmakers
 netsman|s=netsmen

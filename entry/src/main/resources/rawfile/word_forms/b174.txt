@@ -3,6 +3,7 @@ antithesis|s=antitheses
 appurtenance|s=appurtenances
 architectonic|s=architectonics
 ceramide|s=ceramides
+chemical-weapon|s=chemical-weapons
 cochleae|s=cochleae
 commissariat|s=commissariats
 concurring|i=concurring
@@ -23,6 +24,7 @@ pawnbroking|i=pawnbroking
 playset|s=playsets
 proceed|s=proceeds|3=proceeds|p=proceeded|d=proceeded|i=proceeding
 reinterview|p=reinterviewed|d=reinterviewed
+remanufacture|3=remanufactures|p=remanufactured|d=remanufactured|i=remanufacturing
 revolting|i=revolting
 schoolyard|s=schoolyards
 spewed|p=spewed

@@ -22,6 +22,7 @@ nuke|s=nukes|3=nukes|p=nuked|d=nuked|i=nuking
 obliterate|3=obliterates|p=obliterated|d=obliterated|i=obliterating
 overly|3=overlies
 paternalist|s=paternalists
+photo-opportunity|s=photo-opportunities
 prosthetist|s=prosthetists
 race-card|s=race-cards
 saddlebag|s=saddlebags
@@ -34,3 +35,4 @@ theorbo|s=theorbos
 time-out|s=time-outs
 waking|s=wakings|i=waking
 waterlily|s=waterlilies
+wheeler-dealer|s=wheeler-dealers

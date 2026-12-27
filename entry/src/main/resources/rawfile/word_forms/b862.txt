@@ -15,6 +15,7 @@ defamer|s=defamers
 demoralising|i=demoralising
 devolving|i=devolving
 disarrange|3=disarranges|p=disarranged|d=disarranged|i=disarranging
+dose-response|s=dose-responses
 fatty|s=fatties|r=fattier|t=fattiest
 felled|p=felled|d=felled
 fill-up|s=fill-ups
@@ -37,6 +38,7 @@ restyle|p=restyled|d=restyled|i=restyling
 screwthread|s=screwthreads
 timework|s=timeworks
 tutorial|s=tutorials
+under-officer|s=under-officers
 unreflecting|i=unreflecting
 valda|s=valdas
 voltage|s=voltages

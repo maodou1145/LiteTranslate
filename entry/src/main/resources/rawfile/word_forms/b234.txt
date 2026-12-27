@@ -8,6 +8,7 @@ cairngorm|s=cairngorms
 connect|3=connects|p=connected|d=connected|i=connecting
 defrock|3=defrocks|p=defrocked|d=defrocked|i=defrocking
 ecclesiarch|s=ecclesiarchs
+engine-driver|s=engine-drivers
 englishman|s=englishmen
 fluffy|s=fluffies|r=fluffier|t=fluffiest
 foxglove|s=foxgloves

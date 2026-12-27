@@ -29,6 +29,7 @@ overween|i=overweening
 prego|s=pregos
 quo|s=quos
 reminisce|3=reminisces|p=reminisced|d=reminisced|i=reminiscing
+self-delusion|s=self-delusions
 sighing|s=sighings|i=sighing
 sonnet|s=sonnets|3=sonnets|p=sonneted|d=sonneted|i=sonneting
 sorter|s=sorters

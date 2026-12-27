@@ -1,11 +1,13 @@
 alligator|s=alligators
 ampullae|s=ampullae
+booking-office|s=booking-offices
 brogan|s=brogans
 browned|p=browned
 center|s=centers|3=centers|p=centered|d=centered|i=centering
 clerk|s=clerks|3=clerks|p=clerked|d=clerked|i=clerking
 communicator|s=communicators
 congratulations|s=congratulations
+daughter-in-law|s=daughters-in-law
 fold-over|s=fold-overs
 grassbox|s=grassboxes
 gunnel|s=gunnels

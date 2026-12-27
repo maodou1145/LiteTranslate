@@ -21,6 +21,7 @@ order-taker|s=order-takers
 pelt|s=pelts|3=pelts|p=pelted|d=pelted|i=pelting
 pentimenti|s=pentimenti
 pointer|s=pointers
+prose-writing|s=prose-writings
 ro|s=ros
 salon|s=salons
 shortcoming|s=shortcomings

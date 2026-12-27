@@ -29,6 +29,7 @@ opposer|s=opposers
 paper-boy|s=paper-boys
 peripatetic|s=peripatetics
 personation|s=personations
+phosphodiesterase|s=phosphodiesterases
 pitot|s=pitots
 probation|s=probations
 rationality|s=rationalities

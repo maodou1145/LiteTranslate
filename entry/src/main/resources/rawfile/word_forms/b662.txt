@@ -10,6 +10,7 @@ comforting|i=comforting
 cork-stopper|s=cork-stoppers
 covered|p=covered|d=covered
 delicatessen|s=delicatessens
+demutualisation|s=demutualisations
 detractor|s=detractors
 dive-bomb|s=dive-bombs|3=dive-bombs|p=dive-bombed|d=dive-bombed|i=dive-bombing
 epiphany|s=epiphanies

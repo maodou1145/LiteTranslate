@@ -20,6 +20,7 @@ go-getter|s=go-getters
 guild|s=guilds
 head-butt|s=head-butts
 heartwood|s=heartwoods
+immunoprecipitate|s=immunoprecipitates|3=immunoprecipitates|p=immunoprecipitated|d=immunoprecipitated|i=immunoprecipitating
 inclose|3=incloses|p=inclosed|d=inclosed|i=inclosing
 institutionalized|p=institutionalized|d=institutionalized
 kbyte|s=kbytes

@@ -15,6 +15,7 @@ digit|s=digits
 disulphide|s=disulphides
 entitlement|s=entitlements
 europhobe|s=europhobes
+ex-girlfriend|s=ex-girlfriends
 fry|s=fries|3=fries|p=fried|d=fried|i=frying
 geophysicist|s=geophysicists
 glacial|s=glacials

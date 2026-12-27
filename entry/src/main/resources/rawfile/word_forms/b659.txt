@@ -8,6 +8,7 @@ dissertation|s=dissertations
 elite|s=elites
 explore|3=explores|p=explored|d=explored|i=exploring
 generalise|3=generalises|p=generalised|d=generalised|i=generalising
+great-grandson|s=great-grandsons
 grove|s=groves
 hal|s=hals
 hand-rear|p=hand-reared|d=hand-reared
@@ -20,6 +21,7 @@ luxembourger|s=luxembourgers
 malpractice|s=malpractices
 mangonel|s=mangonels
 massed|p=massed|d=massed
+microinjection|s=microinjections
 microsleep|s=microsleeps
 paste|s=pastes|3=pastes|p=pasted|d=pasted|i=pasting
 prefect|s=prefects

@@ -7,6 +7,7 @@ charcoaled|p=charcoaled
 chat-line|s=chat-lines
 christi|s=christi
 elderberry|s=elderberries
+electro-cardiograph|s=electro-cardiographs
 enrapture|3=enraptures|p=enraptured|d=enraptured|i=enrapturing
 equation|s=equations
 estate|s=estates
@@ -18,6 +19,7 @@ incantation|s=incantations
 jigger|s=jiggers|p=jiggered|d=jiggered
 loo|s=loos|i=looing
 meshed|p=meshed
+neonatologist|s=neonatologists
 portaloo|s=portaloos
 racine|3=racines
 refurbish|3=refurbishes|p=refurbished|d=refurbished|i=refurbishing

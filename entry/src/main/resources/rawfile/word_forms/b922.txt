@@ -7,6 +7,7 @@ babby|s=babbies
 bottome|p=bottomed|d=bottomed|i=bottoming
 caracara|s=caracaras
 claypit|s=claypits
+collectivizing|i=collectivizing
 concentrated|p=concentrated|d=concentrated
 cooking|i=cooking
 co-own|d=co-owned
@@ -28,6 +29,7 @@ shrivelled|p=shrivelled|d=shrivelled
 skunk|s=skunks|3=skunks|p=skulled|d=skunked|i=skulling
 swish|s=swishes|3=swishes|p=swished|d=swished|i=swishing
 tag|s=tags|3=tags|p=tagged|d=tagged|i=tagging
+talking-point|s=talking-points
 thrive|3=thrives|p=thrived|d=thrived|i=thriving
 truancy|s=truancies
 tsarist|s=tsarists

@@ -15,6 +15,7 @@ foolishness|s=foolishnesses
 gash|s=gashes|3=gashes|p=gashed|d=gashed|i=gashing
 grapheme|s=graphemes
 heightened|p=heightened|d=heightened
+indisciplined|p=indisciplined
 inkpot|s=inkpots
 insurgent|s=insurgents
 kalmia|s=kalmias

@@ -1,3 +1,4 @@
+alpha-blocker|s=alpha-blockers
 analysis|s=analyses
 aromatic|s=aromatics
 asserting|i=asserting

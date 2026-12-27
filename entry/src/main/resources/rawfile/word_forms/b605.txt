@@ -20,12 +20,14 @@ in-law|s=in-laws
 intangible|s=intangibles|3=intangibles
 isolator|s=isolators
 leash|s=leashes|3=leashes|p=leashed|d=leashed|i=leashing
+neo-lamarckian|s=neo-lamarckians
 orgiast|s=orgiasts
 phlox|s=phloxes
 picquet|s=picquets|i=picquetting
 pilgrimage|s=pilgrimages
 purist|s=purists
 reiterated|p=reiterated
+remonstration|s=remonstrations
 rocking|i=rocking
 sawyer|s=sawyers
 scudding|i=scudding

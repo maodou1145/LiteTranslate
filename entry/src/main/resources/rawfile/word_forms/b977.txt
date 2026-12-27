@@ -33,6 +33,7 @@ spout|s=spouts|3=spouts|p=spouted|d=spouted|i=spouting
 sulphonate|p=sulphonated
 thundercloud|s=thunderclouds
 transposition|s=transpositions
+vacuolisation|s=vacuolisations
 wilk|i=wilking
 workboat|s=workboats
 yearn|3=yearns|p=yearned|d=yearned|i=yearning

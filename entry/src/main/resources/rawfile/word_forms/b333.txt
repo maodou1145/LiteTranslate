@@ -9,6 +9,7 @@ empty|s=empties|3=empties|p=emptied|d=emptied|i=emptying|r=emptier|t=emptiest
 fingerplate|s=fingerplates
 firelighter|s=firelighters
 hussite|s=hussites
+insectoverdin|s=insectoverdins
 instantiation|s=instantiations
 kayak|s=kayaks
 lacerated|d=lacerated
@@ -22,6 +23,7 @@ pedal-bin|s=pedal-bins
 penning|s=pennings
 poster|s=posters
 psychotropic|s=psychotropics
+rabbit-warren|s=rabbit-warrens
 ramet|s=ramets
 romper|s=rompers
 squander|3=squanders|p=squandered|d=squandered|i=squandering

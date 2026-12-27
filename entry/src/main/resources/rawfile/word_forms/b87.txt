@@ -16,10 +16,13 @@ mozo|s=mozos
 muppet|s=muppets
 over-dry|i=over-drying
 over-fill|3=over-fills
+owner-operator|s=owner-operators
 pastellist|s=pastellists
 shearling|s=shearlings|i=shearling
+skirting-board|s=skirting-boards
 stylisation|s=stylisations
 taxing|i=taxing
 thermostat|s=thermostats|d=thermostatted
 thylacine|s=thylacines
 turion|s=turions
+water-softener|s=water-softeners

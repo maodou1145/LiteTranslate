@@ -1,3 +1,4 @@
+alumino-silicate|s=alumino-silicates
 anthropomorphize|3=anthropomorphizes|p=anthropomorphized|d=anthropomorphized|i=anthropomorphizing
 bake-oven|s=bake-ovens
 boxcar|s=boxcars

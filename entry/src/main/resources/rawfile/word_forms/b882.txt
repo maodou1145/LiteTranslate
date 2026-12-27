@@ -26,13 +26,16 @@ love|s=loves|3=loves|p=loved|d=loved|i=loving
 monicker|s=monickers
 palpitate|3=palpitates|p=palpitated|d=palpitated|i=palpitating
 paratroop|s=paratroops
+passion-flower|s=passion-flowers
 piddle|s=piddles|3=piddles|p=piddled|d=piddled|i=piddling
 podzol|s=podzols
+problem-solver|s=problem-solvers
 quetzal|s=quetzals
 quitter|s=quitters
 repo|s=repos
 reseller|s=resellers
 resigning|i=resigning
+rock-climbing|i=rock-climbing
 rondeaux|s=rondeaux
 rowntree|s=rowntrees
 satisficing|i=satisficing
@@ -45,5 +48,6 @@ systematize|3=systematizes|p=systematized|d=systematized|i=systematizing
 thone|s=thones
 trembling|s=tremblings|i=trembling
 untruth|s=untruths
-weatherboard|s=weatherboards|p=weatherboarded|i=weatherboarding
+vulcanologist|s=vulcanologists
+weather-board|s=weather-boards
 wolfhound|s=wolfhounds

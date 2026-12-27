@@ -6,6 +6,7 @@ body-shape|s=body-shapes
 brookman|s=brookmans
 cast|s=casts|3=casts|p=cast|d=cast|i=casting
 champ|s=champs|3=champs|p=champed|d=champed|i=champing
+cholecystoscope|s=cholecystoscopes
 chrissake|s=chrissakes
 concerned|p=concerned|d=concerned
 consolidator|s=consolidators
@@ -37,6 +38,7 @@ popularising|i=popularising
 proliferator|s=proliferators
 rationing|i=rationing
 rubbing|s=rubbings|i=rubbing
+semi-structured|d=semi-structured
 senor|s=senors
 stiffness|s=stiffnesses
 touch|s=touches|3=touches|p=touched|d=touched|i=touching

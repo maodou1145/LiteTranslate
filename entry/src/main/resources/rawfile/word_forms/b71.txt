@@ -8,6 +8,7 @@ bookselling|i=bookselling
 box-office|s=box-offices
 can-opener|s=can-openers
 cei|s=cei
+concentrating|i=concentrating
 conglutinate|3=conglutinates|p=conglutinated|d=conglutinated|i=conglutinating
 crossbill|s=crossbills
 dolly-bird|s=dolly-birds
@@ -32,6 +33,7 @@ pep-talk|s=pep-talks
 princep|s=princeps|3=princeps
 pronoun|s=pronouns
 quisle|i=quisling
+reconstituter|s=reconstituters
 residing|i=residing
 scholastic|s=scholastics
 shrivelling|i=shrivelling

@@ -13,6 +13,7 @@ dispatcher|s=dispatchers
 ferocity|s=ferocities
 fortean|s=forteans
 fume|s=fumes|3=fumes|p=fumed|d=fumed|i=fuming
+great-grand-daughter|s=great-grand-daughters
 grebo|s=grebos
 guzzle|3=guzzles|p=guzzled|d=guzzled|i=guzzling
 gymnosperm|s=gymnosperms

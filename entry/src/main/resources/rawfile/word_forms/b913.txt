@@ -19,6 +19,7 @@ instigation|s=instigations
 maturity|s=maturities
 meddle|3=meddles|p=meddled|d=meddled|i=meddling
 microsphere|s=microspheres
+multi-language|s=multi-languages
 newshound|s=newshounds
 partizan|s=partizans
 pillowcase|s=pillowcases

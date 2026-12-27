@@ -5,6 +5,7 @@ atresia|s=atresias
 barker|s=barkers
 bedim|3=bedims|p=bedimmed|d=bedimmed|i=bedimming
 bhakti|s=bhakti
+biotechnologist|s=biotechnologists
 boat-trip|s=boat-trips
 chino|s=chinos
 conjugal|s=conjugals
@@ -26,6 +27,7 @@ playpen|s=playpens
 practioner|s=practioners
 rattling|s=rattlings|i=rattling
 require|3=requires|p=required|d=required|i=requiring
+restauranteur|s=restauranteurs
 spellbind|3=spellbinds|p=spellbound|d=spellbound|i=spellbinding
 tsunami|s=tsunami
 unself|i=unselfing

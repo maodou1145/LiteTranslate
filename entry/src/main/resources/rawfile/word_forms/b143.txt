@@ -27,7 +27,7 @@ minter|s=minters
 mourn|3=mourns|p=mourned|d=mourned|i=mourning
 munro-bagger|s=munro-baggers
 needle|s=needles|3=needles|p=needled|d=needled|i=needling
-powerstation|s=powerstations
+power-station|s=power-stations
 prediction|s=predictions
 sano|s=sanos
 starter|s=starters

@@ -11,6 +11,7 @@ compensate|3=compensates|p=compensated|d=compensated|i=compensating
 constricting|i=constricting
 contemnor|s=contemnors
 convent|s=convents|p=convented
+departmentalize|d=departmentalized
 discreet|t=discreetest
 dob|s=dobs
 dorsal|s=dorsals
@@ -31,6 +32,7 @@ overrun|s=overruns|3=overruns|p=overran|d=overrun|i=overrunning
 overweening|i=overweening
 oxidise|s=oxidises|3=oxidises|p=oxidised|d=oxidised|i=oxidising
 paintpot|s=paintpots
+parasitologist|s=parasitologists
 ploughman|s=ploughmen
 reductionist|s=reductionists
 rehoused|d=rehoused

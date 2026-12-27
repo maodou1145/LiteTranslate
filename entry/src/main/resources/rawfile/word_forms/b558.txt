@@ -7,6 +7,7 @@ ditching|s=ditchings|i=ditching
 dystrophy|s=dystrophies
 filch|3=filches|p=filched|d=filched|i=filching
 goulden|s=gouldens
+governor-generalship|s=governor-generalships
 instigate|s=instigates|3=instigates|p=instigated|d=instigated|i=instigating
 lurch|s=lurches|3=lurches|p=lurched|d=lurched|i=lurching
 matchbook|s=matchbooks
@@ -20,6 +21,7 @@ pirouet|p=pirouetted|d=pirouetted|i=pirouetting
 quarantine|s=quarantines|3=quarantines|p=quarantined|d=quarantined|i=quarantining
 randomizing|i=randomizing
 reporting|i=reporting
+screenprinter|s=screenprinters
 shilling|s=shillings
 skyhawk|s=skyhawks
 skyway|s=skyways

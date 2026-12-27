@@ -18,6 +18,7 @@ interact|3=interacts|p=interacted|d=interacted|i=interacting
 longspur|s=longspurs
 meandering|s=meanderings|i=meandering
 muchacho|s=muchachos
+pocket-borough|s=pocket-boroughs
 pole-piece|s=pole-pieces
 preliminary|s=preliminaries
 prey|s=preys|3=preys|p=preyed|d=preyed|i=preying
@@ -27,6 +28,7 @@ refill|s=refills|3=refills|p=refilled|d=refilled|i=refilling
 rosette|s=rosettes
 segregation|s=segregations
 swelter|3=swelters|p=sweltered|d=sweltered|i=sweltering
+thought-process|s=thought-processes
 tranny|s=trannies
 trumpeter|s=trumpeters
 vasodilator|s=vasodilators

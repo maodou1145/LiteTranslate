@@ -4,6 +4,7 @@ anode|s=anodes
 attainment|s=attainments
 bonce|s=bonces
 celebrity|s=celebrities
+circuit-breaker|s=circuit-breakers
 coating|s=coatings|i=coating
 colorimeter|s=colorimeters
 cornice|s=cornices|3=cornices|p=corniced|d=corniced|i=cornicing

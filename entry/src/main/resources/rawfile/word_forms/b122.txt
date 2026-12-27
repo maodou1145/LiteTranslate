@@ -6,6 +6,7 @@ brief|s=briefs|3=briefs|p=briefed|d=briefed|i=briefing|r=briefer|t=briefest
 brolly|s=brollies
 bureau|s=bureaux
 calving|s=calvings|i=calving
+chlorofluorcarbon|s=chlorofluorcarbons
 cladogram|s=cladograms|3=cladograms
 clement|s=clements
 compromise|s=compromises|3=compromises|p=compromised|d=compromised|i=compromising
@@ -20,6 +21,7 @@ frustrated|p=frustrated|d=frustrated
 girondin|s=girondins
 gob|s=gobs|3=gobs|p=gobbed|d=gobbed|i=gobbing
 hated|p=hated|d=hated
+intercommunication|s=intercommunications
 iterate|3=iterates|p=iterated|d=iterated|i=iterating
 lasso|s=lassos|3=lassos|p=lassoed|d=lassoed|i=lassoing
 megabyte|s=megabytes

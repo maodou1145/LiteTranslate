@@ -30,6 +30,7 @@ poem|s=poems
 reconditioned|p=reconditioned|d=reconditioned
 reiterate|3=reiterates|p=reiterated|d=reiterated|i=reiterating
 scullery|s=sculleries
+self-portrait|s=self-portraits
 sewery|s=seweries
 sheri|s=sheri
 shotter|s=shotters

@@ -13,6 +13,7 @@ harmonization|s=harmonizations
 heartland|s=heartlands
 interned|d=interned
 legalist|s=legalists
+lieutenant-general|s=lieutenant-generals
 merlon|s=merlons
 monoamine|s=monoamines
 mustang|s=mustangs|3=mustangs
@@ -27,6 +28,7 @@ radioimmunoassay|s=radioimmunoassays
 recalling|i=recalling
 reinforcement|s=reinforcements
 sacrifice|s=sacrifices|3=sacrifices|p=sacrificed|d=sacrificed|i=sacrificing
+self-adhesive|s=self-adhesives
 shute|s=shutes
 spooning|i=spooning
 streamlining|i=streamlining

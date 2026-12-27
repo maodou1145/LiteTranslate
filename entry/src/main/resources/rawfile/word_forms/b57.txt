@@ -4,6 +4,8 @@ basin|s=basins|3=basins
 bomblet|s=bomblets
 burbling|s=burblings
 clothed|d=clothed
+deinstitutionalise|d=deinstitutionalised
+dithiadiazole|s=dithiadiazoles
 fading|i=fading
 fakir|s=fakirs
 fleetland|s=fleetlands
@@ -22,6 +24,7 @@ moralize|3=moralizes|p=moralized|d=moralized|i=moralizing
 nitty-gritty|s=nitty-gritties
 non-party|s=non-parties
 pastel|s=pastels
+pedestrianize|i=pedestrianizing
 playmate|s=playmates
 playwright|s=playwrights|i=playwrighting
 pounder|s=pounders

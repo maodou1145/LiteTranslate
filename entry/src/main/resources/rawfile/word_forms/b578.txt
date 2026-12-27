@@ -11,6 +11,7 @@ edulcorate|3=edulcorates|p=edulcorated|d=edulcorated|i=edulcorating
 embankment|s=embankments
 engine|s=engines|p=engined
 existence|s=existences
+fire-resisting|i=fire-resisting
 glur|s=glurs|3=glurs
 illusionism|s=illusionisms
 increase|s=increases|3=increases|p=increased|d=increased|i=increasing

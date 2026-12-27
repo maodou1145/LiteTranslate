@@ -1,3 +1,4 @@
+account-holder|s=account-holders
 bewildered|p=bewildered|d=bewildered
 casebook|s=casebooks
 ceri|s=ceri
@@ -28,6 +29,7 @@ piss|3=pisses|p=pissed|d=pissed|i=pissing
 pluss|s=plusses|i=plussing
 positioning|s=positionings|i=positioning
 privatise|p=privatised|d=privatised|i=privatising
+pro-palestinian|s=pro-palestinians
 rearrange|3=rearranges|p=rearranged|d=rearranged|i=rearranging
 recipient|s=recipients
 reek|s=reeks|3=reeks|p=reeked|d=reeked|i=reeking

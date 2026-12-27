@@ -15,6 +15,7 @@ gaskell|s=gaskells
 glaciation|s=glaciations
 guestroom|s=guestrooms
 hunger|s=hungers|3=hungers|p=hungered|d=hungered|i=hungering
+indeterminist|s=indeterminists
 ironise|3=ironises|i=ironising
 knucklehead|s=knuckleheads
 lately|r=latelier

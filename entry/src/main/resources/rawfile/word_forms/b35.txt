@@ -10,11 +10,13 @@ cumulation|s=cumulations
 cycling|i=cycling
 dimpled|p=dimpled|d=dimpled
 dispersed|p=dispersed|d=dispersed
+fingerspelling|i=fingerspelling
 garrison|s=garrisons|3=garrisons|p=garrisoned|d=garrisoned|i=garrisoning
 ghanaian|s=ghanaians
 hangar|s=hangars
 iconoclast|s=iconoclasts|3=iconoclasts
 isle|s=isles
+jitterbugging|i=jitterbugging
 leaguer|s=leaguers
 left-hander|s=left-handers
 loach|s=loaches

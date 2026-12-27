@@ -4,6 +4,7 @@ baulk|s=baulks|3=baulks|p=baulked|d=baulked|i=baulking
 bronchi|s=bronchi
 burka|s=burkas
 cameraman|s=cameramen
+cholangiogram|s=cholangiograms
 contriving|s=contrivings
 crowding|i=crowding
 cut-water|s=cut-waters
@@ -40,6 +41,7 @@ rapture|s=raptures|d=raptured
 retaliate|s=retaliates|3=retaliates|p=retaliated|d=retaliated|i=retaliating
 sce|3=sces
 shrewd|r=shrewder|t=shrewdest
+sign-language|s=sign-languages
 smothered|d=smothered
 sorority|s=sororities
 spraying|i=spraying

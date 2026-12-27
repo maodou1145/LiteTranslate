@@ -46,6 +46,7 @@ squeak|s=squeaks|3=squeaks|p=squeaked|d=squeaked|i=squeaking
 sub-function|s=sub-functions
 swaggering|i=swaggering
 tatar|s=tatars
+trick-cyclist|s=trick-cyclists
 truckle|s=truckles|3=truckles|p=truckled|d=truckled|i=truckling
 tubby|s=tubbies|r=tubbier
 vesture|3=vestures|p=vestured|d=vestured|i=vesturing

@@ -25,6 +25,7 @@ pulitzer|s=pulitzers
 recess|s=recesses|3=recesses|p=recessed|d=recessed|i=recessing
 riverbed|s=riverbeds
 schizophrenia|s=schizophrenias
+self-deception|s=self-deceptions
 shoo|s=shoos|3=shoos|p=shooed|d=shooed|i=shooing
 splosh|s=sploshes|3=sploshes|p=sploshed|d=sploshed|i=sploshing
 subvent|d=subvented

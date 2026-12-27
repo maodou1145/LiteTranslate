@@ -1,3 +1,4 @@
+african-american|s=african-americans
 arcaded|d=arcaded
 blank|s=blanks|3=blanks|p=blanked|d=blanked|i=blanking|r=blanker
 borrowed|p=borrowed|d=borrowed
@@ -30,7 +31,9 @@ organochlorine|s=organochlorines
 pento|s=pentos
 predetermined|d=predetermined
 recapitulation|s=recapitulations
+speaking-tube|s=speaking-tubes
 spotlight|s=spotlights|3=spotlights|p=spotlighted|d=spotlighted|i=spotlighting
+tittle-tattle|3=tittle-tattles|p=tittle-tattled|d=tittle-tattled|i=tittle-tattling
 toyshop|s=toyshops
 tract|s=tracts
 verte|s=vertes

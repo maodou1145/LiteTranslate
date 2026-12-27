@@ -10,6 +10,7 @@ centifolia|s=centifolias
 cluster|s=clusters|3=clusters|p=clustered|d=clustered|i=clustering
 condescending|i=condescending
 eicosanoid|s=eicosanoids
+extemporization|s=extemporizations
 fenland|s=fenlands
 flatted|p=flatted
 glassworker|s=glassworkers
@@ -22,6 +23,7 @@ litigating|i=litigating
 microvessel|s=microvessels
 muse|s=muses|3=muses|p=mused|d=mused|i=musing
 nadir|s=nadirs
+non-conductor|s=non-conductors
 nozzle|s=nozzles
 pesticide|s=pesticides
 phantasmagorical|s=phantasmagoricals

@@ -23,6 +23,7 @@ foretell|s=foretells|3=foretells|p=foretold|d=foretold|i=foretelling
 generosity|s=generosities
 hallucinogen|s=hallucinogens
 heist|s=heists|3=heists|p=heisted|d=heisted|i=heisting
+house-surgeon|s=house-surgeons
 jitney|s=jitneys
 kaul|s=kauls
 loose-box|s=loose-boxes

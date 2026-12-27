@@ -30,6 +30,7 @@ neuter|s=neuters|3=neuters|p=neutered|d=neutered|i=neutering
 newtonian|s=newtonians
 opac|s=opacs
 overwritten|d=overwritten
+palaeoenvironment|s=palaeoenvironments
 pavillon|s=pavillons
 pinky|s=pinkies
 punctilio|s=punctilios
@@ -38,6 +39,7 @@ ratbag|s=ratbags
 ration|s=rations|3=rations|p=rationed|d=rationed|i=rationing
 recessive|s=recessives
 re-issuing|i=re-issuing
+self-criticism|s=self-criticisms
 self-injury|s=self-injuries
 sinner|s=sinners
 small-animal|s=small-animals

@@ -28,8 +28,10 @@ mongolian|s=mongolians
 mund|i=munding
 physicist|s=physicists
 policyholder|s=policyholders|3=policyholders
+proprioceptor|s=proprioceptors
 romanise|p=romanised
 satrapy|s=satrapies
+single-decker|s=single-deckers
 soiled|p=soiled|d=soiled
 spend|3=spends|p=spent|d=spent|i=spending
 storybook|s=storybooks

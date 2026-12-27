@@ -26,11 +26,13 @@ man-rem|s=man-rems
 mellow|3=mellows|p=mellowed|d=mellowed|i=mellowing|r=mellower
 migrant|s=migrants
 misdirect|3=misdirects|p=misdirected|d=misdirected|i=misdirecting
+mis-recognition|s=mis-recognitions
 nectary|s=nectaries
 pared|p=pared
 party-member|s=party-members
 sard|s=sards
 sedate|3=sedates|p=sedated|d=sedated|i=sedating
+semi-permanent|s=semi-permanents
 sunning|i=sunning
 tempera|s=temperas
 wildfire|s=wildfires

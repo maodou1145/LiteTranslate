@@ -4,8 +4,10 @@ alley|s=alleys
 capybara|s=capybaras
 cere|3=ceres|p=cered|d=cered|i=cering
 chela|s=chelas
+clinoptilolite|s=clinoptilolites
 dipterocarp|s=dipterocarps
 dynamite|3=dynamites|p=dynamited|d=dynamited|i=dynamiting
+first-nighter|s=first-nighters
 forfeiture|s=forfeitures
 hellenise|p=hellenised
 hugging|s=huggings|i=hugging
@@ -16,6 +18,7 @@ intreat|d=intreated|i=intreating
 island|s=islands
 leaper|s=leapers
 len|i=lening
+lower-ranking|r=lower-ranking
 nip|s=nips|3=nips|p=nipped|d=nipped|i=nipping
 ordinance|s=ordinances
 orgy|s=orgies

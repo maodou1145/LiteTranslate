@@ -6,6 +6,7 @@ arranger|s=arrangers
 bevy|s=bevies
 bully-boy|s=bully-boys
 chatting|s=chattings|i=chatting
+chimney-breast|s=chimney-breasts
 cleak|s=cleaks
 cofferer|s=cofferers
 countermand|3=countermands|p=countermanded|d=countermanded|i=countermanding
@@ -23,6 +24,8 @@ kick|s=kicks|3=kicks|p=kicked|d=kicked|i=kicking
 marck|s=marcks
 milling|s=millings|i=milling
 misapplied|p=misapplied|d=misapplied
+non-combatant|s=non-combatants
+non-participant|s=non-participants
 polychaete|s=polychaetes
 pooling|i=pooling
 prominent|s=prominents

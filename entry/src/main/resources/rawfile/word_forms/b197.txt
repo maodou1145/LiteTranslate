@@ -34,6 +34,7 @@ repast|s=repasts
 re-upholster|p=re-upholstered|d=re-upholstered
 sandhill|s=sandhills
 sealing|s=sealings|i=sealing
+self-contradiction|s=self-contradictions
 shitty|t=shittiest
 solvency|s=solvencies
 squeaker|s=squeakers

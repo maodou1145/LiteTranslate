@@ -25,11 +25,14 @@ laboratory|s=laboratories
 launch|s=launches|3=launches|p=launched|d=launched|i=launching
 lough|s=loughs
 machineman|s=machinemen
+macronutrient|s=macronutrients
 marron|s=marrons
 newton|s=newtons
 oast|s=oasts
 occupying|i=occupying
 punishment|s=punishments
+question-mark|s=question-marks
+question-time|s=question-times
 reformist|s=reformists
 rejuvenated|d=rejuvenated
 resonate|3=resonates|p=resonated|d=resonated|i=resonating

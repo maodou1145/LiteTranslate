@@ -24,6 +24,7 @@ mauritian|s=mauritians
 modify|3=modifies|p=modified|d=modified|i=modifying
 nightcap|s=nightcaps
 offence|s=offences
+pancreatogram|s=pancreatograms
 pinch|s=pinches|3=pinches|p=pinched|d=pinched|i=pinching
 piton|s=pitons
 pluton|s=plutons

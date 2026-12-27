@@ -5,6 +5,7 @@ assumed|p=assumed|d=assumed
 avocet|s=avocets|3=avocets
 bleacher|s=bleachers
 byway|s=byways
+cheese-paring|s=cheese-parings
 compromiser|s=compromisers
 consortia|s=consortia
 correcting|i=correcting

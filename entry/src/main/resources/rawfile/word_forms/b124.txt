@@ -29,6 +29,7 @@ militarized|p=militarized
 miscue|s=miscues|p=miscued
 monotreme|s=monotremes
 municipality|s=municipalities
+north-easterly|s=north-easterlies
 occultist|s=occultists
 oralist|s=oralists
 ordnance|s=ordnances
@@ -50,6 +51,8 @@ teepee|s=teepees
 thiazide|s=thiazides
 tradition|s=traditions
 trailblaze|3=trailblazes|d=trailblazed|i=trailblazing
+venereologist|s=venereologists
 vulnerability|s=vulnerabilities
 warranted|p=warranted|d=warranted
+watering-place|s=watering-places
 zionist|s=zionists

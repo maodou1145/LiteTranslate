@@ -14,13 +14,16 @@ exceed|3=exceeds|p=exceeded|d=exceeded|i=exceeding
 exertion|s=exertions
 export|s=exports|3=exports|p=exported|d=exported|i=exporting
 fang|s=fangs
+fellow-student|s=fellow-students
 fertilized|p=fertilized|d=fertilized
 fibreboard|s=fibreboards
 freeze-dry|3=freeze-dries|p=freeze-dried|d=freeze-dried|i=freeze-drying
 frostbitten|d=frostbitten
 garrotted|p=garrotted
+geodemographic|s=geodemographics
 glance|s=glances|3=glances|p=glanced|d=glanced|i=glancing
 gooner|s=gooners
+heart-searching|s=heart-searchings
 heron|s=herons
 holler|s=hollers|3=hollers|p=hollered|d=hollered|i=hollering
 mammary|s=mammaries
@@ -31,6 +34,7 @@ oxygenize|3=oxygenizes|p=oxygenized|d=oxygenized|i=oxygenizing
 paragraphing|i=paragraphing
 periwinkle|s=periwinkles
 peseta|s=pesetas
+quarter-staff|s=quarter-staffs
 quira|i=quiraing
 sequestrated|p=sequestrated
 shut|3=shuts|p=shut|d=shut|i=shutting

@@ -6,6 +6,7 @@ best-match|s=best-matches
 censure|s=censures|3=censures|p=censured|d=censured|i=censuring
 chucky|s=chuckies
 clay|s=clays
+de-differentiate|p=de-differentiated|d=de-differentiated
 dilapidate|3=dilapidates|p=dilapidated|d=dilapidated|i=dilapidating
 fencer|s=fencers
 foresight|s=foresights
@@ -39,3 +40,4 @@ taverny|r=tavernier
 terminate|3=terminates|p=terminated|d=terminated|i=terminating
 triglyph|s=triglyphs
 tweed|s=tweeds|p=tweeded
+within-subject|s=within-subjects

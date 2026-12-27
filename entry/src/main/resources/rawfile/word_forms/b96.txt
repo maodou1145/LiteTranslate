@@ -3,6 +3,7 @@ actuality|s=actualities
 apostatize|3=apostatizes|p=apostatized|d=apostatized|i=apostatizing
 aspirant|s=aspirants
 bikini|s=bikinis
+blast-furnace|s=blast-furnaces
 blowpipe|s=blowpipes
 bonbon|s=bonbons
 breath|s=breaths
@@ -40,6 +41,7 @@ protectorate|s=protectorates
 re-encounter|s=re-encounters|3=re-encounters|i=re-encountering
 removed|p=removed|d=removed
 rockfall|s=rockfalls
+servomechanism|s=servomechanisms
 slip-road|s=slip-roads
 starr|s=starrs
 subliminal|s=subliminals

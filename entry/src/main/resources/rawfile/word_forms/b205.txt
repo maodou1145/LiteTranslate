@@ -22,6 +22,7 @@ rhetorical|s=rhetoricals
 riyal|s=riyals
 shooing|i=shooing
 sic|3=sics|p=sicked|d=sicked|i=sicking
+smelling-salt|s=smelling-salts
 suppo|s=suppos
 throwback|s=throwbacks
 trance|s=trances|3=trances|p=tranced|d=tranced|i=trancing

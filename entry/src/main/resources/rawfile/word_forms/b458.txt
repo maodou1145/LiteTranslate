@@ -35,4 +35,5 @@ tidy|s=tidies|3=tidies|p=tidied|d=tidied|i=tidying|r=tidier|t=tidiest
 torre|s=torres
 trackball|s=trackballs
 untrustworthy|s=untrustworthies
+vice-chairman|s=vice-chairmen
 wall|s=walls|3=walls|p=walled|d=walled|i=walling

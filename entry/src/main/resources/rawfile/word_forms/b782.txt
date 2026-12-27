@@ -5,6 +5,7 @@ barnstorm|3=barnstorms|p=barnstormed|d=barnstormed|i=barnstorming
 begetter|s=begetters
 carb|s=carbs|3=carbs
 carbene|s=carbenes
+crossopterygii|s=crossopterygii
 disarm|3=disarms|p=disarmed|d=disarmed|i=disarming
 dryad|s=dryads
 effectuate|3=effectuates|p=effectuated|d=effectuated|i=effectuating
@@ -31,6 +32,7 @@ ravel|3=ravels|p=ravelled|d=ravelled|i=ravelling
 rimini|s=rimini
 rumbling|s=rumblings|i=rumbling
 screwing|i=screwing
+self-assessment|s=self-assessments
 spice|s=spices|3=spices|p=spiced|d=spiced|i=spicing
 spook|s=spooks|3=spooks|p=spooked|d=spooked|i=spooking
 s-shape|s=s-shapes

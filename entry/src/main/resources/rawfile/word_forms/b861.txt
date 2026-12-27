@@ -30,6 +30,7 @@ renoir|s=renoirs
 skull|s=skulls
 subnet|s=subnets
 tantalise|s=tantalises|3=tantalises|p=tantalised|d=tantalised|i=tantalising
+teensy-weensy|t=teensy-weensiest
 terrorised|p=terrorised|d=terrorised
 theorised|d=theorised
 underlying|i=underlying

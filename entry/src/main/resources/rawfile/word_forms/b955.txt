@@ -17,10 +17,12 @@ mead|s=meads
 mechatronic|s=mechatronics
 negotiating|i=negotiating
 niff|p=niffed
+non-executive|s=non-executives
 opt-out|s=opt-outs
 ousting|i=ousting
 overcooked|p=overcooked|d=overcooked
 plesiosaur|s=plesiosaurs
+radiocommunication|s=radiocommunications
 sensibility|s=sensibilities
 spec|s=specs
 staffroom|s=staffrooms

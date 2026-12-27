@@ -6,6 +6,7 @@ clerkship|s=clerkships
 currency|s=currencies
 dislodge|3=dislodges|p=dislodged|d=dislodged|i=dislodging
 drop-down|s=drop-downs
+electrochemist|s=electrochemists
 escaper|s=escapers
 fit|s=fits|3=fits|p=fitted|d=fitted|i=fitting|r=fitter|t=fittest
 groan|s=groans|3=groans|p=groaned|d=groaned|i=groaning
@@ -18,6 +19,7 @@ lights-out|s=lights-out
 lugworm|s=lugworms
 nonconformist|s=nonconformists
 padding|s=paddings|i=padding
+pancreatectomy|s=pancreatectomies
 parsed|d=parsed
 pass|s=passes|3=passes|p=passed|d=passed|i=passing
 pipe-smoker|s=pipe-smokers

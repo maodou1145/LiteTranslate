@@ -19,6 +19,7 @@ hawthorn|s=hawthorns
 housecleaning|s=housecleanings|i=housecleaning
 inference|s=inferences|i=inferencing
 lancet|s=lancets
+letter-writer|s=letter-writers
 mede|s=medes|3=medes
 mount|s=mounts|3=mounts|p=mounted|d=mounted|i=mounting
 mulching|i=mulching

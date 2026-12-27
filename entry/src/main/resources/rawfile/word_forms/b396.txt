@@ -12,11 +12,13 @@ frightener|s=frighteners
 iodophor|s=iodophors
 lasting|i=lasting
 laval|s=lavals
+luncheon-party|s=luncheon-parties
 mission|s=missions
 needling|i=needling
 overproduce|3=overproduces|p=overproduced|d=overproduced|i=overproducing
 paper|s=papers|3=papers|p=papered|d=papered|i=papering
 pie|s=pies
+playing-field|s=playing-fields
 prospect|s=prospects|3=prospects|p=prospected|d=prospected|i=prospecting
 quotation|s=quotations
 reflectance|s=reflectances

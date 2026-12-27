@@ -26,6 +26,7 @@ lifeguard|s=lifeguards|i=lifeguarding
 loci|s=loci
 mounting|s=mountings|i=mounting
 naaw|s=naaws
+nucleoprotein|s=nucleoproteins
 position|s=positions|3=positions|p=positioned|d=positioned|i=positioning
 proponent|s=proponents
 replicate|3=replicates|p=replicated|d=replicated|i=replicating
@@ -36,6 +37,7 @@ soft-ball|s=soft-balls
 tankard|s=tankards
 tortoise|s=tortoises|p=tortoised|i=tortoising
 tumble-dryer|s=tumble-dryers
+unacceptability|s=unacceptabilities
 unruly|r=unrulier
 westerly|s=westerlies
 whale|s=whales|3=whales|p=whaled|d=whaled|i=whaling

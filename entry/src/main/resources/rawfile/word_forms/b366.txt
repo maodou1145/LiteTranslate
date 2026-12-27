@@ -15,6 +15,7 @@ domination|s=dominations
 dumping|i=dumping
 hygienist|s=hygienists
 igloo|s=igloos
+income-earner|s=income-earners
 isobar|s=isobars
 jebel|s=jebels
 ky|r=kier

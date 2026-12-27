@@ -1,9 +1,11 @@
 arty|t=artiest
 ash|s=ashes
+back-projection|s=back-projections
 basophil|s=basophils
 calligraphy|s=calligraphies
 came|s=cames|3=cames
 coal-heaver|s=coal-heavers
+courts-martial|s=courts-martial
 crossfire|s=crossfires
 dated|p=dated|d=dated
 deadman|s=deadmen
@@ -25,9 +27,12 @@ pigeonhole|s=pigeonholes|3=pigeonholes|p=pigeonholed|d=pigeonholed|i=pigeonholin
 precinct|s=precincts|d=precincted
 quinta|s=quintas
 recollected|p=recollected
+restauratrice|3=restauratrices
+self-interest|s=self-interests
 skateboarding|i=skateboarding
 stepparent|s=stepparents
 stipulation|s=stipulations
+storm-trooper|s=storm-troopers
 totalitarian|s=totalitarians
 trifid|s=trifids
 tweaking|i=tweaking

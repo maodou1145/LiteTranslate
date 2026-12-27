@@ -9,6 +9,7 @@ con|s=cons|3=cons|p=conned|d=conned|i=conning
 correlation|s=correlations
 daylength|s=daylengths
 deacon|s=deacons
+decontextualize|p=decontextualized|d=decontextualized
 embezzlement|s=embezzlements
 esp|s=esps
 housemaster|s=housemasters
@@ -31,6 +32,7 @@ rajah|s=rajahs
 roof-tile|s=roof-tiles
 sea-anemone|s=sea-anemones
 seducing|i=seducing
+self-inductance|s=self-inductances
 soldier|s=soldiers|3=soldiers|p=soldiered|d=soldiered|i=soldiering
 stabbing|s=stabbings|i=stabbing
 under-tenant|s=under-tenants

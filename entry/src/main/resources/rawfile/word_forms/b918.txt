@@ -7,6 +7,7 @@ barbell|s=barbells
 benny|s=bennies
 betoken|3=betokens|p=betokened|d=betokened|i=betokening
 caulk|3=caulks|p=caulked|d=caulked|i=caulking
+chairpersonship|s=chairpersonships
 clubhead|s=clubheads
 country|s=countries
 crowned|p=crowned|d=crowned

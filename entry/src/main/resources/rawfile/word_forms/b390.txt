@@ -20,6 +20,7 @@ music-box|s=music-boxes
 neo-freudian|s=neo-freudians
 neurite|s=neurites
 overstrike|s=overstrikes|i=overstriking
+particularise|p=particularised|d=particularised|i=particularising
 pervading|i=pervading
 pouring|i=pouring
 precede|3=precedes|p=preceded|d=preceded|i=preceding

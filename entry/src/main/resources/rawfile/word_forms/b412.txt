@@ -14,6 +14,7 @@ flyway|s=flyways
 guide-post|s=guide-posts
 hangout|s=hangouts
 hypothesis|s=hypotheses
+income-beneficiary|s=income-beneficiaries
 islamist|s=islamists
 ligated|p=ligated
 lipped|d=lipped
@@ -37,6 +38,7 @@ soundtrack|s=soundtracks|i=soundtracking
 sox|s=sox|p=soxed
 stuck|p=stuck|d=stuck
 sway|s=sways|3=sways|p=swayed|d=swayed|i=swaying
+telegraph-pole|s=telegraph-poles
 test-piece|s=test-pieces
 thai|s=thai
 twaite|s=twaites

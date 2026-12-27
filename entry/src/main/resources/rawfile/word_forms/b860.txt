@@ -4,6 +4,7 @@ catalanist|s=catalanists
 christy|s=christies
 cichlid|s=cichlids
 cordoned|p=cordoned
+cotransfection|s=cotransfections
 curie|s=curies
 degreasant|s=degreasants
 encash|d=encashed|i=encashing

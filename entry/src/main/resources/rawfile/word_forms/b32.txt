@@ -29,6 +29,7 @@ purveyor|s=purveyors
 pyrenean|s=pyreneans
 reconvert|3=reconverts|p=reconverted|d=reconverted|i=reconverting
 respectable|s=respectables
+revolutionnaire|s=revolutionnaires
 rockett|s=rocketts
 roil|s=roils|3=roils|p=roiled|d=roiled|i=roiling
 scorer|s=scorers

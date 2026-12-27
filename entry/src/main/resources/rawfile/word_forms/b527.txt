@@ -5,6 +5,7 @@ attaint|3=attaints|p=attainted|d=attainted|i=attainting
 banish|3=banishes|p=banished|d=banished|i=banishing
 blockaded|p=blockaded
 chickadee|s=chickadees
+chocolate-box|s=chocolate-boxes
 chuffed|d=chuffed
 decimation|s=decimations
 disport|3=disports|p=disported|d=disported|i=disporting
@@ -13,6 +14,7 @@ exile|s=exiles|3=exiles|p=exiled|d=exiled|i=exiling
 foxhole|s=foxholes
 fragrance|s=fragrances|p=fragranced|d=fragranced
 franc-tireur|s=franc-tireurs
+gleichschaltung|d=gleichschaltung
 gluon|s=gluons
 hushabye|s=hushabyes
 ignoring|i=ignoring
@@ -22,6 +24,7 @@ inflict|3=inflicts|p=inflicted|d=inflicted|i=inflicting
 insult|s=insults|3=insults|p=insulted|d=insulted|i=insulting
 iodinate|d=iodinated
 kark|s=karks
+kilowatt-hour|s=kilowatt-hours
 lengthen|3=lengthens|p=lengthened|d=lengthened|i=lengthening
 libido|s=libidos
 mandrel|s=mandrels

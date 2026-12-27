@@ -2,6 +2,7 @@ ascetic|s=ascetics
 bartle|i=bartling
 bewilder|s=bewilders|3=bewilders|p=bewildered|d=bewildered|i=bewildering
 big-shot|s=big-shots
+catherine-wheel|s=catherine-wheels
 constructor|s=constructors
 conveying|i=conveying
 cowherd|s=cowherds|i=cowherding

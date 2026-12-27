@@ -21,6 +21,7 @@ liar|s=liars
 likeness|s=likenesses
 mercurial|s=mercurials
 movable|s=movables|3=movables
+multinucleated|p=multinucleated
 norwegian|s=norwegians
 perceptron|s=perceptrons
 personality|s=personalities

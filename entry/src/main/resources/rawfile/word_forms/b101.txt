@@ -18,6 +18,7 @@ deduction|s=deductions
 developing|i=developing
 diaspora|s=diasporas
 diffract|3=diffracts|p=diffracted|d=diffracted|i=diffracting
+direction-finder|s=direction-finders
 engorged|p=engorged|d=engorged
 gambling|i=gambling
 guanine|s=guanines
@@ -28,7 +29,9 @@ modernization|s=modernizations
 nerine|s=nerines
 oppressor|s=oppressors
 peony|s=peonies
+point-to-point|s=point-to-points
 powerhead|s=powerheads
+psychoanalysed|d=psychoanalysed
 rickets|s=rickets
 scrivener|s=scriveners
 scull|3=sculls|p=sculled|d=sculled|i=sculling

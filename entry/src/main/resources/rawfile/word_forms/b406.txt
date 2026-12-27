@@ -6,6 +6,7 @@ blackcurrant|s=blackcurrants
 brink|s=brinks
 clenched|p=clenched|d=clenched
 clipboard|s=clipboards
+conceptualizer|s=conceptualizers
 conker|s=conkers|i=conkering
 convair|s=convairs
 crested|p=crested
@@ -26,6 +27,7 @@ planer|s=planers
 pocket|s=pockets|3=pockets|p=pocketed|d=pocketed|i=pocketing
 presidium|s=presidiums
 protestation|s=protestations
+puppet-master|s=puppet-masters
 raptor|s=raptors
 read|3=reads|p=read|d=read|i=reading
 recognized|p=recognized|d=recognized

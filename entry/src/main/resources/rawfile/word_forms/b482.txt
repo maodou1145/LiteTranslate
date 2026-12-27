@@ -1,6 +1,7 @@
 abolishing|i=abolishing
 alleged|p=alleged|d=alleged
 beachball|s=beachballs
+behaviouralist|s=behaviouralists
 bronchodilator|s=bronchodilators
 cavalcade|s=cavalcades
 chirp|s=chirps|3=chirps|p=chirped|d=chirped|i=chirping
@@ -20,6 +21,8 @@ goudy|s=goudys
 governance|s=governances
 hohenzollern|s=hohenzollerns
 knife-edge|s=knife-edges
+liberal-democrat|s=liberal-democrats
+monumentalize|3=monumentalizes|p=monumentalized|d=monumentalized|i=monumentalizing
 nelly|s=nellies
 obscenity|s=obscenities
 orfe|s=orfes

@@ -1,10 +1,12 @@
 adversary|s=adversaries
 aeolian|s=aeolians
 ama|s=amas
+anaesthetized|d=anaesthetized
 andante|s=andantes
 andesite|s=andesites
 awareness|s=awarenesses
 baffling|i=baffling
+blood-product|s=blood-products
 bob|s=bobs|3=bobs|p=bobbed|d=bobbed|i=bobbing
 buddhist|s=buddhists
 caliente|s=calientes

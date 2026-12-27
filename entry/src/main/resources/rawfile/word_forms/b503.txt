@@ -39,5 +39,6 @@ shortfall|s=shortfalls
 soup|s=soups|3=soups|p=souped|d=souped|i=souping
 torn|d=torn
 trouble|s=troubles|3=troubles|p=troubled|d=troubled|i=troubling
+ultra-leftist|s=ultra-leftists
 windbreak|s=windbreaks
 wraith|s=wraiths

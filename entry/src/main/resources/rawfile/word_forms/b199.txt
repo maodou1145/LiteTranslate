@@ -24,11 +24,13 @@ handstand|s=handstands
 heavy|s=heavies|r=heavier|t=heaviest
 holl|i=holling
 hotshot|s=hotshots
+immunocompromise|d=immunocompromised
 infuriate|3=infuriates|p=infuriated|d=infuriated|i=infuriating
 millionaire|s=millionaires
 mouth|s=mouths|3=mouths|p=mouthed|d=mouthed|i=mouthing
 nuff|i=nuffing
 pby|s=pbys
+pooling-of-interest|s=pooling-of-interests
 roisterer|s=roisterers
 sabbath|s=sabbaths
 scratch-mark|s=scratch-marks
@@ -38,3 +40,4 @@ slimeball|s=slimeballs
 tabernacle|s=tabernacles
 taken|d=taken
 tolling|i=tolling
+trouser-press|s=trouser-presses

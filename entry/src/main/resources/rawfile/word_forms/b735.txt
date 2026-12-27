@@ -30,10 +30,12 @@ orb|s=orbs|3=orbs|p=orbed|d=orbed|i=orbing
 osteopath|s=osteopaths
 preset|3=presets|d=preset|i=presetting
 priori|s=priori
+radiotherapist|s=radiotherapists
 scooped|p=scooped|d=scooped
 selfridge|s=selfridges
 spastic|s=spastics
 storehouse|s=storehouses
+three-pointer|s=three-pointers
 tie-off|s=tie-offs
 trophozoite|s=trophozoites
 wheal|s=wheals

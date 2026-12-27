@@ -10,6 +10,7 @@ foxhunt|s=foxhunts|3=foxhunts|p=foxhunted|d=foxhunted|i=foxhunting
 gi|s=gis
 hearth|s=hearths
 horrid|s=horrids
+hyperpolarized|p=hyperpolarized
 hypothec|s=hypothecs
 ice-block|s=ice-blocks
 imagery|s=imageries
@@ -25,6 +26,7 @@ neurochemist|s=neurochemists
 ordinary|s=ordinaries
 peacenik|s=peaceniks
 pen-pal|s=pen-pals
+picture-house|s=picture-houses
 quest|s=quests|3=quests|p=quested|d=quested|i=questing
 reassign|3=reassigns|p=reassigned|d=reassigned|i=reassigning
 resupply|p=resupplied|d=resupplied|i=resupplying
@@ -33,6 +35,7 @@ root|s=roots|3=roots|p=rooted|d=rooted|i=rooting
 speech|s=speeches
 strainer|s=strainers
 thwarting|i=thwarting
+triple-tongue|3=triple-tongues|p=triple-tongued|d=triple-tongued|i=triple-tonguing
 twirling|i=twirling
 urbanized|d=urbanized
 voyeur|s=voyeurs

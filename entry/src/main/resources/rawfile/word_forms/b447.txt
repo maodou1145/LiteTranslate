@@ -26,6 +26,7 @@ quart|s=quarts
 recolour|p=recoloured|d=recoloured
 relocated|d=relocated
 resubmission|s=resubmissions
+right-to-lifer|s=right-to-lifers
 rothwell|s=rothwells|3=rothwells
 running|s=runnings|i=running
 safe-breaker|s=safe-breakers

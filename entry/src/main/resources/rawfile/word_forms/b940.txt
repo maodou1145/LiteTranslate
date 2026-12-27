@@ -13,6 +13,7 @@ foil|s=foils|3=foils|p=foiled|d=foiled|i=foiling
 hutch|s=hutches|3=hutches|p=hutched
 journee|s=journees
 labour-force|s=labour-forces
+meeting-place|s=meeting-places
 mustering|s=musterings
 nubbin|s=nubbins
 persona|s=personas
@@ -29,6 +30,7 @@ squash-court|s=squash-courts
 swing-door|s=swing-doors
 talking-shop|s=talking-shops
 tay|p=taid
+truth-predicate|s=truth-predicates
 ultra|s=ultras
 underrated|d=underrated
 vice-gerent|s=vice-gerents

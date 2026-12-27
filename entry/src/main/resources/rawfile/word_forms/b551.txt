@@ -7,7 +7,9 @@ craftsman|s=craftsmen
 decentralise|p=decentralised|d=decentralised|i=decentralising
 destroyer|s=destroyers
 detrain|3=detrains|p=detrained|d=detrained|i=detraining
+double-decker|s=double-deckers
 drib|s=dribs
+glycosaminoglycan|s=glycosaminoglycans
 harelip|s=harelips
 hustle|s=hustles|3=hustles|p=hustled|d=hustled|i=hustling
 hyena|s=hyenas
@@ -16,13 +18,16 @@ infraction|s=infractions
 jacaranda|s=jacarandas
 lfa|s=lfas
 linker|s=linkers
+lipopolysaccharide|s=lipopolysaccharides
 magma|s=magmas
 magnetron|s=magnetrons
 materiality|s=materialities
 megadeth|3=megadeth
+megakaryocyte|s=megakaryocytes
 missal|s=missals
 moulting|i=moulting
 old|s=olds|r=older|t=oldest
+over-stressed|d=over-stressed
 panini|s=panini
 pleasing|i=pleasing
 poach|3=poaches|p=poached|d=poached|i=poaching

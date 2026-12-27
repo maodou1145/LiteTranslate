@@ -24,8 +24,10 @@ hanger|s=hangers
 headgroup|s=headgroups
 intermixed|d=intermixed
 levina|s=levinas
+loss-adjuster|s=loss-adjusters
 luka|s=lukas
 lyse|p=lysed|d=lysed|i=lysing
+minisupercomputer|s=minisupercomputers
 notturno|s=notturnos
 objurgate|3=objurgates|p=objurgated|d=objurgated|i=objurgating
 odham|s=odhams
@@ -45,6 +47,7 @@ soundcard|s=soundcards
 stoned|p=stoned|d=stoned
 stooge|s=stooges|3=stooges|p=stooged|d=stooged|i=stooging
 testimonial|s=testimonials
+tetrahydrocannabinol|s=tetrahydrocannabinols
 tit|s=tits
 tobia|s=tobias
 unblinking|i=unblinking

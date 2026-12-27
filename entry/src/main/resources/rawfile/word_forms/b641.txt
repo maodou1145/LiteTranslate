@@ -10,6 +10,7 @@ civilize|3=civilizes|p=civilized|d=civilized|i=civilizing
 commutator|s=commutators
 flense|3=flenses|p=flensed|d=flensed|i=flensing
 foreordain|3=foreordains|p=foreordained|d=foreordained|i=foreordaining
+foster-parent|s=foster-parents
 glucosidase|3=glucosidases
 graze|s=grazes|3=grazes|p=grazed|d=grazed|i=grazing
 hardener|s=hardeners
@@ -19,6 +20,7 @@ intensify|3=intensifies|p=intensified|d=intensified|i=intensifying
 jump-off|s=jump-offs
 kava|s=kavas
 laugh|s=laughs|3=laughs|p=laughed|d=laughed|i=laughing
+light-coloured|p=light-coloured
 millisecond|s=milliseconds
 mutilated|p=mutilated|d=mutilated
 pacemake|i=pacemaking

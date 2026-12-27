@@ -1,5 +1,6 @@
 biquaternion|s=biquaternions
 brailler|s=braillers
+cross-section|s=cross-sections
 decant|3=decants|p=decanted|d=decanted|i=decanting
 diffusionist|s=diffusionists
 enlistment|s=enlistments

@@ -38,7 +38,7 @@ resleeve|i=resleeving
 salomon|s=salomons
 sanitized|p=sanitized
 sarcomere|s=sarcomeres
-schoolfellow|s=schoolfellows
+school-fellow|s=school-fellows
 scuffling|s=scufflings|i=scuffling
 snipper|s=snippers
 tailgate|s=tailgates|3=tailgates|p=tailgated|d=tailgated|i=tailgating

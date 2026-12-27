@@ -1,8 +1,11 @@
 aberrance|s=aberrances
 activate|3=activates|p=activated|d=activated|i=activating
+auto-suggestion|s=auto-suggestions
 back-pedal|s=back-pedals
+balance-of-payment|s=balance-of-payments
 bason|s=basons
 bedew|3=bedews|p=bedewed|d=bedewed|i=bedewing
+better-looking|r=better-looking
 blanked|d=blanked
 cerement|s=cerements
 clientele|s=clienteles
@@ -22,8 +25,10 @@ homy|s=homies
 inkjet|s=inkjets
 iwa|s=iwas
 levator|s=levators
+magnetostatic|s=magnetostatics
 mini-mill|s=mini-mills
 mourning|s=mournings|i=mourning
+over-dramatize|3=over-dramatizes|i=over-dramatizing
 pearly|t=pearliest
 recession|s=recessions
 respecter|s=respecters

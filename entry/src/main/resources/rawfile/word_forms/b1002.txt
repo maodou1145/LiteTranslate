@@ -5,6 +5,7 @@ congealed|p=congealed
 contributing|i=contributing
 demoralized|p=demoralized
 disgrace|s=disgraces|3=disgraces|p=disgraced|d=disgraced|i=disgracing
+dividing-line|s=dividing-lines
 dumpling|s=dumplings
 embrittle|3=embrittles|p=embrittled|d=embrittled|i=embrittling
 enfant|s=enfants

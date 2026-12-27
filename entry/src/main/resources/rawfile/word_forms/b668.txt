@@ -4,6 +4,7 @@ booke|s=bookes
 bouncy|r=bouncier
 creditor|s=creditors
 dicentra|s=dicentras
+diesel-engine|s=diesel-engines
 dinner-table|s=dinner-tables
 discriminator|s=discriminators
 draped|p=draped|d=draped
@@ -26,6 +27,7 @@ moneylender|s=moneylenders
 morphology|s=morphologies
 owning|i=owning
 phoenician|s=phoenicians
+polynucleotide|s=polynucleotides
 proclaimer|s=proclaimers
 puzzlement|s=puzzlements
 recurve|3=recurves|p=recurved|d=recurved|i=recurving

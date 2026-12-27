@@ -38,6 +38,7 @@ poison|s=poisons|3=poisons|p=poisoned|d=poisoned|i=poisoning
 potful|s=potfuls
 prickle|s=prickles|3=prickles|p=prickled|d=prickled|i=prickling
 re-let|d=re-let|i=re-letting
+self-indulgence|s=self-indulgences
 skivvy|s=skivvies|i=skivvying
 smile|s=smiles|3=smiles|p=smiled|d=smiled|i=smiling
 specimen|s=specimens

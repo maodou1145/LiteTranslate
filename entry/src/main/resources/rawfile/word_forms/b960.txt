@@ -7,6 +7,8 @@ categorise|3=categorises|p=categorised|d=categorised|i=categorising
 counterclaim|s=counterclaims|3=counterclaims|p=counterclaimed|d=counterclaimed|i=counterclaiming
 couple|s=couples|3=couples|p=coupled|d=coupled|i=coupling
 dextral|s=dextrals
+diabetologist|s=diabetologists
+dinner-jacket|s=dinner-jackets
 dope|s=dopes|3=dopes|p=doped|d=doped|i=doping
 dropped|p=dropped|d=dropped
 duplex|s=duplexes|p=duplexed|i=duplexing
@@ -22,6 +24,7 @@ letch|s=letches|i=letching
 lilo|s=lilos
 low-latitude|s=low-latitudes
 martian|s=martians
+marxist-leninist|s=marxist-leninists
 merchandising|i=merchandising
 merci|s=merci
 monopolist|s=monopolists

@@ -2,8 +2,10 @@ acylate|i=acylating
 bishop|s=bishops
 canned|p=canned|d=canned
 carder|s=carders
+collateralize|3=collateralizes|p=collateralized|d=collateralized|i=collateralizing
 dalesman|s=dalesmen
 daman|s=damen
+decentralizing|i=decentralizing
 dominator|s=dominators
 faker|s=fakers
 fastening|s=fastenings|i=fastening
@@ -24,6 +26,7 @@ reword|3=rewords|p=reworded|d=reworded|i=rewording
 seagull|s=seagulls|3=seagulls
 seating|s=seatings|i=seating
 self-seed|s=self-seeds
+semi-submersible|s=semi-submersibles
 soggy|t=soggiest
 suitcase|s=suitcases
 supertitle|s=supertitles

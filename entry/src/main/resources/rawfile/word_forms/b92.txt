@@ -25,6 +25,7 @@ lilly|s=lillies
 mogul|s=moguls
 podium|s=podiums
 potentate|s=potentates
+preformationist|s=preformationists
 reopened|p=reopened
 reposition|3=repositions|p=repositioned|d=repositioned|i=repositioning
 saluted|p=saluted

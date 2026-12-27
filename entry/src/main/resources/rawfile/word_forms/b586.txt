@@ -26,3 +26,4 @@ sundew|s=sundews
 teasel|s=teasels|3=teasels
 tonne|s=tonnes
 towaway|s=towaways
+zero-crossing|s=zero-crossings

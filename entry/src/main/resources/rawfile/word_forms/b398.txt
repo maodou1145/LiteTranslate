@@ -7,6 +7,8 @@ chemise|s=chemises|3=chemises
 combo|s=combos
 divorced|p=divorced|d=divorced
 dotty|r=dottier
+double-standard|s=double-standards
+electron-shell|s=electron-shells
 embrown|3=embrowns|p=embrowned|d=embrowned|i=embrowning
 employ|3=employs|p=employed|d=employed|i=employing
 equipment|s=equipments

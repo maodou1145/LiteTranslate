@@ -2,6 +2,7 @@ anti-human|s=anti-humen
 arene|s=arenes
 ayatollah|s=ayatollahs
 constraining|i=constraining
+cross-reference|s=cross-references|3=cross-references|p=cross-referenced|d=cross-referenced|i=cross-referencing
 disembed|p=disembedded|d=disembedded
 divided|p=divided|d=divided
 falaise|s=falaises|3=falaises
@@ -28,11 +29,13 @@ secretaire|s=secretaires
 shadowland|s=shadowlands
 skirl|s=skirls|3=skirls|p=skirled|d=skirled|i=skirling
 subscript|s=subscripts
+sub-underwriter|s=sub-underwriters
 tankbuster|s=tankbusters
 taught|p=taught|d=taught
 tax-rate|s=tax-rates
 troubadour|s=troubadours
 tunesmith|s=tunesmiths
 unbutton|s=unbuttons|3=unbuttons|p=unbuttoned|d=unbuttoned|i=unbuttoning
+vice-president|s=vice-presidents
 viewfinder|s=viewfinders
 yd|s=yds

@@ -29,6 +29,7 @@ miscount|3=miscounts|p=miscounted|d=miscounted|i=miscounting
 mortify|3=mortifies|p=mortified|d=mortified|i=mortifying
 peruvian|s=peruvians
 powdered|d=powdered
+problem-solution|s=problem-solutions
 scientist|s=scientists
 tavern|s=taverns
 thegn|s=thegns

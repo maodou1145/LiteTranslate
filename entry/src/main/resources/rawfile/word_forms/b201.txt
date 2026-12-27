@@ -11,6 +11,7 @@ fo|s=fos|t=foest
 heye|s=heyes
 intermarry|3=intermarries|p=intermarried|d=intermarried|i=intermarrying
 intermesh|s=intermeshes|3=intermeshes|p=intermeshed|d=intermeshed|i=intermeshing
+joint-venture|s=joint-ventures
 lull|s=lulls|3=lulls|p=lulled|d=lulled|i=lulling
 meteorologist|s=meteorologists
 mindfuck|i=mindfucking

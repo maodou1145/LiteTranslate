@@ -33,6 +33,7 @@ sub-process|s=sub-processes
 substantiate|3=substantiates|p=substantiated|d=substantiated|i=substantiating
 tapered|p=tapered
 tent-pole|s=tent-poles
+tintinnabulation|s=tintinnabulations
 trackman|s=trackmen
 underside|s=undersides
 ureilite|s=ureilites

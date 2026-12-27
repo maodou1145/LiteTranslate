@@ -1,3 +1,4 @@
+accidentalist|s=accidentalists
 airman|s=airmen
 appreciator|s=appreciators
 arsenical|s=arsenicals
@@ -5,6 +6,7 @@ biscuit-tin|s=biscuit-tins
 bunkhouse|s=bunkhouses
 can|s=cans|3=can|p=could
 cloak|s=cloaks|3=cloaks|p=cloaked|d=cloaked|i=cloaking
+competitive-strength|s=competitive-strengths
 contig|s=contigs
 deferment|s=deferments
 dogma|s=dogmas
@@ -15,6 +17,7 @@ excavation|s=excavations
 fermented|p=fermented
 frankfurter|s=frankfurters
 go-go|3=go-gos
+helter-skelter|s=helter-skelters
 imt|s=imts
 inher|p=inhered|i=inhering
 larrup|3=larrups|p=larruped|d=larruped|i=larruping

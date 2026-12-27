@@ -6,6 +6,7 @@ basalt|s=basalts
 bichir|s=bichirs
 calver|s=calvers
 chiselled|p=chiselled
+controversialist|s=controversialists
 contuse|3=contuses|p=contused|d=contused|i=contusing
 coppen|3=coppens
 cruet|s=cruets
@@ -27,6 +28,7 @@ masochist|s=masochists
 misdiagnose|p=misdiagnosed|d=misdiagnosed
 moorfield|s=moorfields
 nightshade|s=nightshades
+over-achiever|s=over-achievers
 paisleyite|s=paisleyites
 papaw|s=papaws
 porphyry|s=porphyries

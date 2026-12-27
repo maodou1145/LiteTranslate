@@ -2,6 +2,7 @@ advertise|3=advertises|p=advertised|d=advertised|i=advertising
 ah|s=ahs
 allure|3=allures|p=allured|d=allured|i=alluring
 bunco|s=buncos|3=buncos|p=buncoed|d=buncoed|i=buncoing
+charlestonian|s=charlestonians
 clusterer|s=clusterers
 compete|3=competes|p=competed|d=competed|i=competing
 congery|s=congeries

@@ -24,6 +24,7 @@ jo|t=joest
 komsomol|s=komsomols
 lobefin|s=lobefins
 metalworker|s=metalworkers
+misdescription|s=misdescriptions
 photo-finish|s=photo-finishes
 polytheist|s=polytheists
 propagule|s=propagules

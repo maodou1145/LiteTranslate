@@ -10,6 +10,7 @@ cotopaxi|s=cotopaxi
 emigration|s=emigrations
 ensemble|s=ensembles
 floorshow|s=floorshows
+football-pool|s=football-pools
 groin|s=groins|3=groins|p=groined|d=groined|i=groining
 halling|i=halling
 hq|s=hqs
@@ -17,6 +18,7 @@ jollity|s=jollities
 landscaped|d=landscaped
 leader|s=leaders
 make-up|s=make-ups
+monumentalise|i=monumentalising
 newlywed|s=newlyweds
 ostler|s=ostlers
 outclassed|p=outclassed|d=outclassed
@@ -35,6 +37,7 @@ snail|s=snails
 steelworker|s=steelworkers
 stented|d=stented
 submitter|s=submitters
+subordinating|i=subordinating
 toehold|s=toeholds
 tutor-group|s=tutor-groups
 unyoke|3=unyokes|p=unyoked|d=unyoked|i=unyoking

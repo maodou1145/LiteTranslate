@@ -30,7 +30,9 @@ mbo|s=mbos
 mechanized|p=mechanized
 metabolize|3=metabolizes|p=metabolized|d=metabolized|i=metabolizing
 monarda|s=monardas
+mother-in-law|s=mother-in-laws
 nitrogen|s=nitrogens
+non-conservative|s=non-conservatives
 nymph|s=nymphs
 patenting|i=patenting
 pedal|s=pedals|3=pedals|p=pedalled|d=pedalled|i=pedalling

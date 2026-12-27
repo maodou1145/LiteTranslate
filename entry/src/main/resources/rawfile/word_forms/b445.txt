@@ -2,6 +2,7 @@ abound|3=abounds|p=abounded|d=abounded|i=abounding
 alzheimer|s=alzheimers
 ami|s=ami
 berl|i=berling
+bottle-opener|s=bottle-openers
 campaigner|s=campaigners
 carpathian|s=carpathians
 chum|s=chums|p=chummed|d=chummed

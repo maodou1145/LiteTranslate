@@ -4,11 +4,13 @@ caff|s=caffs
 composit|s=composits|d=composited|i=compositing
 craft-worker|s=craft-workers
 crystallize|3=crystallizes|p=crystallized|d=crystallized|i=crystallizing
+cutting-table|s=cutting-tables
 donkeyman|s=donkeymen
 etiquette|s=etiquettes
 europa|s=europas
 expend|3=expends|p=expended|d=expended|i=expending
 feed|s=feeds|3=feeds|p=fed|d=fed|i=feeding
+great-grandchildren|s=great-grandchildren
 hatchment|s=hatchments
 lifeboatman|s=lifeboatmen
 lush|s=lushes|r=lusher|t=lushest

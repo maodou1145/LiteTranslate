@@ -1,4 +1,5 @@
 alsike|s=alsikes
+anti-socialist|s=anti-socialists
 banneret|s=bannerets
 blurb|s=blurbs|p=blurbed|i=blurbing
 cameronian|s=cameronians
@@ -23,7 +24,9 @@ low-emission|s=low-emissions
 mosasaur|s=mosasaurs
 necrose|3=necroses|p=necrosed|d=necrosed|i=necrosing
 outlawry|s=outlawries
+penny-farthing|s=penny-farthings
 perfection|s=perfections
+phospholipase|s=phospholipases|3=phospholipases
 playfellow|s=playfellows
 preference|s=preferences
 prepacked|d=prepacked

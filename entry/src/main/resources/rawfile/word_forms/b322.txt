@@ -20,12 +20,14 @@ glomeruli|s=glomeruli
 harrying|i=harrying
 hide|s=hides|3=hides|p=hid|d=hidden|i=hiding
 industrialised|p=industrialised|d=industrialised
+intersegmental|s=intersegmentals
 localiser|s=localisers
 locomote|3=locomotes|p=locomoted|d=locomoted|i=locomoting
 megadeath|s=megadeaths
 mid-shot|s=mid-shots
 mimicking|i=mimicking
 misbehave|s=misbehaves|3=misbehaves|p=misbehaved|d=misbehaved|i=misbehaving
+monosaccharide|s=monosaccharides
 planeload|s=planeloads
 plasma|s=plasmas
 re-institute|p=re-instituted|d=re-instituted|i=re-instituting
@@ -33,5 +35,6 @@ squit|s=squits|d=squitted|i=squitting
 stewarding|i=stewarding
 strangle|s=strangles|3=strangles|p=strangled|d=strangled|i=strangling
 supersite|s=supersites
+tax-collector|s=tax-collectors
 warrior|s=warriors
 weave|s=weaves|3=weaves|p=wove|d=woven|i=weaving

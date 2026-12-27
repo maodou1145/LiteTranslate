@@ -46,5 +46,7 @@ superficiality|s=superficialities
 tester|s=testers
 threatening|i=threatening
 tiger|s=tigers
+trade-unionist|s=trade-unionists
 traveller|s=travellers
 unsurprising|i=unsurprising
+vice-presidency|s=vice-presidencies

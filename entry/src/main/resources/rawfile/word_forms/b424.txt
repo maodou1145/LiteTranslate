@@ -16,11 +16,13 @@ furled|p=furled
 gamble|s=gambles|3=gambles|p=gambled|d=gambled|i=gambling
 host|s=hosts|3=hosts|p=hosted|d=hosted|i=hosting
 hypermarket|s=hypermarkets
+indoctrinated|p=indoctrinated
 jinxed|p=jinxed
 limiter|s=limiters
 linking|s=linkings|i=linking
 mu|s=mus
 musgrove|s=musgroves
+non-perishable|s=non-perishables
 numbered|p=numbered|d=numbered
 overtired|p=overtired
 pomposity|s=pomposities

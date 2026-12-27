@@ -3,6 +3,7 @@ amaretti|s=amaretti
 bailiwick|s=bailiwicks
 britannica|s=britannicas
 casework|i=caseworking
+clapper-board|s=clapper-boards
 craton|s=cratons
 curbed|p=curbed
 default|s=defaults|3=defaults|p=defaulted|d=defaulted|i=defaulting
@@ -31,6 +32,8 @@ revamp|s=revamps|3=revamps|p=revamped|d=revamped|i=revamping
 rossetti|s=rossetti
 shady|r=shadier|t=shadiest
 slowing|s=slowings|i=slowing
+stage-direction|s=stage-directions
+suprasegmental|s=suprasegmentals
 varied|p=varied|d=varied
 virginity|s=virginities
 vouch|s=vouches|3=vouches|p=vouched|d=vouched|i=vouching

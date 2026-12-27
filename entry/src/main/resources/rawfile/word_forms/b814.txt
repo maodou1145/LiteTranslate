@@ -8,6 +8,7 @@ brooding|s=broodings|i=brooding
 catfish|s=catfishes
 cleated|p=cleated
 commended|p=commended|d=commended
+crossing-point|s=crossing-points
 cultivation|s=cultivations
 degraded|p=degraded|d=degraded
 demystify|3=demystifies|p=demystified|d=demystified|i=demystifying
@@ -36,12 +37,13 @@ roar|s=roars|3=roars|p=roared|d=roared|i=roaring
 sarson|s=sarsons
 singulare|s=singulares
 stillstand|s=stillstands
-subparagraph|s=subparagraphs
+sub-paragraph|s=sub-paragraphs
 surge|s=surges|3=surges|p=surged|d=surged|i=surging
 theologize|3=theologizes|p=theologized|d=theologized|i=theologizing
 tipi|s=tipi
 tribe|s=tribes
 u-bend|s=u-bends
+ultra-radical|s=ultra-radicals
 unmade|d=unmade
 unperson|s=unpersons
 vay|s=vays

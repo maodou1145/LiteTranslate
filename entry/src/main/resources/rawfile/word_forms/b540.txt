@@ -21,6 +21,7 @@ malt|s=malts|3=malts|p=malted|d=malted|i=malting
 massai|s=massai
 mushy|s=mushies
 overcook|3=overcooks|p=overcooked|d=overcooked|i=overcooking
+phosphorylated|p=phosphorylated
 pierced|p=pierced|d=pierced
 pirouetting|i=pirouetting
 poise|s=poises|3=poises|p=poised|d=poised|i=poising

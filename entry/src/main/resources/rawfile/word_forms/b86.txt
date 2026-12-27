@@ -22,6 +22,7 @@ kamba|s=kambas
 kauri|s=kauri
 manured|p=manured
 masterclass|s=masterclasses
+monocotyledon|s=monocotyledons
 naturopath|s=naturopaths
 old-maid|s=old-maids
 parenthesis|s=parentheses
@@ -41,4 +42,4 @@ telecaster|s=telecasters
 tennant|s=tennants
 tgi|s=tgi
 variegated|p=variegated|d=variegated
-winklepicker|s=winklepickers
+winkle-picker|s=winkle-pickers

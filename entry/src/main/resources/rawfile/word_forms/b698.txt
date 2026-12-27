@@ -12,8 +12,10 @@ ensconce|3=ensconces|p=ensconced|d=ensconced|i=ensconcing
 espresso|s=espressos
 ferrofluid|s=ferrofluids
 fetch|3=fetches|p=fetched|d=fetched|i=fetching
+fibrinopeptide|s=fibrinopeptides
 grappelli|s=grappelli
 hayman|s=haymans
+hydrofluorocarbon|s=hydrofluorocarbons
 inertia|s=inertias
 infilling|i=infilling
 insure|s=insures|3=insures|p=insured|d=insured|i=insuring

@@ -2,6 +2,7 @@ adjudicate|s=adjudicates|3=adjudicates|p=adjudicated|d=adjudicated|i=adjudicatin
 adlib|i=adlibbing
 admiration|s=admirations
 aqueduct|s=aqueducts|3=aqueducts
+asylum-seeker|s=asylum-seekers
 behold|3=beholds|p=beheld|d=beheld|i=beholding
 biopic|s=biopics
 boosted|p=boosted
@@ -13,6 +14,7 @@ christmas|s=christmases
 classicize|3=classicizes|p=classicized|d=classicized|i=classicizing
 collimate|3=collimates|p=collimated|d=collimated|i=collimating
 cormack|s=cormacks
+current-affair|s=current-affairs
 denominate|3=denominates|p=denominated|d=denominated|i=denominating
 deserter|s=deserters
 dever|s=devers|3=devers

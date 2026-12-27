@@ -8,6 +8,7 @@ chronicler|s=chroniclers
 co-heiress|s=co-heiresses
 coiling|i=coiling
 congruence|s=congruences
+counter-statement|s=counter-statements
 dabbling|s=dabblings|i=dabbling
 dowel|s=dowels|p=dowelled|d=dowelled
 embellish|3=embellishes|p=embellished|d=embellished|i=embellishing

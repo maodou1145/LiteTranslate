@@ -27,6 +27,7 @@ overfeeding|i=overfeeding
 panicle|s=panicles
 pentice|s=pentices
 precompile|i=precompiling
+progressivist|s=progressivists
 prolamin|s=prolamins
 qpo|s=qpos
 ring|s=rings|3=rings|p=rang|d=rung|i=ringing

@@ -1,3 +1,4 @@
+aerogenerator|s=aerogenerators
 as-level|s=as-levels
 attar|s=attars
 auxetophone|s=auxetophones
@@ -20,6 +21,7 @@ layaway|s=layaways
 literati|s=literati
 losing|i=losing
 merchantman|s=merchantmen
+microdeletion|s=microdeletions
 oor|s=oors
 outburst|s=outbursts
 overthrow|s=overthrows|3=overthrows|p=overthrew|d=overthrown|i=overthrowing
@@ -36,6 +38,7 @@ score|s=scores|3=scores|p=scored|d=scored|i=scoring
 shopgirl|s=shopgirls
 sociopath|s=sociopaths
 superhuman|s=superhumans
+time-interval|s=time-intervals
 town|s=towns
 ug|s=ugs|i=ugging|t=uggest
 vibration|s=vibrations

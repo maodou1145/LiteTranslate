@@ -7,6 +7,7 @@ blister|s=blisters|3=blisters|p=blistered|d=blistered|i=blistering
 boasting|i=boasting
 body-count|s=body-counts
 collectivization|s=collectivizations
+countertransport|3=countertransports
 crowd|s=crowds|3=crowds|p=crowded|d=crowded|i=crowding
 daywork|s=dayworks
 disinherit|3=disinherits|p=disinherited|d=disinherited|i=disinheriting
@@ -26,6 +27,7 @@ preponderate|s=preponderates|3=preponderates|p=preponderated|d=preponderated|i=p
 proteoglycan|s=proteoglycans
 realisation|s=realisations
 rivoli|s=rivoli
+scandal-sheet|s=scandal-sheets
 scheduled|d=scheduled
 scoundrel|s=scoundrels
 shushing|i=shushing

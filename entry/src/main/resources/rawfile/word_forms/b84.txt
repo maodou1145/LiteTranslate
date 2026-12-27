@@ -4,6 +4,7 @@ aggress|3=aggresses|p=aggressed|d=aggressed|i=aggressing
 blotch|s=blotches|3=blotches|p=blotched|d=blotched|i=blotching
 blundering|s=blunderings|i=blundering
 body-blow|s=body-blows
+boroughmonger|s=boroughmongers
 citing|i=citing
 consoling|i=consoling
 contemn|3=contemns|p=contemned|d=contemned|i=contemning

@@ -4,8 +4,10 @@ antipode|s=antipodes
 apex|s=apices
 apricot|s=apricots
 atmosphere|s=atmospheres
+autoradiograph|s=autoradiographs|p=autoradiographed|d=autoradiographed
 becalm|3=becalms|p=becalmed|d=becalmed|i=becalming
 cached|p=cached
+cigarette-card|s=cigarette-cards
 co-debtor|s=co-debtors
 collimated|p=collimated
 colorcast|3=colorcasts|p=colorcast|d=colorcast|i=colorcasting

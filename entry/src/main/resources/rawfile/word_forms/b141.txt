@@ -1,5 +1,6 @@
 aco|s=acos
 aerofoil|s=aerofoils
+anti-vivisectionist|s=anti-vivisectionists
 area|s=areas
 artemisia|s=artemisias
 besprinkle|3=besprinkles|p=besprinkled|d=besprinkled|i=besprinkling
@@ -34,6 +35,7 @@ splinter|s=splinters|3=splinters|p=splintered|d=splintered|i=splintering
 sterlet|s=sterlets
 stich|s=stiches|d=stiched
 strikebreak|i=strikebreaking
+tenant-farmer|s=tenant-farmers
 tipping|i=tipping
 tormenting|i=tormenting
 woe|s=woes

@@ -6,7 +6,9 @@ botty|s=botties
 caparison|s=caparisons|3=caparisons|p=caparisoned|d=caparisoned|i=caparisoning
 cavey|s=caveys
 droit|s=droits|3=droits
+electroretinogram|s=electroretinograms
 eraser|s=erasers
+feeding-point|s=feeding-points
 futurity|s=futurities
 gorget|s=gorgets
 hae|s=hae

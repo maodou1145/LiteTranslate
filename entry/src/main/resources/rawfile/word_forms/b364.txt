@@ -1,7 +1,9 @@
 archimede|3=archimedes
+arithmetician|s=arithmeticians
 audiotaped|p=audiotaped
 azimuth|s=azimuths
 baled|d=baled
+better-than-average|r=better-than-average
 catwoman|s=catwomen
 closed|p=closed|d=closed
 conceptualization|s=conceptualizations
@@ -39,6 +41,7 @@ snorting|s=snortings|i=snorting
 submerged|d=submerged
 tagged|p=tagged|d=tagged
 tally|s=tallies|3=tallies|p=tallied|d=tallied|i=tallying
+three-year-old|s=three-year-olds
 toscanini|s=toscanini
 transportation|s=transportations
 undergird|s=undergirds|3=undergirds|p=undergirded|d=undergirded|i=undergirding

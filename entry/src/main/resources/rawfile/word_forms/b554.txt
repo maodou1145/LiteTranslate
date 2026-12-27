@@ -31,6 +31,7 @@ pull-in|s=pull-ins
 pyocyanase|s=pyocyanases
 resented|p=resented|d=resented
 rouse|3=rouses|p=roused|d=roused|i=rousing
+self-congratulation|s=self-congratulations
 shelf|s=shelves
 sloth|s=sloths
 slovak|s=slovaks

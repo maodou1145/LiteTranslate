@@ -31,6 +31,7 @@ passage|s=passages
 pension|s=pensions|3=pensions|p=pensioned|d=pensioned|i=pensioning
 peronist|s=peronists
 plughole|s=plugholes
+printing-press|s=printing-presses
 processed|p=processed|d=processed
 racing|i=racing
 razor|s=razors

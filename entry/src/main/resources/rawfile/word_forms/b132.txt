@@ -4,6 +4,8 @@ alber|s=albers
 beg|3=begs|p=begged|d=begged|i=begging
 canning|i=canning
 changeover|s=changeovers
+cold-shoulder|s=cold-shoulders|3=cold-shoulders|p=cold-shouldered|d=cold-shouldered|i=cold-shouldering
+copper-bottom|3=copper-bottoms|p=copper-bottomed|d=copper-bottomed|i=copper-bottoming
 curious|r=curiouser
 disincline|3=disinclines|p=disinclined|d=disinclined|i=disinclining
 fide|s=fides|3=fides

@@ -9,6 +9,7 @@ brickyard|s=brickyards
 burrow|s=burrows|3=burrows|p=burrowed|d=burrowed|i=burrowing
 cavil|s=cavils|3=cavils|p=cavilled|d=cavilled|i=cavilling
 chapel|s=chapels
+coffee-machine|s=coffee-machines
 compleat|d=compleated|t=compleatest
 degeneracy|s=degeneracies
 demerger|s=demergers

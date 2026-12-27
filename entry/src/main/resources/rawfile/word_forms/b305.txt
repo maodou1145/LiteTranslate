@@ -3,6 +3,7 @@ averted|p=averted
 bantam|s=bantams|3=bantams
 bilberry|s=bilberries|i=bilberrying
 bivalent|s=bivalents
+budget-holder|s=budget-holders
 bunk-bed|s=bunk-beds
 capon|s=capons
 caress|s=caresses|3=caresses|p=caressed|d=caressed|i=caressing

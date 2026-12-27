@@ -4,6 +4,8 @@ banned|p=banned|d=banned
 bi-gram|s=bi-grams
 breton|s=bretons
 carr|s=carrs
+cock-a-doodle-doo|s=cock-a-doodle-doos
+cross-connection|s=cross-connections
 deviate|s=deviates|3=deviates|p=deviated|d=deviated|i=deviating
 enticement|s=enticements
 excrescence|s=excrescences

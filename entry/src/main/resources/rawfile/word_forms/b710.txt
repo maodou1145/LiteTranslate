@@ -2,6 +2,7 @@ aerial|s=aerials
 alcove|s=alcoves
 backbit|i=backbiting
 bartolini|s=bartolini
+blood-relative|s=blood-relatives
 bong|s=bongs|3=bongs|p=bonged|d=bonged|i=bonging
 buddy|s=buddies
 chronometer|s=chronometers
@@ -46,3 +47,4 @@ tail-light|s=tail-lights
 tended|p=tended
 trojan|s=trojans
 washingtonian|s=washingtonians
+window-cleaner|s=window-cleaners

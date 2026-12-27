@@ -4,6 +4,7 @@ associative|s=associatives
 atom|s=atoms
 cancelled|p=cancelled|d=cancelled
 cartulary|s=cartularies
+cave-painting|s=cave-paintings
 cheddar|s=cheddars
 chipper|s=chippers
 cloister|s=cloisters|3=cloisters|p=cloistered|d=cloistered|i=cloistering
@@ -34,6 +35,7 @@ relist|d=relisted|i=relisting
 ritualize|3=ritualizes|p=ritualized|d=ritualized|i=ritualizing
 rivalry|s=rivalries
 sifter|s=sifters
+street-trader|s=street-traders
 structured|d=structured
 transmutation|s=transmutations
 unearth|3=unearths|p=unearthed|d=unearthed|i=unearthing

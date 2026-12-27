@@ -9,6 +9,7 @@ caution|s=cautions|3=cautions|p=cautioned|d=cautioned|i=cautioning
 chauncy|s=chauncys
 chiffonnier|s=chiffonniers
 coloured|s=coloureds|p=coloured|d=coloured
+cross-subsidy|s=cross-subsidies
 deer-skin|s=deer-skins
 deferral|s=deferrals
 dissident|s=dissidents
@@ -25,6 +26,7 @@ kibitz|3=kibitzes|p=kibitzed|d=kibitzed|i=kibitzing
 local|s=locals
 marmite|s=marmites
 miscarriage|s=miscarriages
+monounsaturate|s=monounsaturates|p=monounsaturated|d=monounsaturated
 nameplate|s=nameplates
 popularization|s=popularizations
 psalmist|s=psalmists

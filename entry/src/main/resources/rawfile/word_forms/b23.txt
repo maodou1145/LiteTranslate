@@ -1,4 +1,5 @@
 alcidae|s=alcidae
+arctic-alpine|s=arctic-alpines
 barrelful|s=barrelfuls
 borderland|s=borderlands
 coded|p=coded|d=coded
@@ -18,7 +19,9 @@ love-in|s=love-ins
 lynx|s=lynxes
 malapropism|s=malapropisms
 mayday|s=maydays
+microsporidian|s=microsporidians
 mill-owner|s=mill-owners
+money-grubber|s=money-grubbers
 monomer|s=monomers
 native|s=natives
 outnumber|3=outnumbers|p=outnumbered|d=outnumbered|i=outnumbering

@@ -22,6 +22,7 @@ fourth-year|s=fourth-years
 front-door|s=front-doors
 fte|s=ftes
 geologist|s=geologists
+intercommunicate|3=intercommunicates|p=intercommunicated|d=intercommunicated|i=intercommunicating
 interconvert|d=interconverted|i=interconverting
 irrational|s=irrationals
 kb|s=kbs
@@ -36,6 +37,7 @@ odour|s=odours
 oem|d=oemed|i=oeming
 phonebook|s=phonebooks
 piloted|p=piloted|d=piloted
+polypodiaceae|s=polypodiaceae
 prosperity|s=prosperities
 punster|s=punsters
 reframing|i=reframing

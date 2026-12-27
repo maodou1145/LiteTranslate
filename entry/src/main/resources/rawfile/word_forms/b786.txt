@@ -29,7 +29,9 @@ pathan|s=pathans
 pepsi-cola|s=pepsi-colas
 percussor|s=percussors
 persecute|s=persecutes|3=persecutes|p=persecuted|d=persecuted|i=persecuting
+pleasure-seeker|s=pleasure-seekers
 popularisation|s=popularisations
+psychometrician|s=psychometricians
 raincoated|p=raincoated
 reconvening|i=reconvening
 sakti|s=sakti

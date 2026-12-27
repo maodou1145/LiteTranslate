@@ -9,6 +9,7 @@ bury|3=buries|p=buried|d=buried|i=burying
 calibre|s=calibres
 checking|s=checkings|i=checking
 chop-house|s=chop-houses
+contrapositive|s=contrapositives
 cri|s=cri
 crit|s=crits
 dress-style|s=dress-styles

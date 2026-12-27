@@ -7,6 +7,7 @@ boldface|d=boldfaced
 chortling|i=chortling
 clarify|3=clarifies|p=clarified|d=clarified|i=clarifying
 demarch|s=demarchs
+do-it-yourselfer|s=do-it-yourselfers
 drover|s=drovers
 engined|p=engined|d=engined
 evacuee|s=evacuees
@@ -29,5 +30,6 @@ scarab|s=scarabs
 taint|s=taints|3=taints|p=tainted|d=tainted|i=tainting
 tear|s=tears|3=tears|p=tore|d=torn|i=tearing
 tease|s=teases|3=teases|p=teased|d=teased|i=teasing
+tergiversation|s=tergiversations
 tinner|s=tinners
 trachyte|s=trachytes

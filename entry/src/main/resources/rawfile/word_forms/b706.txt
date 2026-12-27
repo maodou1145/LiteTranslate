@@ -1,4 +1,5 @@
 allege|3=alleges|p=alleged|d=alleged|i=alleging
+antisepticize|3=antisepticizes|p=antisepticized|d=antisepticized|i=antisepticizing
 argive|s=argives
 assessment|s=assessments
 backstair|s=backstairs
@@ -43,6 +44,7 @@ swede|s=swedes
 test-case|s=test-cases
 transgenic|s=transgenics
 trapped|p=trapped|d=trapped
+unilluminating|i=unilluminating
 vaccinated|p=vaccinated|d=vaccinated
 westernize|3=westernizes|p=westernized|d=westernized|i=westernizing
 zloty|s=zlotys

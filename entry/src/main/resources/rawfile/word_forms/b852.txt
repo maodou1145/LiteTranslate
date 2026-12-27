@@ -31,6 +31,7 @@ re-advertise|p=re-advertised|d=re-advertised
 reaganite|s=reaganites
 re-enactment|s=re-enactments
 re-engage|p=re-engaged|d=re-engaged|i=re-engaging
+shadow-puppet|s=shadow-puppets
 solubilize|p=solubilized|d=solubilized
 toggle|s=toggles|3=toggles|p=toggled|d=toggled|i=toggling
 topsoil|s=topsoils|d=topsoiled

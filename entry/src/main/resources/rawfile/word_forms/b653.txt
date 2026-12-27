@@ -4,6 +4,7 @@ bedaub|3=bedaubs|p=bedaubed|d=bedaubed|i=bedaubing
 boll|s=bolls
 bookstand|s=bookstands
 carrycot|s=carrycots
+counting-house|s=counting-houses
 coxcomb|d=coxcombed
 durn|i=durning
 enchilada|s=enchiladas
@@ -25,6 +26,7 @@ mountain|s=mountains
 overruling|i=overruling
 penitential|s=penitentials
 postcode|s=postcodes|3=postcodes|d=postcoded|i=postcoding
+press-cutting|s=press-cuttings
 rebury|3=reburies|p=reburied|d=reburied|i=reburying
 re-contact|d=re-contacted
 re-expand|d=re-expanded|i=re-expanding
@@ -32,6 +34,7 @@ regild|p=regilded|d=regilded
 remember|3=remembers|p=remembered|d=remembered|i=remembering
 renew|3=renews|p=renewed|d=renewed|i=renewing
 reorganisation|s=reorganisations
+reprecipitate|p=reprecipitated|d=reprecipitated
 sea-dog|s=sea-dogs
 shackle|s=shackles|3=shackles|p=shackled|d=shackled|i=shackling
 shanny|s=shannies

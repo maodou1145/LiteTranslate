@@ -20,6 +20,7 @@ mellowing|i=mellowing
 metricate|3=metricates|p=metricated|d=metricated|i=metricating
 ore|s=ores
 perplexity|s=perplexities
+plug-compatible|s=plug-compatibles
 populist|s=populists
 protestor|s=protestors
 reimprison|d=reimprisoned
@@ -27,6 +28,7 @@ reverse|s=reverses|3=reverses|p=reversed|d=reversed|i=reversing
 russett|s=russetts
 sanitiser|s=sanitisers
 seized|p=seized
+self-destruct|3=self-destructs|p=self-destructed|d=self-destructed|i=self-destructing
 sherd|s=sherds
 teammate|s=teammates
 tombolo|s=tombolos

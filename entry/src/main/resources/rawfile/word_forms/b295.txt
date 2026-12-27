@@ -4,6 +4,7 @@ caricature|s=caricatures|3=caricatures|p=caricatured|d=caricatured|i=caricaturin
 choirman|s=choirmen
 cockatoo|s=cockatoos
 condensed|p=condensed|d=condensed
+conversationist|s=conversationists
 cook-off|s=cook-offs
 djiboutian|s=djiboutians
 dripping|i=dripping

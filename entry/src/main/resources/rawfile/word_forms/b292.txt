@@ -7,6 +7,7 @@ chihuahua|s=chihuahuas
 chill|s=chills|3=chills|p=chilled|d=chilled|i=chilling
 constituent|s=constituents
 cytokinin|s=cytokinins
+decentralising|i=decentralising
 decreet|s=decreets
 dresser|s=dressers
 epo|s=epos

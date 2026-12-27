@@ -39,6 +39,7 @@ rumpy|r=rumpier
 scriptorium|s=scriptoria
 scrutiny|s=scrutinies
 segregate|3=segregates|p=segregated|d=segregated|i=segregating
+self-contemplation|s=self-contemplations
 sharpen|3=sharpens|p=sharpened|d=sharpened|i=sharpening
 skimped|p=skimped
 snazzy|r=snazzier|t=snazziest

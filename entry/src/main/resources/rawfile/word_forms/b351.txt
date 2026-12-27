@@ -28,6 +28,7 @@ pratt|s=pratts
 preselect|s=preselects|p=preselected|d=preselected
 prototyping|i=prototyping
 raccoon|s=raccoons
+re-capitalize|d=re-capitalized
 sales-force|s=sales-forces
 sheet|s=sheets|3=sheets|p=sheeted|d=sheeted|i=sheeting
 suffused|d=suffused

@@ -14,6 +14,7 @@ hedonist|s=hedonists
 hesitancy|s=hesitancies
 holed|p=holed|d=holed
 kitchen|s=kitchens
+macro-function|s=macro-functions
 micrographic|s=micrographics
 milligram|s=milligrams
 mulatta|s=mulattas
@@ -26,6 +27,7 @@ redissolve|p=redissolved|d=redissolved
 restorer|s=restorers
 ribber|s=ribbers
 room-key|s=room-keys
+single-hander|s=single-handers
 streaking|s=streakings|i=streaking
 throat|s=throats
 trek|s=treks|3=treks|p=trekked|d=trekked|i=trekking

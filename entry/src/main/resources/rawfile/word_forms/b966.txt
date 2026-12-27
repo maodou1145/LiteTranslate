@@ -11,12 +11,14 @@ coalition|s=coalitions
 commissionaire|s=commissionaires
 condole|3=condoles|p=condoled|d=condoled|i=condoling
 demean|3=demeans|p=demeaned|d=demeaned|i=demeaning
+departmentalised|d=departmentalised
 deployed|d=deployed
 detector|s=detectors
 disenfranchise|3=disenfranchises|p=disenfranchised|d=disenfranchised|i=disenfranchising
 eliminator|s=eliminators
 fistula|s=fistulas
 house-party|s=house-parties
+inconveniency|s=inconveniencies
 jukebox|s=jukeboxes
 lable|s=lables
 manual|s=manuals

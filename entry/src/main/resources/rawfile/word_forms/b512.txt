@@ -24,6 +24,7 @@ hercule|s=hercules
 hereditament|s=hereditaments
 incivility|s=incivilities
 izumi|s=izumi
+market-watcher|s=market-watchers
 marram|s=marrams
 moment|s=moments
 musk|s=musks|3=musks
@@ -32,9 +33,11 @@ poo-poo|s=poo-poos
 poppadom|s=poppadoms
 pp|s=pps
 provoke|3=provokes|p=provoked|d=provoked|i=provoking
+quarter-finalist|s=quarter-finalists
 regenerator|s=regenerators
 sharpener|s=sharpeners
 shocking|i=shocking
+super-delegate|s=super-delegates
 syntactic|s=syntactics
 tenderize|3=tenderizes|p=tenderized|d=tenderized|i=tenderizing
 usurpation|s=usurpations

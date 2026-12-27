@@ -32,6 +32,7 @@ pro-european|s=pro-europeans
 psammite|s=psammites
 puri|s=puri
 pyridine|s=pyridines
+rubber-necker|s=rubber-neckers
 ruffle|s=ruffles|3=ruffles|p=ruffled|d=ruffled|i=ruffling
 rule|s=rules|3=rules|p=ruled|d=ruled|i=ruling
 rummage|3=rummages|p=rummaged|d=rummaged|i=rummaging
@@ -42,6 +43,7 @@ square-neck|s=square-necks
 swine|s=swines
 tax-relief|s=tax-reliefs
 ticked|p=ticked
+tour-operator|s=tour-operators
 trobriander|s=trobrianders
 tufa|s=tufas
 tyne|3=tynes

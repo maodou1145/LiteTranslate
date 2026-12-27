@@ -33,10 +33,11 @@ ransacking|i=ransacking
 rupee|s=rupees
 saunt|i=saunting
 screak|3=screaks|p=screaked|d=screaked|i=screaking
-shortcircuit|d=shortcircuited|i=shortcircuiting
+short-circuit|s=short-circuits|3=short-circuits|p=short-circuited|d=short-circuited|i=short-circuiting
 shutter|s=shutters|3=shutters|p=shuttered|d=shuttered|i=shuttering
 steelmaster|s=steelmasters
 sub-account|s=sub-accounts
+sulphonylurea|s=sulphonylureas
 testament|s=testaments
 ukranian|s=ukranians
 weed|s=weeds|3=weeds|p=weeded|d=weeded|i=weeding

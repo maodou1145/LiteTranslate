@@ -27,6 +27,7 @@ loosen|3=loosens|p=loosened|d=loosened|i=loosening
 misperceive|p=misperceived|d=misperceived|i=misperceiving
 neg|s=negs
 neutralised|p=neutralised|d=neutralised
+non-resistant|s=non-resistants
 parametric|s=parametrics
 pastore|d=pastored|i=pastoring
 pii|s=pii

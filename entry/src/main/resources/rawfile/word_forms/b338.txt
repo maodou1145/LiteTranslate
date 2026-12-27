@@ -18,6 +18,7 @@ misprice|p=mispriced|d=mispriced|i=mispricing
 modernizing|i=modernizing
 mousetrap|s=mousetraps
 non-black|s=non-blacks
+non-westerner|s=non-westerners
 overlooked|d=overlooked
 picketing|i=picketing
 ptolemaic|s=ptolemaics

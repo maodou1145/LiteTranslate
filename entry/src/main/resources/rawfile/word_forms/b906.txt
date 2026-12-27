@@ -23,7 +23,9 @@ pruning-hook|s=pruning-hooks
 raid|s=raids|3=raids|p=raided|d=raided|i=raiding
 risky|r=riskier|t=riskiest
 sarek|s=sareks
+seymouriamorph|s=seymouriamorphs
 sinew|s=sinews|p=sinewed
+special-effect|s=special-effects
 tarmac|3=tarmacs|p=tarmacked|d=tarmacked|i=tarmacking
 tried|p=tried|d=tried
 valen|s=valens

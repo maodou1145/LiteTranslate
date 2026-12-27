@@ -2,6 +2,7 @@ access|s=accesses|3=accesses|p=accessed|d=accessed|i=accessing
 bestialize|3=bestializes|p=bestialized|d=bestialized|i=bestializing
 bewitch|3=bewitches|p=bewitched|d=bewitched|i=bewitching
 blandishments|s=blandishments
+boarding-house|s=boarding-houses
 chanteuse|s=chanteuses
 croquette|s=croquettes
 decentralized|p=decentralized|d=decentralized
@@ -9,6 +10,7 @@ designing|i=designing
 epilator|s=epilators
 evangelize|3=evangelizes|p=evangelized|d=evangelized|i=evangelizing
 fallen|d=fallen
+field-marshal|s=field-marshals
 fusilli|s=fusilli
 gamekeeper|s=gamekeepers
 hinder|3=hinders|p=hindered|d=hindered|i=hindering
@@ -19,6 +21,7 @@ lally|s=lallies
 loophole|s=loopholes|p=loopholed|d=loopholed
 mountainside|s=mountainsides
 netter|s=netters
+non-emergency|s=non-emergencies
 overcrop|3=overcrops|p=overcropped|d=overcropped|i=overcropping
 packhorse|s=packhorses
 peet|s=peets
@@ -27,11 +30,13 @@ recover|3=recovers|p=recovered|d=recovered|i=recovering
 ripper|s=rippers
 seated|p=seated|d=seated
 servitor|s=servitors
+sleeping-pill|s=sleeping-pills
 squawking|i=squawking
 switchblade|s=switchblades
 technician|s=technicians
 technosphere|s=technospheres
 trade|s=trades|3=trades|p=traded|d=traded|i=trading
+trick-or-treat|s=trick-or-treats
 tweezer|p=tweezered
 unclothe|3=unclothes|p=unclothed|d=unclothed|i=unclothing
 vale|s=vales

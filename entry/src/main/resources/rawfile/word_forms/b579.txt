@@ -28,6 +28,7 @@ nightwatchman|s=nightwatchmen
 pester|3=pesters|p=pestered|d=pestered|i=pestering
 pheromone|s=pheromones|3=pheromones
 radiance|s=radiances
+rights-holder|s=rights-holders
 romanticize|3=romanticizes|p=romanticized|d=romanticized|i=romanticizing
 ruff|s=ruffs|3=ruffs|p=ruffed|d=ruffed|i=ruffing
 sect|s=sects|3=sects

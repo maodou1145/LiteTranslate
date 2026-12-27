@@ -37,11 +37,13 @@ proportion|s=proportions|3=proportions|p=proportioned|d=proportioned|i=proportio
 rem|s=rems|p=remmed|d=remmed
 renature|p=renatured|d=renatured
 rockumentary|s=rockumentaries
+sauropodomorph|s=sauropodomorphs
 scrubland|s=scrublands
 shuman|s=shumen
 subcloning|i=subcloning
 substitute|s=substitutes|3=substitutes|p=substituted|d=substituted|i=substituting
 trunkload|s=trunkloads
+ultra-rightist|s=ultra-rightists
 verne|s=vernes
 waterski|s=waterski|i=waterskiing
 whitewashing|i=whitewashing

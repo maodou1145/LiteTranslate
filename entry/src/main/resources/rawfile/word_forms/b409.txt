@@ -38,5 +38,6 @@ reoccur|s=reoccurs|p=reoccurred|i=reoccurring
 slate|s=slates|3=slates|p=slated|d=slated|i=slating
 sonority|s=sonorities
 townsman|s=townsmen
+transmutationist|s=transmutationists
 ulcerate|3=ulcerates|p=ulcerated|d=ulcerated|i=ulcerating
 undervalue|s=undervalues|3=undervalues|p=undervalued|d=undervalued|i=undervaluing

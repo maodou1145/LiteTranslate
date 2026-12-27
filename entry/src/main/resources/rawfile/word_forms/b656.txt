@@ -28,6 +28,7 @@ puny|r=punier|t=puniest
 quarto|s=quartos
 rack-rent|s=rack-rents
 recycling|i=recycling
+redistributed|d=redistributed
 relax|3=relaxes|p=relaxed|d=relaxed|i=relaxing
 squeezer|s=squeezers
 steadying|i=steadying
@@ -35,6 +36,7 @@ steamboat|s=steamboats|i=steamboating
 tahitian|s=tahitians
 tethering|i=tethering
 timbale|s=timbales
+tongue-twister|s=tongue-twisters
 trademarked|p=trademarked
 twilight|s=twilights
 ue|s=ues

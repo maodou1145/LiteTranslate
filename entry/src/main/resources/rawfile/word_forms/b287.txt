@@ -1,6 +1,7 @@
 acidify|3=acidifies|p=acidified|d=acidified|i=acidifying
 africain|s=africains
 concessionaire|s=concessionaires
+diffractometer|s=diffractometers
 doctor|s=doctors|3=doctors|p=doctored|d=doctored|i=doctoring
 double-knit|s=double-knits
 dynamometer|s=dynamometers
@@ -20,6 +21,7 @@ oddity|s=oddities
 overreach|3=overreaches|p=overreached|d=overreached|i=overreaching
 pet|s=pets|3=pets|p=petted|d=petted|i=petting
 pirouette|s=pirouettes|3=pirouettes|p=pirouetted|d=pirouetted|i=pirouetting
+quasi-arbitrator|s=quasi-arbitrators
 salami|s=salamis
 scoff|s=scoffs|3=scoffs|p=scoffed|d=scoffed|i=scoffing
 showdown|s=showdowns

@@ -20,6 +20,7 @@ funfair|s=funfairs
 fused|p=fused|d=fused
 hegemonize|d=hegemonized
 hook|s=hooks|3=hooks|p=hooked|d=hooked|i=hooking
+hydrogen-bond|s=hydrogen-bonds
 il|s=ils|3=ils
 implement|s=implements|3=implements|p=implemented|d=implemented|i=implementing
 interweaving|s=interweavings|i=interweaving
@@ -30,6 +31,7 @@ orthogneiss|s=orthogneisses
 outsole|s=outsoles
 poltroon|s=poltroons
 pompeii|s=pompeii
+precious-metal|s=precious-metals
 prussian|s=prussians
 ritual|s=rituals
 sash|s=sashes
@@ -37,4 +39,5 @@ snoozing|i=snoozing
 squark|s=squarks|3=squarks|i=squarking
 straighten|3=straightens|p=straightened|d=straightened|i=straightening
 unarm|3=unarms|p=unarmed|d=unarmed|i=unarming
+undergrounding|i=undergrounding
 united|p=united|d=united

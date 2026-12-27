@@ -10,6 +10,8 @@ bentonite|s=bentonites
 chandelle|3=chandelles|p=chandelled|d=chandelled|i=chandelling
 constringe|3=constringes|p=constringed|d=constringed|i=constringing
 desegregate|3=desegregates|p=desegregated|d=desegregated|i=desegregating
+disaccharidase|s=disaccharidases
+discontinuing|i=discontinuing
 duality|s=dualities
 dust|s=dusts|3=dusts|p=dusted|d=dusted|i=dusting
 dutchman|s=dutchmen
@@ -23,8 +25,10 @@ noted|p=noted|d=noted
 overpayment|s=overpayments
 polyamide|s=polyamides
 putter|s=putters|3=putters|p=puttered|d=puttered|i=puttering
+re-engagement|s=re-engagements
 reversioner|s=reversioners
 rosso|s=rossos
+self-mutilation|s=self-mutilations
 slipping|i=slipping
 stewed|p=stewed|d=stewed
 superego|s=superegos

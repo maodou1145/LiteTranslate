@@ -20,6 +20,7 @@ farmworker|s=farmworkers
 gunt|s=gunts
 hearing|s=hearings|i=hearing
 injector|s=injectors
+interstratify|3=interstratifies|p=interstratified|d=interstratified|i=interstratifying
 isdn|s=isdns
 lote|s=lotes
 nightie|s=nighties
@@ -36,3 +37,4 @@ stinky|t=stinkiest
 switch|s=switches|3=switches|p=switched|d=switched|i=switching
 swollen|d=swollen
 trusteeship|s=trusteeships
+window-dresser|s=window-dressers

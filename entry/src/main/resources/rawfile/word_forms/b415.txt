@@ -1,6 +1,7 @@
 accumulating|i=accumulating
 archdeaconry|s=archdeaconries
 brance|s=brances
+camp-follower|s=camp-followers
 coarsen|s=coarsens|3=coarsens|p=coarsened|d=coarsened|i=coarsening
 coat|s=coats|3=coats|p=coated|d=coated|i=coating
 diarrhoea|s=diarrhoeas

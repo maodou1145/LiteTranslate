@@ -40,3 +40,4 @@ timbered|p=timbered
 triplet|s=triplets
 turmoil|s=turmoils|p=turmoiled
 varnished|p=varnished
+video-recording|s=video-recordings

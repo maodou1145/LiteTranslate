@@ -6,6 +6,7 @@ bunching|i=bunching
 businesswoman|s=businesswomen
 card-index|s=card-indexes
 coculture|s=cocultures|p=cocultured
+co-discoverer|s=co-discoverers
 contacting|i=contacting
 crick|s=cricks|3=cricks|p=cricked|d=cricked|i=cricking
 fertilizer|s=fertilizers
@@ -13,6 +14,7 @@ ghost-writer|s=ghost-writers
 gid|i=gidding
 haughty|t=haughtiest
 highroad|s=highroads
+hyperpolarize|3=hyperpolarizes|d=hyperpolarized|i=hyperpolarizing
 ingrate|s=ingrates
 jog|s=jogs|3=jogs|p=jogged|d=jogged|i=jogging
 keychain|s=keychains

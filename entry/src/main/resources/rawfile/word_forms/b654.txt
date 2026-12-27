@@ -37,3 +37,4 @@ susurrate|3=susurrates|p=susurrated|d=susurrated|i=susurrating
 toerag|s=toerags
 uc|s=ucs
 university|s=universities
+wall-painting|s=wall-paintings

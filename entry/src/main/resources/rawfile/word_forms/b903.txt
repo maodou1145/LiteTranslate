@@ -10,15 +10,19 @@ criticise|3=criticises|p=criticised|d=criticised|i=criticising
 dad|s=dads
 debutant|s=debutants
 envoi|s=envoi
+explorationist|s=explorationists
 extenuate|s=extenuates|3=extenuates|p=extenuated|d=extenuated|i=extenuating
 extraterrestrial|s=extraterrestrials
 flagging|i=flagging
 foregate|p=foregated
 haft|s=hafts|d=hafted|i=hafting
+higher-ranking|r=higher-ranking
 knee-sock|s=knee-socks
+language-system|s=language-systems
 love-song|s=love-songs
 maner|s=maners
 mantrap|s=mantraps
+mother-tongue|s=mother-tongues
 nucleated|p=nucleated
 nun|s=nuns
 palmy|r=palmier
@@ -36,4 +40,5 @@ torturer|s=torturers
 vanishing|i=vanishing
 vdu|s=vdus
 volkspolizei|s=volkspolizei
+windfall-profit|s=windfall-profits
 worshipper|s=worshippers

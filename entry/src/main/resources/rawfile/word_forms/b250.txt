@@ -28,5 +28,6 @@ sealskin|s=sealskins
 skeg|s=skegs
 solstice|s=solstices
 swank|3=swanks|p=swanked|d=swanked|i=swanking
+vice-minister|s=vice-ministers
 washbasin|s=washbasins
 yielder|s=yielders

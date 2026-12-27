@@ -38,6 +38,7 @@ saint|s=saints|3=saints|p=sainted|d=sainted|i=sainting
 spearman|s=spearmen
 specifying|i=specifying
 squirter|s=squirters
+stage-managed|p=stage-managed
 stoat|s=stoats|d=stoated
 switcher|s=switchers
 twig|s=twigs|3=twigs|p=twigged|d=twigged|i=twigging

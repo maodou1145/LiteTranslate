@@ -1,6 +1,7 @@
 buffered|p=buffered
 cobbled|d=cobbled
 continental|s=continentals
+cross-compiler|s=cross-compilers
 crossed|p=crossed|d=crossed
 ewer|s=ewers
 expropriated|p=expropriated|d=expropriated
@@ -10,6 +11,7 @@ garrisoning|i=garrisoning
 hatched|p=hatched|d=hatched
 heiress|s=heiresses
 home|s=homes|3=homes|p=homed|d=homed|i=homing
+hyperlipidaemia|s=hyperlipidaemias
 idealize|3=idealizes|p=idealized|d=idealized|i=idealizing
 incapacity|s=incapacities
 maximiser|s=maximisers

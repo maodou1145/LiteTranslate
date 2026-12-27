@@ -13,6 +13,7 @@ deception|s=deceptions
 deep-fry|3=deep-fries|p=deep-fried|d=deep-fried|i=deep-frying
 dominion|s=dominions
 downed|p=downed
+exercise-book|s=exercise-books
 fantasize|3=fantasizes|p=fantasized|d=fantasized|i=fantasizing
 fruitwood|s=fruitwoods
 girandole|s=girandoles

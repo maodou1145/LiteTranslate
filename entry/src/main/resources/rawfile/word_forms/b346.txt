@@ -22,6 +22,7 @@ loquat|s=loquats
 man|s=men|3=mans|p=manned|d=manned|i=manning
 monitor|s=monitors|3=monitors|p=monitored|d=monitored|i=monitoring
 moroni|s=moroni
+over-protected|p=over-protected|d=over-protected
 peregrinate|3=peregrinates|p=peregrinated|d=peregrinated|i=peregrinating
 pickle|s=pickles|3=pickles|p=pickled|d=pickled|i=pickling
 picnicker|s=picnickers

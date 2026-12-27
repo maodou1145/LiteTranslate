@@ -1,4 +1,5 @@
 absorption|s=absorptions
+anti-inflammatory|s=anti-inflammatories
 basford|s=basfords
 boiled|s=boileds|p=boiled|d=boiled
 bomber|s=bombers

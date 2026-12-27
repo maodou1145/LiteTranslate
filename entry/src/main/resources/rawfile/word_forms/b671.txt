@@ -10,6 +10,7 @@ crucify|3=crucifies|p=crucified|d=crucified|i=crucifying
 cutter|s=cutters
 darken|3=darkens|p=darkened|d=darkened|i=darkening
 dehumidifier|s=dehumidifiers
+deoxynucleotide|s=deoxynucleotides
 diogene|s=diogenes
 dowager|s=dowagers
 excogitate|3=excogitates|p=excogitated|d=excogitated|i=excogitating

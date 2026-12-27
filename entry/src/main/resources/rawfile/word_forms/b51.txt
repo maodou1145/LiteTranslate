@@ -1,5 +1,6 @@
 achieved|p=achieved|d=achieved
 beget|s=begets|3=begets|p=begot|d=begotten|i=begetting
+behaviour-pattern|s=behaviour-patterns
 calque|s=calques|d=calqued
 clinch|s=clinches|3=clinches|p=clinched|d=clinched|i=clinching
 crutch|s=crutches
@@ -9,6 +10,7 @@ detainee|s=detainees
 dozing|i=dozing
 exonerate|3=exonerates|p=exonerated|d=exonerated|i=exonerating
 factoring|i=factoring
+feather-brain|s=feather-brains
 flockmaster|s=flockmasters
 flyboat|s=flyboats
 galop|s=galops

@@ -21,6 +21,7 @@ offsetting|i=offsetting
 perishing|i=perishing
 polyisoprene|s=polyisoprenes
 poser|s=posers
+power-relation|s=power-relations
 pronuclei|s=pronuclei
 rechabite|s=rechabites
 regulator|s=regulators
@@ -41,4 +42,5 @@ vivante|s=vivantes
 volt|s=volts
 vouching|i=vouching
 wane|s=wanes|3=wanes|p=waned|d=waned|i=waning
+water-carrier|s=water-carriers
 wobbler|s=wobblers

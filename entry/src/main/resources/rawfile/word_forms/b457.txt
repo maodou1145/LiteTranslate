@@ -5,6 +5,7 @@ brunette|s=brunettes
 card-issuer|s=card-issuers
 causative|s=causatives
 chatter|s=chatters|3=chatters|p=chattered|d=chattered|i=chattering
+cross-tabulation|s=cross-tabulations
 darning|i=darning
 decry|3=decries|p=decried|d=decried|i=decrying
 deformity|s=deformities
@@ -34,6 +35,7 @@ predestined|p=predestined|d=predestined
 prohibition|s=prohibitions
 psychology|s=psychologies
 raker|s=rakers
+reflexologist|s=reflexologists
 smart|3=smarts|p=smarted|d=smarted|i=smarting|r=smarter|t=smartest
 specialized|p=specialized|d=specialized
 stapler|s=staplers

@@ -1,6 +1,7 @@
 assumption|s=assumptions
 botticelli|s=botticelli
 canto|s=cantos
+clinopyroxene|s=clinopyroxenes
 commissure|s=commissures
 completed|p=completed|d=completed
 crepe|s=crepes|3=crepes|p=creped|d=creped|i=creping
@@ -10,6 +11,7 @@ dressing|s=dressings|i=dressing
 ecotype|s=ecotypes
 fecundate|3=fecundates|p=fecundated|d=fecundated|i=fecundating
 flagon|s=flagons
+glycerophosphate|s=glycerophosphates
 gutty|s=gutties
 harpooning|s=harpoonings
 heart-throb|s=heart-throbs

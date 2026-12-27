@@ -18,6 +18,7 @@ flea-pit|s=flea-pits
 frer|s=frers
 homonym|s=homonyms
 impersonate|3=impersonates|p=impersonated|d=impersonated|i=impersonating
+jollification|s=jollifications
 juxtaposed|p=juxtaposed|d=juxtaposed
 kettledrum|s=kettledrums
 lifebuoy|s=lifebuoys

@@ -1,4 +1,5 @@
 accompanying|i=accompanying
+authority-figure|s=authority-figures
 bolshevik|s=bolsheviks
 canvassing|i=canvassing
 chargrilled|p=chargrilled
@@ -21,6 +22,7 @@ milligan|s=milligans
 mutualise|d=mutualised
 nit-picker|s=nit-pickers
 nutrient|s=nutrients
+overdevelopment|s=overdevelopments
 piggyback|s=piggybacks|3=piggybacks|p=piggybacked|d=piggybacked|i=piggybacking
 portion|s=portions|3=portions|p=portioned|d=portioned|i=portioning
 prayer|s=prayers

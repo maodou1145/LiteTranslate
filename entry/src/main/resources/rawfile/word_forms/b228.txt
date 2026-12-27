@@ -6,6 +6,7 @@ carousal|s=carousals
 cloudy|r=cloudier
 clubman|s=clubmen
 computerised|d=computerised
+cross-dresser|s=cross-dressers
 crystallite|s=crystallites
 disinfectant|s=disinfectants
 distributary|s=distributaries
@@ -13,6 +14,7 @@ eschewed|p=eschewed
 eye-socket|s=eye-sockets
 fingerprint|s=fingerprints|3=fingerprints|p=fingerprinted|d=fingerprinted|i=fingerprinting
 flatland|s=flatlands
+four-year-old|s=four-year-olds
 gewgaw|s=gewgaws
 gro|s=gros
 hill-farmer|s=hill-farmers

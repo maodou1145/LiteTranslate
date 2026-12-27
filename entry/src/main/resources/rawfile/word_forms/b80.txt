@@ -16,6 +16,7 @@ determining|i=determining
 dynamit|p=dynamited|d=dynamited|i=dynamiting
 flier|s=fliers
 flimsy|s=flimsies|r=flimsier|t=flimsiest
+flower-garden|s=flower-gardens
 gentrification|s=gentrifications
 globe-trot|3=globe-trots|p=globe-trotted|d=globe-trotted|i=globe-trotting
 imam|s=imams

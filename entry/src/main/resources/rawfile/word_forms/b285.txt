@@ -12,6 +12,7 @@ electric|s=electrics
 fingerboard|s=fingerboards
 flooded|p=flooded|d=flooded
 folksong|s=folksongs
+french-canadian|s=french-canadians
 frizz|3=frizzes|p=frizzed|d=frizzed|i=frizzing
 goddess|s=goddesses
 haulm|s=haulms
@@ -24,6 +25,7 @@ lysosome|s=lysosomes
 miskick|s=miskicks|p=miskicked
 nap|s=naps|3=naps|p=napped|d=napped|i=napping
 obtaining|s=obtainings
+office-bearer|s=office-bearers
 overvalue|s=overvalues|3=overvalues|p=overvalued|d=overvalued|i=overvaluing
 paving|s=pavings|i=paving
 peck|s=pecks|3=pecks|p=pecked|d=pecked|i=pecking

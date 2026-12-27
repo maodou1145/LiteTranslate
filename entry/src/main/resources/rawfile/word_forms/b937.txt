@@ -5,6 +5,7 @@ altimeter|s=altimeters
 backstab|i=backstabbing
 borelli|s=borelli
 calcification|s=calcifications
+car-component|s=car-components
 commentary|s=commentaries
 coursed|d=coursed
 coved|d=coved
@@ -17,6 +18,7 @@ extinguished|p=extinguished|d=extinguished
 factotum|s=factotums
 folk-belief|s=folk-beliefs
 glue-line|s=glue-lines
+glue-sniffing|i=glue-sniffing
 hectolitre|s=hectolitres
 hypochondriac|s=hypochondriacs
 ill|s=ills

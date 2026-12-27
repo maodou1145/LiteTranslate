@@ -30,6 +30,7 @@ sort-of|s=sort-ofs
 sportscar|s=sportscars
 stanchion|s=stanchions
 takeaway|s=takeaways
+traded-option|s=traded-options
 tremble|3=trembles|p=trembled|d=trembled|i=trembling
 waxbill|s=waxbills
 wimp|s=wimps|3=wimps|i=wimping

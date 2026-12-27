@@ -2,6 +2,7 @@ aethelred|p=aethelred
 altar-boy|s=altar-boys
 arrow-tip|s=arrow-tips
 bared|p=bared
+bridge-builder|s=bridge-builders
 budded|p=budded|d=budded
 conchy|s=conchies
 conjunct|s=conjuncts
@@ -19,10 +20,11 @@ irised|p=irised
 jerry-can|s=jerry-cans
 mania|s=manias
 medio|s=medios
-microcrystal|s=microcrystals
+micro-crystal|s=micro-crystals
 note|s=notes|3=notes|p=noted|d=noted|i=noting
 outskirter|s=outskirters
 plaister|s=plaisters|p=plaistered
+post-processor|s=post-processors
 recast|3=recasts|p=recast|d=recast|i=recasting
 refurb|s=refurbs
 scandal|s=scandals

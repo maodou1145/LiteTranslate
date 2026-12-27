@@ -6,6 +6,7 @@ batting|i=batting
 brabham|s=brabhams
 brat|s=brats
 canard|s=canards
+case-definition|s=case-definitions
 conversation|s=conversations
 daley|s=daleys
 disambiguate|s=disambiguates|3=disambiguates|p=disambiguated|d=disambiguated|i=disambiguating

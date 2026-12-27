@@ -6,6 +6,7 @@ bridesmaid|s=bridesmaids
 canker|s=cankers|3=cankers|p=cankered|d=cankered|i=cankering
 clairvoyant|s=clairvoyants
 cohabit|3=cohabits|p=cohabited|d=cohabited|i=cohabiting
+concert-master|s=concert-masters
 confetti|s=confetti
 dehumanize|3=dehumanizes|p=dehumanized|d=dehumanized|i=dehumanizing
 dim|3=dims|p=dimmed|d=dimmed|i=dimming|r=dimmer|t=dimmest
@@ -27,6 +28,7 @@ itemise|3=itemises|p=itemised|d=itemised|i=itemising
 libration|s=librations
 line-element|s=line-elements
 mollifying|i=mollifying
+motion-picture|s=motion-pictures
 mumps|s=mumps
 naming|s=namings|i=naming
 noseband|s=nosebands

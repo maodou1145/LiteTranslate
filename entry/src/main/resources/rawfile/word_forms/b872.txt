@@ -13,6 +13,7 @@ cupboard|s=cupboards
 decide|3=decides|p=decided|d=decided|i=deciding
 diad|s=diads
 domino|s=dominoes
+double-booking|s=double-bookings
 draughty|t=draughtiest
 eastland|s=eastlands
 emulsify|3=emulsifies|p=emulsified|d=emulsified|i=emulsifying
@@ -20,6 +21,7 @@ footplate|s=footplates
 frigate|s=frigates|3=frigates
 giorgio|s=giorgios
 groundcrew|s=groundcrews|3=groundcrews
+hunter-gatherer|s=hunter-gatherers
 iji|s=iji
 insecticide|s=insecticides|3=insecticides
 leap|s=leaps|3=leaps|p=leapt|d=leapt|i=leaping

@@ -28,6 +28,7 @@ pottle|p=pottled
 quota|s=quotas
 right-hander|s=right-handers
 seek|3=seeks|p=sought|d=sought|i=seeking
+shoulder-blade|s=shoulder-blades
 sinfonietta|s=sinfoniettas
 skater|s=skaters
 takahashi|s=takahashi

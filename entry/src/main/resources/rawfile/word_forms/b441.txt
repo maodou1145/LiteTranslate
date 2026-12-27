@@ -1,5 +1,6 @@
 aleut|s=aleuts
 amusement|s=amusements
+appendicectomy|s=appendicectomies
 baker|s=bakers
 basanite|s=basanites
 bodkin|s=bodkins
@@ -7,6 +8,7 @@ circumscribe|s=circumscribes|3=circumscribes|p=circumscribed|d=circumscribed|i=c
 colour-code|s=colour-codes|p=colour-coded
 consider|3=considers|p=considered|d=considered|i=considering
 consuming|i=consuming
+contemplating|i=contemplating
 countersign|3=countersigns|p=countersigned|d=countersigned|i=countersigning
 deadpan|s=deadpans|i=deadpanning
 drug-dealer|s=drug-dealers
@@ -43,6 +45,7 @@ stearn|s=stearns|3=stearns
 thrift|s=thrifts
 trouper|s=troupers
 un-american|s=un-americans
+under-performing|i=under-performing
 ureter|s=ureters
 vinca|s=vincas
 womanise|p=womanised|i=womanising

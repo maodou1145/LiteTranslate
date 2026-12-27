@@ -2,6 +2,7 @@ beaufighter|s=beaufighters
 blusterer|s=blusterers
 box-room|s=box-rooms
 braddock|s=braddocks
+business-cycle|s=business-cycles
 clementine|s=clementines
 clo|s=clos
 dimerise|s=dimerises|d=dimerised

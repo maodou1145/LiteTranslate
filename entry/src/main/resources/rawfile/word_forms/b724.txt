@@ -4,6 +4,7 @@ avi|s=avi
 baathist|s=baathists
 banty|s=banties
 bash|s=bashes|3=bashes|p=bashed|d=bashed|i=bashing
+bottom-dweller|s=bottom-dwellers
 brandmark|s=brandmarks
 centenarian|s=centenarians
 century|s=centuries
@@ -13,6 +14,7 @@ concuss|3=concusses|p=concussed|d=concussed|i=concussing
 co-president|s=co-presidents
 crash-helmet|s=crash-helmets
 dodging|i=dodging
+doppler-shift|s=doppler-shifts
 e-system|s=e-systems
 gallantry|s=gallantries
 gan|s=gans|i=ganning

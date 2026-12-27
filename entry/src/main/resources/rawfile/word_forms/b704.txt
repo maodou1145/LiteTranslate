@@ -21,6 +21,7 @@ intimidated|p=intimidated|d=intimidated
 lopsided|p=lopsided|d=lopsided
 minnelli|s=minnelli
 noter|s=noters
+overcapitalize|3=overcapitalizes|p=overcapitalized|d=overcapitalized|i=overcapitalizing
 overindulge|3=overindulges|p=overindulged|d=overindulged|i=overindulging
 quinolone|s=quinolones|3=quinolones
 retreatant|s=retreatants
@@ -42,4 +43,5 @@ time-capsule|s=time-capsules
 timeframe|s=timeframes
 tom-tom|s=tom-toms
 tree-branch|s=tree-branches
+tubulovesicle|s=tubulovesicles
 whap|3=whaps|p=whaped|d=whaped|i=whaping

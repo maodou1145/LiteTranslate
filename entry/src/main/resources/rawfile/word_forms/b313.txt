@@ -32,6 +32,7 @@ objective|s=objectives
 page-turner|s=page-turners
 pill|s=pills
 plenipotentiary|s=plenipotentiaries
+prisoner-of-war|s=prisoners-of-war
 pushed|p=pushed
 quarterly|s=quarterlies
 shortlisted|p=shortlisted
@@ -40,5 +41,6 @@ sirdar|s=sirdars
 soliloquy|s=soliloquies
 spearhead|3=spearheads|p=spearheaded|d=spearheaded|i=spearheading
 sponsored|p=sponsored|d=sponsored
+traffic-light|s=traffic-lights
 utilise|3=utilises|p=utilised|d=utilised|i=utilising
 witness|s=witnesses|3=witnesses|p=witnessed|d=witnessed|i=witnessing

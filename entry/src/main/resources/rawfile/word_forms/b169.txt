@@ -3,6 +3,7 @@ begin|3=begins|p=began|d=begun|i=beginning
 bough|s=boughs|i=boughing
 castrato|s=castratos
 colouration|s=colourations
+contents-page|s=contents-pages
 debriefing|s=debriefings|i=debriefing
 deck|s=decks|3=decks|p=decked|d=decked|i=decking
 dismissed|p=dismissed|d=dismissed
@@ -22,6 +23,7 @@ identifier|s=identifiers
 junior|s=juniors
 lacw|s=lacws
 lampbase|s=lampbases
+light-fitting|s=light-fittings
 lukk|3=lukks
 magenta|s=magentas
 metabolism|s=metabolisms

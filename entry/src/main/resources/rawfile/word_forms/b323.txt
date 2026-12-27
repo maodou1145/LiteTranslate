@@ -18,6 +18,7 @@ grotesque|s=grotesques
 idolise|s=idolises|3=idolises|p=idolised|d=idolised|i=idolising
 interlard|s=interlards|3=interlards|p=interlarded|d=interlarded|i=interlarding
 knee|s=knees|i=kneeing
+longer-lasting|r=longer-lasting
 medici|s=medici
 moiety|s=moieties
 nailer|s=nailers

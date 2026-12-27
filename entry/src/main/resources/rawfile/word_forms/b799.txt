@@ -1,11 +1,13 @@
 andiron|s=andirons
 beleaguered|d=beleaguered
+best-practice|s=best-practices
 booter|s=booters
 cataclysm|s=cataclysms
 consignee|s=consignees
 crammer|s=crammers
 dancer|s=dancers
 dunce|s=dunces
+equal-opportunity|s=equal-opportunities
 eviction|s=evictions
 gulper|s=gulpers
 half-term|s=half-terms

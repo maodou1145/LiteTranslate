@@ -28,6 +28,7 @@ hand-drier|s=hand-driers
 hann|s=hanns|3=hanns
 heartbreak|s=heartbreaks
 icon|s=icons
+looking-glass|s=looking-glasses
 no-trump|s=no-trumps
 nursing-home|s=nursing-homes
 peculiarity|s=peculiarities
@@ -38,6 +39,7 @@ settled|p=settled|d=settled
 simpson|s=simpsons
 stony|r=stonier
 subtropic|s=subtropics
+swimming-pool|s=swimming-pools
 underachieve|s=underachieves|3=underachieves|p=underachieved|d=underachieved|i=underachieving
 validation|s=validations
 verify|3=verifies|p=verified|d=verified|i=verifying

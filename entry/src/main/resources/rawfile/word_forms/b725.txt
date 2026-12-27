@@ -19,6 +19,7 @@ mesmerize|3=mesmerizes|p=mesmerized|d=mesmerized|i=mesmerizing
 monotone|s=monotones
 mythologist|s=mythologists
 offload|3=offloads|p=offloaded|d=offloaded|i=offloading
+ornithischian|s=ornithischians
 oversize|p=oversized|d=oversized
 predicable|s=predicables
 ranger|s=rangers

@@ -24,6 +24,7 @@ mainstreamer|s=mainstreamers
 margarine|s=margarines
 minesweeper|s=minesweepers
 outflowing|i=outflowing
+passifloraceae|s=passifloraceae
 pear|s=pears
 ploy|s=ploys|p=ployed
 prole|s=proles

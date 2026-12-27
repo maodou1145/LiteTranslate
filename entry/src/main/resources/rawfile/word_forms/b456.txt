@@ -4,6 +4,7 @@ brando|s=brandos
 chemisorb|p=chemisorbed|d=chemisorbed
 crib|s=cribs|3=cribs|p=cribbed|d=cribbed|i=cribbing
 dado|s=dados|3=dados|p=dadoed|d=dadoed|i=dadoing
+data-collection|s=data-collections
 discolouring|s=discolourings|i=discolouring
 duddy|s=duddies
 entrapping|s=entrappings
@@ -25,6 +26,7 @@ pleaser|s=pleasers
 poised|d=poised
 predisposed|d=predisposed
 proved|p=proved|d=proved
+questionmaster|s=questionmasters
 roe|s=roes
 shielded|p=shielded|d=shielded
 songwriter|s=songwriters

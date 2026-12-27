@@ -22,6 +22,7 @@ nosey|p=noseyed
 oakwood|s=oakwoods
 oil-slick|s=oil-slicks
 pederast|s=pederasts|3=pederasts
+platitudinize|3=platitudinizes|p=platitudinized|d=platitudinized|i=platitudinizing
 plugger|s=pluggers
 policed|p=policed|d=policed
 radar|s=radars
@@ -36,6 +37,7 @@ t-test|s=t-tests
 tusker|s=tuskers
 twitchy|t=twitchiest
 upland|s=uplands
+vice-chairmanship|s=vice-chairmanships
 waverer|s=waverers
 wheel-lock|s=wheel-locks
 zebra|s=zebras

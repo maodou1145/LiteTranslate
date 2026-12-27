@@ -13,6 +13,7 @@ countershock|s=countershocks|3=countershocks
 destined|d=destined
 dialect|s=dialects
 enfeebled|p=enfeebled
+fathers-in-law|s=fathers-in-law
 feetham|s=feethams
 f-hole|s=f-holes
 hapten|3=haptens
@@ -39,6 +40,7 @@ saponin|s=saponins
 seaside|s=seasides
 six-wheeler|s=six-wheelers
 soothed|d=soothed
+sub-classification|s=sub-classifications
 sub-question|s=sub-questions
 suspending|i=suspending
 swan-song|s=swan-songs

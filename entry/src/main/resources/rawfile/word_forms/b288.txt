@@ -1,4 +1,5 @@
 ahg|s=ahgs|3=ahgs
+amphisbaenian|s=amphisbaenians
 antifouling|s=antifoulings|i=antifouling
 antitoxin|s=antitoxins
 aquaplane|s=aquaplanes|3=aquaplanes|p=aquaplaned|d=aquaplaned|i=aquaplaning
@@ -23,6 +24,7 @@ liverwort|s=liverworts
 melt|3=melts|p=melted|d=melted|i=melting
 myth|s=myths
 naan|s=naans
+photosensitize|3=photosensitizes|p=photosensitized|d=photosensitized|i=photosensitizing
 pilfer|3=pilfers|p=pilfered|d=pilfered|i=pilfering
 reabsorb|3=reabsorbs|p=reabsorbed|d=reabsorbed|i=reabsorbing
 redoubled|p=redoubled

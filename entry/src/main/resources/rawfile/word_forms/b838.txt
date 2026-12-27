@@ -26,6 +26,8 @@ philodendron|s=philodendrons
 pier-head|s=pier-heads
 relinquishing|i=relinquishing
 scrummager|s=scrummagers
+self-improver|s=self-improvers
+self-interaction|s=self-interactions
 separation|s=separations
 seyed|p=seyed
 shirt-tail|s=shirt-tails
@@ -36,4 +38,5 @@ stereotypy|s=stereotypies
 tachyon|s=tachyons
 tea-tray|s=tea-trays
 tendency|s=tendencies
+tightrope-walker|s=tightrope-walkers
 updating|s=updatings|i=updating

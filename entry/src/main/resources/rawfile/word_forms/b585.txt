@@ -31,10 +31,12 @@ muscleman|s=musclemen
 patsy|s=patsies
 pedometer|s=pedometers
 phased|d=phased
+pre-selection|s=pre-selections
 pulp|s=pulps|3=pulps|p=pulped|d=pulped|i=pulping
 quin|s=quins
 rayed|p=rayed
 re-map|d=re-mapped|i=re-mapping
+requisitioner|s=requisitioners
 reread|3=rereads|p=reread|d=reread|i=rereading
 route|s=routes|3=routes|p=routed|d=routed|i=routing
 sleeping-car|s=sleeping-cars

@@ -1,3 +1,4 @@
+anti-bolshevik|s=anti-bolsheviks
 beaded|p=beaded
 bleak|r=bleaker|t=bleakest
 chair|s=chairs|3=chairs|p=chaired|d=chaired|i=chairing
@@ -7,6 +8,7 @@ discouraging|i=discouraging
 drypoint|s=drypoints
 easting|s=eastings|i=easting
 equity|s=equities
+experimenting|i=experimenting
 fission|i=fissioning
 forward|s=forwards|3=forwards|p=forwarded|d=forwarded|i=forwarding
 foward|d=fowarded
@@ -45,5 +47,6 @@ swill|s=swills|3=swills|p=swilled|d=swilled|i=swilling
 thame|s=thames
 toll-house|s=toll-houses
 tyranny|s=tyrannies
+winding-sheet|s=winding-sheets
 winter|s=winters|3=winters|p=wintered|d=wintered|i=wintering
 yank|s=yanks|3=yanks|p=yanked|d=yanked|i=yanking

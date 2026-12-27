@@ -29,5 +29,6 @@ theoretician|s=theoreticians
 time-step|s=time-steps
 tootle|3=tootles|p=tootled|d=tootled|i=tootling
 two-time|s=two-times
+under-achiever|s=under-achievers
 vad|s=vads
 yr|s=yrs

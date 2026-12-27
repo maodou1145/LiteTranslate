@@ -7,7 +7,7 @@ botanica|s=botanicas
 bullshit|3=bullshits|p=bullshitted|d=bullshitted|i=bullshitting
 burr|s=burrs|3=burrs|p=burred|d=burred
 butcher|3=butchers|p=butchered|d=butchered|i=butchering
-chimneysweep|s=chimneysweeps
+chimney-sweep|s=chimney-sweeps
 constellation|s=constellations
 economique|s=economiques
 emphase|s=emphases
@@ -22,6 +22,7 @@ misrule|p=misruled|d=misruled
 nurserymaid|s=nurserymaids
 nurturer|s=nurturers
 ob|s=obs|3=obs|p=obed
+over-educated|d=over-educated
 partida|s=partidas
 pollarded|p=pollarded
 primer|s=primers
@@ -29,6 +30,7 @@ pseudogene|s=pseudogenes
 re-melt|p=re-melted|d=re-melted|i=re-melting
 rifle-pit|s=rifle-pits
 right-off|s=right-offs
+semiochemical|s=semiochemicals
 sheil|i=sheiling
 shrinkwrap|3=shrinkwraps|p=shrinkwrapped|d=shrinkwrapped|i=shrinkwrapping
 sturdy|r=sturdier|t=sturdiest

@@ -9,6 +9,7 @@ blitze|s=blitzes|3=blitzes|p=blitzed|d=blitzed|i=blitzing
 catechize|3=catechizes|p=catechized|d=catechized|i=catechizing
 condoned|d=condoned
 death-throe|s=death-throes
+dechlorinated|p=dechlorinated
 deed|s=deeds
 dog-day|s=dog-days
 encyclopedia|s=encyclopedias

@@ -2,6 +2,7 @@ absolute|s=absolutes
 atlante|s=atlantes
 bovine|s=bovines
 chair-arm|s=chair-arms
+chlorobenzoate|s=chlorobenzoates
 cleanser|s=cleansers
 collectivity|s=collectivities
 constrain|3=constrains|p=constrained|d=constrained|i=constraining
@@ -21,6 +22,7 @@ internalize|3=internalizes|p=internalized|d=internalized|i=internalizing
 knowing|i=knowing
 lectern|s=lecterns
 modulus|s=moduli
+orthopantogram|s=orthopantograms|3=orthopantograms
 pajamas|s=pajamas
 paradise|s=paradises
 pho|s=phos
@@ -37,4 +39,5 @@ subsist|3=subsists|p=subsisted|d=subsisted|i=subsisting
 supposition|s=suppositions
 tieback|s=tiebacks
 typing|i=typing
+wellingtonian|s=wellingtonians
 wildwood|s=wildwoods

@@ -9,6 +9,7 @@ champney|s=champneys
 civilized|d=civilized
 condemned|p=condemned|d=condemned
 contactor|s=contactors
+counter-revolutionary|s=counter-revolutionaries
 disinvest|s=disinvests|i=disinvesting
 ealdorman|s=ealdormen
 eco-label|s=eco-labels
@@ -23,6 +24,7 @@ ingested|p=ingested|d=ingested
 inside-left|s=inside-lefts
 materialist|s=materialists
 motherboard|s=motherboards
+mythologising|i=mythologising
 nower|s=nowers
 outdoorsman|s=outdoorsmen
 outfit|s=outfits|3=outfits|p=outfitted|d=outfitted|i=outfitting

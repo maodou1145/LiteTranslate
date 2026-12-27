@@ -53,5 +53,6 @@ tow|s=tows|3=tows|p=towed|d=towed|i=towing
 track-record|s=track-records
 trite|t=tritest
 tryst|s=trysts
+washing-powder|s=washing-powders
 welding|i=welding
 wing-base|s=wing-bases

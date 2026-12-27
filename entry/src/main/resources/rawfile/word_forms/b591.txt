@@ -2,6 +2,7 @@ abdicated|p=abdicated
 anemometer|s=anemometers
 aquifer|s=aquifers|3=aquifers
 authoritarian|s=authoritarians
+barrage-balloon|s=barrage-balloons
 brakeman|s=brakemen
 b-value|s=b-values
 camisole|s=camisoles
@@ -27,12 +28,14 @@ ligurian|s=ligurians
 mani|s=mani
 manufactory|s=manufactories
 oilskin|s=oilskins|3=oilskins
+oligodeoxyribonucleotide|s=oligodeoxyribonucleotides
 overfall|s=overfalls
 pon|s=pons
 poule|s=poules
 projection|s=projections
 quit|3=quits|p=quit|d=quit|i=quitting
 re-enforce|3=re-enforces|d=re-enforced|i=re-enforcing
+re-nationalize|i=re-nationalizing
 riptide|s=riptides
 schoolroom|s=schoolrooms
 sermonise|3=sermonises|i=sermonising

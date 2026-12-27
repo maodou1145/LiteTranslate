@@ -16,8 +16,10 @@ este|s=estes
 favela|s=favelas
 feasting|s=feastings|i=feasting
 flamer|s=flamers
+fortune-teller|s=fortune-tellers
 fracturing|i=fracturing
 glioma|s=gliomas
+immunochemical|s=immunochemicals
 keyhole|s=keyholes
 krone|r=kroner
 managed|p=managed|d=managed

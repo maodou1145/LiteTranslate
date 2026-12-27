@@ -20,10 +20,12 @@ harpoon|s=harpoons|3=harpoons|p=harpooned|d=harpooned|i=harpooning
 heterodoxy|s=heterodoxies
 kulti|s=kulti
 lamut|s=lamuts
+leatherjacket|s=leatherjackets
 lighterman|s=lightermen
 member-state|s=member-states
 minch|s=minches
 misconception|s=misconceptions
+nursery-rhyme|s=nursery-rhymes
 olt|s=olts
 onrush|i=onrushing
 operative|s=operatives

@@ -8,6 +8,7 @@ corrupt|s=corrupts|3=corrupts|p=corrupted|d=corrupted|i=corrupting|r=corrupter
 gardenia|s=gardenias
 haute|3=hautes
 highway|s=highways
+lieutenant-governor|s=lieutenant-governors
 little-known|s=little-knowns
 male|s=males
 mater|s=maters

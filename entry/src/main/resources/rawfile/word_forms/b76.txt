@@ -7,6 +7,7 @@ buckaroo|s=buckaroos
 buddha|s=buddhas
 burly|3=burlies|r=burlier|t=burliest
 careerist|s=careerists
+case-conference|s=case-conferences
 centrifuge|s=centrifuges|3=centrifuges|p=centrifuged|d=centrifuged|i=centrifuging
 chip|s=chips|3=chips|p=chipped|d=chipped|i=chipping
 constituted|p=constituted|d=constituted

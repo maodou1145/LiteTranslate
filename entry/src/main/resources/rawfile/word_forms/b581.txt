@@ -2,10 +2,12 @@ alga|s=algae
 attach|3=attaches|p=attached|d=attached|i=attaching
 bant|i=banting|r=banter
 baseline|s=baselines|i=baselining
+bradyarrhythmia|s=bradyarrhythmias
 clout|s=clouts|3=clouts|p=clouted|d=clouted|i=clouting
 collaboration|s=collaborations
 confab|3=confabs|p=confabbed|d=confabbed|i=confabbing
 confederation|s=confederations
+counter-revolution|s=counter-revolutions
 depressant|s=depressants
 deprivation|s=deprivations
 dept|s=depts
@@ -25,6 +27,7 @@ overdetermined|p=overdetermined|d=overdetermined
 peristyle|s=peristyles
 petulance|s=petulances
 pod|s=pods|3=pods|p=podded|d=podded|i=podding
+polyneuropathy|s=polyneuropathies
 pressure|s=pressures|3=pressures|p=pressured|d=pressured|i=pressuring
 pull|s=pulls|3=pulls|p=pulled|d=pulled|i=pulling
 questor|s=questors

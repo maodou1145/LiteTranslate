@@ -29,6 +29,7 @@ pre-process|s=pre-processes
 pretense|s=pretenses
 rebirth|s=rebirths|i=rebirthing
 remain|s=remains|3=remains|p=remained|d=remained|i=remaining
+re-registration|s=re-registrations
 revised|p=revised|d=revised
 ripe|r=riper|t=ripest
 scaup|s=scaups
@@ -36,12 +37,14 @@ serjeant|s=serjeants
 slopping|i=slopping
 smoking|i=smoking
 smug|r=smugger|t=smuggest
+station-house|s=station-houses
 supply-sider|s=supply-siders
 swashbuckler|s=swashbucklers
 therm|s=therms
 treacher|s=treachers
 trotskyist|s=trotskyists
 tumefy|3=tumefies|p=tumefied|d=tumefied|i=tumefying
+ultra-nationalist|s=ultra-nationalists
 vibrating|i=vibrating
 wealthy|r=wealthier|t=wealthiest
 yess|s=yesses

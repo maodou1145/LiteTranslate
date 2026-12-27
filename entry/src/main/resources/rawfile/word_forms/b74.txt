@@ -28,6 +28,7 @@ obtund|3=obtunds|p=obtunded|d=obtunded|i=obtunding
 orbit|s=orbits|3=orbits|p=orbited|d=orbited|i=orbiting
 planted|p=planted|d=planted
 scrambling|s=scramblings|i=scrambling
+sewing-machine|s=sewing-machines
 sparker|s=sparkers
 spiv|s=spivs
 squat|s=squats|3=squats|p=squatted|d=squatted|i=squatting

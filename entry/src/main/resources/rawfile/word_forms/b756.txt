@@ -29,12 +29,14 @@ murderer|s=murderers
 networking|i=networking
 orsini|s=orsini
 overshadow|3=overshadows|p=overshadowed|d=overshadowed|i=overshadowing
+parents-in-law|s=parents-in-law
 postponement|s=postponements
 presupposition|s=presuppositions
 region|s=regions
 roulette|s=roulettes
 scuzzy|s=scuzzies|t=scuzziest
 soave|s=soaves
+stacker-crane|s=stacker-cranes
 sub-station|s=sub-stations
 tacked|p=tacked|d=tacked
 tassel|s=tassels|p=tasselled

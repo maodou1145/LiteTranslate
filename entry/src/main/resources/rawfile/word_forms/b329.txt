@@ -12,6 +12,7 @@ flexing|s=flexings|i=flexing
 foundry|s=foundries
 gesture|s=gestures|3=gestures|p=gestured|d=gestured|i=gesturing
 incant|p=incanted|i=incanting
+interchanging|i=interchanging
 interested|p=interested|d=interested
 intestine|s=intestines
 joule|s=joules

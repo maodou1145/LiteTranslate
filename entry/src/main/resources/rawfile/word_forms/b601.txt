@@ -5,6 +5,7 @@ amalgamation|s=amalgamations
 array|s=arrays|3=arrays|p=arrayed|d=arrayed|i=arraying
 bed-blocker|s=bed-blockers
 boilerplate|i=boilerplating
+building-block|s=building-blocks
 chromatid|s=chromatids
 closest|r=closest
 clutter|s=clutters|3=clutters|p=cluttered|d=cluttered|i=cluttering
@@ -18,6 +19,7 @@ detour|s=detours|3=detours|p=detoured|d=detoured|i=detouring
 evaporator|s=evaporators
 flophouse|s=flophouses
 freemasonry|s=freemasonries
+glucosinolate|s=glucosinolates
 imply|3=implies|p=implied|d=implied|i=implying
 indenter|s=indenters
 keynesian|s=keynesians

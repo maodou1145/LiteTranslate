@@ -3,6 +3,7 @@ bile|s=biles
 blither|3=blithers|p=blithered|d=blithered|i=blithering
 borehole|s=boreholes|i=boreholing
 brassiere|s=brassieres
+context-effect|s=context-effects
 crosshatch|3=crosshatches|p=crosshatched|d=crosshatched|i=crosshatching
 davy|s=davies
 deliciousness|s=deliciousnesses

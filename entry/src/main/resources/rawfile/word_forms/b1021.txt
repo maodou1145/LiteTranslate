@@ -1,4 +1,5 @@
 acrylic|s=acrylics
+anglo-american|s=anglo-americans
 anticlerical|s=anticlericals
 antiguan|s=antiguans
 atmospheric|s=atmospherics
@@ -8,6 +9,7 @@ brandling|s=brandlings
 capped|d=capped
 catechetic|s=catechetics
 coadjutor|s=coadjutors
+counter-current|s=counter-currents
 damned|p=damned|d=damned
 depiction|s=depictions
 deponent|s=deponents
@@ -36,4 +38,5 @@ stadium|s=stadia
 unbridle|3=unbridles|p=unbridled|d=unbridled|i=unbridling
 war-song|s=war-songs
 weet|i=weeting
+well-intentioned|p=well-intentioned|d=well-intentioned
 w-particle|s=w-particles

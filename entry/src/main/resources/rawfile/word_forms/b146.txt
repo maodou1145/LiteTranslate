@@ -10,6 +10,7 @@ curse|s=curses|3=curses|p=cursed|d=cursed|i=cursing
 deliverer|s=deliverers
 depose|3=deposes|p=deposed|d=deposed|i=deposing
 distillation|s=distillations
+drainage-basin|s=drainage-basins
 druggy|s=druggies
 end-block|s=end-blocks
 fingertip|s=fingertips|p=fingertipped
@@ -29,6 +30,7 @@ radius|s=radii
 revet|3=revets|p=revetted|d=revetted|i=revetting
 revolutionise|3=revolutionises|p=revolutionised|d=revolutionised|i=revolutionising
 ringmaster|s=ringmasters
+second-in-command|s=second-in-commands
 snatched|p=snatched|d=snatched
 sowden|s=sowdens
 steaming|s=steamings|i=steaming

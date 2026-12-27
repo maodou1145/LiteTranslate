@@ -13,6 +13,7 @@ disinherited|p=disinherited
 electroencephalogram|s=electroencephalograms
 euro-issue|s=euro-issues
 evil-doer|s=evil-doers
+financial-service|s=financial-services
 flatworm|s=flatworms|3=flatworms
 floosy|s=floosies
 follow-up|s=follow-ups

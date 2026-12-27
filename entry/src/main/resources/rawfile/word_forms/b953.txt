@@ -18,6 +18,7 @@ kneeling|i=kneeling
 legit|s=legits
 matelote|s=matelotes
 mesmerising|i=mesmerising
+meteoriticist|s=meteoriticists
 metering|i=metering
 muckraker|s=muckrakers
 naiad|s=naiads

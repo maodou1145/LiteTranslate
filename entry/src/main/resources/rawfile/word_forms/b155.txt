@@ -1,6 +1,7 @@
 a-flutter|i=a-fluttering
 alsatian|s=alsatians
 anting|i=anting
+apartment-block|s=apartment-blocks
 big-endian|s=big-endians
 childminder|s=childminders
 collet|s=collets
@@ -15,6 +16,7 @@ endear|3=endears|p=endeared|d=endeared|i=endearing
 foible|s=foibles
 glow-plug|s=glow-plugs
 half-hardy|s=half-hardies
+hostage-taking|i=hostage-taking
 hydroxyl|s=hydroxyls
 identified|p=identified|d=identified
 laci|s=laci

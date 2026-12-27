@@ -29,6 +29,8 @@ purser|s=pursers
 radiograph|s=radiographs|d=radiographed|i=radiographing
 re|s=res
 screw-jack|s=screw-jacks
+self-citation|s=self-citations
+sesquicentenary|s=sesquicentenaries
 sikh|s=sikhs
 sown|d=sown
 subpart|s=subparts

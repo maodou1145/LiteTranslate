@@ -11,6 +11,7 @@ diatomite|s=diatomites
 dyestuff|s=dyestuffs
 echoed|p=echoed
 e-core|s=e-cores
+exothermicity|s=exothermicities
 feeding|s=feedings|i=feeding
 film|s=films|3=films|p=filmed|d=filmed|i=filming
 folk-singer|s=folk-singers
@@ -39,6 +40,7 @@ remobilize|d=remobilized|i=remobilizing
 sectionalize|3=sectionalizes|p=sectionalized|d=sectionalized|i=sectionalizing
 seigneur|s=seigneurs
 shortened|p=shortened|d=shortened
+snake-charmer|s=snake-charmers
 sorting|i=sorting
 sourcebook|s=sourcebooks
 testimony|s=testimonies

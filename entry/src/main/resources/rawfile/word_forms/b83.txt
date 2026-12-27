@@ -13,6 +13,7 @@ contestant|s=contestants
 cripple|s=cripples|3=cripples|p=crippled|d=crippled|i=crippling
 detain|3=detains|p=detained|d=detained|i=detaining
 determine|3=determines|p=determined|d=determined|i=determining
+disillusioning|i=disillusioning
 dissenter|s=dissenters
 eyed|p=eyed
 gear-shift|s=gear-shifts
@@ -38,6 +39,7 @@ see|3=sees|p=saw|d=seen|i=seeing
 side-ward|s=side-wards
 sparkling|i=sparkling
 stare|s=stares|3=stares|p=stared|d=stared|i=staring
+stretcher-bearer|s=stretcher-bearers
 tankful|s=tankfuls
 theatrical|s=theatricals
 validating|i=validating

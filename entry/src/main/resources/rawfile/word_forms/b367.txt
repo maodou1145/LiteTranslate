@@ -6,7 +6,7 @@ assorted|p=assorted
 bespeak|s=bespeaks|3=bespeaks|p=bespoke|d=bespoken|i=bespeaking
 bit-plane|s=bit-planes
 bly|p=blyed
-chimneystack|s=chimneystacks
+chimney-stack|s=chimney-stacks
 clause|s=clauses
 coble|s=cobles
 colonized|d=colonized
@@ -14,6 +14,7 @@ concordance|s=concordances|i=concordancing
 conformation|s=conformations
 copland|s=coplands
 cosmologist|s=cosmologists
+counter-strategy|s=counter-strategies
 cousteau|s=cousteaus
 disengage|3=disengages|p=disengaged|d=disengaged|i=disengaging
 dystopia|s=dystopias

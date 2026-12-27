@@ -1,5 +1,6 @@
 alumni|s=alumni
 amazement|s=amazements
+anti-personnel|s=anti-personnel
 category|s=categories
 caterwauling|i=caterwauling
 collated|d=collated

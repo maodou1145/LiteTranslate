@@ -8,6 +8,7 @@ cauldron|s=cauldrons
 coddling|i=coddling
 convect|3=convects|p=convected|d=convected|i=convecting
 countermeasure|s=countermeasures
+cross-hatching|s=cross-hatchings
 deckle|p=deckled
 discharged|d=discharged
 duracell|s=duracells

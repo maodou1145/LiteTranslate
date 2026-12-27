@@ -25,8 +25,10 @@ pikestaff|s=pikestaffs
 potsherd|s=potsherds
 rni|s=rni
 spue|3=spues|p=spued|d=spued|i=spuing
+sub-consciousness|s=sub-consciousnesses
 tonic|s=tonics
 touchpaper|s=touchpapers
 unkind|t=unkindest
 wage-earner|s=wage-earners
+well-equipped|p=well-equipped
 wrong|s=wrongs|3=wrongs|p=wronged|d=wronged|i=wronging

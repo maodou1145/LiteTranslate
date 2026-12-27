@@ -3,6 +3,7 @@ bavarian|s=bavarians
 bedtime|s=bedtimes
 bleat|s=bleats|3=bleats|p=bleated|d=bleated|i=bleating
 bono|s=bonos
+client-server|s=client-servers
 dilation|s=dilations
 dovecot|s=dovecots
 enslave|3=enslaves|p=enslaved|d=enslaved|i=enslaving

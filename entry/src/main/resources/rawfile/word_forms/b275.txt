@@ -2,6 +2,7 @@ adaptation|s=adaptations
 agonising|s=agonisings|i=agonising
 bull|s=bulls|3=bulls|p=bulled|d=bulled|i=bulling
 cellar|s=cellars
+conceptualisation|s=conceptualisations
 cystoid|s=cystoids
 doctorate|s=doctorates
 door-knocker|s=door-knockers
@@ -10,6 +11,7 @@ freewheeling|i=freewheeling
 fudge|s=fudges|3=fudges|p=fudged|d=fudged|i=fudging
 gossiping|i=gossiping
 habituated|p=habituated|d=habituated
+hemagglutinate|3=hemagglutinates|p=hemagglutinated|d=hemagglutinated|i=hemagglutinating
 idiot|s=idiots
 interdependence|s=interdependences
 light-show|s=light-shows
@@ -24,6 +26,7 @@ snapper|s=snappers
 sone|s=sones
 spacesuit|s=spacesuits
 stigma|s=stigmas
+stopping-place|s=stopping-places
 suturing|i=suturing
 toroid|s=toroids
 valued|p=valued|d=valued

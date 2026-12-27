@@ -1,6 +1,7 @@
 anathematise|p=anathematised|d=anathematised|i=anathematising
 bolle|s=bolles
 breakwater|s=breakwaters
+bureaucratize|p=bureaucratized|d=bureaucratized|i=bureaucratizing
 canzona|s=canzonas
 chipmaker|s=chipmakers
 chopping|i=chopping
@@ -17,6 +18,7 @@ dyad|s=dyads
 epithalamium|s=epithalamiums
 excepted|p=excepted|d=excepted
 exploiter|s=exploiters
+ex-serviceman|s=ex-servicemen
 feminisation|s=feminisations
 filter|s=filters|3=filters|p=filtered|d=filtered|i=filtering
 finality|s=finalities

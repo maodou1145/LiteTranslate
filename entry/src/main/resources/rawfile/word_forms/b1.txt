@@ -6,6 +6,7 @@ bellini|s=bellini
 binary|s=binaries
 bowled|p=bowled
 cakewalk|s=cakewalks|3=cakewalks|p=cakewalked|d=cakewalked|i=cakewalking
+charnel-house|s=charnel-houses
 chlorinated|p=chlorinated|d=chlorinated
 clog|s=clogs|3=clogs|p=clogged|d=clogged|i=clogging
 compositor|s=compositors
@@ -39,5 +40,6 @@ size|s=sizes|3=sizes|p=sized|d=sized|i=sizing
 sub-period|s=sub-periods
 thatcherite|s=thatcherites
 townswoman|s=townswomen
+vase-painting|s=vase-paintings
 waypoint|s=waypoints
 whinny|s=whinnies|3=whinnies|p=whinnied|d=whinnied|i=whinnying

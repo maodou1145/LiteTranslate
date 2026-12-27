@@ -19,8 +19,10 @@ exudate|s=exudates
 fixative|s=fixatives
 foy|s=foys
 ghettoise|p=ghettoised|d=ghettoised
+great-grandpa|s=great-grandpas
 impugn|3=impugns|p=impugned|d=impugned|i=impugning
 infix|3=infixes|p=infixed|d=infixed|i=infixing
+internetworking|i=internetworking
 kilogramme|s=kilogrammes
 laxton|s=laxtons
 mayland|s=maylands

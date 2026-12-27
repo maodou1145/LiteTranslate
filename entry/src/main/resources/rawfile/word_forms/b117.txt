@@ -9,6 +9,7 @@ chairman|s=chairmen|3=chairmans|p=chairmanned|d=chairmanned|i=chairmanning
 charivari|s=charivari
 courthouse|s=courthouses
 cow-house|s=cow-houses
+crawler-crane|s=crawler-cranes
 dalek|s=daleks
 downgrade|s=downgrades|3=downgrades|p=downgraded|d=downgraded|i=downgrading
 epigram|s=epigrams

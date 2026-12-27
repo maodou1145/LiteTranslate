@@ -8,6 +8,7 @@ chartered|p=chartered|d=chartered
 churl|s=churls|3=churls
 cleft|s=clefts|p=cleft|d=cleft
 conquistador|s=conquistadores
+counter-argue|p=counter-argued|d=counter-argued
 coworker|s=coworkers
 draining|i=draining
 eco-audit|s=eco-audits

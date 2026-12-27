@@ -8,6 +8,7 @@ cranko|s=crankos
 cumulate|3=cumulates|p=cumulated|d=cumulated|i=cumulating
 earthling|s=earthlings
 eyesore|s=eyesores
+father-figure|s=father-figures
 gazelle|s=gazelles
 hammy|r=hammier
 haunting|s=hauntings|i=haunting
@@ -20,6 +21,7 @@ mistimed|p=mistimed
 no-ball|s=no-balls
 nse|s=nses
 offput|i=offputting
+overgeneralize|d=overgeneralized|i=overgeneralizing
 papalist|s=papalists
 peering|i=peering
 pitch|s=pitches|3=pitches|p=pitched|d=pitched|i=pitching

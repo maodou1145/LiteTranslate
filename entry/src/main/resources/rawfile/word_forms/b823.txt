@@ -35,6 +35,7 @@ shanti|s=shanti
 sickle|s=sickles|i=sickling
 skewer|s=skewers|3=skews|p=skewered|d=skewered|i=skewering
 soundboard|s=soundboards
+sovietologist|s=sovietologists
 swob|3=swobs|p=swobbed|d=swobbed|i=swobbing
 team-member|s=team-members
 tie-rod|s=tie-rods

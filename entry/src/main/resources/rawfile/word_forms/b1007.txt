@@ -1,4 +1,5 @@
 academician|s=academicians
+agri-chemical|s=agri-chemicals
 ainu|s=ainu
 alphanumeric|s=alphanumerics
 amortize|3=amortizes|p=amortized|d=amortized|i=amortizing

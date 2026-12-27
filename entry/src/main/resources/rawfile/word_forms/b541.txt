@@ -8,6 +8,7 @@ derived|p=derived|d=derived
 discomfited|p=discomfited
 endive|s=endives
 epistemology|s=epistemologies
+ever-increasing|i=ever-increasing
 exuviate|3=exuviates|p=exuviated|d=exuviated|i=exuviating
 falafel|s=falafels
 fat-cat|s=fat-cats

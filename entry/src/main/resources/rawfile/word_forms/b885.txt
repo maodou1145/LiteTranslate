@@ -24,6 +24,7 @@ hammer-beam|s=hammer-beams
 icehouse|s=icehouses
 immobilize|3=immobilizes|p=immobilized|d=immobilized|i=immobilizing
 individuality|s=individualities
+industrial-relation|s=industrial-relations
 intoxicant|s=intoxicants
 ironer|s=ironers
 kayaking|i=kayaking

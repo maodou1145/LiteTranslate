@@ -25,6 +25,7 @@ narcissist|s=narcissists
 oare|s=oares
 overlordship|s=overlordships
 posturing|s=posturings|i=posturing
+re-established|p=re-established|d=re-established
 robbing|i=robbing
 sawmill|s=sawmills
 seizure|s=seizures

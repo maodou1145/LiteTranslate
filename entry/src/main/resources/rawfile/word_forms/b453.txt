@@ -3,6 +3,7 @@ anchorite|s=anchorites
 apparat|s=apparats
 astonishing|i=astonishing
 benchmarking|i=benchmarking
+best-performing|t=best-performing
 bor|s=bors
 democracy|s=democracies
 depressor|s=depressors
@@ -16,6 +17,7 @@ infolded|d=infolded
 inroad|s=inroads
 macaw|s=macaws
 match|s=matches|3=matches|p=matched|d=matched|i=matching
+meeting-house|s=meeting-houses
 minimise|3=minimises|p=minimised|d=minimised|i=minimising
 one-many|s=one-manys
 outstare|s=outstares|3=outstares|p=outstared|d=outstared|i=outstaring
@@ -36,6 +38,7 @@ trampled|p=trampled|d=trampled
 transhipment|s=transhipments
 triviality|s=trivialities
 truckload|s=truckloads
+unforthcoming|i=unforthcoming
 vegan|s=vegans
 wish-list|s=wish-lists
 zeke|s=zekes

@@ -16,6 +16,7 @@ mil|s=mils
 minding|i=minding
 mistress|s=mistresses
 modeller|s=modellers
+neo-classicist|s=neo-classicists
 poo|s=poos|i=pooing
 pretext|s=pretexts
 ptolemy|s=ptolemies

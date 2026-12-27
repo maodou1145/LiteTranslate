@@ -4,6 +4,7 @@ betting|s=bettings|i=betting
 blazing|i=blazing
 blitzkrieg|s=blitzkriegs
 blooming|i=blooming
+bremsstrahlung|p=bremsstrahlung|d=bremsstrahlung
 cambered|p=cambered
 chartbuster|s=chartbusters
 cholecystectomy|s=cholecystectomies

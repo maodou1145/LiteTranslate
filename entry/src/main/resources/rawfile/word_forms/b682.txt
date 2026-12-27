@@ -21,6 +21,7 @@ frocked|p=frocked
 genuflexion|s=genuflexions
 graviton|s=gravitons
 ide|s=ides|3=ides
+immunoblotting|i=immunoblotting
 lapsing|i=lapsing
 levant|3=levants|p=levanted|d=levanted|i=levanting
 mainlining|i=mainlining
@@ -37,6 +38,8 @@ refurbishment|s=refurbishments
 rickshaw|s=rickshaws
 ring-dove|s=ring-doves
 scripted|p=scripted|d=scripted
+self-administration|s=self-administrations
 shrugging|s=shruggings|i=shrugging
 tideline|s=tidelines
 wrested|p=wrested
+zooxanthellae|s=zooxanthellae

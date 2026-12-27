@@ -1,6 +1,7 @@
 antioxidant|s=antioxidants
 attract|3=attracts|p=attracted|d=attracted|i=attracting
 bastardize|3=bastardizes|p=bastardized|d=bastardized|i=bastardizing
+benzimidazole|s=benzimidazoles
 bream|s=breams|3=breams|p=breamed|d=breamed|i=breaming
 covenanter|s=covenanters
 crated|p=crated|d=crated

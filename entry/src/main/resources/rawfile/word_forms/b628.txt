@@ -30,6 +30,7 @@ prude|s=prudes
 re-release|s=re-releases|p=re-released|d=re-released|i=re-releasing
 retaken|d=retaken
 reuse|3=reuses|p=reused|d=reused|i=reusing
+rocket-launcher|s=rocket-launchers
 severe|r=severer|t=severest
 skimp|3=skimps|p=skimped|d=skimped|i=skimping
 sniffing|i=sniffing

@@ -9,6 +9,7 @@ diagram|s=diagrams|3=diagrams|p=diagrammed|d=diagrammed|i=diagramming
 ditched|p=ditched|d=ditched
 divorcing|i=divorcing
 encephalopathy|s=encephalopathies
+entrelacement|s=entrelacements
 ergonomist|s=ergonomists
 executor|s=executors
 feeler|s=feelers|p=feelered

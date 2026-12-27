@@ -1,6 +1,7 @@
 amplifier|s=amplifiers
 apostate|s=apostates
 ball-game|s=ball-games
+barber-surgeon|s=barber-surgeons
 bioassay|s=bioassays|3=bioassays|p=bioassayed|d=bioassayed|i=bioassaying
 buckling|i=buckling
 bud|s=buds|3=buds|p=budded|d=budded|i=budding
@@ -30,6 +31,7 @@ safe-deposit|s=safe-deposits
 scab|s=scabs|3=scabs|p=scabbed|d=scabbed|i=scabbing
 scraping|s=scrapings|i=scraping
 seed|s=seeds|3=seeds|p=seeded|d=seeded|i=seeding
+seroconverter|s=seroconverters
 signaller|s=signallers
 smiley|s=smileys
 subformation|s=subformations

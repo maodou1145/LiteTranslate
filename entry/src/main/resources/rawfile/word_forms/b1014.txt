@@ -23,6 +23,7 @@ ling|s=lings
 masseuse|s=masseuses
 mike|s=mikes
 moon-landing|s=moon-landings
+pre-adaptation|s=pre-adaptations
 psychopomp|s=psychopomps
 racist|s=racists
 re-route|i=re-routing

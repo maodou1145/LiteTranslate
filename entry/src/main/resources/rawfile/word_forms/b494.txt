@@ -30,6 +30,7 @@ make|3=makes|p=made|d=made|i=making
 mariachi|s=mariachi
 moldovan|s=moldovans
 mophead|s=mopheads
+multi-millionaire|s=multi-millionaires
 published|p=published|d=published
 puncture|s=punctures|3=punctures|p=punctured|d=punctured|i=puncturing
 re-gather|p=re-gathered
@@ -44,4 +45,5 @@ stonefly|s=stoneflies
 stubbing|s=stubbings
 underpricing|s=underpricings|i=underpricing
 ventilator|s=ventilators
+working-group|s=working-groups
 zealander|s=zealanders

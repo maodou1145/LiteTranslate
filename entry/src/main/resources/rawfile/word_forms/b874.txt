@@ -2,6 +2,7 @@ about-face|s=about-faces
 anticipate|3=anticipates|p=anticipated|d=anticipated|i=anticipating
 antonelli|s=antonelli
 authored|p=authored
+back-translation|s=back-translations
 bicky|s=bickies
 boiler-suit|s=boiler-suits
 bollock|s=bollocks|p=bollocked|d=bollocked|i=bollocking
@@ -41,8 +42,10 @@ prow|s=prows
 ricki|s=ricki
 sealer|s=sealers
 seme|s=semes
+speechreading|i=speechreading
 subjoin|3=subjoins|p=subjoined|d=subjoined|i=subjoining
 swarming|i=swarming
 sweatshop|s=sweatshops
 televisual|s=televisuals
 wine-bar|s=wine-bars
+wrist-spinner|s=wrist-spinners

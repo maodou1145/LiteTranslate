@@ -11,6 +11,7 @@ canuck|s=canucks
 catheterise|p=catheterised|d=catheterised
 cheesemaker|s=cheesemakers
 collop|s=collops|3=collops
+co-religionist|s=co-religionists
 deflagrate|3=deflagrates|p=deflagrated|d=deflagrated|i=deflagrating
 delirium|s=deliriums
 drawbridge|s=drawbridges

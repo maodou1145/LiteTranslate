@@ -1,4 +1,5 @@
 alm|s=alms
+antimetabolite|s=antimetabolites
 bail|s=bails|3=bails|p=bailed|d=bailed|i=bailing
 belgae|s=belgae
 body|s=bodies|3=bodies|p=bodied|d=bodied|i=bodying
@@ -7,6 +8,7 @@ bristow|s=bristows
 carnify|3=carnifies|p=carnified|d=carnified|i=carnifying
 crispy|s=crispies|t=crispiest
 curing|i=curing
+ducking-stool|s=ducking-stools
 equipping|i=equipping
 fig-tree|s=fig-trees
 finned|p=finned

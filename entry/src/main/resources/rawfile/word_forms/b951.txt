@@ -17,6 +17,7 @@ extinguisher|s=extinguishers
 guardrail|s=guardrails
 idiocy|s=idiocies
 lateral|s=laterals
+letter-string|s=letter-strings
 liken|3=likens|p=likened|d=likened|i=likening
 magistrate|s=magistrates
 misdeed|s=misdeeds
@@ -29,6 +30,7 @@ recognition|s=recognitions
 re-expose|p=re-exposed|d=re-exposed|i=re-exposing
 rosebush|s=rosebushes
 salopian|s=salopians
+straight-edge|s=straight-edges
 subtyping|i=subtyping
 triticale|s=triticales
 unbeliever|3=unbelievers

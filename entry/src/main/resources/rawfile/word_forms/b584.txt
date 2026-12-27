@@ -9,6 +9,7 @@ dictatorship|s=dictatorships
 directed|p=directed|d=directed
 discovered|p=discovered
 driller|s=drillers
+electroreceptor|s=electroreceptors
 exemplar|s=exemplars
 frolick|s=frolicks|p=frolicked|d=frolicked|i=frolicking
 gargle|3=gargles|p=gargled|d=gargled|i=gargling
@@ -17,6 +18,7 @@ guga|s=gugas
 liberator|s=liberators
 microfilm|s=microfilms|3=microfilms|p=microfilmed|d=microfilmed|i=microfilming
 mid|s=mids
+nitrogen-fixer|s=nitrogen-fixers
 oilman|s=oilmen
 paddler|s=paddlers
 polyurethane|s=polyurethanes

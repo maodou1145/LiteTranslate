@@ -9,6 +9,7 @@ beggar|s=beggars|3=beggars|p=beggared|d=beggared|i=beggaring
 bucko|s=buckos
 caliban|s=calibans
 car|s=cars
+counternotice|3=counternotices
 disputation|s=disputations
 dopy|t=dopiest
 eet|i=eeting

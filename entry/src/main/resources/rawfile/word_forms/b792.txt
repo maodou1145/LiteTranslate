@@ -1,6 +1,7 @@
 baptise|3=baptises|p=baptised|d=baptised|i=baptising
 caretake|3=caretakes|i=caretaking
 constitute|3=constitutes|p=constituted|d=constituted|i=constituting
+curtain-raiser|s=curtain-raisers
 disparaged|p=disparaged
 drone|s=drones|3=drones|p=droned|d=droned|i=droning
 enet|s=enets

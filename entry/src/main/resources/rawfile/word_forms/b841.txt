@@ -16,13 +16,17 @@ exhausted|p=exhausted|d=exhausted
 fauve|s=fauves
 forswear|3=forswears|p=forswore|d=forsworn|i=forswearing
 furl|s=furls|3=furls|p=furled|d=furled|i=furling
+inside-forward|s=inside-forwards
 jinx|3=jinxes|p=jinxed|d=jinxed|i=jinxing
 joined|p=joined|d=joined
 lignin|s=lignins
 lottery|s=lotteries
 matsutake|s=matsutakes
+micro-electrode|s=micro-electrodes|3=micro-electrodes
 minimalist|s=minimalists
 mortgagee|s=mortgagees
+neo-impressionist|s=neo-impressionists
+non-reproductive|s=non-reproductives
 notify|3=notifies|p=notified|d=notified|i=notifying
 number|s=numbers|3=numbs|p=numbered|d=numbered|i=numbering
 outguess|3=outguesses|p=outguessed|d=outguessed|i=outguessing

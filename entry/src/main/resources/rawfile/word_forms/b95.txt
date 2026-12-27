@@ -40,5 +40,6 @@ saltation|s=saltations
 siliconized|p=siliconized
 sub-problem|s=sub-problems
 thalassaemia|s=thalassaemias
+treasurership|s=treasurerships
 truck|s=trucks|3=trucks|p=trucked|d=trucked|i=trucking
 ziggurat|s=ziggurats

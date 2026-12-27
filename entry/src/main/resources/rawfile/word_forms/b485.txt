@@ -10,6 +10,7 @@ duma|s=dumas
 eutherian|s=eutherians
 flirt|s=flirts|3=flirts|p=flirted|d=flirted|i=flirting
 hammered|p=hammered|d=hammered
+harbourmaster|s=harbourmasters
 hitcher|s=hitchers
 maddy|s=maddies
 matinee|s=matinees

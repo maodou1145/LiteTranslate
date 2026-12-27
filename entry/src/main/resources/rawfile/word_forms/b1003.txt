@@ -1,3 +1,4 @@
+americanisation|s=americanisations
 argonaut|s=argonauts
 beck|s=becks
 benefiting|i=benefiting
@@ -17,9 +18,12 @@ humoured|p=humoured
 kindness|s=kindnesses
 leavening|i=leavening
 leprechaun|s=leprechauns|3=leprechauns
+luxembourgeoise|s=luxembourgeoises
 non-believer|s=non-believers
 octahedron|s=octahedrons
+over-exaggerate|p=over-exaggerated|i=over-exaggerating
 perplexed|d=perplexed
+photo-typesetter|s=photo-typesetters
 poked|p=poked
 pulsed|p=pulsed|d=pulsed
 pushchair|s=pushchairs

@@ -1,8 +1,11 @@
 aitch|s=aitches|d=aitched
 anglophone|s=anglophones|3=anglophones
+anti-european|s=anti-europeans
 aue|p=aued
 bard|s=bards|p=barded|i=barding
 cadetship|s=cadetships
+consubstantiate|3=consubstantiates|p=consubstantiated|d=consubstantiated|i=consubstantiating
+cruise-missile|s=cruise-missiles
 curtained|p=curtained
 diabolize|3=diabolizes|p=diabolized|d=diabolized|i=diabolizing
 distributer|s=distributers

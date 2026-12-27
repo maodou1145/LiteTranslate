@@ -2,6 +2,7 @@ accommodate|3=accommodates|p=accommodated|d=accommodated|i=accommodating
 achievement|s=achievements
 aggravation|s=aggravations
 annotation|s=annotations
+bone-structure|s=bone-structures
 choccy|s=choccies
 clementi|s=clementi
 contaminate|s=contaminates|3=contaminates|p=contaminated|d=contaminated|i=contaminating
@@ -17,7 +18,9 @@ limed|p=limed
 lynchpin|s=lynchpins
 masquerading|i=masquerading
 microstructure|s=microstructures
+miracle-worker|s=miracle-workers
 organizer|s=organizers
+picture-frame|s=picture-frames
 plat|3=plats
 prejudiced|p=prejudiced|d=prejudiced
 re-cut|p=re-cut|d=re-cut|i=re-cutting

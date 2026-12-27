@@ -22,10 +22,12 @@ handful|s=handfuls
 harsh|r=harsher|t=harshest
 highlighting|i=highlighting
 incompetence|s=incompetences
+internalisation|s=internalisations
 jerking|s=jerkings|i=jerking
 lynwood|s=lynwoods
 milliner|s=milliners
 perisher|s=perishers
+picture-postcard|s=picture-postcards
 prerecording|i=prerecording
 quartet|s=quartets
 relicense|i=relicensing

@@ -11,6 +11,7 @@ eldest|t=eldest
 erect|3=erects|p=erected|d=erected|i=erecting
 exemption|s=exemptions
 gypcrete|s=gypcretes
+horse-chestnut|s=horse-chestnuts
 howler|s=howlers
 image-maker|s=image-makers
 inessential|s=inessentials

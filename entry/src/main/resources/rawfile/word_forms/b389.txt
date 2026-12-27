@@ -11,6 +11,7 @@ crystalise|p=crystalised|d=crystalised
 decarboniser|s=decarbonisers
 delegate|s=delegates|3=delegates|p=delegated|d=delegated|i=delegating
 draping|s=drapings|i=draping
+eco-terrorist|s=eco-terrorists
 eschew|s=eschews|3=eschews|p=eschewed|d=eschewed|i=eschewing
 ess|s=esses
 gaze|s=gazes|3=gazes|p=gazed|d=gazed|i=gazing

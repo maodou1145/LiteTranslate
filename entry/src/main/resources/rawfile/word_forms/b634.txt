@@ -10,11 +10,13 @@ bum|s=bums|3=bums|p=bummed|d=bummed|i=bumming
 cancel|3=cancels|p=cancelled|d=cancelled|i=cancelling
 chrome|s=chromes|3=chromes|p=chromed|d=chromed|i=chroming
 cro-magnon|s=cro-magnons
+depoliticised|p=depoliticised
 depreciated|p=depreciated
 dinar|s=dinars
 exonuclease|s=exonucleases
 extravasate|3=extravasates|p=extravasated|d=extravasated|i=extravasating
 foulke|s=foulkes|3=foulkes
+ghetto-blaster|s=ghetto-blasters
 guildsman|s=guildsmen
 hindmost|t=hindmost
 hing|s=hings|i=hinging
@@ -39,6 +41,7 @@ seem|3=seems|p=seemed|d=seemed|i=seeming
 sewage|s=sewages
 shaft|s=shafts|3=shafts|p=shafted|d=shafted|i=shafting
 sterilisation|s=sterilisations
+supersaturated|p=supersaturated|d=supersaturated
 taste-bud|s=taste-buds
 throttled|p=throttled
 uniformity|s=uniformities

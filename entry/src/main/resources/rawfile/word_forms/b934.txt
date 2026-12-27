@@ -15,6 +15,7 @@ drainpipe|s=drainpipes
 drugged|p=drugged|d=drugged
 drum|s=drums|3=drums|p=drummed|d=drummed|i=drumming
 egg-box|s=egg-boxes
+german-american|s=german-americans
 halogenated|p=halogenated
 hatter|s=hatters
 ili|s=ili

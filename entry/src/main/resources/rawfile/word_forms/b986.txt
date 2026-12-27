@@ -30,6 +30,7 @@ requiem|s=requiems
 sauna|s=saunas
 side-bet|s=side-bets
 stefani|s=stefani
+under-staffing|i=under-staffing
 wil|s=wils|3=wil
 wilt|3=wilts|p=wilted|d=wilted|i=wilting
 witch-hunt|s=witch-hunts

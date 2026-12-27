@@ -6,8 +6,10 @@ danaid|3=danaids
 disenchant|3=disenchants|p=disenchanted|d=disenchanted|i=disenchanting
 estimation|s=estimations
 fantasia|s=fantasias
+feeding-ground|s=feeding-grounds
 fin|s=fins|3=fins|p=finned|d=finned|i=finning
 flick|s=flicks|3=flicks|p=flicked|d=flicked|i=flicking
+hunter-killer|s=hunter-killers
 hydroid|s=hydroids
 improvising|i=improvising
 ligature|s=ligatures|3=ligatures

@@ -40,5 +40,6 @@ t-square|s=t-squares
 uf|s=ufs
 unnerve|3=unnerves|p=unnerved|d=unnerved|i=unnerving
 viola|s=violas
+warts-and-all|s=warts-and-all
 wary|r=warier
 wizen|p=wizened|d=wizened

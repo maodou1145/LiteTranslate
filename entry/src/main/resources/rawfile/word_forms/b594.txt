@@ -23,6 +23,7 @@ linewidth|s=linewidths
 macromolecule|s=macromolecules
 magnetosphere|s=magnetospheres
 min|s=mins
+multivibrator|s=multivibrators
 overrode|p=overrode
 patterning|s=patternings|i=patterning
 peruke|s=perukes

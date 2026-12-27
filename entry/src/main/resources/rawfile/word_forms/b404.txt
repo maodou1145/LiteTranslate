@@ -23,13 +23,16 @@ loewi|s=loewi
 memorabilia|s=memorabilia
 mortising|i=mortising
 plum|s=plums
+pseudo-device|s=pseudo-devices
 replot|i=replotting
+ribonucleotide|s=ribonucleotides
 ruction|s=ructions
 sailor|s=sailors
 scheduling|i=scheduling
 sop|s=sops|3=sops|p=sopped|d=sopped|i=sopping
 stake-out|s=stake-outs
 synopsis|s=synopses
+tongue-lashing|s=tongue-lashings
 unblock|s=unblocks|i=unblocking
 user-group|s=user-groups
 varlet|s=varlets

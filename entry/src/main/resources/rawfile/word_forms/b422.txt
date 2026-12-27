@@ -11,6 +11,7 @@ culley|s=culleys
 dereliction|s=derelictions
 dishwasher|s=dishwashers
 dobra|s=dobras
+dressing-room|s=dressing-rooms
 emigrate|3=emigrates|p=emigrated|d=emigrated|i=emigrating
 escapist|s=escapists
 feel|3=feels|p=felt|d=felt|i=feeling

@@ -1,5 +1,6 @@
 aided|p=aided|d=aided
 anole|s=anoles
+audio-recording|s=audio-recordings
 bassoonist|s=bassoonists
 bronco|s=broncos
 caddy|s=caddies|3=caddies|p=caddied|d=caddied|i=caddying
@@ -8,6 +9,7 @@ clew|s=clews|3=clews|p=clewed|d=clewed|i=clewing
 corruption|s=corruptions
 crashing|s=crashings|i=crashing
 deify|3=deifies|p=deified|d=deified|i=deifying
+drug-trafficker|s=drug-traffickers
 durable|s=durables|3=durables
 fortnum|s=fortnums
 gade|s=gades

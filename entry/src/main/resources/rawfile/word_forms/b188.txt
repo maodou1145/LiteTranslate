@@ -6,8 +6,10 @@ chastening|i=chastening
 colborne|d=colborne
 colonise|3=colonises|p=colonised|d=colonised|i=colonising
 disjoint|s=disjoints|3=disjoints|p=disjointed|d=disjointed|i=disjointing
+divisionalize|p=divisionalized|d=divisionalized
 dollar|s=dollars
 exhort|s=exhorts|3=exhorts|p=exhorted|d=exhorted|i=exhorting
+feature-detector|s=feature-detectors
 foe|s=foes
 fore|s=fores
 formatted|p=formatted|d=formatted
@@ -16,6 +18,7 @@ hemmed|d=hemmed
 honeycomb|s=honeycombs|3=honeycombs|p=honeycombed|d=honeycombed|i=honeycombing
 honeymoon|s=honeymoons|3=honeymoons|p=honeymooned|d=honeymooned|i=honeymooning
 included|p=included|d=included
+inexplicability|s=inexplicabilities
 jeepney|s=jeepneys
 kentishman|s=kentishmen
 lakewood|s=lakewoods

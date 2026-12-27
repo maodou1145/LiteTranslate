@@ -22,6 +22,7 @@ metope|s=metopes
 moneybag|s=moneybags
 moray|s=morays
 mortgaged|d=mortgaged
+multi-activity|s=multi-activities
 naughty|s=naughties|r=naughtier|t=naughtiest
 outshot|s=outshots|p=outshot|d=outshot
 overture|s=overtures|3=overtures

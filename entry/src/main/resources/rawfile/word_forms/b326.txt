@@ -12,6 +12,7 @@ clinger|s=clingers
 common-room|s=common-rooms
 conform|3=conforms|p=conformed|d=conformed|i=conforming
 corseting|i=corseting
+cost-reduction|s=cost-reductions
 dray|s=drays
 eavesdropper|s=eavesdroppers
 granting|i=granting

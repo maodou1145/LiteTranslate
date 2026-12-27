@@ -1,9 +1,11 @@
+anti-marketeer|s=anti-marketeers
 aphid|s=aphids
 beeping|i=beeping
 bita|s=bitas
 compart|3=comparts|p=comparted|d=comparted|i=comparting
 conceive|3=conceives|p=conceived|d=conceived|i=conceiving
 conciliarist|s=conciliarists
+co-researcher|s=co-researchers
 covenantee|s=covenantees
 departure|s=departures
 dicotyledon|s=dicotyledons
@@ -30,8 +32,10 @@ past-master|s=past-masters
 pegged|d=pegged
 placenta|s=placentas
 powder-keg|s=powder-kegs
+professionalise|p=professionalised|d=professionalised|i=professionalising
 prophylactic|s=prophylactics
 randy|t=randiest
+retributivist|s=retributivists
 rollick|3=rollicks|p=rollicked|d=rollicked|i=rollicking
 roustabout|s=roustabouts
 sadist|s=sadists

@@ -10,9 +10,12 @@ catalyze|s=catalyzes|3=catalyzes|p=catalyzed|d=catalyzed|i=catalyzing
 communion|s=communions
 consequence|s=consequences
 contraption|s=contraptions
+decision-problem|s=decision-problems
 epitaph|s=epitaphs
 federation|s=federations
+five-years-old|s=five-years-olds
 fizz|3=fizzes|p=fizzed|d=fizzed|i=fizzing
+fluoroquinolone|s=fluoroquinolones
 freight|s=freights|3=freights|p=freighted|d=freighted|i=freighting
 griot|s=griots
 hasten|3=hastens|p=hastened|d=hastened|i=hastening
@@ -41,6 +44,7 @@ spiking|i=spiking
 spillway|s=spillways
 stail|3=stails
 sterilize|3=sterilizes|p=sterilized|d=sterilized|i=sterilizing
+stinging-cell|s=stinging-cells
 subgenre|s=subgenres
 subsidizing|i=subsidizing
 summarized|p=summarized|d=summarized

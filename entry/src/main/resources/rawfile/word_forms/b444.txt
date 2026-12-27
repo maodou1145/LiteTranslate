@@ -21,6 +21,7 @@ magistracy|s=magistracies
 meare|s=meares|3=meares
 nationality|s=nationalities
 pre-group|s=pre-groups
+pseudoaneurysm|s=pseudoaneurysms
 scotsman|s=scotsmen
 scythed|p=scythed
 sexing|i=sexing

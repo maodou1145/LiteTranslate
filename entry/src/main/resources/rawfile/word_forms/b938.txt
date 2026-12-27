@@ -6,6 +6,7 @@ bolivian|s=bolivians
 boxed|p=boxed|d=boxed
 chignon|s=chignons
 discomfiture|s=discomfitures
+editorializing|i=editorializing
 elevated|p=elevated|d=elevated
 excavating|i=excavating
 grace-note|s=grace-notes
@@ -26,6 +27,7 @@ recrimination|s=recriminations
 regulation|s=regulations
 retiree|s=retirees
 rozzer|s=rozzers
+self-correction|s=self-corrections
 shading|s=shadings|i=shading
 starfish|s=starfishes|d=starfished
 suspenders|s=suspenders

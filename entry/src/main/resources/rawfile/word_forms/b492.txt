@@ -28,6 +28,7 @@ loss-leader|s=loss-leaders
 montana|s=montanas
 moorhen|s=moorhens
 nerve-cell|s=nerve-cells
+number-crunching|r=number-crunching
 packstone|s=packstones
 pimpernel|s=pimpernels
 pire|s=pires|3=pires

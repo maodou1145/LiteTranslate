@@ -27,11 +27,13 @@ migrating|i=migrating
 moist|r=moister
 mountaintop|s=mountaintops
 mountebank|s=mountebanks
+occidentalize|3=occidentalizes|p=occidentalized|d=occidentalized|i=occidentalizing
 paper-mill|s=paper-mills
 playschool|s=playschools
 quadrangle|s=quadrangles
 reciter|s=reciters
 reimpose|3=reimposes|p=reimposed|d=reimposed|i=reimposing
+re-negotiating|i=re-negotiating
 retrieved|p=retrieved
 saga|s=sagas|i=sagaing
 scalded|p=scalded|d=scalded

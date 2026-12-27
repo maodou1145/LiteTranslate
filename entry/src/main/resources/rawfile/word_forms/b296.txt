@@ -20,6 +20,7 @@ estimate|s=estimates|3=estimates|p=estimated|d=estimated|i=estimating
 fortiori|s=fortiori
 fout|s=fouts
 galloper|s=gallopers
+gonadotrophin|s=gonadotrophins
 hacksaw|s=hacksaws|d=hacksawed|i=hacksawing
 hoop|s=hoops|3=hoops|p=hooped|d=hooped|i=hooping
 interoperate|s=interoperates|i=interoperating
@@ -27,6 +28,7 @@ larkspur|s=larkspurs
 loch|s=lochs
 mull|s=mulls|3=mulls|p=mulled|d=mulled|i=mulling
 non-unionist|s=non-unionists
+over-committed|d=over-committed
 photovoltaic|s=photovoltaics
 practising|i=practising
 quantified|d=quantified

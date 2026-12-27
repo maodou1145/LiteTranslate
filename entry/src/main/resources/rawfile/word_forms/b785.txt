@@ -1,4 +1,4 @@
-aircondition|p=airconditioned|d=airconditioned|i=airconditioning
+air-condition|3=air-conditions|p=air-conditioned|d=air-conditioned|i=air-conditioning
 autocrat|s=autocrats
 automobile|s=automobiles
 booted|p=booted|d=booted

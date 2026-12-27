@@ -29,6 +29,7 @@ poppy-seed|s=poppy-seeds
 prison|s=prisons
 ravishing|i=ravishing
 reconstitute|3=reconstitutes|p=reconstituted|d=reconstituted|i=reconstituting
+recrystallize|d=recrystallized
 reification|s=reifications
 residue|s=residues
 roll-crusher|s=roll-crushers
@@ -38,6 +39,7 @@ specialization|s=specializations
 stay-maker|s=stay-makers
 trade-off|s=trade-offs
 transposon|s=transposons
+trichothecene|s=trichothecenes
 trub|s=trubs
 unlove|i=unloving
 unravelling|s=unravellings

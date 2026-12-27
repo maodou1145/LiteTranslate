@@ -29,11 +29,13 @@ pulped|p=pulped
 raddle|3=raddles|p=raddled|d=raddled|i=raddling
 ram-raid|s=ram-raids
 rangeland|s=rangelands
+reaction-formation|s=reaction-formations
 reckoning|s=reckonings|i=reckoning
 regenerate|s=regenerates|3=regenerates|p=regenerated|d=regenerated|i=regenerating
 ridging|i=ridging
 schematise|d=schematised
 shakedown|s=shakedowns
+shop-assistant|s=shop-assistants
 smirch|3=smirches|p=smirched|d=smirched|i=smirching
 sprat|s=sprats
 suppliant|s=suppliants

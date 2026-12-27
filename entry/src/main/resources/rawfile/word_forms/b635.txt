@@ -1,6 +1,7 @@
 asm|s=asms
 billing|s=billings|i=billing
 biphenyl|s=biphenyls
+boundary-stone|s=boundary-stones
 brahmin|s=brahmins
 bun|s=buns|d=bunned|i=bunning
 burman|s=burmans

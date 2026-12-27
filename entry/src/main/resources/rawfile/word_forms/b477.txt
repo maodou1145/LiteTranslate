@@ -29,5 +29,6 @@ sloganise|p=sloganised|d=sloganised|i=sloganising
 sojourner|s=sojourners
 tirailleur|s=tirailleurs
 uncovered|p=uncovered|d=uncovered
+value-judgment|s=value-judgments
 warlord|s=warlords
 yuppy|s=yuppies

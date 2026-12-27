@@ -6,6 +6,7 @@ brave|s=braves|3=braves|p=braved|d=braved|i=braving|r=braver|t=bravest
 caveat|s=caveats
 centrist|s=centrists
 cichlidae|s=cichlidae
+climbing-frame|s=climbing-frames
 coachload|s=coachloads|3=coachloads
 comeuppance|s=comeuppances
 condom|s=condoms
@@ -30,5 +31,6 @@ raped|p=raped|d=raped
 re-cost|p=re-costed|d=re-costed|i=re-costing
 refer|3=refers|p=referred|d=referred|i=referring
 resharpen|d=resharpened|i=resharpening
+shoulder-strap|s=shoulder-straps
 skyjack|3=skyjacks|p=skyjacked|d=skyjacked|i=skyjacking
 swerve|s=swerves|3=swerves|p=swerved|d=swerved|i=swerving

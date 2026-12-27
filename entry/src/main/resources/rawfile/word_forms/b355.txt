@@ -27,12 +27,14 @@ muni|s=muni
 navajo|s=navajos
 negress|s=negresses
 neutralist|s=neutralists
+number-cruncher|s=number-crunchers
 obsession|s=obsessions
 outshone|p=outshone|d=outshone
 oxoacid|s=oxoacids
 parlay|3=parlays|p=parlayed|d=parlayed|i=parlaying
 product-line|s=product-lines
 prosthetic|s=prosthetics
+resurrectionist|s=resurrectionists
 riverside|s=riversides
 rosy|r=rosier|t=rosiest
 songster|s=songsters

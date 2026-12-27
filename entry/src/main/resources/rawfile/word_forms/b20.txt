@@ -21,12 +21,14 @@ fruit|s=fruits|3=fruits|p=fruited|d=fruited|i=fruiting
 gnarl|s=gnarls|3=gnars|p=gnarled|d=gnarled|i=gnarling
 granddaughter|s=granddaughters
 hashing|i=hashing
+hydroperoxide|s=hydroperoxides
 ignorant|s=ignorants
 kerfing|i=kerfing
 microflora|s=microfloras
 mild|s=milds|r=milder|t=mildest
 mutual|s=mutuals
 oligo|s=oligos
+precontracted|p=precontracted
 prevaricate|s=prevaricates|3=prevaricates|p=prevaricated|d=prevaricated|i=prevaricating
 pyrexia|s=pyrexias
 refuse|3=refuses|p=refused|d=refused|i=refusing
@@ -38,4 +40,5 @@ soyabean|s=soyabeans
 stalactite|s=stalactites
 tee|s=tees|3=tees|p=teed|d=teed|i=teeing
 tolerate|3=tolerates|p=tolerated|d=tolerated|i=tolerating
+universalised|d=universalised
 vein|s=veins|3=veins|p=veined|d=veined|i=veining

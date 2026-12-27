@@ -27,6 +27,7 @@ monopod|s=monopods
 negrito|s=negritos
 objectivity|s=objectivities
 pedestal|s=pedestals
+pleurosternal|s=pleurosternals
 quadrupole|s=quadrupoles
 reassembling|i=reassembling
 revitalised|p=revitalised|d=revitalised

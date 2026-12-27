@@ -1,4 +1,5 @@
 apothecary|s=apothecaries
+archiepiscopate|s=archiepiscopates
 article|s=articles|3=articles|p=articled|d=articled|i=articling
 beaverbrook|s=beaverbrooks
 caravan|s=caravans|3=caravans|p=caravanned|d=caravanned|i=caravanning
@@ -37,6 +38,7 @@ spaceflight|s=spaceflights
 subcrystal|s=subcrystals
 survivor|s=survivors
 transforming|i=transforming
+transmogrified|p=transmogrified
 turbocar|s=turbocars
 unstrung|p=unstrung|d=unstrung
 yuga|s=yugas

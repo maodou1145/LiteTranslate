@@ -11,6 +11,7 @@ commitment|s=commitments
 contaminated|p=contaminated|d=contaminated
 crunching|i=crunching
 emulator|s=emulators
+euphorbiaceae|s=euphorbiaceae
 explosion|s=explosions
 fap|s=faps
 feudatory|s=feudatories
@@ -39,4 +40,5 @@ sunrise|s=sunrises
 tensed|d=tensed
 tunneler|s=tunnelers
 undine|s=undines
+wheelchair-user|s=wheelchair-users
 yolk|s=yolks|3=yolks|d=yolked

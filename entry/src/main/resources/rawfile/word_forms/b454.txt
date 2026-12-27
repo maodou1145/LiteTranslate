@@ -29,6 +29,7 @@ requisitioning|i=requisitioning
 respect|s=respects|3=respects|p=respected|d=respected|i=respecting
 scape|s=scapes|d=scaped
 superuser|s=superusers
+tachyarrhythmia|s=tachyarrhythmias
 threepenny|s=threepennies
 twinge|s=twinges|3=twinges|p=twinged|d=twinged|i=twingeing
 upvaluation|s=upvaluations

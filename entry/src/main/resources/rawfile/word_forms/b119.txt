@@ -1,4 +1,5 @@
 annoying|i=annoying
+caeruloplasmin|s=caeruloplasmins
 centenary|s=centenaries
 centipede|s=centipedes
 commotion|s=commotions
@@ -21,9 +22,11 @@ patroness|s=patronesses
 pember|s=pembers
 perjurer|s=perjurers
 quintile|s=quintiles
+railway-station|s=railway-stations
 roadside|s=roadsides
 rolf|i=rolfing
 sadden|3=saddens|p=saddened|d=saddened|i=saddening
+self-reflection|s=self-reflections
 sonatina|s=sonatinas
 sucker|s=suckers|p=suckered|d=suckered|i=suckering
 synapsid|s=synapsids
@@ -33,3 +36,4 @@ twang|s=twangs|3=twangs|p=twanged|d=twanged|i=twanging
 undercoat|s=undercoats|3=undercoats|p=undercoated|d=undercoated|i=undercoating
 w|s=ws
 weir|s=weirs
+window-shopper|s=window-shoppers

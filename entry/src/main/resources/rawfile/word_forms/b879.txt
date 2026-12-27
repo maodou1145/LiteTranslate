@@ -22,6 +22,8 @@ palma|s=palmas
 pedipalp|s=pedipalps
 perjury|s=perjuries
 pheasantry|s=pheasantries
+pontederiaceae|s=pontederiaceae
+scene-of-crime|s=scene-of-crimes
 snivel|s=snivels|3=snivels|p=snivelled|d=snivelled|i=snivelling
 stereotyping|i=stereotyping
 vandalise|p=vandalised|d=vandalised|i=vandalising

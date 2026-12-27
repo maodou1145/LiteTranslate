@@ -1,5 +1,6 @@
 abort|3=aborts|p=aborted|d=aborted|i=aborting
 antineutrino|s=antineutrinos
+autoregression|s=autoregressions
 beard|s=beards|3=beards|p=bearded|d=bearded|i=bearding
 beermat|s=beermats
 bien|s=biens

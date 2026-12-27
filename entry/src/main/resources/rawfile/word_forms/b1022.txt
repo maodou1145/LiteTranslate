@@ -29,10 +29,12 @@ pantry|s=pantries
 paraproct|s=paraprocts
 pillaged|p=pillaged
 prompting|s=promptings|i=prompting
+radiopharmaceutical|s=radiopharmaceuticals
 reaganomic|s=reaganomics
 recovering|i=recovering
 rustic|s=rustics
 sclerotized|p=sclerotized|d=sclerotized
+self-promoter|s=self-promoters
 sound-system|s=sound-systems
 stiffener|s=stiffeners
 toddler|s=toddlers

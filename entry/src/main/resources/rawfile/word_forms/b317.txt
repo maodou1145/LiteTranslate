@@ -13,12 +13,15 @@ half-point|s=half-points
 let-down|s=let-downs
 modernizer|s=modernizers
 multifaceted|p=multifaceted
+neo-colonialist|s=neo-colonialists
 originality|s=originalities
 outbred|p=outbred
 parfum|s=parfums
 percentile|s=percentiles
 pingo|s=pingos
 range|s=ranges|3=ranges|p=ranged|d=ranged|i=ranging
+re-application|s=re-applications
+record-holder|s=record-holders
 released|p=released|d=released
 scrap-heap|s=scrap-heaps
 showman|s=showmen

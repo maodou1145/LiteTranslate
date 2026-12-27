@@ -26,6 +26,7 @@ numnah|s=numnahs
 perquisite|s=perquisites
 phonogram|s=phonograms
 pillow-fight|s=pillow-fights
+prescriptivist|s=prescriptivists
 remortgage|s=remortgages|3=remortgages|p=remortgaged|d=remortgaged|i=remortgaging
 roadway|s=roadways
 segmenting|s=segmentings|i=segmenting

@@ -1,4 +1,5 @@
 ampere|s=amperes
+anharmonicity|s=anharmonicities
 aril|s=arils
 bady|s=badies
 blizzard|s=blizzards|p=blizzarded|i=blizzarding
@@ -10,11 +11,13 @@ counterpoint|s=counterpoints|3=counterpoints|p=counterpointed|d=counterpointed|i
 crossover|s=crossovers|3=crossovers
 defy|3=defies|p=defied|d=defied|i=defying
 destory|i=destorying
+double-entendre|s=double-entendres
 emptiness|s=emptinesses
 enfranchise|3=enfranchises|p=enfranchised|d=enfranchised|i=enfranchising
 fermata|s=fermatas
 fractionated|p=fractionated
 gonococci|s=gonococci
+grappling-iron|s=grappling-irons
 hotbed|s=hotbeds
 interrelationship|s=interrelationships
 matrilineage|s=matrilineages
@@ -22,6 +25,7 @@ nag|s=nags|3=nags|p=nagged|d=nagged|i=nagging
 och|s=ochs
 optimisation|s=optimisations
 pantechnicon|s=pantechnicons
+patent-holder|s=patent-holders
 pei|s=pei
 pinball|s=pinballs
 poacher|s=poachers

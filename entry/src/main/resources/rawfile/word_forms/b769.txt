@@ -5,6 +5,7 @@ coriander|s=corianders
 discounting|i=discounting
 disentitle|p=disentitled|d=disentitled|i=disentitling
 flanger|s=flangers
+fortune-hunter|s=fortune-hunters
 gael|s=gaels
 gosling|s=goslings
 harridan|s=harridans
@@ -28,6 +29,7 @@ shaming|i=shaming
 shoplift|3=shoplifts|p=shoplifted|d=shoplifted|i=shoplifting
 silk-screen|s=silk-screens
 sillock|s=sillocks
+ticket-collector|s=ticket-collectors
 tuff|s=tuffs
 wattled|p=wattled
 winching|i=winching

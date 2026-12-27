@@ -19,7 +19,9 @@ mistletoe|s=mistletoes
 orchestrion|s=orchestrions
 pander|3=panders|p=pandered|d=pandered|i=pandering
 prejudge|3=prejudges|p=prejudged|d=prejudged|i=prejudging
+psychographic|s=psychographics
 puppy|s=puppies
+receiving-station|s=receiving-stations
 recessed|p=recessed|d=recessed
 saxifrage|s=saxifrages|3=saxifrages
 scope|s=scopes

@@ -9,6 +9,7 @@ brown-out|s=brown-outs
 cabinet|s=cabinets
 calf|s=calves
 certify|3=certifies|p=certified|d=certified|i=certifying
+chlorohydrocarbon|s=chlorohydrocarbons
 chromatic|s=chromatics
 clap|s=claps|3=claps|p=clapped|d=clapped|i=clapping
 comprise|3=comprises|p=comprised|d=comprised|i=comprising
@@ -20,6 +21,7 @@ deadline|s=deadlines
 disconcert|3=disconcerts|p=disconcerted|d=disconcerted|i=disconcerting
 exsheath|s=exsheaths
 face-saver|s=face-savers
+false-negative|s=false-negatives
 fish|s=fishes|3=fishes|p=fished|d=fished|i=fishing
 frivolity|s=frivolities
 gran|s=grans
@@ -29,9 +31,11 @@ hilly|r=hillier|t=hilliest
 iap|s=iaps
 mit|3=mits|i=mitting
 nest|s=nests|3=nests|p=nested|d=nested|i=nesting
+non-detection|s=non-detections
 odyssey|s=odysseys
 omv|s=omvs
 patti|s=patti
+police-officer|s=police-officers
 pow|s=pows
 ruminant|s=ruminants
 shaving|s=shavings|i=shaving

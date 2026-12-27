@@ -8,6 +8,7 @@ catechism|s=catechisms
 circumference|s=circumferences
 concave|s=concaves
 contrariant|s=contrariants
+counter-adaptation|s=counter-adaptations
 dep|s=deps
 desirability|s=desirabilities
 dualled|d=dualled

@@ -1,9 +1,11 @@
 amercement|s=amercements
+anti-feminist|s=anti-feminists
 broker|s=brokers|3=brokers|p=brokered|d=brokered|i=brokering
 caw|s=caws|3=caws|p=cawed|d=cawed|i=cawing
 chardonnay|s=chardonnays
 cigar-box|s=cigar-boxes
 coffer|s=coffers|i=coffering
+conflict-of-law|s=conflict-of-laws
 cotyledon|s=cotyledons
 cracked|p=cracked|d=cracked
 crouched|p=crouched|d=crouched
@@ -42,6 +44,7 @@ spear|s=spears|3=spears|p=speared|d=speared|i=spearing
 spectate|3=spectates|p=spectated|d=spectated|i=spectating
 stimulation|s=stimulations
 strow|3=strows
+trailing-edge|s=trailing-edges
 ultraconservative|s=ultraconservatives
 upgrading|s=upgradings|i=upgrading
 vulgarization|s=vulgarizations

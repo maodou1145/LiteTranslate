@@ -27,6 +27,7 @@ porphyrio|s=porphyrios
 protozoan|s=protozoans
 radioactivity|s=radioactivities
 shrub|s=shrubs
+status-symbol|s=status-symbols
 stradling|s=stradlings
 syrian|s=syrians
 tea-cloth|s=tea-cloths

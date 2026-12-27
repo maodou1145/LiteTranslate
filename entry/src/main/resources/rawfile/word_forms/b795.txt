@@ -11,6 +11,7 @@ chalk|s=chalks|3=chalks|p=chalked|d=chalked|i=chalking
 closeted|d=closeted
 computer|s=computers
 conveyancer|s=conveyancers
+defenestration|s=defenestrations
 dialyse|p=dialysed|d=dialysed
 end-plate|s=end-plates
 eucrite|s=eucrites
@@ -25,6 +26,7 @@ microgram|s=micrograms
 overstatement|s=overstatements
 perishable|s=perishables|3=perishables
 petite|s=petites
+predestinarian|s=predestinarians
 priesthood|s=priesthoods
 solitude|s=solitudes
 supergrass|s=supergrasses|3=supergrasses

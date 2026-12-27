@@ -15,6 +15,7 @@ fip|s=fips|3=fips
 frontier|s=frontiers
 goin|i=goin
 grump|s=grumps|3=grumps|p=grumped|i=grumping
+hydro-electric|s=hydro-electrics
 irim|s=irims|3=irims
 kindle|3=kindles|p=kindled|d=kindled|i=kindling
 legend|s=legends
@@ -33,6 +34,7 @@ shabby|r=shabbier|t=shabbiest
 tagg|s=taggs
 thun|s=thuns
 tolerance|s=tolerances
+travel-writer|s=travel-writers
 trowel|s=trowels|3=trowels|p=trowelled|d=trowelled|i=trowelling
 waxed|p=waxed|d=waxed
 wesson|s=wessons

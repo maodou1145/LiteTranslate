@@ -20,6 +20,7 @@ photostat|s=photostats|3=photostats|p=photostatted|d=photostatted|i=photostattin
 proton|s=protons
 reindeer|s=reindeers
 soak|s=soaks|3=soaks|p=soaked|d=soaked|i=soaking
+stamping-ground|s=stamping-grounds
 standardised|p=standardised|d=standardised
 syphilitic|s=syphilitics
 tap-penalty|s=tap-penalties

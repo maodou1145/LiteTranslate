@@ -1,5 +1,6 @@
 aged|d=aged
 attest|3=attests|p=attested|d=attested|i=attesting
+bill-of-material|s=bill-of-materials
 budget|s=budgets|3=budgets|p=budgeted|d=budgeted|i=budgeting
 conserver|s=conservers
 courtyard|s=courtyards

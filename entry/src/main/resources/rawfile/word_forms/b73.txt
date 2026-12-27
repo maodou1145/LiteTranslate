@@ -11,6 +11,7 @@ gollop|3=gollops
 heliostat|s=heliostats
 hop|s=hops|3=hops|p=hopped|d=hopped|i=hopping
 longshoreman|s=longshoremen
+non-churchgoer|s=non-churchgoers
 non-terminal|s=non-terminals
 novitiate|s=novitiates
 palazzo|s=palazzos

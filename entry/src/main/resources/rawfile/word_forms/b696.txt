@@ -39,6 +39,7 @@ pilot|s=pilots|3=pilots|p=piloted|d=piloted|i=piloting
 reseat|3=reseats|p=reseated|d=reseated|i=reseating
 scarifier|s=scarifiers
 scrabble|s=scrabbles|3=scrabbles|p=scrabbled|d=scrabbled|i=scrabbling
+seroprevalence|s=seroprevalences
 share-dealer|s=share-dealers
 slut|s=sluts
 squint|s=squints|3=squints|p=squinted|d=squinted|i=squinting

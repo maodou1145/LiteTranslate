@@ -13,10 +13,12 @@ culvert|s=culverts|3=culverts|p=culverted|d=culverted
 disavow|s=disavows|3=disavows|p=disavowed|d=disavowed|i=disavowing
 dissembling|i=dissembling
 dolour|s=dolours
+electroporate|d=electroporated|i=electroporating
 encouragement|s=encouragements
 gussy|p=gussied
 heteroduplex|s=heteroduplexes
 homosexuality|s=homosexualities
+house-painter|s=house-painters
 injectable|s=injectables
 interwoven|d=interwoven
 issac|s=issacs
@@ -25,9 +27,11 @@ over-running|i=over-running
 pend|3=pends
 petitioner|s=petitioners
 plant|s=plants|3=plants|p=planted|d=planted|i=planting
+pressure-point|s=pressure-points
 quotient|s=quotients
 sanctioning|i=sanctioning
 thrill|s=thrills|3=thrills|p=thrilled|d=thrilled|i=thrilling
 thumbtack|s=thumbtacks
 trivialize|3=trivializes|p=trivialized|d=trivialized|i=trivializing
 truth|s=truths
+turning-point|s=turning-points

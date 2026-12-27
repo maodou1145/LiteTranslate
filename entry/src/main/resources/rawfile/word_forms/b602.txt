@@ -20,6 +20,7 @@ lease|s=leases|3=leases|p=leased|d=leased|i=leasing
 locale|s=locales
 lungfish|s=lungfishes
 mannequin|s=mannequins
+metalloproteinase|s=metalloproteinases
 middleaged|p=middleaged
 misfit|s=misfits|i=misfitting
 motorway|s=motorways

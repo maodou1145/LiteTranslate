@@ -18,6 +18,7 @@ furler|s=furlers
 grass|s=grasses|3=grasses|p=grassed|d=grassed|i=grassing
 graticule|s=graticules
 harrovian|s=harrovians
+hunting-ground|s=hunting-grounds
 hydrologist|s=hydrologists
 immediacy|s=immediacies
 lampoon|s=lampoons|3=lampoons|p=lampooned|d=lampooned|i=lampooning

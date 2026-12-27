@@ -30,6 +30,7 @@ redistribution|s=redistributions
 repertoire|s=repertoires
 right-angle|s=right-angles
 ripcord|s=ripcords
+sense-impression|s=sense-impressions
 shifty|r=shiftier
 slicked|p=slicked|d=slicked
 spic|s=spics

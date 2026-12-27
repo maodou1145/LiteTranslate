@@ -4,6 +4,7 @@ began|s=begans
 burgy|s=burgies
 chipmunk|s=chipmunks
 coining|s=coinings|i=coining
+cross-examination|s=cross-examinations
 dashed|p=dashed|d=dashed
 depilatory|s=depilatories
 desensitize|3=desensitizes|p=desensitized|d=desensitized|i=desensitizing
@@ -33,5 +34,6 @@ tell|3=tells|p=told|d=told|i=telling
 tractarian|s=tractarians
 vaseline|s=vaselines
 vfa|s=vfas
+white-and-black|s=white-and-blacks
 whittle|s=whittles|3=whittles|p=whittled|d=whittled|i=whittling
 zoanthid|s=zoanthids

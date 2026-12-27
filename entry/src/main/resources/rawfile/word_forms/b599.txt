@@ -38,10 +38,12 @@ ness|s=nesses
 overtax|3=overtaxes|p=overtaxed|d=overtaxed|i=overtaxing
 passion|s=passions
 phaser|s=phasers
+phenomenalist|s=phenomenalists
 picter|s=picters
 premium|s=premiums
 propitiate|3=propitiates|p=propitiated|d=propitiated|i=propitiating
 public-house|s=public-houses
+social-science|s=social-sciences
 spittal|s=spittals
 storeyed|p=storeyed
 truss|s=trusses|3=trusses|p=trussed|d=trussed|i=trussing

@@ -8,10 +8,12 @@ bollard|s=bollards
 brawl|s=brawls|3=brawls|p=brawled|d=brawled|i=brawling
 chaffinch|s=chaffinches
 co-act|i=co-acting
+differentiator|s=differentiators
 drain-tile|s=drain-tiles
 ek|p=eked|d=eked|i=eking
 elm|s=elms
 enroll|3=enrols|p=enrolled|d=enrolled|i=enrolling
+grammaticalize|p=grammaticalized|d=grammaticalized
 groundnut|s=groundnuts
 hellen|s=hellens
 hobnob|s=hobnobs|3=hobnobs|p=hobnobbed|d=hobnobbed|i=hobnobbing
@@ -28,6 +30,7 @@ pitter|s=pitters
 sneeze|s=sneezes|3=sneezes|p=sneezed|d=sneezed|i=sneezing
 spying|i=spying
 tale|s=tales
+torpedo-bomber|s=torpedo-bombers
 viewport|s=viewports
 womble|s=wombles|3=wombles|i=wombling
 yearbook|s=yearbooks

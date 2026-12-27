@@ -19,6 +19,7 @@ heroic|s=heroics
 ice-age|s=ice-ages
 icn|s=icns
 illyrian|s=illyrians
+investor-relation|s=investor-relations
 kwai|s=kwai
 liking|s=likings|i=liking
 lubricant|s=lubricants

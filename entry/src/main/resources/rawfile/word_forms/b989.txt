@@ -19,6 +19,7 @@ jaci|s=jaci
 lock-keeper|s=lock-keepers
 quick-change|s=quick-changes
 redleg|s=redlegs
+re-experience|p=re-experienced|d=re-experienced|i=re-experiencing
 sak|s=saks|3=saks
 scattered|d=scattered
 sesquioxide|s=sesquioxides

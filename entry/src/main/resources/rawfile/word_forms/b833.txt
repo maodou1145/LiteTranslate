@@ -5,8 +5,10 @@ baccalaureate|s=baccalaureates
 baine|s=baines|3=baines
 carved|p=carved|d=carved
 choking|s=chokings|i=choking
+conceptualised|d=conceptualised
 creeping|i=creeping
 crug|s=crugs
+deinonychosaur|s=deinonychosaurs
 denationalize|3=denationalizes|p=denationalized|d=denationalized|i=denationalizing
 double-entry|s=double-entries
 feminize|3=feminizes|p=feminized|d=feminized|i=feminizing
@@ -39,4 +41,5 @@ soulster|s=soulsters
 synthesiser|s=synthesisers
 today|s=todays
 unemployable|s=unemployables
+verbalisation|s=verbalisations
 wrestling|s=wrestlings|i=wrestling

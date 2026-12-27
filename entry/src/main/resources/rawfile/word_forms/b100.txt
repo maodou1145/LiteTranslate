@@ -1,5 +1,6 @@
 almain|s=almains
 andreotti|s=andreotti
+animadversion|s=animadversions
 appearance|s=appearances
 autistic|s=autistics
 bottle-feed|s=bottle-feeds|3=bottle-feeds|p=bottle-fed|d=bottle-fed|i=bottle-feeding
@@ -23,6 +24,7 @@ jaunt|s=jaunts|3=jaunts|p=jaunted|d=jaunted|i=jaunting
 keratinize|3=keratinizes|p=keratinized|d=keratinized|i=keratinizing
 magnetometer|s=magnetometers
 neutralisation|s=neutralisations
+phototypesetting|i=phototypesetting
 powered|p=powered|d=powered
 prodigy|s=prodigies
 purlin|s=purlins

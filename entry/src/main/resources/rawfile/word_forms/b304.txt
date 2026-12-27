@@ -35,12 +35,14 @@ return|s=returns|3=returns|p=returned|d=returned|i=returning
 riblet|s=riblets
 rolling-pin|s=rolling-pins
 sauvage|3=sauvages
+self-description|s=self-descriptions
 sentimentalist|s=sentimentalists
 sojourn|s=sojourns|3=sojourns|p=sojourned|d=sojourned|i=sojourning
 spelt|p=spelted
 squib|s=squibs
 step-family|s=step-families
 teleprinter|s=teleprinters
+toothbrushing|i=toothbrushing
 turnabout|s=turnabouts
 underthrust|s=underthrusts|i=underthrusting
 variate|s=variates

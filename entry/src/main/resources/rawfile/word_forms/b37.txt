@@ -16,8 +16,10 @@ fountain-pen|s=fountain-pens
 four-ball|s=four-balls
 halftone|s=halftones
 headscarf|s=headscarves|p=headscarfed
+hunger-strike|s=hunger-strikes
 husk|s=husks|p=husked|i=husking
 life-plan|s=life-plans
+life-position|s=life-positions
 marry|3=marries|p=married|d=married|i=marrying
 non-ruminant|s=non-ruminants
 path|s=paths

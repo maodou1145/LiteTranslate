@@ -1,3 +1,4 @@
+alpha-particle|s=alpha-particles
 best|3=bests|p=bested|d=bested|i=besting|r=best
 chirr|3=chirrs|p=chirred|d=chirred|i=chirring
 circulate|3=circulates|p=circulated|d=circulated|i=circulating

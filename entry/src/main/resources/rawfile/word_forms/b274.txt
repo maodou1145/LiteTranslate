@@ -1,4 +1,5 @@
 avert|3=averts|p=averted|d=averted|i=averting
+biogeographer|s=biogeographers
 bulk|s=bulks|3=bulks|p=bulked|d=bulked|i=bulking
 carcass|s=carcasses|d=carcassed
 colonizing|i=colonizing

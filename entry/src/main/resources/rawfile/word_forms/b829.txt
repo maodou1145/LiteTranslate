@@ -3,6 +3,7 @@ angle-park|3=angle-parks|p=angle-parked|d=angle-parked|i=angle-parking
 asperse|3=asperses|p=aspersed|d=aspersed|i=aspersing
 calendula|s=calendulas
 constable|s=constables
+co-occurrence|s=co-occurrences
 cybernate|3=cybernates|p=cybernated|d=cybernated|i=cybernating
 emplacement|s=emplacements
 exclamative|s=exclamatives
@@ -30,6 +31,7 @@ rhodesian|s=rhodesians
 scoopful|s=scoopfuls
 serialised|p=serialised
 splashproof|i=splashproofing
+transmissivity|s=transmissivities
 tying|i=tying
 unlikely|t=unlikeliest
 warming|i=warming

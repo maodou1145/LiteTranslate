@@ -1,4 +1,5 @@
 abolitionist|s=abolitionists
+abstentionist|s=abstentionists
 advantage|s=advantages|3=advantages|p=advantaged|d=advantaged|i=advantaging
 apparition|s=apparitions
 asparagine|3=asparagines
@@ -25,6 +26,7 @@ ni-cad|s=ni-cads
 overfilling|i=overfilling
 pollinating|i=pollinating
 pounded|p=pounded
+predominating|i=predominating
 raz|p=razzed
 rebuilt|p=rebuilt|d=rebuilt
 reflection|s=reflections
@@ -35,4 +37,5 @@ swinger|s=swingers
 tank-top|s=tank-tops
 tenure|s=tenures|p=tenured
 virtuoso|s=virtuosi
+well-establish|p=well-established|d=well-established
 wiggle|s=wiggles|3=wiggles|p=wiggled|d=wiggled|i=wiggling

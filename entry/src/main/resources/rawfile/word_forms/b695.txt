@@ -12,6 +12,7 @@ dementia|s=dementias
 dosage|s=dosages
 excel|3=excels|p=excelled|d=excelled|i=excelling
 half-litre|s=half-litres
+impropriation|s=impropriations
 initialise|3=initialises|p=initialised|d=initialised|i=initialising
 jazz|3=jazzes|p=jazzed|d=jazzed|i=jazzing
 jointer|s=jointers
@@ -35,4 +36,5 @@ tracking|s=trackings|i=tracking
 transfected|p=transfected|d=transfected
 typographer|s=typographers
 visiting|s=visitings|i=visiting
+walking-stick|s=walking-sticks
 whacked|p=whacked|d=whacked

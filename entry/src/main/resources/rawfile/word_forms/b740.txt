@@ -6,6 +6,7 @@ bibliographer|s=bibliographers
 brittle-star|s=brittle-stars
 buddleia|s=buddleias
 cold|s=colds|r=colder|t=coldest
+contradistinguish|3=contradistinguishes|p=contradistinguished|d=contradistinguished|i=contradistinguishing
 embank|3=embanks|p=embanked|d=embanked|i=embanking
 enrolment|s=enrolments
 figure|s=figures|3=figures|p=figured|d=figured|i=figuring
@@ -31,6 +32,7 @@ outlast|3=outlasts|p=outlasted|d=outlasted|i=outlasting
 pasteurize|3=pasteurizes|p=pasteurized|d=pasteurized|i=pasteurizing
 penetrometer|s=penetrometers
 pentathlete|s=pentathletes
+petrol-station|s=petrol-stations
 pianist|s=pianists
 reconciler|s=reconcilers
 skua|s=skuas

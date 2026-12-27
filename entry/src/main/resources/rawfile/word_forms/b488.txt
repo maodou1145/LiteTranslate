@@ -12,6 +12,7 @@ corbelled|p=corbelled
 coverage|s=coverages
 dampened|d=dampened
 decaying|i=decaying
+decision-maker|s=decision-makers
 detriment|s=detriments
 eroticize|3=eroticizes|p=eroticized|d=eroticized|i=eroticizing
 eye-opener|s=eye-openers
@@ -25,6 +26,7 @@ hiccough|s=hiccoughs|3=hiccoughs|p=hiccoughed|d=hiccoughed|i=hiccoughing
 jate|s=jates
 leve|p=leved|i=leving
 loin|s=loins|p=loined
+mass-murderer|s=mass-murderers
 mesmerised|d=mesmerised
 metered|d=metered
 misgive|s=misgives|3=misgives|p=misgave|d=misgiven|i=misgiving

@@ -26,6 +26,7 @@ reshaping|i=reshaping
 retouched|p=retouched
 roster|s=rosters|d=rostered|i=rostering
 run|s=runs|3=runs|p=ran|d=run|i=running
+sandwich-board|s=sandwich-boards
 scrapyard|s=scrapyards
 sea-nymph|s=sea-nymphs
 spender|s=spenders

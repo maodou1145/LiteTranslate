@@ -2,6 +2,7 @@ abrasive|s=abrasives
 appear|3=appears|p=appeared|d=appeared|i=appearing
 bedevil|s=bedevils|3=bedevils|p=bedevilled|d=bedevilled|i=bedevilling
 beseech|3=beseeches|p=beseeched|d=beseeched|i=beseeching
+building-plot|s=building-plots
 carbuncle|s=carbuncles|p=carbuncled
 clutching|i=clutching
 colonize|3=colonizes|p=colonized|d=colonized|i=colonizing
@@ -12,6 +13,7 @@ dropsy|s=dropsies
 endpoint|s=endpoints
 hedgerow|s=hedgerows
 ingrained|d=ingrained
+interest-group|s=interest-groups
 mahi|s=mahi
 marinated|p=marinated
 mb|s=mbs|t=mbest
@@ -21,6 +23,7 @@ motivator|s=motivators
 necessity|s=necessities
 no-hoper|s=no-hopers
 noticing|i=noticing
+particularist|s=particularists
 pin|s=pins|3=pins|p=pinned|d=pinned|i=pinning
 planetesimal|s=planetesimals
 repay|3=repays|p=repaid|d=repaid|i=repaying

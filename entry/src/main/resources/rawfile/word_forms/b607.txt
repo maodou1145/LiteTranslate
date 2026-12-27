@@ -21,6 +21,7 @@ key|s=keys|3=keys|p=keyed|d=keyed|i=keying
 machine-tool|s=machine-tools
 motherhood|s=motherhoods
 opine|s=opines|3=opines|p=opined|d=opined|i=opining
+owner-occupier|s=owner-occupiers
 particularize|3=particularizes|p=particularized|d=particularized|i=particularizing
 pedicure|s=pedicures|p=pedicured
 preadapt|p=preadapted|d=preadapted

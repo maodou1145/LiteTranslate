@@ -32,10 +32,12 @@ pede|3=pedes
 phrasing|s=phrasings|i=phrasing
 pili|s=pili
 pot-plant|s=pot-plants
+pre-christian|s=pre-christians
 quantifier|s=quantifiers
 quoit|s=quoits|3=quoits
 sincerity|s=sincerities
 sugar|s=sugars|3=sugars|p=sugared|d=sugared|i=sugaring
 thracian|s=thracians
 transference|s=transferences
+transliterate|3=transliterates|p=transliterated|d=transliterated|i=transliterating
 trussed|p=trussed|d=trussed

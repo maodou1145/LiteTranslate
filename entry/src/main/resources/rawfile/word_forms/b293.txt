@@ -7,6 +7,7 @@ bistro|s=bistros
 cocky|r=cockier|t=cockiest
 compadre|s=compadres
 deliver|3=delivers|p=delivered|d=delivered|i=delivering
+de-seasonalize|p=de-seasonalized
 devastate|s=devastates|3=devastates|p=devastated|d=devastated|i=devastating
 dislike|s=dislikes|3=dislikes|p=disliked|d=disliked|i=disliking
 driveway|s=driveways
@@ -25,6 +26,7 @@ rehang|i=rehanging
 rumpled|p=rumpled
 sea-salt|s=sea-salts
 seeker|s=seekers
+self-examination|s=self-examinations
 sighting|s=sightings|i=sighting
 spade|s=spades|3=spades|p=spaded|d=spaded|i=spading
 spiritualize|3=spiritualizes|p=spiritualized|d=spiritualized|i=spiritualizing

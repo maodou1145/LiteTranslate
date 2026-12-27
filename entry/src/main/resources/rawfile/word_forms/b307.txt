@@ -9,12 +9,14 @@ eukaryote|s=eukaryotes
 euphemism|s=euphemisms
 feline|s=felines
 free-thinker|s=free-thinkers
+frequency-count|s=frequency-counts
 gawp|3=gawps|p=gawped|d=gawped|i=gawping
 gismo|s=gismos
 grommet|s=grommets
 ingression|s=ingressions
 montagnard|s=montagnards
 namesake|s=namesakes
+oligosaccharide|s=oligosaccharides
 organization|s=organizations
 peccary|s=peccaries
 pinge|p=pinged|d=pinged

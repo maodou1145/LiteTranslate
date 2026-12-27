@@ -7,6 +7,7 @@ chewed|p=chewed|d=chewed
 cobbing|i=cobbing
 constructed|p=constructed|d=constructed
 cress|s=cresses
+cylinder-head|s=cylinder-heads
 dale|s=dales
 dazzle|s=dazzles|3=dazzles|p=dazzled|d=dazzled|i=dazzling
 defend|3=defends|p=defended|d=defended|i=defending
@@ -17,6 +18,7 @@ eyelid|s=eyelids
 fiddler|s=fiddlers
 gaveller|s=gavellers
 gold-plate|3=gold-plates|p=gold-plated|d=gold-plated|i=gold-plating
+grammaticalization|s=grammaticalizations
 hookworm|s=hookworms|3=hookworms
 hoper|s=hopers
 misprint|s=misprints|3=misprints|p=misprinted|d=misprinted|i=misprinting

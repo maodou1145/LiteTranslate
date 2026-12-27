@@ -7,6 +7,7 @@ cardboard|s=cardboards
 cavity|s=cavities
 chaebol|s=chaebols
 coeur|s=coeurs
+credit-rating|s=credit-ratings
 crip|s=crips|3=crips
 exteriorize|3=exteriorizes|p=exteriorized|d=exteriorized|i=exteriorizing
 film-star|s=film-stars

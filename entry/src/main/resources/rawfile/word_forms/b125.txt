@@ -1,14 +1,17 @@
 applied|p=applied|d=applied
 bran|s=brans
 bullfinch|s=bullfinches
+cagnes-sur-mer|s=cagnes-sur-mer
 carbonized|p=carbonized
 cga|s=cgas
+chromatograph|s=chromatographs|p=chromatographed|d=chromatographed
 citified|p=citified
 classmate|s=classmates
 cold-store|s=cold-stores
 company|s=companies|3=companies|p=companied|d=companied|i=companying
 coupling|s=couplings|i=coupling
 craze|s=crazes|3=crazes|p=crazed|d=crazed|i=crazing
+cytocentrifuge|p=cytocentrifuged|d=cytocentrifuged
 daunted|p=daunted
 democratique|s=democratiques
 dib|s=dibs

@@ -16,6 +16,7 @@ lorryload|s=lorryloads
 luteinise|i=luteinising
 marrow|s=marrows
 measurement|s=measurements
+member-country|s=member-countries
 mercat|s=mercats
 merce|3=merces|p=merced
 momzer|s=momzers
@@ -35,6 +36,7 @@ sufferer|s=sufferers
 sundial|s=sundials
 tea-boy|s=tea-boys
 train-shed|s=train-sheds
+twentieth-century|s=twentieth-centuries
 walke|3=walkes
 wardrobe|s=wardrobes
 whit|s=whits|p=whited

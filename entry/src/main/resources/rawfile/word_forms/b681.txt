@@ -3,6 +3,7 @@ aide|s=aides
 archaize|3=archaizes|p=archaized|d=archaized|i=archaizing
 baranowski|s=baranowski
 begrudged|p=begrudged
+computer-literate|s=computer-literates
 desking|i=desking
 doge|s=doges
 dusk|s=dusks|3=dusks|p=dusked|d=dusked|i=dusking

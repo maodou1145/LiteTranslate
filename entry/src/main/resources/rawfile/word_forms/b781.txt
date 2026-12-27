@@ -33,14 +33,17 @@ phantom|s=phantoms
 placoderm|s=placoderms
 polarisation|s=polarisations
 pollster|s=pollsters
+pressure-cook|3=pressure-cooks|p=pressure-cooked|d=pressure-cooked|i=pressure-cooking
 pur|i=purring
 quilt|s=quilts|3=quilts|p=quilted|d=quilted|i=quilting
 salve|s=salves|3=salves|p=salved|d=salved|i=salving
 santorini|s=santorini
 seducer|s=seducers
+shooting-stick|s=shooting-sticks
 silver|s=silvers|3=silvers|p=silvered|d=silvered|i=silvering
 slovenian|s=slovenians
 stabber|s=stabbers
+starting-time|s=starting-times
 suit|s=suits|3=suits|p=suited|d=suited|i=suiting
 thoroughbred|s=thoroughbreds
 tubule|s=tubules

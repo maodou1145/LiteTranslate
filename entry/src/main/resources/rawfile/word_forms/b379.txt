@@ -7,6 +7,7 @@ commodify|p=commodified|d=commodified
 convince|3=convinces|p=convinced|d=convinced|i=convincing
 cosset|s=cossets|3=cossets|p=cosseted|d=cosseted|i=cosseting
 database|s=databases
+derequisition|3=derequisitions|p=derequisitioned|d=derequisitioned|i=derequisitioning
 distaff|s=distaffs
 fertiliser|s=fertilisers
 flecking|i=flecking
@@ -20,11 +21,13 @@ literalist|s=literalists
 mantlepiece|s=mantlepieces
 mid-depth|s=mid-depths
 moonshot|s=moonshots
+non-negotiable|s=non-negotiables
 off-drive|i=off-driving
 old-soldier|s=old-soldiers
 parable|s=parables
 phase|s=phases|3=phases|p=phased|d=phased|i=phasing
 pleated|d=pleated
+poikilothermic|s=poikilothermics
 puzzling|i=puzzling
 redirected|p=redirected
 re-table|i=re-tabling

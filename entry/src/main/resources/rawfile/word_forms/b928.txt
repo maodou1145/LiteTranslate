@@ -18,6 +18,7 @@ fuel-tank|s=fuel-tanks
 grandma|s=grandmas
 helped|p=helped|d=helped
 isopod|s=isopods
+ladies-in-waiting|s=ladies-in-waiting
 launcher|s=launchers
 lunging|i=lunging
 nourish|3=nourishes|p=nourished|d=nourished|i=nourishing
@@ -30,12 +31,15 @@ peasant|s=peasants
 pen-pusher|s=pen-pushers
 perfumed|d=perfumed
 persian|s=persians
+phenothiazine|s=phenothiazines
 plotter|s=plotters
 pull-up|s=pull-ups
 reincarnate|s=reincarnates|3=reincarnates|p=reincarnated|d=reincarnated|i=reincarnating
+rocking-horse|s=rocking-horses
 rooster|s=roosters
 sidewalk|s=sidewalks
 stall|s=stalls|3=stalls|p=stalled|d=stalled|i=stalling
+stick-in-the-mud|s=stick-in-the-muds
 stylize|3=stylizes|p=stylized|d=stylized|i=stylizing
 weepy|s=weepies
 yoghurt|s=yoghurts

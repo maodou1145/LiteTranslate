@@ -2,9 +2,12 @@ abstinence|s=abstinences
 accelerant|s=accelerants
 adopting|i=adopting
 adventist|s=adventists
+arab-american|s=arab-americans
 bana|s=banas
 battle-cry|s=battle-cries
+best-of-seven|t=best-of-seven
 bitch|s=bitches|3=bitches|p=bitched|d=bitched|i=bitching
+co-conspirator|s=co-conspirators
 conquered|p=conquered|d=conquered
 corsage|s=corsages|3=corsages
 cragg|s=craggs
@@ -12,6 +15,7 @@ disoriented|d=disoriented
 escalate|3=escalates|p=escalated|d=escalated|i=escalating
 forwarder|s=forwarders
 foxtrot|s=foxtrots|i=foxtrotting
+free-associate|s=free-associates
 funder|s=funders|i=fundering
 hadith|s=hadiths
 howgill|s=howgills|3=howgills

@@ -24,11 +24,13 @@ keening|s=keenings|i=keening
 lefebvre|s=lefebvres
 marvel|s=marvels|3=marvels|p=marvelled|d=marvelled|i=marvelling
 multiplicity|s=multiplicities
+myofibroblast|s=myofibroblasts|3=myofibroblasts
 patriot|s=patriots
 pint|s=pints
 pocket-book|s=pocket-books
 polemize|3=polemizes|p=polemized|d=polemized|i=polemizing
 priest|s=priests
+railway-wagon|s=railway-wagons
 react|3=reacts|p=reacted|d=reacted|i=reacting
 readership|s=readerships
 satyr|s=satyrs

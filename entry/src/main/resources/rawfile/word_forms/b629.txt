@@ -43,6 +43,7 @@ tarnish|3=tarnishes|p=tarnished|d=tarnished|i=tarnishing
 thackray|s=thackrays
 ti|s=ti
 tumbled|p=tumbled
+turbo-generator|s=turbo-generators
 vocal|s=vocals
 wax-chandler|s=wax-chandlers
 work-party|s=work-parties

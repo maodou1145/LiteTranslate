@@ -23,6 +23,7 @@ minkowski|s=minkowski
 move-on|s=move-ons
 nacelle|s=nacelles
 patriarch|s=patriarchs
+philosophising|i=philosophising
 pine|s=pines|3=pines|p=pined|d=pined|i=pining
 privateer|s=privateers|3=privateers|i=privateering
 pus-cell|s=pus-cells

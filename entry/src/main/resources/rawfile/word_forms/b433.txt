@@ -1,5 +1,6 @@
 almanac|s=almanacs
 bangle|s=bangles
+black-and-white|s=black-and-whites
 bodied|d=bodied
 chapess|s=chapesses
 compote|s=compotes
@@ -37,3 +38,4 @@ swath|s=swaths
 tetchy|r=tetchier
 turnout|s=turnouts
 vant|s=vants|i=vanting
+whistle-blower|s=whistle-blowers

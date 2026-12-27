@@ -6,6 +6,7 @@ chukka|s=chukkas
 coffin|s=coffins|3=coffins|p=coffined|d=coffined|i=coffining
 detail|s=details|3=details|p=detailed|d=detailed|i=detailing
 feigning|i=feigning
+fellow-scientist|s=fellow-scientists
 fence-post|s=fence-posts
 flavouring|s=flavourings|i=flavouring
 fuel-rod|s=fuel-rods

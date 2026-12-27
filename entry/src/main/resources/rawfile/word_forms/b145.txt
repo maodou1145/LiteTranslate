@@ -22,6 +22,7 @@ hector|3=hectors|p=hectored|d=hectored|i=hectoring
 hospitalisation|s=hospitalisations
 improbability|s=improbabilities
 inseminator|s=inseminators
+learning-curve|s=learning-curves
 leghorn|s=leghorns
 pose|s=poses|3=poses|p=posed|d=posed|i=posing
 red|s=reds|r=redder

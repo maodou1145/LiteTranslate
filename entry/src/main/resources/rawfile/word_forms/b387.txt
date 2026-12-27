@@ -17,6 +17,7 @@ davenport|s=davenports
 delay|s=delays|3=delays|p=delayed|d=delayed|i=delaying
 disturbing|i=disturbing
 enable|3=enables|p=enabled|d=enabled|i=enabling
+exchange-rate|s=exchange-rates
 fill|3=fills|p=filled|d=filled|i=filling
 flotilla|s=flotillas
 freelancer|s=freelancers
@@ -41,6 +42,7 @@ private|s=privates
 quartile|s=quartiles
 revertant|s=revertants
 safety-pin|s=safety-pins
+scientologist|s=scientologists
 scullion|s=scullions
 significance|s=significances
 skit|s=skits

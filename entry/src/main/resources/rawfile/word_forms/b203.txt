@@ -12,6 +12,7 @@ corvid|s=corvids
 covering|s=coverings|i=covering
 crankshaft|s=crankshafts
 cyclist|s=cyclists
+dream-interpretation|s=dream-interpretations
 empiric|s=empirics
 encircled|p=encircled
 fort|s=forts

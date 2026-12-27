@@ -6,6 +6,7 @@ bisque|s=bisques
 bolling|s=bollings
 bugaboo|s=bugaboos
 casemate|s=casemates
+class-struggle|s=class-struggles
 cloud|s=clouds|3=clouds|p=clouded|d=clouded|i=clouding
 corticosteroid|s=corticosteroids
 cost-driver|s=cost-drivers

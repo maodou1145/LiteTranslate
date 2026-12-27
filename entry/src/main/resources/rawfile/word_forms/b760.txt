@@ -1,6 +1,7 @@
 abattoir|s=abattoirs
 ally|s=allies|3=allies|p=allied|d=allied|i=allying
 also-ran|s=also-rans
+antique-dealer|s=antique-dealers
 awn|s=awns|3=awns
 baffle|s=baffles|3=baffles|p=baffled|d=baffled|i=baffling
 belter|s=belters
@@ -28,6 +29,7 @@ saharan|s=saharans
 sangar|s=sangars
 serum|s=serums
 spectrograph|s=spectrographs
+spider-monkey|s=spider-monkeys
 strengthening|i=strengthening
 suite|s=suites
 swivel|s=swivels|3=swivels|p=swivelled|d=swivelled|i=swivelling
