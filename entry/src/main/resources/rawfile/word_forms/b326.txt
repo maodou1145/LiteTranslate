@@ -40,6 +40,7 @@ sickened|p=sickened
 snowstorm|s=snowstorms|3=snowstorms
 splashed|p=splashed|d=splashed
 spot-check|s=spot-checks
+stomachache|s=stomachaches
 tenement|s=tenements
 tripeptide|s=tripeptides
 villager|s=villagers

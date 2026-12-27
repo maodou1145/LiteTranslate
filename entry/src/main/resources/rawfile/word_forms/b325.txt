@@ -37,6 +37,7 @@ rubricate|3=rubricates|p=rubricated|d=rubricated|i=rubricating
 sectary|s=sectaries
 skyscape|s=skyscapes
 slashing|s=slashings|i=slashing
+smartphone|s=smartphones
 spraddle|p=spraddled
 synoptic|s=synoptics
 tampering|i=tampering

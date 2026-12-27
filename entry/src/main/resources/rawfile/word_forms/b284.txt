@@ -47,6 +47,7 @@ ritzy|r=ritzier
 sack-load|s=sack-loads
 sarcasm|s=sarcasms
 saurischian|s=saurischians
+showy|r=showier|t=showiest
 supremacist|s=supremacists
 thickening|s=thickenings|i=thickening
 tuition|i=tuitioning

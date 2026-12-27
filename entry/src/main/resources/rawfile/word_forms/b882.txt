@@ -49,5 +49,6 @@ thone|s=thones
 trembling|s=tremblings|i=trembling
 untruth|s=untruths
 vulcanologist|s=vulcanologists
+waterfront|s=waterfronts
 weather-board|s=weather-boards
 wolfhound|s=wolfhounds

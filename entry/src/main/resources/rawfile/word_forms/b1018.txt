@@ -12,6 +12,7 @@ dread|s=dreads|3=dreads|p=dreaded|d=dreaded|i=dreading
 elevate|3=elevates|p=elevated|d=elevated|i=elevating
 free-throw|s=free-throws
 groove|s=grooves|3=grooves|p=grooved|d=grooved|i=grooving
+haiku|s=haikus
 hero|s=heroes
 highlander|s=highlanders
 improver|s=improvers

@@ -5,6 +5,7 @@ appeal|s=appeals|3=appeals|p=appealed|d=appealed|i=appealing
 appease|3=appeases|p=appeased|d=appeased|i=appeasing
 beer-mug|s=beer-mugs
 broadleaved|p=broadleaved
+catbird|s=catbirds
 choppy|r=choppier
 conceit|s=conceits
 contraflow|s=contraflows

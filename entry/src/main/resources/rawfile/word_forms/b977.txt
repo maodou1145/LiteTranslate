@@ -18,6 +18,7 @@ manufacturer|s=manufacturers
 matte|s=mattes
 monologue|s=monologues|i=monologuing
 move|s=moves|3=moves|p=moved|d=moved|i=moving
+necktie|s=neckties
 pooter|s=pooters
 scrap|s=scraps|3=scraps|p=scrapped|d=scrapped|i=scrapping
 seed-head|s=seed-heads

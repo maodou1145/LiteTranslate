@@ -33,5 +33,6 @@ sub-skill|s=sub-skills
 sura|s=suras
 tartine|s=tartines
 taxiway|s=taxiways
+theater|s=theaters
 vaccinium|s=vacciniums
 vid|s=vids

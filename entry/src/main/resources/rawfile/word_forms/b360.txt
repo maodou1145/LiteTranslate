@@ -28,6 +28,7 @@ quantisation|s=quantisations
 quoted|p=quoted|d=quoted
 restrain|3=restrains|p=restrained|d=restrained|i=restraining
 salmonberry|s=salmonberries
+selfie|s=selfies
 shopkeeper|s=shopkeepers
 shopping|i=shopping
 spawner|s=spawners

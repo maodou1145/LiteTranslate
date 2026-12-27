@@ -31,4 +31,5 @@ thinning|s=thinnings|i=thinning
 time|s=times|3=times|p=timed|d=timed|i=timing
 urumqi|s=urumqi
 waterlog|d=waterlogged|i=waterlogging
+weird|r=weirder|t=weirdest
 whicker|3=whickers|p=whickered|d=whickered|i=whickering

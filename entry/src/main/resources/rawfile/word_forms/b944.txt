@@ -8,6 +8,7 @@ counter-subject|s=counter-subjects
 cramming|i=cramming
 daiquiri|s=daiquiri
 dancing|i=dancing
+disbranch|3=disbranches|p=disbranched|d=disbranched|i=disbranching
 dudgeon|s=dudgeons
 eyeball|s=eyeballs|3=eyeballs|p=eyeballed|d=eyeballed|i=eyeballing
 ferrar|s=ferrars

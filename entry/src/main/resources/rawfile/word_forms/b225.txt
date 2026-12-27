@@ -1,4 +1,5 @@
 agronomist|s=agronomists
+bookshelf|s=bookshelves
 co-chairman|s=co-chairmen
 confused|p=confused|d=confused
 contra|s=contras

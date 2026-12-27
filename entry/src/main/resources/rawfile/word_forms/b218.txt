@@ -1,6 +1,7 @@
 almanack|s=almanacks
 ascent|s=ascents
 braised|p=braised|d=braised
+cinquain|s=cinquains
 dragoon|s=dragoons|3=dragoons|p=dragooned|d=dragooned|i=dragooning
 enc|s=encs
 flattering|i=flattering

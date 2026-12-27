@@ -36,6 +36,7 @@ netsman|s=netsmen
 oviduct|s=oviducts
 parchment|s=parchments
 pondy|s=pondies
+prairie|s=prairies
 predicament|s=predicaments
 quarrel|s=quarrels|3=quarrels|p=quarrelled|d=quarrelled|i=quarrelling
 redworm|s=redworms

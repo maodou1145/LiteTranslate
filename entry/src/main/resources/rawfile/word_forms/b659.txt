@@ -23,6 +23,7 @@ mangonel|s=mangonels
 massed|p=massed|d=massed
 microinjection|s=microinjections
 microsleep|s=microsleeps
+nanobot|s=nanobots
 paste|s=pastes|3=pastes|p=pasted|d=pasted|i=pasting
 prefect|s=prefects
 recalculate|3=recalculates|p=recalculated|d=recalculated|i=recalculating

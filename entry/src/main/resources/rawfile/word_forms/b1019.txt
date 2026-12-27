@@ -41,5 +41,6 @@ sunbeam|s=sunbeams
 synonym|s=synonyms
 tradable|s=tradables
 transudate|s=transudates
+webcam|s=webcams
 widen|3=widens|p=widened|d=widened|i=widening
 zippered|p=zippered

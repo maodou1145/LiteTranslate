@@ -38,6 +38,7 @@ rowel|p=rowelled|i=rowelling
 sequelae|s=sequelae
 size|s=sizes|3=sizes|p=sized|d=sized|i=sizing
 sub-period|s=sub-periods
+sutra|s=sutras
 thatcherite|s=thatcherites
 townswoman|s=townswomen
 vase-painting|s=vase-paintings

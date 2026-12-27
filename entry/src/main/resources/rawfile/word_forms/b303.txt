@@ -34,6 +34,7 @@ monopoly|s=monopolies
 mooring-rope|s=mooring-ropes
 nagging|s=naggings|i=nagging
 nametag|s=nametags
+odd|r=odder|t=oddest
 pardoner|s=pardoners
 pochard|s=pochards
 reed-bed|s=reed-beds

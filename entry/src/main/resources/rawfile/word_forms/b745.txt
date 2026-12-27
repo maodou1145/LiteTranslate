@@ -28,6 +28,7 @@ oboe|s=oboes
 overprinting|i=overprinting
 palynomorph|s=palynomorphs
 petrify|3=petrifies|p=petrified|d=petrified|i=petrifying
+pictograph|s=pictographs
 pronounce|3=pronounces|p=pronounced|d=pronounced|i=pronouncing
 pull-out|s=pull-outs
 redeveloped|p=redeveloped

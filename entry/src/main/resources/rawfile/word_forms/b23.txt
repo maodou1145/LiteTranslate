@@ -5,6 +5,7 @@ borderland|s=borderlands
 coded|p=coded|d=coded
 contradict|3=contradicts|p=contradicted|d=contradicted|i=contradicting
 cravat|s=cravats
+downy|r=downier|t=downiest
 exaggerate|3=exaggerates|p=exaggerated|d=exaggerated|i=exaggerating
 ex-boyfriend|s=ex-boyfriends
 fiz|p=fizzed|i=fizzing

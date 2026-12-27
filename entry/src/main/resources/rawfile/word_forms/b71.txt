@@ -35,6 +35,7 @@ pronoun|s=pronouns
 quisle|i=quisling
 reconstituter|s=reconstituters
 residing|i=residing
+sale|s=sales
 scholastic|s=scholastics
 shrivelling|i=shrivelling
 speed|s=speeds|3=speeds|p=sped|d=speeded|i=speeding

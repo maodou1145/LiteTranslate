@@ -30,6 +30,7 @@ rat-tail|s=rat-tails
 rossiter|s=rossiters
 scrolling|i=scrolling
 stanza|s=stanzas
+superhero|s=superheroes
 surgery|s=surgeries
 tiff|s=tiffs|3=tiffs
 transcribe|3=transcribes|p=transcribed|d=transcribed|i=transcribing

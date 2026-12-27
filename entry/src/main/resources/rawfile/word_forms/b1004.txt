@@ -54,5 +54,6 @@ solvate|3=solvates|p=solvated|d=solvated|i=solvating
 systemise|p=systemised|d=systemised|i=systemising
 televising|i=televising
 unloader|s=unloaders
+volleyball|s=volleyballs
 waterproofed|d=waterproofed
 wristlet|s=wristlets

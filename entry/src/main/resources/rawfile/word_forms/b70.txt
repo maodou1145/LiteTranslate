@@ -12,6 +12,7 @@ devise|3=devises|p=devised|d=devised|i=devising
 disablement|s=disablements
 domicile|s=domiciles|3=domicils|p=domiciled|d=domiciled|i=domiciling
 embrocate|3=embrocates|p=embrocated|d=embrocated|i=embrocating
+emoji|s=emojis
 flowerbed|s=flowerbeds|p=flowerbed
 forewoman|s=forewomen
 hangover|s=hangovers

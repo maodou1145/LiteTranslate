@@ -26,6 +26,7 @@ munchkin|s=munchkins
 mystique|s=mystiques
 nawab|s=nawabs
 orient|3=orients|p=oriented|d=oriented|i=orienting
+percent|s=percents
 pronged|p=pronged
 propellant|s=propellants
 recomposed|d=recomposed

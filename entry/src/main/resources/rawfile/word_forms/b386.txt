@@ -38,3 +38,4 @@ stabbing|s=stabbings|i=stabbing
 under-tenant|s=under-tenants
 usurper|s=usurpers
 worsen|3=worsens|p=worsened|d=worsened|i=worsening
+yesterday|s=yesterdays

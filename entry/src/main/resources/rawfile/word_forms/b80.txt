@@ -1,5 +1,6 @@
 accomplice|s=accomplices
 adoptee|s=adoptees
+baseball|s=baseballs
 begger|s=beggers
 br|i=brring|r=brer|t=brest
 buskin|s=buskins

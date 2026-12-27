@@ -1,5 +1,6 @@
 airburst|s=airbursts
 ape|s=apes|3=apes|p=aped|d=aped|i=apeing
+autumn|s=autumns
 battlement|s=battlements|p=battlemented
 billetee|s=billetees
 bowsprit|s=bowsprits

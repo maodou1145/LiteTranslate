@@ -22,6 +22,7 @@ nunatak|s=nunataks
 oriented|p=oriented|d=oriented
 polski|s=polski
 pro-choicer|s=pro-choicers
+quagga|s=quaggas
 recitalist|s=recitalists
 redissolve|p=redissolved|d=redissolved
 restorer|s=restorers

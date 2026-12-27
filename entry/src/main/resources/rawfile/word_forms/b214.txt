@@ -13,6 +13,7 @@ confectionery|s=confectioneries
 diamant|s=diamants
 dreamy|r=dreamier|t=dreamiest
 gra|s=gras
+guilty|r=guiltier|t=guiltiest
 improvement|s=improvements
 invalided|p=invalided
 khamenei|s=khamenei

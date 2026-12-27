@@ -11,6 +11,7 @@ dam|s=dams|3=dams|p=dammed|d=dammed|i=damming
 flexi|s=flexi
 functionary|s=functionaries
 get-together|s=get-togethers|3=get-togethers
+grandchild|s=grandchildren
 hand-loom|s=hand-looms
 hepatocyte|s=hepatocytes
 inactivator|s=inactivators

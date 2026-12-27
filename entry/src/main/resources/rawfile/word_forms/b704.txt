@@ -33,6 +33,7 @@ skidmark|s=skidmarks
 skillet|s=skillets
 solicitation|s=solicitations
 spermatocyte|s=spermatocytes
+stateswoman|s=stateswomen
 stigmata|s=stigmata
 strip-search|3=strip-searches|p=strip-searched|i=strip-searching
 stultify|3=stultifies|p=stultified|d=stultified|i=stultifying

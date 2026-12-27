@@ -1,6 +1,7 @@
 annunciate|3=annunciates|p=annunciated|d=annunciated|i=annunciating
 aroma|s=aromas
 blockading|i=blockading
+blogger|s=bloggers
 buccaneer|s=buccaneers
 case-law|s=case-laws
 cation|s=cations

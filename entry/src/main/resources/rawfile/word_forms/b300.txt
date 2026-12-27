@@ -22,6 +22,7 @@ revealed|p=revealed|d=revealed
 river-delta|s=river-deltas
 singlet|s=singlets
 sle|p=sled
+spiker|s=spikers
 subject|s=subjects|3=subjects|p=subjected|d=subjected|i=subjecting
 trejo|s=trejos
 whitehorn|s=whitehorns

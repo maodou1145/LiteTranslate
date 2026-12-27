@@ -7,6 +7,7 @@ bottle-feed|s=bottle-feeds|3=bottle-feeds|p=bottle-fed|d=bottle-fed|i=bottle-fee
 case-report|s=case-reports
 caterwaul|s=caterwauls|3=caterwauls|p=caterwauled|d=caterwauled|i=caterwauling
 confucian|s=confucians
+dead|r=deader|t=deadest
 disaccharide|s=disaccharides
 elli|s=elli
 embryophyte|s=embryophytes

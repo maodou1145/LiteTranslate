@@ -9,6 +9,7 @@ chromatogram|s=chromatograms
 circumnavigator|s=circumnavigators
 colligate|3=colligates|p=colligated|d=colligated|i=colligating
 dalle|s=dalles
+dialog|s=dialogs
 dominating|i=dominating
 dredging|s=dredgings|i=dredging
 fondant|s=fondants

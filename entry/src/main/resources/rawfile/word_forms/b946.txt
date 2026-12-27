@@ -19,6 +19,7 @@ folivore|s=folivores
 ha-ha|s=ha-has
 halon|s=halons
 holer|s=holers
+hornbeam|s=hornbeams
 human-being|s=human-beings
 implementation|s=implementations
 inconvenience|s=inconveniences|3=inconveniences|p=inconvenienced|d=inconvenienced|i=inconveniencing

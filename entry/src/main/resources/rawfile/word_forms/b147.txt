@@ -51,6 +51,7 @@ tax-gatherer|s=tax-gatherers
 toccata|s=toccatas
 upstroke|s=upstrokes
 venture|s=ventures|3=ventures|p=ventured|d=ventured|i=venturing
+webcast|s=webcasts
 willett|s=willetts|3=willetts
 wok|s=woks|i=wokking
 wrapper|s=wrappers

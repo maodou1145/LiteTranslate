@@ -20,6 +20,8 @@ import collections
 import csv
 import io
 import os
+import re
+import sys
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -94,6 +96,166 @@ def parse_exchange(ex):
     return out
 
 
+# ==================== 2026-12-27：规则补全主词库剩余词 ====================
+# 背景：ECDICT 只有约 4.4 万词带 exchange 变形数据；主词库（高考词库 dic_a）里还有
+#   1,800 多个小写单词查不到词形。这里按 ECDICT 释义首词性用保守规则生成：
+#   名词→复数(s)、形容词→比较级/最高级(r/t)、动词→三单/过去式/过去分词/现在分词(3/p/d/i)。
+# 只做「单字规则」能确定的形式：
+#   - 多音节形容词（more/most ...）、副词、介词、连词、代词、数词等一律不生成；
+#   - 不可数/抽象/运动项目/学科名词按后缀与显式清单跳过；
+#   - 2 音节形容词只处理 -y/-le/-ow 结尾（ashy→ashier、subtle→subtler、narrow→narrower）；
+#   - 只有主词性为 n / a / v 且释义中不含 func 词性（prep/conj/pron/num/art/aux 等）才处理；
+#   - 末尾 RULE_SKIP_* 是人工复核后剔除的非可数词/封闭词/已变形词。
+FUNC_TAGS = {'prep', 'conj', 'pron', 'num', 'art', 'int', 'interj', 'aux', 'modal', 'det'}
+POS_MAP = {'n': 'n', 'pl': 'n', 'v': 'v', 'vt': 'v', 'vi': 'v', 'a': 'a', 'adj': 'a'}
+CLOSED_WORDS = set("""a an the this that these those my your his her its our their some any no every each either neither both all few many much more most less least enough several such another other what which who whom whose when where why how if then than so very too also only just even still yet already again never ever always often soon now here there up down in out on off over under above below before after between among through during without within against about around along across behind beside beyond towards toward upon via per plus except besides despite unlike until till since while whereas although though because unless whether and or but nor for as at by from of to with into onto near next last first second third one two three four five six seven eight nine ten east west north south northern southern eastern western northeast northwest southeast southwest""".split())
+UNCOUNTABLE = set("""advice information furniture equipment luggage baggage news homework housework work weather money music water air milk bread rice meat paper blood sand snow electricity gas oil petrol traffic transportation education knowledge progress research health happiness sadness anger patience courage honesty assistance aid applause laughter silence violence peace pollution garbage rubbish trash food fruit clothing jewellery jewelry machinery scenery crockery cutlery stationery poetry literature archaeology astronomy biology geography history mathematics maths physics chemistry economics politics linguistics aerobics athletics gymnastics acupuncture yoga aviation agriculture industry business tourism trade fun luck wealth warmth breadth chaos asthma cholera diabetes bronchitis scurvy cocaine caffeine calcium potassium sodium radium aluminium helium oxygen hydrogen nitrogen carbon wildlife aircraft series species crossroads means shellfish offspring deer fish sheep software hardware sportswear footwear popcorn garlic dirt fame gratitude gunfire gunpowder saliva sunshine eyesight mankind mastery slavery wine data media bacteria paperwork""".split())
+UNCOUNTABLE_SUFFIX = ('tion', 'sion', 'ment', 'ness', 'ity', 'ship', 'ism', 'ics', 'ology',
+                      'graphy', 'nomy', 'sophy', 'ance', 'ence', 'ing', 'th', 'hood', 'dom')
+NOUN_IRREGULAR = {
+    'basis': 'bases', 'grandchild': 'grandchildren', 'stateswoman': 'stateswomen',
+    'passerby': 'passersby', 'behalf': 'behalves', 'bookshelf': 'bookshelves',
+}
+# 人工复核剔除：看起来是名词/形容词但实际不可数、属运动项目/学科、或只是形容词作名词用的词
+RULE_SKIP_NOUN = set("""aerospace archery artemisinin badminton baleen bathwater behalf bingo botany bravery china commerce cookery countryside daybreak diplomacy due eastward entire expectant flu fluency hockey little main maize meanwhile melancholy midday military natural outdoor outside paramount particular plenty polyphony poverty public reggae rockabilly rugby safety scurvy sideway soccer somewhat southward spaghetti substantial sudden supreme tentative thistledown tofu vigour welfare woolen wormwood zoology anywhere nightfall oolong permafrost tonight westward worse""".split())
+RULE_SKIP_ADJ = set('auld else same'.split())
+RULE_SKIP_VERB = set('based snowboarding shall would the'.split())
+
+
+def _primary_pos(row):
+    """从 ECDICT translation 的首行词性标记判断主词性；含 func 词性则返回 None。"""
+    t = str(row.get('translation') or '').replace('\\n', '\n')
+    tags = []
+    for line in t.split('\n'):
+        m = re.match(r'\s*([a-z]{1,5})\.\s*', line, re.I)
+        if not m:
+            continue
+        tag = m.group(1).lower()
+        if tag in FUNC_TAGS:
+            return None
+        if tag in POS_MAP:
+            tags.append(POS_MAP[tag])
+    return tags[0] if tags else None
+
+
+def _syllables(w):
+    x = re.sub(r'[^a-z]', '', w.lower())
+    if x.endswith('e') and not x.endswith('le') and len(x) > 2:
+        x = x[:-1]
+    return len(re.findall(r'[aeiouy]+', x))
+
+
+def _rule_plural(w):
+    if w in NOUN_IRREGULAR:
+        return NOUN_IRREGULAR[w]
+    if w.endswith(('ch', 'sh', 'x', 'z')):
+        return w + 'es'
+    if w.endswith('s'):
+        return None
+    if w.endswith('y') and len(w) > 1 and w[-2] not in 'aeiou':
+        return w[:-1] + 'ies'
+    if w.endswith('o') and len(w) > 1 and w[-2] not in 'aeiou':
+        return w + 'es'
+    if w.endswith('fe'):
+        return w[:-2] + 'ves'
+    if w.endswith('f') and not w.endswith('ff'):
+        return w[:-1] + 'ves'
+    return w + 's'
+
+
+def _rule_adjective(w):
+    """返回 (比较级, 最高级)；多音节/长后缀返回 None。"""
+    if not re.fullmatch(r'[a-z]{3,}', w) or w in CLOSED_WORDS:
+        return None
+    if w.endswith(('able', 'ible', 'ous', 'ful', 'less', 'ive', 'al', 'ic', 'ical',
+                   'ant', 'ent', 'ary', 'ory', 'ing', 'ed', 'ish', 'ly', 'like')):
+        return None
+    syl = _syllables(w)
+    if syl > 2:
+        return None
+    if syl == 2 and not re.search(r'(y|le|ow)$', w):
+        return None
+    if w.endswith('y') and len(w) > 1 and w[-2] not in 'aeiou':
+        return w[:-1] + 'ier', w[:-1] + 'iest'
+    if w.endswith('e'):
+        return w + 'r', w + 'st'
+    if syl == 1 and len(w) >= 3 and w[-1] not in 'aeiouwxy' and w[-2] in 'aeiou' and w[-3] not in 'aeiou':
+        return w + w[-1] + 'er', w + w[-1] + 'est'
+    return w + 'er', w + 'est'
+
+
+def _rule_verb(w):
+    """返回 {k: [form]}：3 三单 / p 过去式 / d 过去分词 / i 现在分词。"""
+    if not re.fullmatch(r'[a-z]{3,}', w):
+        return None
+    if w.endswith(('s', 'x', 'z', 'ch', 'sh', 'o')):
+        third = w + 'es'
+    elif w.endswith('y') and len(w) > 1 and w[-2] not in 'aeiou':
+        third = w[:-1] + 'ies'
+    else:
+        third = w + 's'
+    if w.endswith('e'):
+        past, ing = w + 'd', w[:-1] + 'ing'
+    elif w.endswith('y') and len(w) > 1 and w[-2] not in 'aeiou':
+        past, ing = w[:-1] + 'ied', w + 'ing'
+    elif _syllables(w) == 1 and len(w) >= 3 and w[-1] not in 'aeiouwxy' and w[-2] in 'aeiou' and w[-3] not in 'aeiou':
+        past, ing = w + w[-1] + 'ed', w + w[-1] + 'ing'
+    else:
+        past, ing = w + 'ed', w + 'ing'
+    return {'3': [third], 'p': [past], 'd': [past], 'i': [ing]}
+
+
+def rule_forms_for_missing(rows, ecdict_rows):
+    """给主词库中 ECDICT 没有变形数据的单词按保守规则补词形；返回新增条数。"""
+    src = os.path.join(ROOT, 'tools', 'dictsrc_gaokao', 'dic_a.bin')
+    if not os.path.isfile(src):
+        return 0
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import gen_dict_v5
+        words = set(r[0].strip() for r in gen_dict_v5.load_a(src) if r[0] and ' ' not in r[0].strip())
+    except Exception as e:
+        print('规则补全跳过（无法读主词库）: %s' % e)
+        return 0
+    added = 0
+    for w in sorted(words):
+        if not re.fullmatch(r'[a-z]{2,}', w):
+            continue
+        nk = normalize_key(w)
+        if nk in rows or not nk:
+            continue
+        row = ecdict_rows.get(nk)
+        if not row:
+            continue
+        pos = _primary_pos(row)
+        if not pos:
+            continue
+        forms = None
+        if pos == 'n':
+            if w in UNCOUNTABLE or w in CLOSED_WORDS or w in RULE_SKIP_NOUN:
+                continue
+            if any(len(w) > len(suf) + 2 and w.endswith(suf) for suf in UNCOUNTABLE_SUFFIX):
+                continue
+            p = _rule_plural(w)
+            if p and p != w and len(p) <= 40:
+                forms = {'s': [p]}
+        elif pos == 'a':
+            if w in RULE_SKIP_ADJ:
+                continue
+            af = _rule_adjective(w)
+            if af:
+                forms = {'r': [af[0]], 't': [af[1]]}
+        elif pos == 'v':
+            if w in CLOSED_WORDS or w in RULE_SKIP_VERB:
+                continue
+            forms = _rule_verb(w)
+        if not forms:
+            continue
+        rows[nk] = (10 ** 9, w, forms)
+        added += 1
+    return added
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--zip', default=DEFAULT_ZIP)
@@ -101,12 +263,16 @@ def main():
 
     # nk -> (rank, word, exchange)
     rows = {}
+    ecdict_rows = {}
     with zipfile.ZipFile(args.zip) as z:
         fobj = z.open('ECDICT-master/ecdict.csv')
         reader = csv.DictReader(io.TextIOWrapper(fobj, encoding='utf-8', errors='replace', newline=''))
         for row in reader:
             w = (row.get('word') or '').strip()
             ex = (row.get('exchange') or '').strip()
+            nk0 = normalize_key(w)
+            if nk0 and nk0 not in ecdict_rows:
+                ecdict_rows[nk0] = row
             if not ex or not word_ok(w) or ' ' in w:
                 continue
             nk = normalize_key(w)
@@ -121,6 +287,8 @@ def main():
             prev = rows.get(nk)
             if prev is None or score < prev[0]:
                 rows[nk] = (score, w.lower(), forms)
+
+    rule_added = rule_forms_for_missing(rows, ecdict_rows)
 
     # 组织每行：原形|s=..|3=..|p=..|d=..|i=..|r=..|t=..
     buckets = collections.defaultdict(list)
@@ -161,7 +329,7 @@ def main():
             fh.write('\n'.join(buf))
             if buf:
                 fh.write('\n')
-    print('word_forms 写入 %d 条（桶 %d 个，最大桶 %d B，超 4090B 跳过 %d 条）' % (total_lines, BUCKET_N, max_bucket, overflow))
+    print('word_forms 写入 %d 条（桶 %d 个，最大桶 %d B，超 4090B 跳过 %d 条；其中规则补全 %d 条）' % (total_lines, BUCKET_N, max_bucket, overflow, rule_added))
 
 
 if __name__ == '__main__':

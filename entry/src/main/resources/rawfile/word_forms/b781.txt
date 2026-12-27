@@ -1,5 +1,6 @@
 allotted|d=allotted
 amendment|s=amendments
+calorie|s=calories
 candle|s=candles|3=candles|p=candled|d=candled|i=candling
 colly|s=collies|3=collies|p=collied|d=collied|i=collying|r=collyer
 compartmentalized|p=compartmentalized

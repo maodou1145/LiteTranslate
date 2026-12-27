@@ -47,6 +47,7 @@ signboard|s=signboards
 slather|3=slathers|p=slathered|d=slathered|i=slathering
 slippy|r=slippier
 spam|s=spams|3=spams|p=spammed|d=spammed|i=spamming
+stair|s=stairs
 swot|s=swots|3=swots|p=swotted|d=swotted|i=swotting
 toastmaster|s=toastmasters
 trunkful|s=trunkfuls

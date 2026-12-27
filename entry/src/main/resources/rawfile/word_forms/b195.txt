@@ -2,6 +2,7 @@ acoustic|s=acoustics
 affronted|p=affronted|d=affronted
 anguish|s=anguishes|3=anguishes|p=anguished|d=anguished|i=anguishing
 appeaser|s=appeasers
+ashy|r=ashier|t=ashiest
 barring|i=barring
 callot|s=callots
 carpel|s=carpels

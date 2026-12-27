@@ -6,6 +6,7 @@ break-in|s=break-ins
 burdon|d=burdoned
 cabaret|s=cabarets
 condemn|3=condemns|p=condemned|d=condemned|i=condemning
+cookie|s=cookies
 coparcener|s=coparceners
 empurple|3=empurples|p=empurpled|d=empurpled|i=empurpling
 enumerate|3=enumerates|p=enumerated|d=enumerated|i=enumerating

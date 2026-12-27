@@ -20,6 +20,7 @@ levada|s=levadas
 mung|p=mung
 nuke|s=nukes|3=nukes|p=nuked|d=nuked|i=nuking
 obliterate|3=obliterates|p=obliterated|d=obliterated|i=obliterating
+omega|s=omegas
 overly|3=overlies
 paternalist|s=paternalists
 photo-opportunity|s=photo-opportunities

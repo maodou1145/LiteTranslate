@@ -39,6 +39,7 @@ redneck|s=rednecks
 re-released|p=re-released
 re-used|d=re-used
 samo|s=samos
+scurvy|r=scurvier|t=scurviest
 seedbed|s=seedbeds
 severed|p=severed|d=severed
 signwriter|s=signwriters

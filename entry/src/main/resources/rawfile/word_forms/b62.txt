@@ -1,6 +1,7 @@
 adulteress|s=adulteresses
 airline|s=airlines
 ballgown|s=ballgowns
+basis|s=bases
 bine|s=bines
 brecciate|3=brecciates|p=brecciated|d=brecciated|i=brecciating
 buckler|s=bucklers|p=bucklered

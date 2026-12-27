@@ -13,6 +13,7 @@ earnshaw|s=earnshaws
 egotist|s=egotists
 engaged|p=engaged|d=engaged
 examined|p=examined
+false|r=falser|t=falsest
 filmed|p=filmed|d=filmed
 flambard|s=flambards
 fro|s=fros|i=froing

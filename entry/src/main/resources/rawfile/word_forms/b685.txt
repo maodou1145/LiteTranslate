@@ -28,6 +28,7 @@ repairman|s=repairmen
 resinate|3=resinates|p=resinated|d=resinated|i=resinating
 rounded|p=rounded|d=rounded
 standby|s=standbys
+subtle|r=subtler|t=subtlest
 trestle-table|s=trestle-tables
 vc|s=vcs
 wander|3=wanders|p=wandered|d=wandered|i=wandering

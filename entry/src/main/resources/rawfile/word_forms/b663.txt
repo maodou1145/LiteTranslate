@@ -6,6 +6,7 @@ crow|s=crows|3=crows|p=crowed|d=crowed|i=crowing
 dissection|s=dissections
 equinox|s=equinoxes
 eristic|s=eristics
+faulty|r=faultier|t=faultiest
 freeze|s=freezes|3=freezes|p=froze|d=frozen|i=freezing
 grizzle|s=grizzles|3=grizzles|p=grizzled|d=grizzled|i=grizzling
 hap|s=haps|3=haps|p=happed|d=happed|i=happing

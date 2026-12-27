@@ -32,4 +32,5 @@ tear|s=tears|3=tears|p=tore|d=torn|i=tearing
 tease|s=teases|3=teases|p=teased|d=teased|i=teasing
 tergiversation|s=tergiversations
 tinner|s=tinners
+tiramisu|s=tiramisus
 trachyte|s=trachytes

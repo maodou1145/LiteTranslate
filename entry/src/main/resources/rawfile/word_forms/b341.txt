@@ -23,6 +23,7 @@ microinject|p=microinjected|d=microinjected
 moat|s=moats
 musicale|s=musicales
 pack-animal|s=pack-animals
+passerby|s=passersby
 quarterdeck|s=quarterdecks
 regosol|s=regosols|3=regosols
 relativity|s=relativities

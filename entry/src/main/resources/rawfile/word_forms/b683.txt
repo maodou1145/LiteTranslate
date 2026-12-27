@@ -13,6 +13,7 @@ femur|s=femurs
 grizzly|s=grizzlies|r=grizzlier|t=grizzliest
 guessing|i=guessing
 guzzler|s=guzzlers
+huge|r=huger|t=hugest
 idiolect|s=idiolects
 impeachment|s=impeachments
 infantilize|p=infantilized|i=infantilizing

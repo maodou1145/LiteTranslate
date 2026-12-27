@@ -38,5 +38,6 @@ stopple|3=stopples|p=stoppled|d=stoppled|i=stoppling
 tortoiseshell|s=tortoiseshells|3=tortoiseshells
 underminer|s=underminers
 upstart|s=upstarts
+wasp|s=wasps
 wheeling|s=wheelings|i=wheeling
 winded|p=winded

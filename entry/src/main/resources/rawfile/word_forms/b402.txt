@@ -33,6 +33,7 @@ slice|s=slices|3=slices|p=sliced|d=sliced|i=slicing
 son|s=sons
 sub-department|s=sub-departments
 swash|3=swashes|p=swashed|d=swashed|i=swashing
+taikonaut|s=taikonauts
 tailing|s=tailings|i=tailing
 tentacle|s=tentacles|p=tentacled
 tetra|s=tetras

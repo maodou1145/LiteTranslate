@@ -45,3 +45,4 @@ title-deed|s=title-deeds
 tracker|s=trackers
 trash|3=trashes|p=trashed|d=trashed|i=trashing
 visualising|i=visualising
+volcanologist|s=volcanologists

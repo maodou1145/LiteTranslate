@@ -15,6 +15,7 @@ foot-pedal|s=foot-pedals
 frisbee|s=frisbees|i=frisbeeing
 fruit-juice|s=fruit-juices
 guanxi|s=guanxi
+gumbo|s=gumboes
 hyacinth|s=hyacinths
 ketone|s=ketones
 leached|p=leached|d=leached
