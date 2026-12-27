@@ -43,6 +43,7 @@
         <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
     </list>
 
+    <image class="open-mask-bg" show="{{openIdx>=0&&openAni<1}}" src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; opacity: {{1-openAni}};"></image>
     <div show="{{openIdx>=0&&openAni<1}}" class="open-mask" style="opacity: {{1-openAni}};"
          grab:click="openMaskNoop" grab:touchstart="openMaskNoop" grab:touchmove="openMaskNoop" grab:touchend="openMaskNoop">
         <image src="{{openIconSrc}}" style="{{openIconImgStyle}}"></image>
