@@ -194,6 +194,9 @@
 
 .sw-item-txt-col {
     width: 300px;
+    /* ★ 2026-12-27：Lite 非 text 元素未设 height 默认 0，纵向 flex 容器没写高度
+     *   → 两块文字整列被裁没，只剩卡片底色和右侧箭头（候选「全都是空的」） */
+    height: 62px;
     flex-direction: column;
     justify-content: center;
 }
