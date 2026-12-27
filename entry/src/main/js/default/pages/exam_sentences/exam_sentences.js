@@ -38,6 +38,27 @@ var LAST_TAG = '';
 var LAST_PAGE = 0;
 var LAST_ITEMS = [];
 
+var SAVE_KEY = 'examSentState';
+
+function readSaved() {
+    var st = null;
+    try {
+        $app.getData(function (d) {
+            if (d && d[SAVE_KEY] && typeof d[SAVE_KEY] === 'object') { st = d[SAVE_KEY]; }
+        });
+    } catch (e) {}
+    return st;
+}
+
+function writeSaved(st) {
+    try {
+        var cur = {};
+        $app.getData(function (d) { cur = d || {}; });
+        cur[SAVE_KEY] = st;
+        $app.saveData(cur);
+    } catch (e) {}
+}
+
 function tagOk(t) {
     for (var i = 0; i < ALLOWED_TAGS.length; i++) {
         if (ALLOWED_TAGS[i] === t) { return true; }
@@ -103,6 +124,15 @@ export default {
         this.tag = String(this.tag || 'all');
         this.title = String(this.title || '常考例文');
         this.total = Number(this.total) || 0;
+        var saved = readSaved();
+        if (!tagOk(this.tag)) {
+            if (saved && tagOk(saved.tag)) {
+                this.tag = saved.tag;
+                this.title = saved.title || this.title;
+                this.total = Number(saved.total) || this.total;
+            } else { this.tag = 'all'; }
+        }
+        writeSaved({ tag: this.tag, title: this.title, total: this.total });
 
         devui.attach(this);
 

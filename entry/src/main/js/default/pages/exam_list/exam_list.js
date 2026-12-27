@@ -21,6 +21,43 @@ var LAST_PARAM_TAG = '';
 var LAST_PARAM_TITLE = '';
 var LAST_PARAM_TOTAL = 0;
 
+var SAVE_KEY = 'examListState';
+
+function readSaved() {
+    var st = null;
+    try {
+        $app.getData(function (d) {
+            if (d && d[SAVE_KEY] && typeof d[SAVE_KEY] === 'object') { st = d[SAVE_KEY]; }
+        });
+    } catch (e) {}
+    return st;
+}
+
+function writeSaved(st) {
+    try {
+        var cur = {};
+        $app.getData(function (d) { cur = d || {}; });
+        cur[SAVE_KEY] = st;
+        $app.saveData(cur);
+    } catch (e) {}
+}
+
+function saveExamState(ctx) {
+    if (!ctx || !tagOk(ctx.tag)) { return; }
+    var words = [];
+    var src = ctx.words || [];
+    for (var i = 0; i < src.length; i++) {
+        words.push({ no: src[i].no, w: src[i].w });
+    }
+    writeSaved({
+        tag: ctx.tag,
+        title: ctx.title,
+        total: Number(ctx.total) || 0,
+        page: Number(ctx.pageIndex) || 0,
+        words: words
+    });
+}
+
 function tagOk(t) {
     for (var i = 0; i < ALLOWED_TAGS.length; i++) {
         if (ALLOWED_TAGS[i] === t) { return true; }
@@ -80,11 +117,18 @@ export default {
         this.title = String(this.title || '考纲词表');
         this.total = Number(this.total) || 0;
         /* 从详情页返回时 $app 参数已被 writeMultiParams 换成 {result,...}（不含 tag）：
-         * 此时用模块级缓存恢复本词表的 tag/title/total。*/
-        if (!tagOk(this.tag) && tagOk(LAST_PARAM_TAG)) {
-            this.tag = LAST_PARAM_TAG;
-            this.title = LAST_PARAM_TITLE || this.title;
-            this.total = LAST_PARAM_TOTAL || this.total;
+         * 先用模块级缓存，再用 $app 全局槽 examListState 兜底（页面重建后模块级变量会丢）。*/
+        var saved = readSaved();
+        if (!tagOk(this.tag)) {
+            if (tagOk(LAST_PARAM_TAG)) {
+                this.tag = LAST_PARAM_TAG;
+                this.title = LAST_PARAM_TITLE || this.title;
+                this.total = LAST_PARAM_TOTAL || this.total;
+            } else if (saved && tagOk(saved.tag)) {
+                this.tag = saved.tag;
+                this.title = saved.title || this.title;
+                this.total = Number(saved.total) || this.total;
+            }
         }
         if (tagOk(this.tag)) {
             LAST_PARAM_TAG = this.tag;
@@ -106,6 +150,8 @@ export default {
                 self2.subText = '词表索引读取失败，请返回重试';
                 return;
             }
+            var sv = readSaved();
+            var svok = sv && sv.tag === self2.tag && sv.words && sv.words.length > 0;
             if (LAST_TAG === self2.tag && LAST_WORDS.length > 0) {
                 /* 从详情页返回：恢复上次浏览页（不重新拉单词） */
                 var pg = LAST_PAGE;
@@ -114,6 +160,17 @@ export default {
                 self2.pageIndex = pg;
                 self2.pageNum = pg + 1;
                 self2.words = LAST_WORDS.slice(0);
+                self2.refreshSubText('');
+                self2.refreshNavColors();
+                self2.armCrownLater(60);
+            } else if (svok && self2.total) {
+                /* 页面重建后模块级缓存丢失：从全局槽恢复上次页 */
+                var pg2 = Number(sv.page) || 0;
+                if (pg2 < 0) { pg2 = 0; }
+                if (pg2 >= self2.pageCount) { pg2 = self2.pageCount - 1; }
+                self2.pageIndex = pg2;
+                self2.pageNum = pg2 + 1;
+                self2.words = sv.words.slice(0);
                 self2.refreshSubText('');
                 self2.refreshNavColors();
                 self2.armCrownLater(60);
@@ -246,6 +303,7 @@ export default {
             LAST_TAG = self.tag;
             LAST_PAGE = idx;
             LAST_WORDS = items.slice(0);
+            saveExamState(self);
             self.refreshSubText('');
             self.refreshNavColors();
             self.armCrownLater(80);
@@ -295,6 +353,7 @@ export default {
                 return;
             }
             self.refreshSubText('');
+            saveExamState(self);
             common.writeMultiParams({
                 result: obj,
                 searchType: 'a',
