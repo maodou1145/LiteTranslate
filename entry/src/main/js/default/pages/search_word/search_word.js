@@ -273,7 +273,16 @@ export default {
             var wt = String(that.wantType || '');
             if (wt !== 'english' && wt !== 'chinese') {
                 if (saved && (saved.dir === 'english' || saved.dir === 'chinese')) { wt = saved.dir; }
-                else { wt = LAST_DIR; }
+                else {
+                    /* 再兜底：键盘上次配置的方向（页面重建时模块级 LAST_DIR 可能复位为 english） */
+                    var kdir = '';
+                    try {
+                        $app.getData(function (d) {
+                            if (d && d.kbCfg && (d.kbCfg.wantType === 'chinese' || d.kbCfg.wantType === 'english')) { kdir = d.kbCfg.wantType; }
+                        });
+                    } catch (e) {}
+                    wt = (kdir === 'chinese' || kdir === 'english') ? kdir : LAST_DIR;
+                }
             }
             LAST_DIR = wt;
             that.wantType = wt;
@@ -445,6 +454,19 @@ export default {
             /* 不传 openIdx：键盘不播主页级过渡遮罩 */
         };
         KeepLight(false);
+        /* 同步方向到全局槽（kbCfg + swState.dir）：键盘页重建 / 详情页返回时方向不丢 */
+        try {
+            var st = {};
+            $app.getData(function (d) { st = d || {}; });
+            st.kbCfg = cfg;
+            var cur = (st.swState && typeof st.swState === 'object') ? st.swState : {};
+            cur.dir = cfg.wantType;
+            cur.query = String(this.query || '');
+            cur.items = cur.items || [];
+            cur.state = cur.state || 'idle';
+            st.swState = cur;
+            $app.saveData(st);
+        } catch (e) {}
         /* common/router.replace 不压 pages_array，并同步非空参数到 $app 兜底 */
         router.replace({
             uri: this._isRect ? '/pages/keyboard_rect/keyboard' : '/pages/keyboard_circle/keyboard',
@@ -797,6 +819,7 @@ export default {
         common.writeMultiParams({
             result: obj,
             searchType: this.searchType || 'a',
+            wantType: this.wantType || 'english',
             moveY: -1
         }, function () {
             /* router.push 记录当前候选页进栈：详情页右滑 router.back 正好回本候选页 */

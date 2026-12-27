@@ -161,16 +161,28 @@ export default {
                 allowNewline: this.allowNewline, keyType: this.keyType,
                 allowTypes: this.allowTypes, wantType: this.wantType
             };
+            /* 同时存进 $app 全局槽（kbCfg），页面重建后模块级变量会丢，靠它恢复方向与配置 */
+            try {
+                var kd = {};
+                $app.getData(function (d) { kd = d || {}; });
+                kd.kbCfg = LAST_CFG;
+                $app.saveData(kd);
+            } catch (e) {}
         } else {
-            /* params 全丢（页面重建）：用上一次进入键盘时的配置恢复。
-             *   ⚠️ 不要用 $app.saveData/getData —— 那是 english.js 在用的全局数据槽，
-             *      塞键盘配置会把它的数据冲掉。模块级变量重建时仍存活，够用。*/
+            /* params 全丢（页面重建）：恢复上一次配置。优先模块级，再用 $app 全局槽 kbCfg 兜底 */
             restore(LAST_CFG);
             try {
                 $app.getAllParams(function (p) {
                     if (p && p.targetPage && p.targetKey) { restore(p); }
                 });
             } catch (e) {}
+            if (!LAST_CFG || (!this.wantType && !this.from)) {
+                try {
+                    $app.getData(function (d) {
+                        if (d && d.kbCfg) { restore(d.kbCfg); }
+                    });
+                } catch (e) {}
+            }
         }
         ALLOW_TYPES = parseAllowTypes(this.allowTypes);
         if (ALLOW_TYPES.indexOf(this.keyType) === -1) { this.keyType = ALLOW_TYPES[0]; }
@@ -293,8 +305,14 @@ export default {
         try {
             var sd = {};
             $app.getData(function (d) { sd = d || {}; });
+            var kdir = this.wantType;
+            if (kdir !== 'chinese' && kdir !== 'english') {
+                kdir = (sd.swState && (sd.swState.dir === 'chinese' || sd.swState.dir === 'english'))
+                    ? sd.swState.dir
+                    : ((sd.kbCfg && sd.kbCfg.wantType === 'chinese') ? 'chinese' : 'english');
+            }
             sd.swState = {
-                dir: (this.wantType === 'chinese') ? 'chinese' : 'english',
+                dir: kdir,
                 query: String(obj[this.targetKey] || ''),
                 items: [],
                 state: 'idle',

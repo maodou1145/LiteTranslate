@@ -82,6 +82,7 @@ export default {
         },
         result: null,
         searchType: "",
+        wantType: "",
         chineseWord: "",
         moveY: -1,
         RounderBackground: true,
@@ -449,10 +450,11 @@ export default {
     /* ★ 2026-11-14：A/B 两库生成时已合并，"切词库再搜"没有意义。
      *   改成真正的「重新查询」= 回到螃蟹键盘重新输入。
      *   ⚠️ 必须把 allowNewline:false 和 from 一起带上，否则键盘重建后搜索键会变换行键。*/
-    /* 本地查词结果页：回到键盘继续查下一个词（英文键盘）*/
+    /* 本地查词结果页：回到键盘继续查下一个词（按来源方向：中文反查→中文键盘，英文查词→英文键盘）*/
     searchAgain() {
         this.rotation("main", false, false);
-        this.gotoKeyboard(1);
+        var kt = (this.wantType === 'chinese' || this.searchType === 'b' || this.chineseWord) ? 0 : 1;
+        this.gotoKeyboard(kt);
     },
 
     /* 回到键盘继续输入：keyType 0=中文 1=英文小写 */
@@ -510,7 +512,8 @@ export default {
                 common.clean();
                 router.back({
                     params: {
-                        moveY: this.moveY
+                        moveY: this.moveY,
+                        wantType: this.wantType || ''
                     }
                 });
             }
@@ -521,7 +524,8 @@ export default {
             common.clean();
             router.back({
                 params: {
-                    moveY: this.moveY
+                    moveY: this.moveY,
+                    wantType: this.wantType || ''
                 }
             });
         }
@@ -532,7 +536,8 @@ export default {
             common.clean();
             router.back({
                 params: {
-                    moveY: this.moveY
+                    moveY: this.moveY,
+                    wantType: this.wantType || ''
                 }
             });
         }
