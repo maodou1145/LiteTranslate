@@ -68,12 +68,21 @@ function attachEnter(ctx) {
 /* 在目标页 onShow 中调用 */
 function playEnter(ctx) {
     if (!ctx || ctx.openIdx < 0 || ctx.openIdx >= ICONS.length) { return; }
-    if (ctx._oaPlayed) { return; }
+    /* 照 NexusBox：openAni 必须最终到 1（遮罩 opacity = 1-openAni 淡出）。
+     * 若上次被 onHide/stop 打断停在中间，onShow 补播到 1，避免停在黑屏。*/
+    if (ctx._oaPlayed) {
+        if (ctx.openAni < 1) {
+            ctx._oaPlayed = false;
+        } else {
+            return;
+        }
+    }
     ctx._oaPlayed = true;
     clearTimers(ctx);
     var st0 = buildStyles(ctx.openIdx, ctx.openAni || 0);
     ctx.openIconSrc = st0.src;
     ctx.openIconImgStyle = st0.imgStyle;
+    var fromVal = Number(ctx.openAni) || 0;
     ctx._oaDelayTimer = setTimeout(function () {
         ctx._oaDelayTimer = null;
         var startTime = Date.now();
@@ -81,11 +90,15 @@ function playEnter(ctx) {
         ctx._oaTimer = setInterval(function () {
             var p = Math.min((Date.now() - startTime) / duration, 1);
             var eased = 1 - Math.pow(1 - p, 3);
-            ctx.openAni = p >= 1 ? 1 : eased;
-            var st = buildStyles(ctx.openIdx, eased);
+            var val = fromVal + (1 - fromVal) * eased;
+            ctx.openAni = p >= 1 ? 1 : val;
+            var st = buildStyles(ctx.openIdx, ctx.openAni);
             ctx.openIconSrc = st.src;
             ctx.openIconImgStyle = st.imgStyle;
-            if (p >= 1) { clearTimers(ctx); }
+            if (p >= 1) {
+                ctx.openAni = 1;
+                clearTimers(ctx);
+            }
         }, 33);
     }, 150);
 }

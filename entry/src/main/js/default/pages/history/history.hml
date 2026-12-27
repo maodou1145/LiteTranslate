@@ -53,7 +53,7 @@
         <text>正在加载结果</text>
     </div>
 
-    <div show="{{openIdx>=0&&openAni<1}}" class="open-mask"
+    <div show="{{openIdx>=0&&openAni<1}}" class="open-mask" style="opacity: {{1-openAni}};"
          on:click="openMaskNoop" on:touchstart="openMaskNoop" on:touchmove="openMaskNoop" on:touchend="openMaskNoop">
         <image src="{{openIconSrc}}" style="{{openIconImgStyle}}"></image>
     </div>

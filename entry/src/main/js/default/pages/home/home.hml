@@ -46,7 +46,9 @@
     <slider ref="crownSlider" style="width: 20px;height: 20px;top: 0;left: 0;opacity: 0.01;"
             max="100" min="0" value="{{focusValue}}" on:change="listenCrown"></slider>
 
-    <div show="{{openIdx>=0&&openAni>0}}" class="open-box" style="{{openBoxStyle}}" grab:click="noop">
-        <image src="{{openIconSrc}}" style="{{openIconImgStyle}}"></image>
+    <div show="{{openIdx>=0&&openAni>0}}" class="open-box"
+         style="width: {{44+364*openAni}}px; height: {{44+436*openAni}}px; border-radius: {{12-12*openAni}}px; left: {{iconLeft*(1-openAni)}}px; top: {{(111+82*openIdx+offsetY)*(1-openAni)}}px; background-color: rgba(0,0,0,{{openAni}});"
+         grab:click="noop">
+        <image src="{{openIconSrc}}" style="width: {{44+76*openAni}}px; height: {{44+76*openAni}}px;"></image>
     </div>
 </stack>

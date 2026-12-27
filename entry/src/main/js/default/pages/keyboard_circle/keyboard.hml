@@ -79,7 +79,7 @@
     </div>
     <text class="msg" if="{{!!msg.content}}" grab:click="closeMsg">{{ msg.content }}</text>
 
-    <div show="{{openIdx>=0&&openAni<1}}" class="open-mask"
+    <div show="{{openIdx>=0&&openAni<1}}" class="open-mask" style="opacity: {{1-openAni}};"
          grab:click="openMaskNoop" grab:touchstart="openMaskNoop" grab:touchmove="openMaskNoop" grab:touchend="openMaskNoop">
         <image src="{{openIconSrc}}" style="{{openIconImgStyle}}"></image>
     </div>
