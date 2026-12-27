@@ -84,13 +84,6 @@
     height: 56px;
     border-radius: 28px;
     background-color: #22ffffff;
-    flex-direction: row;
-    align-items: center;
-}
-
-.sw-pad-left {
-    width: 20px;
-    height: 10px;
 }
 
 .sw-input-txt {
@@ -100,6 +93,7 @@
     font-size: 26px;
     color: #ffffff;
     text-overflow: ellipsis;
+    text-align: left;
 }
 
 .sw-input-ph {
@@ -108,6 +102,7 @@
     line-height: 36px;
     font-size: 24px;
     color: #80ffffff;
+    text-align: left;
 }
 
 .sw-search-btn {
@@ -167,7 +162,8 @@
 
 .sw-list {
     width: 100%;
-    height: 260px;
+    /* 2026-12-27 用户要求：候选列表宽度不变，高度扩到 430 */
+    height: 430px;
     background-color: transparent;
 }
 

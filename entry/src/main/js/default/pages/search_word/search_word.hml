@@ -13,11 +13,9 @@
         <div class="sw-gap1"></div>
 
         <div class="sw-bar" style="width: {{barWPct}}%;">
-            <div class="sw-input" style="width: {{inputW}}px;" on:click="openKeyboard">
-                <div class="sw-pad-left"></div>
-                <text if="{{query}}" class="sw-input-txt">{{query}}</text>
-                <text else class="sw-input-ph">{{placeholder}}</text>
-            </div>
+            <stack class="sw-input" style="width: {{inputW}}px;" on:click="openKeyboard">
+                <text class="sw-input-txt" style="left: 20px; top: 10px;">{{query ? query : placeholder}}</text>
+            </stack>
             <input class="sw-search-btn" grab:click="onSearchBtn"></input>
         </div>
 
