@@ -5,8 +5,9 @@
  *   主页点「英文查词 / 中文反查」 -> router.push 直达本候选页（带 entry:'home'、wantType、openIdx）
  *   -> 本页初始显示空候选框提示，不自动弹键盘；
  *   -> 点上方胶囊搜索框（或空框点搜索钮）-> router.replace 跳螃蟹键盘（不压 pages_array）；
- *   -> 键盘 done 回填 kw + wantType + kwSubmit:'1' -> 本页重建自动查词，
- *      下方候选框直接弹出候选词列表（英文候选/中文反查候选，带释义预览）；
+ *   -> 键盘 done 回填 kw + wantType -> 本页重建只把内容填进输入框，**不自动查词**，
+ *      等用户点右侧搜索钮（sw-search-btn）才执行 runSearch；
+ *      下方候选框弹出候选词列表（英文候选/中文反查候选，带释义预览）；
  *   -> 点候选词 -> writeMultiParams(result) + router.push 跳 show_word 详情页，
  *      详情页右滑返回（router.back 弹栈回 search_word）后恢复上次候选列表不重查；
  *   -> 本页左上角返回 / 右滑返回 -> 若栈顶上一页是 home 则 router.back（触发主页缩回动画），否则直接回 home。
@@ -61,13 +62,52 @@ storage.get({
 
 var cnPreviewCache = {};
 
-/* 跨页面实例缓存：候选页 <-> 键盘 / 详情页往返时保留上次查询与候选结果 */
+/* 跨页面实例缓存：候选页 <-> 键盘 / 详情页往返时保留上次查询与候选结果。
+ * ⚠️ lite 每个页面的 common 模块是内联副本，页面销毁重建后模块级变量可能重置，
+ *   所以同时用 app.js 的全局内存槽 $app.saveData/getData 存一份 swState。*/
 var LAST_DIR = 'english';
 var LAST_QUERY = '';
 var LAST_ITEMS = [];
 var LAST_STATE = 'idle';
 var LAST_FULL_OBJ = null;
 var PAGE_GEN = 0;
+var SAVE_KEY = 'swState';
+var LAST_PENDING_KW = '';
+
+function readSavedState() {
+    var st = null;
+    try {
+        $app.getData(function (d) {
+            if (d && d[SAVE_KEY] && typeof d[SAVE_KEY] === 'object') { st = d[SAVE_KEY]; }
+        });
+    } catch (e) {}
+    return st;
+}
+
+function writeSavedState(st) {
+    try {
+        var cur = {};
+        $app.getData(function (d) { cur = d || {}; });
+        cur[SAVE_KEY] = st;
+        $app.saveData(cur);
+    } catch (e) {}
+}
+
+function saveSearchState(ctx) {
+    if (!ctx) { return; }
+    var items = [];
+    var src = ctx.items || [];
+    for (var i = 0; i < src.length; i++) {
+        items.push({ words: src[i].words, sub: src[i].sub });
+    }
+    writeSavedState({
+        dir: LAST_DIR,
+        query: String(ctx.query || ''),
+        items: items,
+        state: LAST_STATE,
+        full: LAST_FULL_OBJ || null
+    });
+}
 
 function trimText(s) {
     var str = String(s || '');
@@ -171,15 +211,13 @@ export default {
         searchType: 'a',
         wantType: '',
         entry: '',
-        kwSubmit: '',
         moveY: -1,
 
         /* devdemo 风格界面参数（devui.attach 写入） */
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
-        inputW: 194,
-        inputTxtW: 168,
+        inputW: 232,
         stateH: 200,
-        cardW: 100,
+        cardW: 392,
         topGapPct: 8,
         hdrWPct: 84,
         barWPct: 86,
@@ -218,18 +256,30 @@ export default {
         });
 
         var that = this;
+        var saved = readSavedState();
         common.getParams(this, function () {
-            var dir = (that.wantType === 'english' || that.wantType === 'chinese') ? that.wantType : LAST_DIR;
-            LAST_DIR = dir;
-            that.wantType = dir;
-            that.searchType = 'a';
-            that.headerTitle = (dir === 'chinese') ? '中文反查' : '英文查词';
-            that.placeholder = (dir === 'chinese') ? '输入中文或拼音' : '输入英文单词';
-
             var pEntry = String(that.entry || '');
-            var pSubmit = String(that.kwSubmit || '');
-            var pKw = String(that.kw || '');
-            if (!pKw && that.searchWord) { pKw = String(that.searchWord); }
+            var pKw = trimText(String(that.kw || ''));
+            if (!pKw && that.searchWord) { pKw = trimText(String(that.searchWord)); }
+            /* params 丢注入兜底：键盘 done() 把回填文本写进 swState.pendingKw。
+             * 这里**无论参数是否注入都先消费掉**，否则详情页返回会被误判成键盘回填、候选被清空。*/
+            var pendingKw = (saved && saved.pendingKw) ? trimText(String(saved.pendingKw)) : '';
+            if (pendingKw) {
+                saved.pendingKw = '';
+                writeSavedState(saved);
+            }
+            if (!pKw && pEntry !== 'home' && pendingKw) { pKw = pendingKw; }
+
+            var wt = String(that.wantType || '');
+            if (wt !== 'english' && wt !== 'chinese') {
+                if (saved && (saved.dir === 'english' || saved.dir === 'chinese')) { wt = saved.dir; }
+                else { wt = LAST_DIR; }
+            }
+            LAST_DIR = wt;
+            that.wantType = wt;
+            that.searchType = 'a';
+            that.headerTitle = (wt === 'chinese') ? '中文反查' : '英文查词';
+            that.placeholder = (wt === 'chinese') ? '输入中文或拼音' : '输入英文单词';
 
             if (pEntry === 'home') {
                 /* 主页首次进来：干净的空候选框 */
@@ -238,19 +288,45 @@ export default {
                 LAST_STATE = 'idle';
                 LAST_FULL_OBJ = null;
                 that.query = '';
+                that.searchWord = '';
                 that.items = [];
                 that.applyUiState('idle');
-            } else if (pSubmit === '1' && trimText(pKw).length > 0) {
-                /* 键盘输词回填：直接查词并在下方候选框弹出候选 */
-                that.query = trimText(pKw);
-                that.runSearch();
+            } else if (pKw) {
+                /* 键盘输词回填：只填进输入框，不自动查词，等用户点搜索钮 */
+                LAST_QUERY = pKw;
+                LAST_ITEMS = [];
+                LAST_STATE = 'idle';
+                LAST_FULL_OBJ = null;
+                that.query = pKw;
+                that.searchWord = pKw;
+                that.items = [];
+                that.applyUiState('idle');
             } else {
-                /* 从键盘取消 / 详情页返回：恢复上次候选，不重新查 */
-                that.query = LAST_QUERY;
-                that.items = LAST_ITEMS.slice(0);
-                if (LAST_STATE === 'results' && that.items.length > 0) {
+                /* 从键盘取消 / 详情页返回：恢复上次输入与候选，不重新查 */
+                var rq = '';
+                var rit = [];
+                var rst = 'idle';
+                var rfull = null;
+                if (saved) {
+                    rq = String(saved.query || '');
+                    rst = String(saved.state || 'idle');
+                    if (saved.items && saved.items.length) { rit = saved.items.slice(0); }
+                    rfull = saved.full || null;
+                } else {
+                    rq = LAST_QUERY;
+                    rit = LAST_ITEMS.slice(0);
+                    rst = LAST_STATE;
+                    rfull = LAST_FULL_OBJ;
+                }
+                LAST_QUERY = rq;
+                LAST_ITEMS = rit;
+                LAST_FULL_OBJ = rfull;
+                that.query = rq;
+                that.searchWord = rq;
+                that.items = rit;
+                if (rst === 'results' && rit.length > 0) {
                     that.applyUiState('results');
-                } else if (LAST_STATE === 'empty') {
+                } else if (rst === 'empty' && rq) {
                     that.applyUiState('empty');
                 } else {
                     that.applyUiState('idle');
@@ -272,7 +348,9 @@ export default {
                 self.topGapPct = rect ? 8 : 15;
                 self.hdrWPct = rect ? 84 : 66;
                 self.barWPct = rect ? 86 : 80;
-                self.cardW = rect ? 100 : 84;
+                /* 候选卡与输入框改为显式 px：409? 方屏 408 顶满；圆屏 392（≈84%）居中不贴圆边 */
+                self.cardW = rect ? 408 : 392;
+                self.inputW = rect ? 232 : 254;
             },
             fail: function () {}
         });
@@ -323,6 +401,7 @@ export default {
         this.showEmpty = (state === 'empty');
         this.isLoading = (state === 'loading');
         LAST_STATE = state;
+        saveSearchState(this);
         var that = this;
         setTimeout(function () {
             if (that._alive()) { that.armCrown(); }
@@ -374,7 +453,7 @@ export default {
     },
 
     onSearchBtn() {
-        var q = trimText(this.query || LAST_QUERY);
+        var q = trimText(this.query);
         if (q) {
             this.query = q;
             this.runSearch();
@@ -384,7 +463,7 @@ export default {
     },
 
     retrySearch() {
-        var q = trimText(this.query || LAST_QUERY);
+        var q = trimText(this.query);
         if (!q) { this.openKeyboard(); return; }
         this.query = q;
         this.runSearch();
@@ -398,6 +477,7 @@ export default {
         this.searchWord = (this.wantType === 'english') ? q.toLowerCase() : q;
         this.items = [];
         LAST_ITEMS = [];
+        LAST_FULL_OBJ = null;
         /* 新搜索作废旧搜索的词形联想回调（见 searchEnglishCompleted 的 gen 守卫） */
         this._formsGen = (this._formsGen || 0) + 1;
         this.applyUiState('loading');
@@ -482,6 +562,10 @@ export default {
     searchEnglishCompleted(obj) {
         LAST_FULL_OBJ = obj;
         this.dict = obj;
+        writeSavedState({
+            dir: LAST_DIR, query: String(this.query || ''),
+            items: [], state: 'results', full: obj
+        });
         var pv = cleanPreview(obj.mean, obj.part || '');
         if (!pv && obj.phonetic) { pv = obj.phonetic; }
         var baseItem = { words: obj.words, sub: pv };
@@ -709,6 +793,7 @@ export default {
     openDetail(obj) {
         this.stopSpin();
         crown.off(this, 'candList');
+        saveSearchState(this);
         common.writeMultiParams({
             result: obj,
             searchType: this.searchType || 'a',

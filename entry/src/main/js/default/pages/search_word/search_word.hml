@@ -13,12 +13,12 @@
         <div class="sw-gap1"></div>
 
         <div class="sw-bar" style="width: {{barWPct}}%;">
-            <div class="sw-input" on:click="openKeyboard">
+            <div class="sw-input" style="width: {{inputW}}px;" on:click="openKeyboard">
                 <div class="sw-pad-left"></div>
                 <text if="{{query}}" class="sw-input-txt">{{query}}</text>
                 <text else class="sw-input-ph">{{placeholder}}</text>
             </div>
-            <input class="sw-search-btn" on:click="onSearchBtn"></input>
+            <input class="sw-search-btn" grab:click="onSearchBtn"></input>
         </div>
 
         <div class="sw-gap2"></div>
@@ -41,14 +41,14 @@
             <text class="sw-state-txt">{{emptyTitle}}</text>
             <text class="sw-state-sub">{{query}}</text>
             <div class="sw-act-row">
-                <input class="sw-act-btn" on:click="retrySearch"></input>
-                <input class="sw-act-back" on:click="goHome"></input>
+                <input class="sw-act-btn" grab:click="retrySearch"></input>
+                <input class="sw-act-back" grab:click="goHome"></input>
             </div>
         </div>
 
         <list if="{{showList}}" class="sw-list" ref="candList">
             <list-item for="{{items}}" class="sw-item">
-                <div class="sw-item-inner" style="width: {{cardW}}%;" on:click="onPick($idx)">
+                <div class="sw-item-inner" style="width: {{cardW}}px;" grab:click="onPick($idx)">
                     <div class="sw-item-pad"></div>
                     <div class="sw-item-txt-col">
                         <text class="sw-item-title">{{$item.words}}</text>
