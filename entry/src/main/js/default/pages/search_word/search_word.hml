@@ -44,7 +44,7 @@
             </div>
         </div>
 
-        <list if="{{showList}}" class="sw-list" ref="candList">
+        <list if="{{showList}}" class="sw-list" ref="candList" style="height: {{listH}}px;">
             <list-item for="{{items}}" class="sw-item">
                 <div class="sw-item-inner" style="width: {{cardW}}px;" grab:click="onPick($idx)">
                     <div class="sw-item-pad"></div>

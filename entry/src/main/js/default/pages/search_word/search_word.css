@@ -162,8 +162,8 @@
 
 .sw-list {
     width: 100%;
-    /* 2026-12-27 用户要求：候选列表宽度不变，高度扩到 430 */
-    height: 430px;
+    /* 2026-12-27：宽度不变，高度按屏幕可用空间自适应（JS 写入 listH，方屏约 317 / 圆屏约 272） */
+    height: 317px;
     background-color: transparent;
 }
 

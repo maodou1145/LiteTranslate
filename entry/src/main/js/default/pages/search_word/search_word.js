@@ -16,7 +16,6 @@
  */
 import file from '@system.file';
 import storage from '@system.storage';
-import Device from '@system.device';
 import router from '../../common/router.js';
 import common from '../../common/common.js';
 import { KeepLight } from '../../common/Light.js';
@@ -226,6 +225,7 @@ export default {
         inputW: 232,
         stateH: 200,
         cardW: 392,
+        listH: 317,
         topGapPct: 8,
         hdrWPct: 84,
         barWPct: 86,
@@ -353,24 +353,19 @@ export default {
         });
 
         var self = this;
-        /* 背景图仍用 uiSizes 显式 px（devui 已按 screenShape 修正圆屏 466x466）；
-         * 布局容器全部百分比 + flex 居中，不依赖像素值 */
-        devui.attach(this);
-        Device.getInfo({
-            success: function (d) {
-                var shape = d && d.screenShape ? String(d.screenShape) : '';
-                var rect = (shape === 'rect');
-                if (!shape) { rect = Number(d.screenHeight) > Number(d.screenWidth); }
-                self._isRect = rect;
-                /* 圆屏用更小的顶部留白 + 更窄的容器，避免贴圆边被裁 */
-                self.topGapPct = rect ? 8 : 15;
-                self.hdrWPct = rect ? 84 : 66;
-                self.barWPct = rect ? 86 : 80;
-                /* 候选卡与输入框改为显式 px：409? 方屏 408 顶满；圆屏 392（≈84%）居中不贴圆边 */
-                self.cardW = rect ? 408 : 392;
-                self.inputW = rect ? 232 : 254;
-            },
-            fail: function () {}
+        /* 背景图与列表高度都用 uiSizes 显式 px（devui 已按 screenShape 修正圆屏 466x466）；
+         * 列表宽度保持 100%，高度按「屏高 - 顶部各段」自适应，方屏约 317 / 圆屏约 272，不裁底 */
+        devui.attach(this, function (sz) {
+            var rect = (self._devShape !== 'circle');
+            self._isRect = rect;
+            self.topGapPct = rect ? 8 : 15;
+            self.hdrWPct = rect ? 84 : 66;
+            self.barWPct = rect ? 86 : 80;
+            self.cardW = rect ? 408 : 392;
+            self.inputW = rect ? 232 : 254;
+            var H = Number(sz.screenHeight) || (rect ? 480 : 466);
+            var top = H * (self.topGapPct + 1.5 + 2) / 100 + 52 + 56;
+            self.listH = Math.max(180, Math.round(H - top));
         });
     },
 
