@@ -503,6 +503,19 @@ export default {
      *   改成真正的「重新查询」= 回到螃蟹键盘重新输入。
      *   ⚠️ 必须把 allowNewline:false 和 from 一起带上，否则键盘重建后搜索键会变换行键。*/
     /* 本地查词结果页：回到键盘继续查下一个词（按来源方向：中文反查→中文键盘，英文查词→英文键盘）*/
+    /* 单词详情页「联想」：跳独立列表页，一次列出全部词形，不翻页 */
+    openForms() {
+        var word = String(this.dict && this.dict.words || '');
+        if (!word) { return; }
+        this.rotation("main", false, false);
+        try {
+            $app.getData(function (d) { d = d || {}; d.formsWord = word; $app.saveData(d); });
+        } catch (e) {}
+        router.push({
+            uri: 'pages/forms/forms',
+            params: { word: word }
+        });
+    },
     searchAgain() {
         this.rotation("main", false, false);
         var kt = (this.wantType === 'chinese' || this.searchType === 'b' || this.chineseWord) ? 0 : 1;
