@@ -39,7 +39,7 @@ storage.get({
 });
 
 var historyCount = 30;
-var chineseCount = 12;
+var chineseCount = 8;
 var chineseCurrentCount = 0;
 var chinesePendingWriteCount = 0;
 var chineseWaitingForWrites = false;
@@ -50,15 +50,23 @@ storage.get({
     default: '30',
     success: function (data) { historyCount = Number(data); }
 });
-storage.get({
-    key: 'chineseCount',
-    default: '8',
-    success: function (data) {
-        chineseCount = Number(data);
-        if (!(chineseCount > 0)) { chineseCount = 8; }
-        if (chineseCount > 12) { chineseCount = 12; }
-    }
-});
+
+/* ★ 2026-12-27：settings 改完「中文搜索上限」返回后页面可能复用已加载的 JS 包，
+ *   模块级 storage.get 只在首次加载时跑一次 ⇒ 上限一直停在旧值 8。
+ *   每次 onInit 重新读一次存储，确保修改立即生效（范围 4~12，与 settings 一致）。*/
+function loadChineseCount() {
+    storage.get({
+        key: 'chineseCount',
+        default: '8',
+        success: function (data) {
+            var v = Number(data);
+            if (!(v > 0)) { v = 8; }
+            if (v < 4) { v = 4; }
+            if (v > 12) { v = 12; }
+            chineseCount = v;
+        }
+    });
+}
 
 var cnPreviewCache = {};
 
@@ -247,6 +255,7 @@ export default {
         PAGE_GEN++;
         this._gen = PAGE_GEN;
         openanim.attachEnter(this);
+        loadChineseCount();
         this._isRect = true;
 
         storage.get({

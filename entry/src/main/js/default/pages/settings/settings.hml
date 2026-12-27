@@ -1,7 +1,7 @@
 <stack style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;">
     <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
 
-    <div class="container loading-container" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;" if="{{ !isShow.Main && !isShow.SearchSettings && !isShow.Theme && !isShow.chineseCount && !isShow.historyCount }}">
+    <div class="container loading-container" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;" if="{{ !isShow.Main && !isShow.SearchSettings && !isShow.chineseCount && !isShow.historyCount }}">
         <image class="wait" src="/common/wait.png"></image>
         <text class="wait-text">加载中，请稍候</text>
     </div>
@@ -27,15 +27,6 @@
             </div>
         </list-item>
 
-        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;" on:click="handleReplaceTheme">
-            <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
-                <div class="interactiveCard-row">
-                    <text class="text-30px interactiveCard-rowText">主题设置</text>
-                    <image class="interactiveCard-actionIcon" src="/common/chevron_right-30px-translucent.png"></image>
-                </div>
-            </div>
-        </list-item>
-
         <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;" on:click="switchCount('historyCount')">
             <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
                 <div class="interactiveCard-row">
@@ -54,15 +45,6 @@
             </div>
         </list-item>
 
-        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;" on:click="handleBooleanChange('RounderBackground')">
-            <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
-                <div class="interactiveCard-row">
-                    <text class="text-30px interactiveCard-rowText">卡片背景</text>
-                    <switch class="st-switch" checked="{{ RounderBackground }}"></switch>
-                </div>
-            </div>
-        </list-item>
-
         <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;" on:click="handleBooleanChange('AlwaysOn')">
             <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
                 <div class="interactiveCard-row">
@@ -72,20 +54,11 @@
             </div>
         </list-item>
 
-        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;" on:click="handleBooleanChange('ScreenOffAlive')" if="{{ !isGt4 }}">
+        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;" on:click="handleBooleanChange('ScreenOffAlive')">
             <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
                 <div class="interactiveCard-row">
                     <text class="text-30px interactiveCard-rowText">息屏保活</text>
                     <switch class="st-switch" checked="{{ ScreenOffAlive }}"></switch>
-                </div>
-            </div>
-        </list-item>
-
-        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;" on:click="handleBooleanChange('isNeedSaveData')" if="{{ isGt4 }}">
-            <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
-                <div class="interactiveCard-row">
-                    <text class="text-30px interactiveCard-rowText">保存后台</text>
-                    <switch class="st-switch" checked="{{ isNeedSaveData }}"></switch>
                 </div>
             </div>
         </list-item>
@@ -121,60 +94,6 @@
                     <switch class="st-switch" checked="{{ ExtDict }}"></switch>
                 </div>
                 <text class="st-ext-tip" style="width: {{uiSizes.uiWidth - 24}}px;">主库查不到时自动查</text>
-            </div>
-        </list-item>
-
-        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;" on:click="handleBooleanChange('SaveKeyboardWord')">
-            <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
-                <div class="interactiveCard-row">
-                    <text class="text-30px interactiveCard-rowText">保存键盘输入</text>
-                    <switch class="st-switch" checked="{{ SaveKeyboardWord }}"></switch>
-                </div>
-            </div>
-        </list-item>
-
-        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px;" on:click="handleBooleanChange('CleanKeyboardAfterSearch')" if="{{ SaveKeyboardWord }}">
-            <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
-                <div class="interactiveCard-row">
-                    <text class="text-30px interactiveCard-rowText">搜完清空输入</text>
-                    <switch class="st-switch" checked="{{ CleanKeyboardAfterSearch }}"></switch>
-                </div>
-            </div>
-        </list-item>
-
-        <list-item style="width: 0px; height: {{uiSizes.topMargin - 40}}px; background-color: transparent;"></list-item>
-    </list>
-
-    <list class="list" ref="theme" if="{{ isShow.Theme }}" on:swipe="handleThemeSwipe" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
-
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
-            <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
-                <text class="text-38px title-text st-hdr-title">主题设置</text>
-                <div on:click="backToMain" class="roundBtn" style="left: {{uiSizes.uiWidth - 72}}px;">
-                    <image style="width: 44px; height: 44px;" src="/common/chevron_left-44px.png"></image>
-                </div>
-            </stack>
-        </list-item>
-
-        <list-item class="interactiveCard-wrapper" style="width: {{uiSizes.screenWidth}}px; height: 84px;" for="{{ colorList }}" on:click="handleSwitchTheme($idx)">
-            <div class="interactiveCard-base st-theme-card" style="width: {{uiSizes.uiWidth}}px; height: 72px;">
-                <div class="interactiveCard-row">
-                    <div class="st-theme-left">
-                        <div class="st-theme-dot" style="background-color: {{ $item.value }};">
-                            <text class="st-theme-aa" style="color: {{ colorList[$idx].textColor }};">Aa</text>
-                        </div>
-                        <text class="text-30px st-theme-name">{{ $item.name }}</text>
-                    </div>
-                    <text class="st-theme-check" style="color: {{ $item.checked ? '#5ea1ff' : '#66ffffff' }};">{{ $item.checked ? '已选' : '' }}</text>
-                </div>
-            </div>
-        </list-item>
-
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: 220px; justify-content: center; background-color: transparent;">
-            <div class="st-preview" style="background-color: {{ colorList[themeIndex].value }};">
-                <text class="st-preview-zh" style="color: {{ colorList[themeIndex].textColor }};">花朵豔麗終散落，誰人世間能長久。今日翻過高山嶺，醉生夢死不再有。</text>
-                <text class="st-preview-en" style="color: {{ colorList[themeIndex].textColor }};">The quick brown fox jumps over the lazy dog.</text>
             </div>
         </list-item>
 

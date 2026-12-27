@@ -1,7 +1,6 @@
 import router from '../../common/router.js'
 import storage from '@system.storage';
 import file from '@system.file';
-import app from '@system.app';
 import { KeepLight } from '../../common/Light.js';
 import crown from '../../common/crown.js';
 import openanim from '../../common/openanim.js';
@@ -12,9 +11,7 @@ let _ref = {
     list: "list",
     settings: "settings",
     chineseCount: "chineseCount",
-    historyCount: "historyCount",
-    theme: "theme",
-    mode: "mode"
+    historyCount: "historyCount"
 }
 
 /* 2026-11-11：原来的模块级 `range` 已废弃，改用实例属性 this._range
@@ -38,23 +35,14 @@ export default {
         isShow: {
             Main: true,
             SearchSettings: false,
-            Theme: false,
             chineseCount: false,
             historyCount: false
         },
         AutoSearch: true,
         AlwaysOn: true,
         ScreenOffAlive: true,
-        SaveKeyboardWord: true,
-        CleanKeyboardAfterSearch: false,
         /* 扩展词库 B（ECDICT 5 万常用词）：主库查不到时自动兜底 */
         ExtDict: true,
-        RounderBackground: false,
-        isNeedSaveData: true,
-        RounderBackgroundValue: {
-            background: "transparent",
-            radius: 0
-        },
         dictType: 0,
         historyCount: 30,
         chineseCount: 8,
@@ -65,41 +53,22 @@ export default {
             text: ""
         },
         historyRange: [10,20,30,40,50,60,70,80],
-        /* ★ 2026-11-11：原来这里是 20/40/…/300（全是 2·4·6 打头的大数），
-         *   但 search_word 实际把 chineseCount 夹到 **12**（一次桶扫描就这么多），
-         *   选 40/300 完全无效。改成真实可选范围，值即所见。*/
+        /* 一次中文桶扫描最多 12 个词，故上限范围 4~12；值即所见 */
         chineseRange: [4, 6, 8, 10, 12],
         defaultIndex: 0,
         selectProcessName: "",
-        colorList: [{name:"纸色",value:"#ffe2cbad",checked:true,textColor:"#000000"},{name:"黑色",value:"#000000",checked:false,textColor:"#F1F3F5"},{name:"白色",value:"#F1F3F5",checked:false,textColor:"#000000"}],
-        themeIndex: 0,
-        isGt4: false,
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
     },
     onInit() {
         openanim.attachEnter(this);
         devui.attach(this);
-        this.isGt4 = app.setSwipeToDismiss != undefined;
-        this.getBoolean("RounderBackground", "0");
         this.getBoolean("AutoSearch", "1");
         this.getBoolean("ExtDict", "1");
         this.getBoolean("AlwaysOn", "1");
         this.getBoolean("ScreenOffAlive", "1");
-        this.getBoolean("SaveKeyboardWord", "1");
-        this.getBoolean("CleanKeyboardAfterSearch", "0");
-        this.getBoolean("isNeedSaveData", "1");
-        this.getNumber("themeIndex", "0");
         this.getDictType();
         this.getNumber("historyCount", "30");
         this.getChineseCount();
-        this.getThemeType();
-        this.getRounderBackgroundValue();
-    },
-    getRounderBackgroundValue() {
-        if (this.RounderBackground) {
-            this.RounderBackgroundValue.background = "rgb(36,36,36)";
-            this.RounderBackgroundValue.radius = 75;
-        }
     },
     getBoolean(key, defaultValue) {
         storage.get({
@@ -154,15 +123,6 @@ export default {
             value: type
         });
     },
-    getThemeType() {
-        for (let i = 0, len = this.colorList.length;i < len; i++) {
-            if (i === this.themeIndex) {
-                this.colorList[i].checked = true;
-                continue;
-            }
-            this.colorList[i].checked = false;
-        }
-    },
     openMaskNoop() {},
     onShow() {
         /* ★ 2026-11-15：原来会判断「是否从 search_keyboard 页回来」再直接进搜索设置。
@@ -172,12 +132,12 @@ export default {
     },
     onHide() {
         openanim.stop(this);
-        crown.offAll(this, ['list', 'settings', 'theme', 'chineseCount', 'historyCount']);
+        crown.offAll(this, ['list', 'settings', 'chineseCount', 'historyCount']);
     },
     onDestroy() {
         openanim.stop(this);
         devui.destroy(this);
-        crown.offAll(this, ['list', 'settings', 'theme', 'chineseCount', 'historyCount']);
+        crown.offAll(this, ['list', 'settings', 'chineseCount', 'historyCount']);
     },
     handleBack() {
         this.rotation(_ref.list, false);
@@ -185,34 +145,18 @@ export default {
     },
     backToMain() {
         this.rotation(_ref.settings, false);
-        this.rotation(_ref.theme, false);
         this.isShow.SearchSettings = false;
-        this.isShow.Theme = false;
         var that = this;
         setTimeout(function () {
             that.isShow.Main = true;
             that.rotation(_ref.list, true);
         }, 50);
     },
-    handleSwitchTheme(index) {
-        if (index === this.themeIndex) return;
-        this.colorList[index].checked = true;
-        this.colorList[this.themeIndex].checked = false;
-        this.themeIndex = index;
-        storage.set({
-            key: "themeIndex",
-            value: String(this.themeIndex)
-        });
-    },
     handleBooleanChange(name) {
         this[name] = !this[name];
         this.writeStorage(name, toString(this[name]));
         if (name === "AlwaysOn") {
             KeepLight(this[name]);
-        } else if (name === "SaveKeyboardWord" && !this[name]) {
-            this.writeStorage("chinese", "");
-            this.writeStorage("english", "");
-            this.listScroll(_ref.settings, 2);
         }
     },
     handleChangeDictType(type) {
@@ -250,22 +194,6 @@ export default {
         setTimeout(() => {
             this.isShow.SearchSettings = true;
             this.rotation(_ref.settings, true);
-        }, 50);
-    },
-    handleReplaceTheme() {
-        this.rotation(_ref.list, false);
-        this.isShow.Main = false;
-        setTimeout(() => {
-            this.isShow.Theme = true;
-            this.rotation(_ref.theme, true);
-        }, 50);
-    },
-    handleReplaceMode() {
-        this.rotation(_ref.list, false);
-        this.isShow.Main = false;
-        setTimeout(() => {
-            this.isShow.Mode = true;
-            this.rotation(_ref.mode, true);
         }, 50);
     },
     switchCount(value) {
@@ -349,26 +277,6 @@ export default {
             router.back();
         }
     },
-    handleThemeSwipe(e) {
-        if (e.direction == 'right' && (e.distance ? (e.distance >= 150) : true)) {
-            this.rotation(_ref.theme, false);
-            this.isShow.Theme = false;
-            setTimeout(() => {
-                this.isShow.Main = true;
-                this.rotation(_ref.list, true);
-            }, 50);
-        }
-    },
-    handleModeSwipe(e) {
-        if (e.direction == 'right' && (e.distance ? (e.distance >= 150) : true)) {
-            this.rotation(_ref.mode, false);
-            this.isShow.Mode = false;
-            setTimeout(() => {
-                this.isShow.Main = true;
-                this.rotation(_ref.list, true);
-            }, 50);
-        }
-    },
     countSwipe(e) {
         if (e.direction == 'right' && e.distance >= 150) {
             this.rotation(this.selectProcessName, false);
@@ -405,11 +313,4 @@ export default {
         if (focus) { crown.on(this, ref); }
         else { crown.off(this, ref); }
     },
-    listScroll(ref, index) {
-        if (this.$refs[ref] && this.$refs[ref].scrollTo) {
-            this.$refs[ref].scrollTo({
-                index: index
-            });
-        }
-    }
 }
