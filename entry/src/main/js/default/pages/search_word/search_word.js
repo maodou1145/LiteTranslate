@@ -52,7 +52,7 @@ storage.get({
 
 /* ★ 2026-12-27：settings 改完「中文搜索上限」返回后页面可能复用已加载的 JS 包，
  *   模块级 storage.get 只在首次加载时跑一次 ⇒ 上限一直停在旧值。
- *   每次 onInit 重新读一次存储，确保修改立即生效（范围 2~16，默认 4，与 settings 一致）。*/
+ *   每次 onInit 重新读一次存储，确保修改立即生效（范围 2~10，默认 4，与 settings 一致）。*/
 function loadChineseCount() {
     storage.get({
         key: 'chineseCount',
@@ -61,7 +61,7 @@ function loadChineseCount() {
             var v = Number(data);
             if (!(v > 0)) { v = 4; }
             if (v < 2) { v = 2; }
-            if (v > 16) { v = 16; }
+            if (v > 10) { v = 10; }
             chineseCount = v;
         }
     });
@@ -251,7 +251,7 @@ export default {
         items: [],
         swayLeft: 10,
 
-        /* 中文候选分页：每页最多 6 条，上限控制总条数（2~16） */
+        /* 中文候选分页：每页最多 6 条，上限控制总条数（2~10） */
         cnAllItems: [],
         cnPage: 0,
         cnPageSize: 6,

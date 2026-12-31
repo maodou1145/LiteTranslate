@@ -228,7 +228,7 @@ export default {
                 var v = Number(data);
                 if (!(v > 0)) { v = 4; }
                 if (v < 2) { v = 2; }
-                if (v > 16) { v = 16; }
+                if (v > 10) { v = 10; }
                 this.inner.chineseCount = v;
             }
         });

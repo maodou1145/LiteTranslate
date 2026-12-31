@@ -48,8 +48,8 @@ export default {
             text: ""
         },
         historyRange: [10,20,30,40,50,60,70,80],
-        /* 中文反查上限：默认 4、最少 2、最多 16（索引已重建为每键 16 候选）；值即所见 */
-        chineseRange: [2, 4, 6, 8, 10, 12, 14, 16],
+        /* 中文反查上限：默认 4、最少 2、最多 10（用户 2026-12-31 指定：上限改回 10）；值即所见 */
+        chineseRange: [2, 4, 6, 8, 10],
         defaultIndex: 0,
         selectProcessName: "",
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
@@ -88,7 +88,7 @@ export default {
             }
         });
     },
-    /* 上限 2~16，默认 4 */
+    /* 上限 2~10，默认 4 */
     getChineseCount() {
         storage.get({
             key: 'chineseCount',
@@ -97,7 +97,7 @@ export default {
                 var v = Number(data);
                 if (!(v > 0)) { v = 4; }
                 if (v < 2) { v = 2; }
-                if (v > 16) { v = 16; }
+                if (v > 10) { v = 10; }
                 this.chineseCount = v;
             }
         });
