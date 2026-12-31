@@ -1,7 +1,7 @@
 amphibole|s=amphiboles
 ange|p=anged
 bordered|d=bordered
-box|s=boxes|3=boxes|p=boxed|d=boxed|i=boxing
+box|s=boxes|3=boxes|p=boxed|d=boxed|i=boxing|j=boxy|n=boxing,boxer
 cheapskate|s=cheapskates
 circumscribed|p=circumscribed
 clearinghouse|s=clearinghouses
@@ -30,7 +30,7 @@ ringsider|s=ringsiders
 samnite|s=samnites
 sideline|s=sidelines|3=sidelines|p=sidelined|d=sidelined|i=sidelining
 spilled|p=spilled|d=spilled
-steel|s=steels|3=steels|p=steeled|d=steeled|i=steeling
+steel|s=steels|3=steels|p=steeled|d=steeled|i=steeling|j=steely
 transferee|s=transferees
 water-cut|s=water-cuts
 wittle|3=wittles|d=wittled

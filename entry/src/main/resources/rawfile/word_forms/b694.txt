@@ -9,8 +9,8 @@ constructed|p=constructed|d=constructed
 cress|s=cresses
 cylinder-head|s=cylinder-heads
 dale|s=dales
-dazzle|s=dazzles|3=dazzles|p=dazzled|d=dazzled|i=dazzling
-defend|3=defends|p=defended|d=defended|i=defending
+dazzle|s=dazzles|3=dazzles|p=dazzled|d=dazzled|i=dazzling|n=dazzler
+defend|3=defends|p=defended|d=defended|i=defending|n=defender
 dehydrator|s=dehydrators
 doberman|s=dobermans
 entrance|s=entrances|3=entrances|p=entranced|d=entranced|i=entrancing
@@ -33,9 +33,9 @@ rabi|s=rabi
 recalculation|s=recalculations
 reconnaissance|s=reconnaissances
 sallow|s=sallows|3=sallows|p=sallowed|d=sallowed|i=sallowing
-satire|s=satires
+satire|s=satires|j=satiric
 seesaw|s=seesaws|3=seesaws|p=seesawed|d=seesawed|i=seesawing
 shenanigan|s=shenanigans
-slur|s=slurs|3=slurs|p=slurred|d=slurred|i=slurring
+slur|s=slurs|3=slurs|p=slurred|d=slurred|i=slurring|n=slurring
 snort|s=snorts|3=snorts|p=snorted|d=snorted|i=snorting
 stronach|s=stronachs

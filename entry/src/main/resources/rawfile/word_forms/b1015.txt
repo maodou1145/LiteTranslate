@@ -11,10 +11,10 @@ designation|s=designations
 fantasist|s=fantasists
 fining|s=finings|i=fining
 flicking|s=flickings
-format|s=formats|3=formats|p=formatted|d=formatted|i=formatting
+format|s=formats|3=formats|p=formatted|d=formatted|i=formatting|j=formative|n=formation
 froglet|s=froglets
 handshake|s=handshakes
-inseminate|3=inseminates|p=inseminated|d=inseminated|i=inseminating
+inseminate|3=inseminates|p=inseminated|d=inseminated|i=inseminating|n=insemination
 irrationality|s=irrationalities
 liberty|s=liberties
 liquefy|3=liquefies|p=liquefied|d=liquefied|i=liquefying
@@ -35,7 +35,7 @@ spavin|s=spavins
 starveling|s=starvelings
 stenose|s=stenoses|p=stenosed
 tent|s=tents|3=tents|p=tented|d=tented|i=tenting
-thorn|s=thorns|p=thorned|i=thorning
+thorn|s=thorns|p=thorned|i=thorning|j=thorny,thornless
 villein|s=villeins
 volcanic|s=volcanics
 ween|p=weened|i=weening

@@ -8,9 +8,9 @@ datemark|s=datemarks|d=datemarked
 differential|s=differentials
 disallow|s=disallows|3=disallows|p=disallowed|d=disallowed|i=disallowing
 dodger|s=dodgers
-evolution|s=evolutions
+evolution|s=evolutions|j=evolutionary
 fabricator|s=fabricators
-fall|s=falls|3=falls|p=fell|d=fallen|i=falling
+fall|s=falls|3=falls|p=fell|d=fallen|i=falling|j=fallen|n=faller
 fishhook|s=fishhooks
 fogy|s=fogies
 grader|s=graders
@@ -20,14 +20,14 @@ louden|3=loudens|p=loudened|d=loudened|i=loudening
 miscegenate|p=miscegenated
 multitude|s=multitudes
 neutron|s=neutrons
-nub|s=nubs
-overprotect|3=overprotects|p=overprotected|d=overprotected|i=overprotecting
+nub|s=nubs|j=nubian,nubby
+overprotect|3=overprotects|p=overprotected|d=overprotected|i=overprotecting|n=overprotection
 partygoer|s=partygoers
 perineum|s=perineums
 reddened|p=reddened
 restating|i=restating
 smashed|p=smashed|d=smashed
-spawn|s=spawns|3=spawns|p=spawned|d=spawned|i=spawning
+spawn|s=spawns|3=spawns|p=spawned|d=spawned|i=spawning|n=spawner
 stand-in|s=stand-ins
 super|s=supers
 theatricality|s=theatricalities
@@ -36,4 +36,4 @@ transfused|d=transfused
 traum|s=traums
 trench-system|s=trench-systems
 waddington|s=waddingtons
-wean|3=weans|p=weaned|d=weaned|i=weaning
+wean|3=weans|p=weaned|d=weaned|i=weaning|n=weaning

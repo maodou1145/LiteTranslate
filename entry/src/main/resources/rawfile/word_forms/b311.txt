@@ -6,8 +6,8 @@ bechance|3=bechances|p=bechanced|d=bechanced|i=bechancing
 biosystem|s=biosystems
 ceratite|s=ceratites
 coercivity|s=coercivities
-commit|3=commits|p=committed|d=committed|i=committing
-compensate|3=compensates|p=compensated|d=compensated|i=compensating
+commit|3=commits|p=committed|d=committed|i=committing|n=commitment
+compensate|3=compensates|p=compensated|d=compensated|i=compensating|n=compensation,compensator
 constricting|i=constricting
 contemnor|s=contemnors
 convent|s=convents|p=convented

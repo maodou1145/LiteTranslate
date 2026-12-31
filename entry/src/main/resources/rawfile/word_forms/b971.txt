@@ -1,5 +1,5 @@
 aquarium|s=aquaria
-artifice|s=artifices
+artifice|s=artifices|j=artificial
 backheel|s=backheels
 bartoli|s=bartoli
 cai|s=cai
@@ -12,7 +12,7 @@ coal-shed|s=coal-sheds
 countship|s=countships
 crowning|s=crownings|i=crowning
 curled|p=curled|d=curled
-delude|3=deludes|p=deluded|d=deluded|i=deluding
+delude|3=deludes|p=deluded|d=deluded|i=deluding|n=delusion
 earflap|s=earflaps
 external|s=externals
 eye-blink|s=eye-blinks
@@ -24,9 +24,9 @@ headland|s=headlands
 historicist|s=historicists
 lyricist|s=lyricists
 marple|3=marples
-meat|s=meats
+meat|s=meats|j=meaty,meatless
 milkshake|s=milkshakes|3=milkshakes
-mould|s=moulds|3=moulds|p=moulded|d=moulded|i=moulding
+mould|s=moulds|3=moulds|p=moulded|d=moulded|i=moulding|j=mouldy|n=moulding,moulder
 orchard|s=orchards
 overshoot|s=overshoots|3=overshoots|p=overshot|d=overshot|i=overshooting
 pan-pipe|s=pan-pipes
@@ -37,7 +37,7 @@ remeasure|p=remeasured|d=remeasured|i=remeasuring
 restoring|i=restoring
 ribbing|i=ribbing
 sanatorium|s=sanatoriums
-savor|3=savors|p=savored|d=savored|i=savoring
+savor|3=savors|p=savored|d=savored|i=savoring|j=savory|n=savory
 side-glance|s=side-glances
 stimulant|s=stimulants
 teleservice|s=teleservices

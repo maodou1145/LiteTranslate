@@ -15,7 +15,7 @@ freeth|3=freeth
 gaselee|s=gaselees
 hairstreak|s=hairstreaks
 handstitch|i=handstitching
-head|s=heads|3=heads|p=headed|d=headed|i=heading
+head|s=heads|3=heads|p=headed|d=headed|i=heading|j=heady,headless|n=heading,header
 intellectual|s=intellectuals
 interviewed|p=interviewed
 market-day|s=market-days
@@ -25,9 +25,9 @@ monetise|d=monetised|i=monetising
 mullion|s=mullions|p=mullioned
 oligopoly|s=oligopolies
 oo|s=oos
-oratory|s=oratories
+oratory|s=oratories|j=oratorical
 over-stocking|i=over-stocking
-schmooze|3=schmoozes|p=schmoozed|d=schmoozed|i=schmoozing
+schmooze|3=schmoozes|p=schmoozed|d=schmoozed|i=schmoozing|n=schmoozer
 scrooge|s=scrooges|p=scrooged
 semi-finished|p=semi-finished
 semitone|s=semitones

@@ -1,4 +1,4 @@
-ablate|s=ablates|3=ablates|p=ablated|d=ablated|i=ablating
+ablate|s=ablates|3=ablates|p=ablated|d=ablated|i=ablating|n=ablation
 antecedent|s=antecedents
 approached|p=approached|d=approached
 authorship|s=authorships
@@ -8,7 +8,7 @@ chaplet|s=chaplets
 cotinga|s=cotingas
 courtship|s=courtships
 crosfield|s=crosfields
-cush|i=cushing
+cush|i=cushing|j=cushy
 deary|s=dearies
 denounced|p=denounced|d=denounced
 eclipse|s=eclipses|3=eclipses|p=eclipsed|d=eclipsed|i=eclipsing
@@ -35,9 +35,9 @@ reman|s=remans
 shillelagh|s=shillelaghs
 soffit|s=soffits
 spitball|s=spitballs
-stag|s=stags|3=stags|p=stagged|d=stagged|i=stagging
+stag|s=stags|3=stags|p=stagged|d=stagged|i=stagging|j=stagy|n=stagger,staging
 sui|s=sui
-tighten|3=tightens|p=tightened|d=tightened|i=tightening
+tighten|3=tightens|p=tightened|d=tightened|i=tightening|n=tightening
 tress|s=tresses
 welshman|s=welshmen
 wondering|s=wonderings|i=wondering

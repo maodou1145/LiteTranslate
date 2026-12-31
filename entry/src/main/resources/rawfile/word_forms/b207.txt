@@ -14,9 +14,9 @@ downer|s=downers
 electro-acoustic|s=electro-acoustics
 excruciator|s=excruciators
 firehose|s=firehoses|i=firehosing
-focalize|3=focalizes|p=focalized|d=focalized|i=focalizing
-fox|s=foxes|3=foxes|p=foxed|d=foxed|i=foxing
-freelance|s=freelances|3=freelances|p=freelanced|d=freelanced|i=freelancing
+focalize|3=focalizes|p=focalized|d=focalized|i=focalizing|n=focalization,focalizer
+fox|s=foxes|3=foxes|p=foxed|d=foxed|i=foxing|j=foxy
+freelance|s=freelances|3=freelances|p=freelanced|d=freelanced|i=freelancing|n=freelancer
 gibber|s=gibbers|3=gibbers|p=gibbered|d=gibbered|i=gibbering
 gimcrack|s=gimcracks
 glued|d=glued
@@ -38,7 +38,7 @@ persuader|s=persuaders
 plastering|i=plastering
 porcelain|s=porcelains
 presage|3=presages|p=presaged|d=presaged|i=presaging
-purify|3=purifies|p=purified|d=purified|i=purifying
+purify|3=purifies|p=purified|d=purified|i=purifying|n=purification,purifier
 readapt|i=readapting
 re-equipping|i=re-equipping
 re-photograph|p=re-photographed|d=re-photographed|i=re-photographing
@@ -52,4 +52,4 @@ tailoring|i=tailoring
 wadi|s=wadis
 waffler|s=wafflers
 waldron|s=waldrons
-watch|s=watches|3=watches|p=watched|d=watched|i=watching
+watch|s=watches|3=watches|p=watched|d=watched|i=watching|j=watchful|n=watcher

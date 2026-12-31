@@ -8,8 +8,8 @@ bubby|s=bubbies
 bulldozing|s=bulldozings|i=bulldozing
 candidature|s=candidatures
 channing|s=channings
-deteriorate|3=deteriorates|p=deteriorated|d=deteriorated|i=deteriorating
-genocide|s=genocides|p=genocided
+deteriorate|3=deteriorates|p=deteriorated|d=deteriorated|i=deteriorating|n=deterioration
+genocide|s=genocides|p=genocided|j=genocidal
 gerbera|s=gerberas
 greenhorn|s=greenhorns|3=greenhorns
 high-heel|s=high-heels
@@ -26,9 +26,9 @@ platitudinize|3=platitudinizes|p=platitudinized|d=platitudinized|i=platitudinizi
 plugger|s=pluggers
 policed|p=policed|d=policed
 radar|s=radars
-residence|s=residences
+residence|s=residences|j=residential
 sacramentary|s=sacramentaries
-shake|s=shakes|3=shakes|p=shook|d=shaken|i=shaking
+shake|s=shakes|3=shakes|p=shook|d=shaken|i=shaking|n=shaker,shaking
 stairway|s=stairways
 statistician|s=statisticians
 submitting|i=submitting

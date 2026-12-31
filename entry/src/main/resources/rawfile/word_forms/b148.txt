@@ -9,10 +9,10 @@ delighted|p=delighted|d=delighted
 digestive|s=digestives
 d-ring|s=d-rings
 expediter|s=expediters
-faun|s=fauns
+faun|s=fauns|j=faunal
 frontbencher|s=frontbenchers
 haplotype|s=haplotypes|3=haplotypes
-history|s=histories
+history|s=histories|j=historical,historic
 jongleur|s=jongleurs
 legitimizing|i=legitimizing
 marshalling|i=marshalling
@@ -23,8 +23,8 @@ reg|s=regs
 sanitaria|s=sanitarias
 scummy|t=scummiest
 self-monitoring|i=self-monitoring
-sinusoid|s=sinusoids
+sinusoid|s=sinusoids|j=sinusoidal
 slow-worm|s=slow-worms
 spatialized|p=spatialized
-transpire|3=transpires|p=transpired|d=transpired|i=transpiring
+transpire|3=transpires|p=transpired|d=transpired|i=transpiring|n=transpiration
 wol|s=wols

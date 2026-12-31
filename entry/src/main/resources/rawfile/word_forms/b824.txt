@@ -35,7 +35,7 @@ outvote|3=outvotes|p=outvoted|d=outvoted|i=outvoting
 pentangle|s=pentangles
 phantasy|s=phantasies|p=phantasied
 predicted|p=predicted|d=predicted
-safeguard|s=safeguards|3=safeguards|p=safeguarded|d=safeguarded|i=safeguarding
+safeguard|s=safeguards|3=safeguards|p=safeguarded|d=safeguarded|i=safeguarding|n=safeguarding
 scrimmage|3=scrimmages|p=scrimmaged|d=scrimmaged|i=scrimmaging
 shouted|p=shouted|d=shouted
 showering|s=showerings|i=showering
@@ -43,6 +43,6 @@ squalling|i=squalling
 subclass|s=subclasses|3=subclasses
 title-deed|s=title-deeds
 tracker|s=trackers
-trash|3=trashes|p=trashed|d=trashed|i=trashing
+trash|3=trashes|p=trashed|d=trashed|i=trashing|j=trashy
 visualising|i=visualising
 volcanologist|s=volcanologists

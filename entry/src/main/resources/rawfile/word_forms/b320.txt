@@ -1,11 +1,11 @@
 appose|3=apposes|p=apposed|d=apposed|i=apposing
 beware|3=bewares|p=bewared|d=bewared|i=bewaring
-boat|s=boats|3=boats|p=boated|d=boated|i=boating
+boat|s=boats|3=boats|p=boated|d=boated|i=boating|n=boating,boater
 bye-bye|s=bye-byes
 carbonyl|s=carbonyls
 chanting|i=chanting
 confiscation|s=confiscations
-conjure|3=conjures|p=conjured|d=conjured|i=conjuring
+conjure|3=conjures|p=conjured|d=conjured|i=conjuring|n=conjuring,conjuror
 defibrillation|s=defibrillations
 emanation|s=emanations
 enzyme|s=enzymes
@@ -28,7 +28,7 @@ re-see|i=re-seeing
 sandinista|s=sandinistas
 satori|s=satori
 serrate|3=serrates|p=serrated|d=serrated|i=serrating
-slip|s=slips|3=slips|p=slipped|d=slipped|i=slipping
+slip|s=slips|3=slips|p=slipped|d=slipped|i=slipping|j=slippy|n=slipper
 snake|s=snakes|3=snakes|p=snaked|d=snaked|i=snaking
 suckling|s=sucklings|i=suckling
 summoned|p=summoned

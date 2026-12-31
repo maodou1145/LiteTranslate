@@ -11,10 +11,10 @@ charlady|s=charladies
 composer|s=composers
 cytopenia|s=cytopenias
 effluvia|s=effluvia
-excommunicate|3=excommunicates|p=excommunicated|d=excommunicated|i=excommunicating
+excommunicate|3=excommunicates|p=excommunicated|d=excommunicated|i=excommunicating|n=excommunication
 exposed|p=exposed|d=exposed
 fishmonger|s=fishmongers
-foul|s=fouls|3=fouls|p=fouled|d=fouled|i=fouling|r=fouler|t=foulest
+foul|s=fouls|3=fouls|p=fouled|d=fouled|i=fouling|r=fouler|t=foulest|n=foulness,fouling
 founding|i=founding
 gas-jet|s=gas-jets
 gawper|s=gawpers
@@ -22,7 +22,7 @@ hodad|s=hodads
 irri|s=irri
 liverwort|s=liverworts
 melt|3=melts|p=melted|d=melted|i=melting
-myth|s=myths
+myth|s=myths|j=mythical,mythic
 naan|s=naans
 photosensitize|3=photosensitizes|p=photosensitized|d=photosensitized|i=photosensitizing
 pilfer|3=pilfers|p=pilfered|d=pilfered|i=pilfering
@@ -30,9 +30,9 @@ reabsorb|3=reabsorbs|p=reabsorbed|d=reabsorbed|i=reabsorbing
 redoubled|p=redoubled
 referee|s=referees|3=referees|p=refereed|d=refereed|i=refereeing
 ripening|s=ripenings|i=ripening
-shadow|s=shadows|3=shadows|p=shadowed|d=shadowed|i=shadowing
-sheathe|3=sheathes|p=sheathed|d=sheathed|i=sheathing
-sleepwalk|s=sleepwalks|3=sleepwalks|p=sleepwalked|d=sleepwalked|i=sleepwalking
+shadow|s=shadows|3=shadows|p=shadowed|d=shadowed|i=shadowing|j=shadowy,shadowless
+sheathe|3=sheathes|p=sheathed|d=sheathed|i=sheathing|n=sheathing
+sleepwalk|s=sleepwalks|3=sleepwalks|p=sleepwalked|d=sleepwalked|i=sleepwalking|n=sleepwalker,sleepwalking
 slicer|s=slicers
 summing|i=summing
 sunroof|s=sunroofs

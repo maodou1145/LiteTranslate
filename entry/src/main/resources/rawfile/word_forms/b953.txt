@@ -1,5 +1,5 @@
-acculturate|3=acculturates|p=acculturated|d=acculturated|i=acculturating
-alliterate|3=alliterates|p=alliterated|d=alliterated|i=alliterating
+acculturate|3=acculturates|p=acculturated|d=acculturated|i=acculturating|n=acculturation
+alliterate|3=alliterates|p=alliterated|d=alliterated|i=alliterating|n=alliteration
 austrian|s=austrians
 awakening|s=awakenings|i=awakening
 backcross|s=backcrosses|3=backcrosses|p=backcrossed|d=backcrossed|i=backcrossing

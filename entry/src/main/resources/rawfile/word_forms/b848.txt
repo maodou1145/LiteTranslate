@@ -2,14 +2,14 @@ alot|d=alotted
 boondoggle|3=boondoggles|p=boondoggled|d=boondoggled|i=boondoggling
 bowman|s=bowmen
 chairlift|s=chairlifts
-clip|s=clips|3=clips|p=clipped|d=clipped|i=clipping
+clip|s=clips|3=clips|p=clipped|d=clipped|i=clipping|n=clipping,clipper
 demilitarise|d=demilitarised
 demoted|p=demoted|d=demoted
 dignify|3=dignifies|p=dignified|d=dignified|i=dignifying
 diodide|s=diodides
 echelon|s=echelons|p=echeloned
 flashgun|s=flashguns
-gen|s=gens|d=genned|i=genning
+gen|s=gens|d=genned|i=genning|j=genial
 georgian|s=georgians
 goggle-eye|s=goggle-eyes
 grin|s=grins|3=grins|p=grinned|d=grinned|i=grinning
@@ -21,7 +21,7 @@ minore|s=minores
 nicker|3=nickers|p=nickered|d=nickered|i=nickering
 overpraise|3=overpraises|p=overpraised|d=overpraised|i=overpraising
 palla|s=pallas
-pluralize|3=pluralizes|p=pluralized|d=pluralized|i=pluralizing
+pluralize|3=pluralizes|p=pluralized|d=pluralized|i=pluralizing|n=pluralization
 pomaded|p=pomaded
 postulant|s=postulants
 prayer-book|s=prayer-books
@@ -32,7 +32,7 @@ salaryman|s=salarymen
 self-doubt|s=self-doubts
 selling|i=selling
 slingback|s=slingbacks
-spat|s=spats|3=spats|p=spatted|d=spatted|i=spatting
+spat|s=spats|3=spats|p=spatted|d=spatted|i=spatting|j=spatial|n=spatter
 stockyard|s=stockyards
 subcontracting|i=subcontracting
 supernumerary|s=supernumeraries

@@ -2,8 +2,8 @@ ache|3=aches|p=ached|d=ached|i=aching
 alteration|s=alterations
 architrave|s=architraves|p=architraved
 begging|i=begging
-benefice|s=benefices|3=benefices|p=beneficed|d=beneficed|i=beneficing
-castrate|s=castrates|3=castrates|p=castrated|d=castrated|i=castrating
+benefice|s=benefices|3=benefices|p=beneficed|d=beneficed|i=beneficing|j=beneficial
+castrate|s=castrates|3=castrates|p=castrated|d=castrated|i=castrating|n=castration
 chaucerian|s=chaucerians
 coddled|p=coddled
 compiler|s=compilers
@@ -18,7 +18,7 @@ esmonde|s=esmondes
 exaltation|s=exaltations
 freira|s=freiras
 fricative|s=fricatives
-frighten|3=frightens|p=frightened|d=frightened|i=frightening
+frighten|3=frightens|p=frightened|d=frightened|i=frightening|n=frightener
 gone|s=gones
 hanger|s=hangers
 headgroup|s=headgroups

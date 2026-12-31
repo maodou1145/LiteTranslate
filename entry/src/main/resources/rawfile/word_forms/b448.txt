@@ -6,9 +6,9 @@ centroid|s=centroids
 chimney-sweeper|s=chimney-sweepers
 crewed|p=crewed
 cry-baby|s=cry-babies
-dialectic|s=dialectics
+dialectic|s=dialectics|j=dialectical
 ectoparasite|s=ectoparasites
-entice|3=entices|p=enticed|d=enticed|i=enticing
+entice|3=entices|p=enticed|d=enticed|i=enticing|n=enticement
 ericaceae|s=ericaceae
 fast-day|s=fast-days
 fink|s=finks|3=finks|p=finked|d=finked|i=finking
@@ -26,12 +26,12 @@ phlebotomize|3=phlebotomizes|p=phlebotomized|d=phlebotomized|i=phlebotomizing
 plaid|s=plaids
 polyline|s=polylines
 potation|s=potations
-president|s=presidents
+president|s=presidents|j=presidential
 principality|s=principalities
 reprieve|s=reprieves|3=reprieves|p=reprieved|d=reprieved|i=reprieving
 roper|s=ropers
 shrouded|d=shrouded
-speculate|3=speculates|p=speculated|d=speculated|i=speculating
+speculate|3=speculates|p=speculated|d=speculated|i=speculating|n=speculation,speculator
 tumour|s=tumours
 undergo|3=undergoes|p=underwent|d=undergone|i=undergoing
 warrantor|s=warrantors

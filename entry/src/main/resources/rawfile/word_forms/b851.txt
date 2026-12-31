@@ -8,11 +8,11 @@ chancellorship|s=chancellorships
 choir|s=choirs
 co-citation|s=co-citations
 cricetid|s=cricetids
-diplomate|s=diplomates|3=diplomates
+diplomate|s=diplomates|3=diplomates|j=diplomatic
 ditherer|s=ditherers
-dolt|s=dolts
+dolt|s=dolts|j=doltish
 double-stop|s=double-stops
-emaciate|3=emaciates|p=emaciated|d=emaciated|i=emaciating
+emaciate|3=emaciates|p=emaciated|d=emaciated|i=emaciating|n=emaciation
 enplane|3=enplanes|p=enplaned|d=enplaned|i=enplaning
 exceeded|p=exceeded|d=exceeded
 exported|p=exported|d=exported
@@ -30,7 +30,7 @@ paxman|s=paxmans
 pursuing|i=pursuing
 reallocation|s=reallocations
 re-embark|p=re-embarked|d=re-embarked
-reinforce|3=reinforces|p=reinforced|d=reinforced|i=reinforcing
+reinforce|3=reinforces|p=reinforced|d=reinforced|i=reinforcing|n=reinforcement
 sacrificed|p=sacrificed
 second-home|s=second-homes
 shadows|s=shadows
@@ -38,6 +38,6 @@ snappy|r=snappier|t=snappiest
 spiel|s=spiels|3=spiels|p=spieled|d=spieled|i=spieling
 swimfeeder|s=swimfeeders
 tenrec|s=tenrecs
-trick|s=tricks|3=tricks|p=tricked|d=tricked|i=tricking
+trick|s=tricks|3=tricks|p=tricked|d=tricked|i=tricking|j=tricky
 wea|s=weas
 werewolf|s=werewolves

@@ -5,11 +5,11 @@ boosting|i=boosting
 bristolian|s=bristolians
 cemented|p=cemented|d=cemented
 chromocentre|s=chromocentres
-chronicle|s=chronicles|3=chronicles|p=chronicled|d=chronicled|i=chronicling
+chronicle|s=chronicles|3=chronicles|p=chronicled|d=chronicled|i=chronicling|n=chronicler
 dement|s=dements|i=dementing
-dendrite|s=dendrites
+dendrite|s=dendrites|j=dendritic
 disappearing|i=disappearing
-emplace|3=emplaces|p=emplaced|d=emplaced|i=emplacing
+emplace|3=emplaces|p=emplaced|d=emplaced|i=emplacing|n=emplacement
 escapement|s=escapements
 extruded|p=extruded
 first-cousin|s=first-cousins
@@ -17,8 +17,8 @@ friday|s=fridays
 goldsmithing|i=goldsmithing
 hankering|i=hankering
 hinterland|s=hinterlands
-joke|s=jokes|3=jokes|p=joked|d=joked|i=joking
-mammal|s=mammals
+joke|s=jokes|3=jokes|p=joked|d=joked|i=joking|n=joker
+mammal|s=mammals|j=mammalian
 menu|s=menus
 moneyed|p=moneyed
 olsen|s=olsens
@@ -28,9 +28,9 @@ pratt|s=pratts
 preselect|s=preselects|p=preselected|d=preselected
 prototyping|i=prototyping
 raccoon|s=raccoons
-re-capitalize|d=re-capitalized
+re-capitalize|d=re-capitalized|n=recapitalization
 sales-force|s=sales-forces
-sheet|s=sheets|3=sheets|p=sheeted|d=sheeted|i=sheeting
+sheet|s=sheets|3=sheets|p=sheeted|d=sheeted|i=sheeting|n=sheeting
 suffused|d=suffused
 tannery|s=tanneries
 taping|s=tapings|i=taping

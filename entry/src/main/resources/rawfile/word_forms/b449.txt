@@ -28,7 +28,7 @@ meridian|s=meridians
 multiplier|s=multipliers
 novelty|s=novelties
 optimising|i=optimising
-period|s=periods
+period|s=periods|j=periodic,periodical
 perversity|s=perversities
 prelist|d=prelisted|i=prelisting
 reefer|s=reefers

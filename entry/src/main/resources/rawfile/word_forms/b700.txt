@@ -10,7 +10,7 @@ disgusted|s=disgusteds|p=disgusted|d=disgusted
 egg-shape|s=egg-shapes
 empowered|p=empowered|d=empowered
 eructation|s=eructations
-foreclose|3=forecloses|p=foreclosed|d=foreclosed|i=foreclosing
+foreclose|3=forecloses|p=foreclosed|d=foreclosed|i=foreclosing|n=foreclosure
 glenoid|s=glenoids
 grantee|s=grantees
 impediment|s=impediments
@@ -18,7 +18,7 @@ indulgence|s=indulgences
 leader-writer|s=leader-writers
 leakage|s=leakages
 leaning|s=leanings|i=leaning
-office|s=offices
+office|s=offices|j=official
 palaeolatitude|s=palaeolatitudes
 plaque|s=plaques
 polyethylene|s=polyethylenes
@@ -28,13 +28,13 @@ rattled|p=rattled|d=rattled
 recombination|s=recombinations
 recount|s=recounts|3=recounts|p=recounted|d=recounted|i=recounting
 resound|s=resounds|3=resounds|p=resounded|d=resounded|i=resounding
-restrict|3=restricts|p=restricted|d=restricted|i=restricting
+restrict|3=restricts|p=restricted|d=restricted|i=restricting|n=restriction
 rhomboid|s=rhomboids
 ruddle|s=ruddles|3=ruddles|p=ruddled|d=ruddled|i=ruddling
 sell-out|s=sell-outs
 shoestring|s=shoestrings
-smear|s=smears|3=smears|p=smeared|d=smeared|i=smearing
-symmetry|s=symmetries
+smear|s=smears|3=smears|p=smeared|d=smeared|i=smearing|j=smeary|n=smearing
+symmetry|s=symmetries|j=symmetric,symmetrical
 tenon|s=tenons|p=tenoned|d=tenoned|i=tenoning
 tiger-skin|s=tiger-skins
 wangle|3=wangles|p=wangled|d=wangled|i=wangling

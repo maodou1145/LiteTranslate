@@ -1,5 +1,5 @@
 allegro|s=allegros
-allergy|s=allergies
+allergy|s=allergies|j=allergic
 allium|s=alliums
 analogue|s=analogues
 backpack|s=backpacks|i=backpacking
@@ -8,12 +8,12 @@ bashkir|s=bashkirs
 carnosaur|s=carnosaurs|3=carnosaurs
 clack|3=clacks|p=clacked|d=clacked|i=clacking
 cliche|s=cliches
-computerise|3=computerises|d=computerised|i=computerising
+computerise|3=computerises|d=computerised|i=computerising|n=computerisation
 danseur|s=danseurs
 demoniac|s=demoniacs
 disfluency|s=disfluencies
 disheartened|p=disheartened|d=disheartened
-disorder|s=disorders|3=disorders|p=disordered|d=disordered|i=disordering
+disorder|s=disorders|3=disorders|p=disordered|d=disordered|i=disordering|j=disorderly
 flame-thrower|s=flame-throwers
 flyposter|s=flyposters
 glamourpuss|s=glamourpusses
@@ -29,7 +29,7 @@ leggy|s=leggys|r=leggier
 malai|s=malai
 misdemeanor|s=misdemeanors
 mounty|s=mounties
-over-exert|p=over-exerted
+over-exert|p=over-exerted|n=overexertion
 paediatric|s=paediatrics
 piccy|s=piccys
 preface|s=prefaces|3=prefaces|p=prefaced|d=prefaced|i=prefacing
@@ -42,6 +42,6 @@ safari|s=safaris
 self-report|s=self-reports
 serine|s=serines
 skive|3=skives|p=skived|d=skived|i=skiving
-stream|s=streams|3=streams|p=streamed|d=streamed|i=streaming
+stream|s=streams|3=streams|p=streamed|d=streamed|i=streaming|n=streamer
 traded|p=traded|d=traded
 uttering|s=utterings

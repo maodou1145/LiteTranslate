@@ -8,9 +8,9 @@ dewi|s=dewi
 engineering|i=engineering
 entrenchment|s=entrenchments
 familiarising|i=familiarising
-fan|s=fans|3=fans|p=fanned|d=fanned|i=fanning
+fan|s=fans|3=fans|p=fanned|d=fanned|i=fanning|n=fandom
 gco|s=gcos
-goal|s=goals
+goal|s=goals|j=goalless
 half-shadow|s=half-shadows
 hofmann|s=hofmanns
 ionomer|s=ionomers
@@ -24,10 +24,10 @@ praline|s=pralines
 preheat|3=preheats|p=preheated|d=preheated|i=preheating
 processing|i=processing
 questioner|s=questioners
-resemble|3=resembles|p=resembled|d=resembled|i=resembling
+resemble|3=resembles|p=resembled|d=resembled|i=resembling|n=resemblance
 schooled|d=schooled
 shivering|i=shivering
-skirt|s=skirts|3=skirts|p=skirted|d=skirted|i=skirting
+skirt|s=skirts|3=skirts|p=skirted|d=skirted|i=skirting|n=skirting
 snout|s=snouts|i=snouting
 spadefoot|s=spadefoots
 sported|p=sported
@@ -35,7 +35,7 @@ storekeeper|s=storekeepers
 textile-worker|s=textile-workers
 tickling|i=tickling
 twiddler|s=twiddlers
-worm|s=worms|3=worms|p=wormed|d=wormed|i=worming
+worm|s=worms|3=worms|p=wormed|d=wormed|i=worming|j=wormy
 wound|s=wounds|3=wounds|p=wounded|d=wounded|i=wounding
 xenophobic|s=xenophobics
 yawing|i=yawing

@@ -5,7 +5,7 @@ bandwagon|s=bandwagons|i=bandwagonning
 barman|s=barmen
 beech|s=beeches
 bioprocess|i=bioprocessing
-blur|s=blurs|3=blurs|p=blurred|d=blurred|i=blurring
+blur|s=blurs|3=blurs|p=blurred|d=blurred|i=blurring|j=blurry
 cedi|s=cedis
 choro|s=choros
 confiscated|p=confiscated|d=confiscated
@@ -21,7 +21,7 @@ franchised|p=franchised
 gamelan|s=gamelans
 hydrogeologist|s=hydrogeologists
 inhalation|s=inhalations
-insolate|3=insolates|p=insolated|d=insolated|i=insolating
+insolate|3=insolates|p=insolated|d=insolated|i=insolating|n=insolation
 irp|s=irps
 low-loader|s=low-loaders
 manly|r=manlier|t=manliest
@@ -31,7 +31,7 @@ polyester|s=polyesters
 pull-down|s=pull-downs
 quadrille|s=quadrilles
 repeating|i=repeating
-ridicule|s=ridicules|3=ridicules|p=ridiculed|d=ridiculed|i=ridiculing
+ridicule|s=ridicules|3=ridicules|p=ridiculed|d=ridiculed|i=ridiculing|j=ridiculous
 rousing|i=rousing
 sey|p=seyed
 shiner|s=shiners

@@ -1,9 +1,9 @@
-affection|s=affections
-angle|s=angles|3=angles|p=angled|d=angled|i=angling
+affection|s=affections|j=affectional
+angle|s=angles|3=angles|p=angled|d=angled|i=angling|n=angler,angling
 antipa|s=antipas
 bicolour|d=bicoloured
 broth|s=broths
-cheat|s=cheats|3=cheats|p=cheated|d=cheated|i=cheating
+cheat|s=cheats|3=cheats|p=cheated|d=cheated|i=cheating|n=cheater
 converger|s=convergers
 diagram|s=diagrams|3=diagrams|p=diagrammed|d=diagrammed|i=diagramming
 ditched|p=ditched|d=ditched
@@ -14,7 +14,7 @@ ergonomist|s=ergonomists
 executor|s=executors
 feeler|s=feelers|p=feelered
 fy|r=fier
-hydrate|s=hydrates|3=hydrates|p=hydrated|d=hydrated|i=hydrating
+hydrate|s=hydrates|3=hydrates|p=hydrated|d=hydrated|i=hydrating|n=hydration
 intuitionist|s=intuitionists
 khazi|s=khazi
 neckline|s=necklines
@@ -24,8 +24,8 @@ ornamented|d=ornamented
 pre-flight|s=pre-flights
 psychodrama|s=psychodramas
 randomized|p=randomized
-reinvigorate|3=reinvigorates|p=reinvigorated|d=reinvigorated|i=reinvigorating
-rejoice|3=rejoices|p=rejoiced|d=rejoiced|i=rejoicing
+reinvigorate|3=reinvigorates|p=reinvigorated|d=reinvigorated|i=reinvigorating|n=reinvigoration
+rejoice|3=rejoices|p=rejoiced|d=rejoiced|i=rejoicing|n=rejoicing
 reported|p=reported|d=reported
 sexy|r=sexier|t=sexiest
 sii|s=sii
@@ -35,7 +35,7 @@ splutter|s=splutters|3=splutters|p=spluttered|d=spluttered|i=spluttering
 sprigged|p=sprigged
 styled|p=styled|d=styled
 superantigen|s=superantigens
-theology|s=theologies
+theology|s=theologies|j=theological
 trod|p=trod|i=trodding
 vol|s=vols
 whetted|p=whetted

@@ -6,14 +6,14 @@ champagne|s=champagnes
 desktop|s=desktops
 dilettante|s=dilettanti
 false-positive|s=false-positives
-flutter|s=flutters|3=flutters|p=fluttered|d=fluttered|i=fluttering
+flutter|s=flutters|3=flutters|p=fluttered|d=fluttered|i=fluttering|j=fluttery
 gla|s=glas
 goujon|s=goujons
 hallelujah|s=hallelujahs
 headship|s=headships
 lidded|p=lidded|d=lidded
 lion|s=lions
-mill|s=mills|3=mills|p=milled|d=milled|i=milling
+mill|s=mills|3=mills|p=milled|d=milled|i=milling|n=million,miller
 occurring|i=occurring
 otter|s=otters
 overthrown|d=overthrown
@@ -31,8 +31,8 @@ sweetpea|s=sweetpeas
 tem|s=tems
 tilted|p=tilted|d=tilted
 trailing|i=trailing
-trig|s=trigs
+trig|s=trigs|n=trigger
 underdraw|i=underdrawing
 voussoir|s=voussoirs
 weft|s=wefts
-zodiac|s=zodiacs
+zodiac|s=zodiacs|j=zodiacal

@@ -5,17 +5,17 @@ beaut|s=beauts
 biathlon|s=biathlons
 blob|s=blobs|3=blobs|p=blobbed|d=blobbed|i=blobbing
 burge|s=burges|3=burges
-confiscate|3=confiscates|p=confiscated|d=confiscated|i=confiscating
+confiscate|3=confiscates|p=confiscated|d=confiscated|i=confiscating|n=confiscation
 covert|s=coverts|i=coverting
 dass|s=dasses
 diapir|s=diapirs
 dulce|s=dulces
 echoing|s=echoings|i=echoing
 elasticate|p=elasticated|d=elasticated
-emanate|3=emanates|p=emanated|d=emanated|i=emanating
+emanate|3=emanates|p=emanated|d=emanated|i=emanating|n=emanation
 fjord|s=fjords
-franchise|s=franchises|3=franchises|p=franchised|d=franchised|i=franchising
-gentle|3=gentles|p=gentled|d=gentled|i=gentling
+franchise|s=franchises|3=franchises|p=franchised|d=franchised|i=franchising|n=franchisor
+gentle|3=gentles|p=gentled|d=gentled|i=gentling|n=gentleness
 headful|s=headfuls
 inception|s=inceptions
 manipulation|s=manipulations
@@ -38,4 +38,4 @@ taupe|s=taupes
 thick|r=thicker|t=thickest
 thunderbird|s=thunderbirds
 vesiculate|3=vesiculates|p=vesiculated|d=vesiculated|i=vesiculating
-wayfare|i=wayfaring
+wayfare|i=wayfaring|n=wayfarer

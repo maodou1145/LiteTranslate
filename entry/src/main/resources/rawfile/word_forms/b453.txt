@@ -5,7 +5,7 @@ astonishing|i=astonishing
 benchmarking|i=benchmarking
 best-performing|t=best-performing
 bor|s=bors
-democracy|s=democracies
+democracy|s=democracies|j=democratic
 depressor|s=depressors
 dewlap|s=dewlaps
 exeat|s=exeats
@@ -16,9 +16,9 @@ horsewoman|s=horsewomen
 infolded|d=infolded
 inroad|s=inroads
 macaw|s=macaws
-match|s=matches|3=matches|p=matched|d=matched|i=matching
+match|s=matches|3=matches|p=matched|d=matched|i=matching|j=matchless
 meeting-house|s=meeting-houses
-minimise|3=minimises|p=minimised|d=minimised|i=minimising
+minimise|3=minimises|p=minimised|d=minimised|i=minimising|n=minimisation
 one-many|s=one-manys
 outstare|s=outstares|3=outstares|p=outstared|d=outstared|i=outstaring
 pannier|s=panniers
@@ -27,8 +27,8 @@ prickling|i=prickling
 primed|d=primed
 refugee|s=refugees
 reive|s=reives|i=reiving
-resin|s=resins
-rob|3=robs|p=robbed|d=robbed|i=robbing
+resin|s=resins|j=resinous
+rob|3=robs|p=robbed|d=robbed|i=robbing|n=robber,robbing
 seminarian|s=seminarians
 sleuthing|i=sleuthing
 smiling|i=smiling

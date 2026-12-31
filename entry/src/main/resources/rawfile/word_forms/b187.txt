@@ -1,5 +1,5 @@
 anion|s=anions
-asteroid|s=asteroids
+asteroid|s=asteroids|j=asteroidal
 broadsword|s=broadswords
 charterparty|s=charterparties
 clamp|s=clamps|3=clamps|p=clamped|d=clamped|i=clamping
@@ -20,8 +20,8 @@ listening|s=listenings|i=listening
 mezzanine|s=mezzanines
 ministration|s=ministrations
 molar|s=molars
-pauperize|3=pauperizes|p=pauperized|d=pauperized|i=pauperizing
-present|s=presents|3=presents|p=presented|d=presented|i=presenting
+pauperize|3=pauperizes|p=pauperized|d=pauperized|i=pauperizing|n=pauperization
+present|s=presents|3=presents|p=presented|d=presented|i=presenting|n=presentation,presenter
 rediscovered|p=rediscovered
 relinquished|d=relinquished
 retreating|i=retreating

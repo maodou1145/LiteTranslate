@@ -21,10 +21,10 @@ pet-shop|s=pet-shops
 pinnule|s=pinnules
 posi|s=posi
 pothole|s=potholes|p=potholed|d=potholed|i=potholing
-ratiocinate|3=ratiocinates|p=ratiocinated|d=ratiocinated|i=ratiocinating
+ratiocinate|3=ratiocinates|p=ratiocinated|d=ratiocinated|i=ratiocinating|n=ratiocination
 re-erected|p=re-erected|d=re-erected
 regorge|3=regorges|p=regorged|d=regorged|i=regorging
-respond|3=responds|p=responded|d=responded|i=responding
+respond|3=responds|p=responded|d=responded|i=responding|n=responder
 scallywag|s=scallywags
 scandinavian|s=scandinavians
 sea-level|s=sea-levels

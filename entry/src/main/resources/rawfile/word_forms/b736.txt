@@ -5,7 +5,7 @@ birdy|s=birdies|p=birdied|d=birdied
 boob|s=boobs|3=boobs|p=boobed|d=boobed|i=boobing
 congrat|s=congrats
 corroded|p=corroded|d=corroded
-damp|s=damps|3=damps|p=damped|d=damped|i=damping|r=damper|t=dampest
+damp|s=damps|3=damps|p=damped|d=damped|i=damping|r=damper|t=dampest|n=damper,damping
 dander|s=danders
 ducky|s=duckies
 grooming|s=groomings|i=grooming
@@ -24,8 +24,8 @@ sardine|s=sardines|p=sardined
 savannah|s=savannahs
 scared|p=scared|d=scared
 scoutmaster|s=scoutmasters
-serialize|3=serializes|p=serialized|d=serialized|i=serializing
-staff|s=staffs|3=staffs|p=staffed|d=staffed|i=staffing
+serialize|3=serializes|p=serialized|d=serialized|i=serializing|n=serialization
+staff|s=staffs|3=staffs|p=staffed|d=staffed|i=staffing|n=staffer
 value-system|s=value-systems
 withers|s=withers
 zale|s=zales

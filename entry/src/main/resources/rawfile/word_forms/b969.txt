@@ -1,4 +1,4 @@
-adjourn|s=adjourns|3=adjourns|p=adjourned|d=adjourned|i=adjourning
+adjourn|s=adjourns|3=adjourns|p=adjourned|d=adjourned|i=adjourning|n=adjournment
 anthem|s=anthems
 baited|p=baited|d=baited
 berwick|s=berwicks
@@ -8,7 +8,7 @@ cag|s=cags
 competence|s=competences
 crucifix|s=crucifixes
 eldest|t=eldest
-erect|3=erects|p=erected|d=erected|i=erecting
+erect|3=erects|p=erected|d=erected|i=erecting|n=erection,erector
 exemption|s=exemptions
 gypcrete|s=gypcretes
 horse-chestnut|s=horse-chestnuts
@@ -29,16 +29,16 @@ outfall|s=outfalls
 pinning|i=pinning
 postulated|p=postulated|d=postulated
 prelate|s=prelates
-rake|s=rakes|3=rakes|p=raked|d=raked|i=raking
+rake|s=rakes|3=rakes|p=raked|d=raked|i=raking|n=raking
 rate-book|s=rate-books
 reprove|3=reproves|p=reproved|d=reproved|i=reproving
 righter|s=righters
 serotype|s=serotypes
 soundalike|s=soundalikes|3=soundalikes
 sprouting|i=sprouting
-staple|s=staples|3=staples|p=stapled|d=stapled|i=stapling
+staple|s=staples|3=staples|p=stapled|d=stapled|i=stapling|n=stapler
 surmount|s=surmounts|3=surmounts|p=surmounted|d=surmounted|i=surmounting
 teleut|s=teleuts
-transvalue|3=transvalues|d=transvalued
-trumpet|s=trumpets|3=trumpets|p=trumpeted|d=trumpeted|i=trumpeting
+transvalue|3=transvalues|d=transvalued|n=transvaluation
+trumpet|s=trumpets|3=trumpets|p=trumpeted|d=trumpeted|i=trumpeting|n=trumpeter
 typecasting|i=typecasting

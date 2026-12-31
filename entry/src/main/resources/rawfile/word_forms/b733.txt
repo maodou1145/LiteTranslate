@@ -1,4 +1,4 @@
-accelerate|3=accelerates|p=accelerated|d=accelerated|i=accelerating
+accelerate|3=accelerates|p=accelerated|d=accelerated|i=accelerating|n=acceleration,accelerator
 alternation|s=alternations
 amazona|s=amazonas
 ammeter|s=ammeters
@@ -9,8 +9,8 @@ briquette|s=briquettes
 buckyball|s=buckyballs
 bullfight|s=bullfights|i=bullfighting
 chiefdom|s=chiefdoms
-clink|3=clinks|p=clinked|d=clinked|i=clinking
-condense|s=condenses|3=condenses|p=condensed|d=condensed|i=condensing
+clink|3=clinks|p=clinked|d=clinked|i=clinking|n=clinker
+condense|s=condenses|3=condenses|p=condensed|d=condensed|i=condensing|n=condensation,condenser
 covariance|s=covariances
 designed|p=designed|d=designed
 fusillade|s=fusillades|3=fusillades|p=fusilladed|d=fusilladed|i=fusillading
@@ -25,7 +25,7 @@ lifestyler|s=lifestylers
 limbo|s=limbos
 lithographer|s=lithographers
 moni|s=moni
-optimize|3=optimizes|p=optimized|d=optimized|i=optimizing
+optimize|3=optimizes|p=optimized|d=optimized|i=optimizing|n=optimization
 outshine|3=outshines|p=outshone|d=outshone|i=outshining
 peridot|s=peridots
 pta|s=ptas
@@ -33,10 +33,10 @@ punched-card|s=punched-cards
 recurring|i=recurring
 ringer|s=ringers
 sectioning|i=sectioning
-spark|s=sparks|3=sparks|p=sparked|d=sparked|i=sparking
+spark|s=sparks|3=sparks|p=sparked|d=sparked|i=sparking|j=sparky
 straub|i=straubing
 swimming|i=swimming
-sycophant|s=sycophants
+sycophant|s=sycophants|j=sycophantic
 tea-time|s=tea-times
 vacation|s=vacations|3=vacations|p=vacationed|d=vacationed|i=vacationing
-wag|s=wags|3=wags|p=wagged|d=wagged|i=wagging
+wag|s=wags|3=wags|p=wagged|d=wagged|i=wagging|n=wager

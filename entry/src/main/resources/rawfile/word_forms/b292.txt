@@ -4,7 +4,7 @@ bequeather|s=bequeathers
 bored|p=bored|d=bored
 canoeist|s=canoeists
 chihuahua|s=chihuahuas
-chill|s=chills|3=chills|p=chilled|d=chilled|i=chilling
+chill|s=chills|3=chills|p=chilled|d=chilled|i=chilling|j=chilly|n=chiller
 constituent|s=constituents
 cytokinin|s=cytokinins
 decentralising|i=decentralising

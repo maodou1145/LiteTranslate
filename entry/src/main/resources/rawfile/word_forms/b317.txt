@@ -5,8 +5,8 @@ attenuated|p=attenuated
 beseem|3=beseems|p=beseemed|d=beseemed|i=beseeming
 breck|s=brecks
 cossack|s=cossacks
-deference|s=deferences
-difference|s=differences
+deference|s=deferences|j=deferential
+difference|s=differences|j=differential
 dirigible|s=dirigibles
 garch|i=garching
 half-point|s=half-points
@@ -19,14 +19,14 @@ outbred|p=outbred
 parfum|s=parfums
 percentile|s=percentiles
 pingo|s=pingos
-range|s=ranges|3=ranges|p=ranged|d=ranged|i=ranging
+range|s=ranges|3=ranges|p=ranged|d=ranged|i=ranging|n=ranger,ranging
 re-application|s=re-applications
 record-holder|s=record-holders
 released|p=released|d=released
 scrap-heap|s=scrap-heaps
 showman|s=showmen
 siberian|s=siberians
-slim|3=slims|p=slimmed|d=slimmed|i=slimming|r=slimmer|t=slimmest
+slim|3=slims|p=slimmed|d=slimmed|i=slimming|r=slimmer|t=slimmest|n=slimming,slimmer
 sticker|s=stickers
 stonechat|s=stonechats
 subcommittee|s=subcommittees

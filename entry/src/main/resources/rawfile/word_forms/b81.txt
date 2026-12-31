@@ -1,6 +1,6 @@
 anathematize|3=anathematizes|p=anathematized|d=anathematized|i=anathematizing
-astronaut|s=astronauts|3=astronauts
-blend|s=blends|3=blends|p=blended|d=blended|i=blending
+astronaut|s=astronauts|3=astronauts|j=astronautical
+blend|s=blends|3=blends|p=blended|d=blended|i=blending|n=blender,blending
 brightness|s=brightnesses
 chukka|s=chukkas
 coffin|s=coffins|3=coffins|p=coffined|d=coffined|i=coffining
@@ -22,10 +22,10 @@ motivated|p=motivated|d=motivated
 ordinand|s=ordinands|3=ordinands
 palanquin|s=palanquins
 progenitor|s=progenitors
-record|s=records|3=records|p=recorded|d=recorded|i=recording
+record|s=records|3=records|p=recorded|d=recorded|i=recording|n=recording,recorder
 revelry|s=revelries
 sec|s=secs
-slay|s=slays|3=slays|p=slew|d=slain|i=slaying
+slay|s=slays|3=slays|p=slew|d=slain|i=slaying|n=slaying,slayer
 stomp|s=stomps|3=stomps|p=stomped|d=stomped|i=stomping
 tachograph|s=tachographs
 teardrop|s=teardrops

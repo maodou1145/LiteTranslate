@@ -1,7 +1,7 @@
 bar-line|s=bar-lines
 bastinado|3=bastinadoes|p=bastinadoed|d=bastinadoed|i=bastinadoing
 battened|p=battened
-buz|p=buzzed|d=buzzed|i=buzzing
+buz|p=buzzed|d=buzzed|i=buzzing|n=buzzer
 composite|s=composites
 cubby|s=cubbies
 defiled|p=defiled
@@ -18,8 +18,8 @@ hand-tool|s=hand-tools
 heirloom|s=heirlooms
 hint|s=hints|3=hints|p=hinted|d=hinted|i=hinting
 impounded|p=impounded
-lase|p=lased|i=lasing|t=lasest
-lid|s=lids|p=lidded
+lase|p=lased|i=lasing|t=lasest|n=laser
+lid|s=lids|p=lidded|j=lidless
 linesider|s=linesiders
 melanesian|s=melanesians
 mouthpiece|s=mouthpieces

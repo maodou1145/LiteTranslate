@@ -1,14 +1,14 @@
 airstrip|s=airstrips
-approbate|3=approbates|p=approbated|d=approbated|i=approbating
+approbate|3=approbates|p=approbated|d=approbated|i=approbating|n=approbation
 bawling|i=bawling
 birdlime|3=birdlimes|p=birdlimed|d=birdlimed|i=birdliming
 boxy|r=boxier
 bygrave|s=bygraves|3=bygraves
-clock|s=clocks|3=clocks|p=clocked|d=clocked|i=clocking
-clot|s=clots|3=clots|p=clotted|d=clotted|i=clotting
-consummate|3=consummates|p=consummated|d=consummated|i=consummating
+clock|s=clocks|3=clocks|p=clocked|d=clocked|i=clocking|n=clocking
+clot|s=clots|3=clots|p=clotted|d=clotted|i=clotting|n=cloture
+consummate|3=consummates|p=consummated|d=consummated|i=consummating|n=consummation
 couchette|s=couchettes
-decontaminate|3=decontaminates|p=decontaminated|d=decontaminated|i=decontaminating
+decontaminate|3=decontaminates|p=decontaminated|d=decontaminated|i=decontaminating|n=decontamination
 destination|s=destinations
 ecureuil|s=ecureuils|3=ecureuils
 embryo|s=embryos
@@ -32,7 +32,7 @@ promotional|s=promotionals
 quartermaster|s=quartermasters
 recourse|s=recourses
 reliever|3=relievers
-resource|s=resources|p=resourced|d=resourced|i=resourcing
+resource|s=resources|p=resourced|d=resourced|i=resourcing|j=resourceful
 rewarded|p=rewarded|d=rewarded
 shamateur|s=shamateurs
 shirtmaker|s=shirtmakers
@@ -43,5 +43,5 @@ steely|s=steelies|r=steelier
 sweepstake|s=sweepstakes|3=sweepstakes
 titbit|s=titbits|3=titbits
 transude|3=transudes|p=transuded|d=transuded|i=transuding
-vampire|s=vampires
+vampire|s=vampires|j=vampiric
 whinchat|s=whinchats

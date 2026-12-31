@@ -1,4 +1,4 @@
-agitate|3=agitates|p=agitated|d=agitated|i=agitating
+agitate|3=agitates|p=agitated|d=agitated|i=agitating|n=agitation,agitator
 annexation|s=annexations
 asclepiadaceae|s=asclepiadaceae
 badged|p=badged|d=badged
@@ -24,13 +24,13 @@ legislature|s=legislatures
 loca|s=locas
 mudrock|s=mudrocks
 mule|s=mules
-nat|r=natter
+nat|r=natter|j=native,natal
 nepman|s=nepmen
 ordinaire|s=ordinaires
 rebated|p=rebated
 scamper|3=scampers|p=scampered|d=scampered|i=scampering
 sentimentalise|p=sentimentalised|d=sentimentalised|i=sentimentalising
-sky|s=skies|3=skies|p=skied|d=skied|i=skying
+sky|s=skies|3=skies|p=skied|d=skied|i=skying|n=skier
 sprawl|s=sprawls|3=sprawls|p=sprawled|d=sprawled|i=sprawling
 strobe|s=strobes|3=strobes|p=strobed|d=strobed|i=strobing
 swastika|s=swastikas

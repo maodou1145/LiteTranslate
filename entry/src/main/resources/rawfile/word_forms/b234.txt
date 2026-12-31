@@ -5,7 +5,7 @@ basilisk|s=basilisks
 blathering|s=blatherings|i=blathering
 bowater|s=bowaters
 cairngorm|s=cairngorms
-connect|3=connects|p=connected|d=connected|i=connecting
+connect|3=connects|p=connected|d=connected|i=connecting|n=connection,connector
 defrock|3=defrocks|p=defrocked|d=defrocked|i=defrocking
 ecclesiarch|s=ecclesiarchs
 engine-driver|s=engine-drivers
@@ -27,14 +27,14 @@ obstructionist|s=obstructionists
 panzer|s=panzers
 paralympic|s=paralympics
 patronising|i=patronising
-populate|3=populates|p=populated|d=populated|i=populating
+populate|3=populates|p=populated|d=populated|i=populating|n=population
 prescribing|i=prescribing
 prescriptive|s=prescriptives
 rodder|s=rodders
 serpente|s=serpentes
-tank|s=tanks|3=tanks|p=tanked|d=tanked|i=tanking
-telescope|s=telescopes|3=telescopes|p=telescoped|d=telescoped|i=telescoping
-transact|3=transacts|p=transacted|d=transacted|i=transacting
+tank|s=tanks|3=tanks|p=tanked|d=tanked|i=tanking|j=tankless|n=tanker
+telescope|s=telescopes|3=telescopes|p=telescoped|d=telescoped|i=telescoping|j=telescopic
+transact|3=transacts|p=transacted|d=transacted|i=transacting|n=transaction
 unbuttoned|d=unbuttoned
 whirring|s=whirrings|i=whirring
 zippy|r=zippier

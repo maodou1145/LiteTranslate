@@ -8,7 +8,7 @@ chiricahua|s=chiricahuas
 clew|s=clews|3=clews|p=clewed|d=clewed|i=clewing
 corruption|s=corruptions
 crashing|s=crashings|i=crashing
-deify|3=deifies|p=deified|d=deified|i=deifying
+deify|3=deifies|p=deified|d=deified|i=deifying|n=deification
 drug-trafficker|s=drug-traffickers
 durable|s=durables|3=durables
 fortnum|s=fortnums
@@ -21,7 +21,7 @@ nanometre|s=nanometres
 noke|s=nokes
 populism|s=populisms
 poussin|s=poussins
-refresh|s=refreshes|3=refreshes|p=refreshed|d=refreshed|i=refreshing
+refresh|s=refreshes|3=refreshes|p=refreshed|d=refreshed|i=refreshing|n=refreshment,refresher
 rescinded|p=rescinded|d=rescinded
 serpent|s=serpents
 sleet|3=sleets|p=sleeted|d=sleeted|i=sleeting

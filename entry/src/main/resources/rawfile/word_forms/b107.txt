@@ -7,10 +7,10 @@ cell-block|s=cell-blocks
 chimera|s=chimeras
 consumptive|s=consumptives
 contradicting|i=contradicting
-depopulate|3=depopulates|p=depopulated|d=depopulated|i=depopulating
+depopulate|3=depopulates|p=depopulated|d=depopulated|i=depopulating|n=depopulation
 deserving|i=deserving
-disestablish|3=disestablishes|p=disestablished|d=disestablished|i=disestablishing
-excise|s=excises|3=excises|p=excised|d=excised|i=excising
+disestablish|3=disestablishes|p=disestablished|d=disestablished|i=disestablishing|n=disestablishment
+excise|s=excises|3=excises|p=excised|d=excised|i=excising|n=excision
 expectorant|s=expectorants
 eyebright|s=eyebrights
 have-not|s=have-nots
@@ -27,7 +27,7 @@ precook|3=precooks|p=precooked|d=precooked|i=precooking
 prizefighter|s=prizefighters
 quince|s=quinces
 recruiter|s=recruiters
-referent|s=referents
+referent|s=referents|j=referential
 regalist|s=regalists
 slabstone|s=slabstones
 sportscaster|s=sportscasters
@@ -35,9 +35,9 @@ stonk|s=stonks|3=stonks|i=stonking
 surging|s=surgings|i=surging
 theologizing|i=theologizing
 threshold|s=thresholds
-trill|s=trills|3=trills|p=trilled|d=trilled|i=trilling
+trill|s=trills|3=trills|p=trilled|d=trilled|i=trilling|n=trillion,trilling
 unlay|p=unlaid|d=unlaid
-vocation|s=vocations
+vocation|s=vocations|j=vocational
 waiting-list|s=waiting-lists
 woodbine|s=woodbines|3=woodbines
 woodworker|s=woodworkers

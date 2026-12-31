@@ -2,7 +2,7 @@ abideth|3=abideth
 agoraphobic|s=agoraphobics
 armistice|s=armistices
 blotting|s=blottings|i=blotting
-choreography|s=choreographies
+choreography|s=choreographies|j=choreographic
 communing|i=communing
 confidante|s=confidantes
 cons.|s=cons.
@@ -10,7 +10,7 @@ decentralised|p=decentralised|d=decentralised
 downfall|s=downfalls
 endemic|s=endemics
 fax|s=faxes|3=faxes|p=faxed|d=faxed|i=faxing
-fluctuate|3=fluctuates|p=fluctuated|d=fluctuated|i=fluctuating
+fluctuate|3=fluctuates|p=fluctuated|d=fluctuated|i=fluctuating|n=fluctuation
 fumble|s=fumbles|3=fumbles|p=fumbled|d=fumbled|i=fumbling
 genuflection|s=genuflections
 guarding|i=guarding
@@ -21,12 +21,12 @@ licking|s=lickings|i=licking
 midsole|s=midsoles
 monochrome|s=monochromes|p=monochromed
 neuroscientist|s=neuroscientists
-non-resident|s=non-residents
-nurse|s=nurses|3=nurses|p=nursed|d=nursed|i=nursing
+non-resident|s=non-residents|j=nonresidential
+nurse|s=nurses|3=nurses|p=nursed|d=nursed|i=nursing|n=nursing
 personate|3=personates|p=personated|d=personated|i=personating
 pillory|s=pillories|3=pillories|p=pilloried|d=pilloried|i=pillorying
 power-cut|s=power-cuts
-probate|s=probates|3=probates|p=probated|d=probated|i=probating
+probate|s=probates|3=probates|p=probated|d=probated|i=probating|j=probative|n=probation
 pvc|s=pvcs
 rationalisation|s=rationalisations
 redundancy|s=redundancies
@@ -39,4 +39,4 @@ superpipeline|p=superpipelined
 tacho|s=tachos
 up-and-coming|s=up-and-comings
 viewing|s=viewings|i=viewing
-warrant|s=warrants|3=warrants|p=warranted|d=warranted|i=warranting
+warrant|s=warrants|3=warrants|p=warranted|d=warranted|i=warranting|j=warrantless|n=warranty

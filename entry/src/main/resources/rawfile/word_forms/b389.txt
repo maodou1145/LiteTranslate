@@ -1,7 +1,7 @@
 abstractor|s=abstractors
 assassin|s=assassins
 awake|3=awakes|p=awoke|d=awoken|i=awaking
-baste|3=bastes|p=basted|d=basted|i=basting
+baste|3=bastes|p=basted|d=basted|i=basting|n=bastion,baster
 bauble|s=baubles|3=baubles|p=baubled
 bullbaiting|i=bullbaiting
 cadillac|s=cadillacs
@@ -9,7 +9,7 @@ conclave|s=conclaves
 convergency|s=convergencies
 crystalise|p=crystalised|d=crystalised
 decarboniser|s=decarbonisers
-delegate|s=delegates|3=delegates|p=delegated|d=delegated|i=delegating
+delegate|s=delegates|3=delegates|p=delegated|d=delegated|i=delegating|n=delegation,delegator
 draping|s=drapings|i=draping
 eco-terrorist|s=eco-terrorists
 eschew|s=eschews|3=eschews|p=eschewed|d=eschewed|i=eschewing
@@ -22,14 +22,14 @@ marinaded|p=marinaded
 masculine|s=masculines
 patmo|s=patmos
 penthouse|s=penthouses
-puff|s=puffs|3=puffs|p=puffed|d=puffed|i=puffing
+puff|s=puffs|3=puffs|p=puffed|d=puffed|i=puffing|j=puffy|n=puffing,puffer
 rifling|i=rifling
 shinny|3=shinnies|p=shinnied|d=shinnied|i=shinnying
 snorkeller|s=snorkellers
 soa|s=soas
 stubby|s=stubbies|r=stubbier
-swab|s=swabs|3=swabs|p=swabbed|d=swabbed|i=swabbing
+swab|s=swabs|3=swabs|p=swabbed|d=swabbed|i=swabbing|j=swabian
 swapping|i=swapping
 task|s=tasks|3=tasks|p=tasked|d=tasked|i=tasking
 terrapin|s=terrapins
-virtue|s=virtues
+virtue|s=virtues|j=virtual,virtuous

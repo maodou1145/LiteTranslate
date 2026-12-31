@@ -1,4 +1,4 @@
-arab|s=arabs
+arab|s=arabs|j=arabic,arabian
 bargain-hunter|s=bargain-hunters
 barograph|s=barographs
 bemoan|3=bemoans|p=bemoaned|d=bemoaned|i=bemoaning
@@ -7,9 +7,10 @@ booking-hall|s=booking-halls
 bratwurst|s=bratwursts
 chemical|s=chemicals
 delicacy|s=delicacies
-dory|s=dories
+dory|s=dories|j=doric
 eller|s=ellers
-hazard|s=hazards|3=hazards|p=hazarded|d=hazarded|i=hazarding
+hazard|s=hazards|3=hazards|p=hazarded|d=hazarded|i=hazarding|j=hazardous
+meantime|s=meantimes
 melisma|s=melismas
 mezzotint|s=mezzotints|i=mezzotinting
 miscalculation|s=miscalculations
@@ -25,10 +26,10 @@ quaint|r=quainter
 ramp|s=ramps|3=ramps|p=ramped|d=ramped|i=ramping
 repechage|s=repechages
 sequinned|p=sequinned
-steady|3=steadies|p=steadied|d=steadied|i=steadying|r=steadier|t=steadiest
+steady|3=steadies|p=steadied|d=steadied|i=steadying|r=steadier|t=steadiest|n=steadiness
 tec|s=tecs
 television|s=televisions
 tether|s=tethers|3=tethers|p=tethered|d=tethered|i=tethering
 transplantation|s=transplantations
-veil|s=veils|3=veils|p=veiled|d=veiled|i=veiling
-vie|3=vies|p=vied|d=vied|i=vying
+veil|s=veils|3=veils|p=veiled|d=veiled|i=veiling|n=veiling
+vie|3=vies|p=vied|d=vied|i=vying|n=vision,vial

@@ -27,8 +27,8 @@ pursuit|s=pursuits
 rabbi|s=rabbis
 shrivelled|p=shrivelled|d=shrivelled
 skunk|s=skunks|3=skunks|p=skulled|d=skunked|i=skulling
-swish|s=swishes|3=swishes|p=swished|d=swished|i=swishing
-tag|s=tags|3=tags|p=tagged|d=tagged|i=tagging
+swish|s=swishes|3=swishes|p=swished|d=swished|i=swishing|j=swishy
+tag|s=tags|3=tags|p=tagged|d=tagged|i=tagging|n=tagger
 talking-point|s=talking-points
 thrive|3=thrives|p=thrived|d=thrived|i=thriving
 truancy|s=truancies

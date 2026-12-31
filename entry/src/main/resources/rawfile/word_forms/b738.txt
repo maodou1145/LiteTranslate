@@ -18,13 +18,13 @@ loyalism|s=loyalisms
 mannerism|s=mannerisms
 mellowing|i=mellowing
 metricate|3=metricates|p=metricated|d=metricated|i=metricating
-ore|s=ores
+ore|s=ores|j=oral
 perplexity|s=perplexities
 plug-compatible|s=plug-compatibles
 populist|s=populists
 protestor|s=protestors
 reimprison|d=reimprisoned
-reverse|s=reverses|3=reverses|p=reversed|d=reversed|i=reversing
+reverse|s=reverses|3=reverses|p=reversed|d=reversed|i=reversing|n=reversal,reversion
 russett|s=russetts
 sanitiser|s=sanitisers
 seized|p=seized

@@ -5,7 +5,7 @@ aspirin|s=aspirins
 axeman|s=axemen
 burridge|s=burridges
 dai|s=dai
-director|s=directors
+director|s=directors|j=directorial
 disembroil|3=disembroils|p=disembroiled|d=disembroiled|i=disembroiling
 distinction|s=distinctions
 him|s=hims
@@ -18,13 +18,13 @@ lube|s=lubes
 paging|s=pagings|i=paging
 parafoil|s=parafoils
 poll-tax|s=poll-taxes
-profess|s=professes|3=professes|p=professed|d=professed|i=professing
+profess|s=professes|3=professes|p=professed|d=professed|i=professing|n=professor,profession
 quasi-rent|s=quasi-rents
 reappointment|s=reappointments
 sabine|s=sabines
 slogging|i=slogging
 steamship|s=steamships
-transfigure|3=transfigures|p=transfigured|d=transfigured|i=transfiguring
+transfigure|3=transfigures|p=transfigured|d=transfigured|i=transfiguring|n=transfiguration
 undercharge|3=undercharges|p=undercharged|d=undercharged|i=undercharging
 vivisector|s=vivisectors
 wall-plate|s=wall-plates

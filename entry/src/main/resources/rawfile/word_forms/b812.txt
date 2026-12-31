@@ -5,13 +5,13 @@ blindness|s=blindnesses
 block-booking|s=block-bookings
 casa|s=casas
 chough|s=choughs
-conn|3=cons|p=conned|d=conned|i=conning
+conn|3=cons|p=conned|d=conned|i=conning|n=connor,conner
 consigner|s=consigners
 fortysomething|s=fortysomethings
 gearwheel|s=gearwheels
 ingrowth|s=ingrowths
 intake|s=intakes
-inundate|3=inundates|p=inundated|d=inundated|i=inundating
+inundate|3=inundates|p=inundated|d=inundated|i=inundating|n=inundation
 merged|p=merged|d=merged
 metropolitan|s=metropolitans
 minke|s=minkes

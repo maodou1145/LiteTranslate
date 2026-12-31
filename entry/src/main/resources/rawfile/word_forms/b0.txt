@@ -12,7 +12,7 @@ eeprom|s=eeproms|i=eepromming
 fiver|s=fivers
 fixation|s=fixations
 ganger|s=gangers
-gnome|s=gnomes|p=gnomed
+gnome|s=gnomes|p=gnomed|j=gnomic
 graydon|s=graydons
 grower|s=growers
 imagist|s=imagists
@@ -39,7 +39,7 @@ scollop|3=scollops|p=scolloped|d=scolloped|i=scolloping
 scrubber|s=scrubbers
 smelter|s=smelters
 smite|3=smites|p=smote|d=smitten|i=smiting
-ston|i=stoning
+ston|i=stoning|j=stony
 twerp|s=twerps
-underestimate|s=underestimates|3=underestimates|p=underestimated|d=underestimated|i=underestimating
+underestimate|s=underestimates|3=underestimates|p=underestimated|d=underestimated|i=underestimating|n=underestimation
 waffling|i=waffling

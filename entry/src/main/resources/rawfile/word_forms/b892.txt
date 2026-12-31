@@ -10,10 +10,10 @@ dabbler|s=dabblers
 detoxicate|3=detoxicates|p=detoxicated|d=detoxicated|i=detoxicating
 eroticized|p=eroticized
 facture|i=facturing
-flaw|s=flaws|3=flaws|p=flawed|d=flawed|i=flawing
+flaw|s=flaws|3=flaws|p=flawed|d=flawed|i=flawing|j=flawless
 fuller|s=fullers
-geography|s=geographies
-glass|s=glasses|3=glasses|p=glassed|d=glassed|i=glassing
+geography|s=geographies|j=geographical,geographic
+glass|s=glasses|3=glasses|p=glassed|d=glassed|i=glassing|j=glassy
 gunship|s=gunships
 hiccup|s=hiccups|3=hiccups|p=hiccupped|d=hiccuped|i=hiccupping
 infolding|s=infoldings

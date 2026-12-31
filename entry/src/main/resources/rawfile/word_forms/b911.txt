@@ -1,4 +1,4 @@
-adjust|3=adjusts|p=adjusted|d=adjusted|i=adjusting
+adjust|3=adjusts|p=adjusted|d=adjusted|i=adjusting|n=adjustment,adjuster
 bust-up|s=bust-ups
 chanter|s=chanters
 cheesecake|s=cheesecakes
@@ -8,11 +8,11 @@ deadlock|s=deadlocks|p=deadlocked|d=deadlocked|i=deadlocking
 deafen|3=deafens|p=deafened|d=deafened|i=deafening
 ecm|s=ecms
 executed|p=executed|d=executed
-fen|s=fens
+fen|s=fens|j=fenny,fenian
 fringe|s=fringes|3=fringes|p=fringed|d=fringed|i=fringing
 guichet|s=guichets
-gymnast|s=gymnasts
-hip|s=hips|r=hipper|t=hippest
+gymnast|s=gymnasts|j=gymnastic
+hip|s=hips|r=hipper|t=hippest|n=hipness
 hydrolyse|3=hydrolyses|p=hydrolysed|d=hydrolysed|i=hydrolysing
 immobilized|p=immobilized
 locating|i=locating
@@ -23,7 +23,7 @@ orphist|s=orphists
 ostrer|s=ostrers
 outcoming|s=outcomings
 permed|p=permed|d=permed
-polemic|s=polemics
+polemic|s=polemics|j=polemical
 sapodilla|s=sapodillas
 sherbet|s=sherbets
 slaughtering|s=slaughterings|i=slaughtering

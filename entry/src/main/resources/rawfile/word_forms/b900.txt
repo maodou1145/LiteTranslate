@@ -3,7 +3,7 @@ asiatic|s=asiatics
 astounding|i=astounding
 blitzed|p=blitzed
 borowski|s=borowski
-choke|s=chokes|3=chokes|p=choked|d=choked|i=choking
+choke|s=chokes|3=chokes|p=choked|d=choked|i=choking|n=choking,choker
 connotation|s=connotations
 cording|s=cordings
 deliberation|s=deliberations
@@ -15,13 +15,13 @@ grey-green|s=grey-greens
 hie|3=hies|p=hied|d=hied|i=hying
 incorporated|p=incorporated|d=incorporated
 jugular|s=jugulars
-level|s=levels|3=levels|p=levelled|d=levelled|i=levelling
-mechanic|s=mechanics
+level|s=levels|3=levels|p=levelled|d=levelled|i=levelling|n=leveling,leveler
+mechanic|s=mechanics|j=mechanical
 moneymaker|s=moneymakers
 octogenarian|s=octogenarians
 orebody|s=orebodies
 out-tray|s=out-trays
-owl|s=owls
+owl|s=owls|j=owlish
 photocopier|s=photocopiers
 plural|s=plurals
 produced|p=produced|d=produced
@@ -30,7 +30,7 @@ rebase|d=rebased|i=rebasing
 regulating|i=regulating
 replenishment|s=replenishments
 rewritten|d=rewritten
-suggest|3=suggests|p=suggested|d=suggested|i=suggesting
+suggest|3=suggests|p=suggested|d=suggested|i=suggesting|n=suggestion
 swordsman|s=swordsmen
 taking|s=takings|i=taking
 tiler|s=tilers
@@ -38,4 +38,4 @@ two-stroke|s=two-strokes
 undertow|s=undertows
 untwine|3=untwines|p=untwined|d=untwined|i=untwining
 vitrinite|s=vitrinites
-wrestle|3=wrestles|p=wrestled|d=wrestled|i=wrestling
+wrestle|3=wrestles|p=wrestled|d=wrestled|i=wrestling|n=wrestling,wrestler

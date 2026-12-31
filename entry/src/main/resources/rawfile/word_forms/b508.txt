@@ -13,7 +13,7 @@ counter|s=counters|3=counters|p=countered|d=countered|i=countering
 decided|p=decided|d=decided
 disguising|i=disguising
 dithering|i=dithering
-enamel|s=enamels|3=enamels|p=enamelled|d=enamelled|i=enamelling
+enamel|s=enamels|3=enamels|p=enamelled|d=enamelled|i=enamelling|n=enameling
 farewell|s=farewells
 gangway|s=gangways|p=gangwayed
 granger|s=grangers
@@ -38,7 +38,7 @@ puja|s=pujas
 pyre|s=pyres
 quadrant|s=quadrants
 regionalise|p=regionalised|d=regionalised|i=regionalising
-relation|s=relations
+relation|s=relations|j=relational
 shortlived|p=shortlived
 side-trip|s=side-trips
 sounder|s=sounders

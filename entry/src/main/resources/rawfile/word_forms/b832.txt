@@ -1,11 +1,11 @@
 admirer|s=admirers
 allophone|s=allophones
 baggage|s=baggages
-bore|s=bores|3=bores|p=bored|d=bored|i=boring
+bore|s=bores|3=bores|p=bored|d=bored|i=boring|j=boric|n=boring,boredom
 camouflaged|p=camouflaged|d=camouflaged
-confound|s=confounds|3=confounds|p=confounded|d=confounded|i=confounding
+confound|s=confounds|3=confounds|p=confounded|d=confounded|i=confounding|n=confounding
 cranko|s=crankos
-cumulate|3=cumulates|p=cumulated|d=cumulated|i=cumulating
+cumulate|3=cumulates|p=cumulated|d=cumulated|i=cumulating|n=cumulation
 earthling|s=earthlings
 eyesore|s=eyesores
 father-figure|s=father-figures
@@ -24,7 +24,7 @@ offput|i=offputting
 overgeneralize|d=overgeneralized|i=overgeneralizing
 papalist|s=papalists
 peering|i=peering
-pitch|s=pitches|3=pitches|p=pitched|d=pitched|i=pitching
+pitch|s=pitches|3=pitches|p=pitched|d=pitched|i=pitching|n=pitcher,pitching
 rehydrate|p=rehydrated|d=rehydrated
 robe|s=robes|3=robes|p=robed|d=robed|i=robing
 security|s=securities

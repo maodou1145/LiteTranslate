@@ -1,8 +1,8 @@
-accident|s=accidents
+accident|s=accidents|j=accidental
 antagonise|3=antagonises|p=antagonised|d=antagonised|i=antagonising
 assembling|i=assembling
 attaint|3=attaints|p=attainted|d=attainted|i=attainting
-banish|3=banishes|p=banished|d=banished|i=banishing
+banish|3=banishes|p=banished|d=banished|i=banishing|n=banishment
 blockaded|p=blockaded
 chickadee|s=chickadees
 chocolate-box|s=chocolate-boxes
@@ -16,11 +16,12 @@ fragrance|s=fragrances|p=fragranced|d=fragranced
 franc-tireur|s=franc-tireurs
 gleichschaltung|d=gleichschaltung
 gluon|s=gluons
+goodwill|s=goodwills
 hushabye|s=hushabyes
 ignoring|i=ignoring
 impossibility|s=impossibilities
 indicator|s=indicators
-inflict|3=inflicts|p=inflicted|d=inflicted|i=inflicting
+inflict|3=inflicts|p=inflicted|d=inflicted|i=inflicting|n=infliction
 insult|s=insults|3=insults|p=insulted|d=insulted|i=insulting
 iodinate|d=iodinated
 kark|s=karks

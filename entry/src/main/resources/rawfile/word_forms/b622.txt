@@ -1,7 +1,7 @@
 arizonan|s=arizonans
 besom|s=besoms|3=besoms
 bootstrap|s=bootstraps
-build|3=builds|p=built|d=built|i=building
+build|3=builds|p=built|d=built|i=building|n=building,builder
 catalan|s=catalans
 decomposing|i=decomposing
 distempered|p=distempered
@@ -9,7 +9,7 @@ dramatise|3=dramatises|p=dramatised|d=dramatised|i=dramatising
 elected|p=elected|d=elected
 feisty|r=feistier|t=feistiest
 geared|p=geared|d=geared
-gentrify|3=gentrifies|p=gentrified|d=gentrified|i=gentrifying
+gentrify|3=gentrifies|p=gentrified|d=gentrified|i=gentrifying|n=gentrification
 grandmaster|s=grandmasters
 hydrocolloid|s=hydrocolloids
 identification|s=identifications
@@ -39,7 +39,7 @@ tamarind|s=tamarinds
 tb|s=tbs
 tonsillectomy|s=tonsillectomies
 trisect|3=trisects|p=trisected|d=trisected|i=trisecting
-tuber|s=tubers
+tuber|s=tubers|j=tuberous
 wallaby|s=wallabies
 whiffling|i=whiffling
 wotcher|p=wotchered

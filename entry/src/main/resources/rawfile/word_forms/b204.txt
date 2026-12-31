@@ -17,7 +17,7 @@ drachma|s=drachmas
 droplet|s=droplets
 elmhirst|s=elmhirsts
 entity-identifier|s=entity-identifiers
-europeanise|p=europeanised|d=europeanised
+europeanise|p=europeanised|d=europeanised|n=europeanisation
 ex-addict|s=ex-addicts
 exhumed|d=exhumed
 expediency|s=expediencies
@@ -30,10 +30,10 @@ householder|s=householders
 longbowman|s=longbowmen
 phone-call|s=phone-calls
 pick-lock|s=pick-locks
-preposition|s=prepositions
+preposition|s=prepositions|j=prepositional
 projet|s=projets|3=projets
 quickening|s=quickenings|i=quickening
-rasp|s=rasps|3=rasps|p=rasped|d=rasped|i=rasping
+rasp|s=rasps|3=rasps|p=rasped|d=rasped|i=rasping|j=raspy
 sceptre|s=sceptres
 shavian|s=shavians
 sib|s=sibs

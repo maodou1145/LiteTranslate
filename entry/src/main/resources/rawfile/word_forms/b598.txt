@@ -25,8 +25,8 @@ gloomster|s=gloomsters
 heresy|s=heresies
 hurrying|i=hurrying
 indri|s=indri
-indurate|3=indurates|p=indurated|d=indurated|i=indurating
-intubate|3=intubates|p=intubated|d=intubated|i=intubating
+indurate|3=indurates|p=indurated|d=indurated|i=indurating|n=induration
+intubate|3=intubates|p=intubated|d=intubated|i=intubating|n=intubation
 lamborghini|s=lamborghini
 locust|s=locusts|3=locusts
 mameluk|s=mameluks
@@ -35,11 +35,11 @@ mini-roundabout|s=mini-roundabouts
 overdone|d=overdone
 personified|p=personified
 police-station|s=police-stations
-rhapsody|s=rhapsodies
+rhapsody|s=rhapsodies|j=rhapsodic
 shrinkage|s=shrinkages
 shutdown|s=shutdowns
-sill|s=sills
-snick|s=snicks|3=snicks|p=snicked|d=snicked|i=snicking
+sill|s=sills|j=silly
+snick|s=snicks|3=snicks|p=snicked|d=snicked|i=snicking|n=snicker
 soluble|s=solubles
 tabled|s=tableds
 ultimacy|s=ultimacies

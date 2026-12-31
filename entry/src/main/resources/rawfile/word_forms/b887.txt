@@ -5,10 +5,10 @@ christadelphian|s=christadelphians
 demotion|s=demotions
 doing|s=doings
 domineering|i=domineering
-estrange|3=estranges|p=estranged|d=estranged|i=estranging
+estrange|3=estranges|p=estranged|d=estranged|i=estranging|n=estrangement
 focused|p=focused|d=focused
 genius|s=geniuses
-gratuity|s=gratuities
+gratuity|s=gratuities|j=gratuitous
 hobson|s=hobsons
 hot-rodder|s=hot-rodders
 injury|s=injuries
@@ -19,10 +19,10 @@ libretto|s=librettos
 majorcan|s=majorcans
 manipulating|i=manipulating
 manservant|s=menservants
-misapply|3=misapplies|p=misapplied|d=misapplied|i=misapplying
+misapply|3=misapplies|p=misapplied|d=misapplied|i=misapplying|n=misapplication
 mosh|s=moshes|3=moshes|p=moshed|d=moshed|i=moshing
 orphanage|s=orphanages
-pant|3=pants|p=panted|d=panted|i=panting
+pant|3=pants|p=panted|d=panted|i=panting|n=panty,panting
 possum|s=possums
 postmodifier|s=postmodifiers
 retaking|i=retaking

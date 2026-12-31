@@ -11,7 +11,7 @@ contracting|i=contracting
 craunch|3=craunches|p=craunched|d=craunched|i=craunching
 cuirassier|s=cuirassiers
 curragh|s=curraghs
-devalue|3=devalues|p=devalued|d=devalued|i=devaluing
+devalue|3=devalues|p=devalued|d=devalued|i=devaluing|n=devaluation
 divertissement|s=divertissements
 flipper|s=flippers
 folly|s=follies
@@ -23,7 +23,7 @@ italianized|p=italianized
 jonquil|s=jonquils
 klick|s=klicks
 logger|s=loggers
-loosen|3=loosens|p=loosened|d=loosened|i=loosening
+loosen|3=loosens|p=loosened|d=loosened|i=loosening|n=loosening
 misperceive|p=misperceived|d=misperceived|i=misperceiving
 neg|s=negs
 neutralised|p=neutralised|d=neutralised
@@ -32,7 +32,7 @@ parametric|s=parametrics
 pastore|d=pastored|i=pastoring
 pii|s=pii
 playmaker|s=playmakers
-point|s=points|3=points|p=pointed|d=pointed|i=pointing
+point|s=points|3=points|p=pointed|d=pointed|i=pointing|j=pointless,pointy|n=pointer
 pressmark|s=pressmarks|i=pressmarking
 pro-forma|s=pro-formas
 railworker|s=railworkers

@@ -10,10 +10,10 @@ brutal|s=brutals
 butterman|s=buttermen
 co-signatory|s=co-signatories
 cosseted|p=cosseted
-forgive|3=forgives|p=forgave|d=forgiven|i=forgiving
+forgive|3=forgives|p=forgave|d=forgiven|i=forgiving|n=forgiveness
 gnat|s=gnats|3=gnats
 incitement|s=incitements
-invent|3=invents|p=invented|d=invented|i=inventing
+invent|3=invents|p=invented|d=invented|i=inventing|n=invention,inventor
 jiggler|s=jigglers
 lorelei|s=lorelei
 metabasalt|s=metabasalts
@@ -27,7 +27,7 @@ ponytail|s=ponytails|3=ponytails
 pressure-group|s=pressure-groups
 prog|s=progs|p=progged
 radioisotope|s=radioisotopes
-reorientate|3=reorientates|p=reorientated|d=reorientated|i=reorientating
+reorientate|3=reorientates|p=reorientated|d=reorientated|i=reorientating|n=reorientation
 scotch|s=scotches|3=scotches|p=scotched|d=scotched|i=scotching
 sea-route|s=sea-routes
 sending|s=sendings|i=sending
@@ -36,5 +36,5 @@ shaikh|s=shaikhs
 shirker|s=shirkers
 somalian|s=somalians
 spatula|s=spatulas
-survey|s=surveys|3=surveys|p=surveyed|d=surveyed|i=surveying
+survey|s=surveys|3=surveys|p=surveyed|d=surveyed|i=surveying|n=surveyor,surveying
 tennent|s=tennents

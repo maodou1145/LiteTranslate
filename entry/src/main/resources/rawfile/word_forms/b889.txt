@@ -12,7 +12,7 @@ darn|3=darns|p=darned|d=darned|i=darning
 dimwitted|p=dimwitted
 erecting|i=erecting
 fembot|s=fembots
-flat|s=flats|r=flatter
+flat|s=flats|r=flatter|n=flatness
 hillman|s=hillmen
 hydrotherapy|s=hydrotherapies
 injunction|s=injunctions

@@ -8,7 +8,7 @@ b-value|s=b-values
 camisole|s=camisoles
 chromomere|s=chromomeres
 cleat|s=cleats|3=cleats|p=cleated|d=cleated|i=cleating
-commend|3=commends|p=commended|d=commended|i=commending
+commend|3=commends|p=commended|d=commended|i=commending|n=commendation
 contingency|s=contingencies
 cusp|s=cusps|3=cusps|p=cusped|i=cusping
 diamante|s=diamantes

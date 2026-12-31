@@ -13,7 +13,7 @@ dominant|s=dominants
 fortified|d=fortified
 frozen|d=frozen
 geranium|s=geraniums
-harry|3=harries|p=harried|d=harried|i=harrying
+harry|3=harries|p=harried|d=harried|i=harrying|n=harrier
 hay|s=hays|3=hays|p=hayed|d=hayed|i=haying
 house-hunter|s=house-hunters
 innuendo|s=innuendos
@@ -27,7 +27,7 @@ part-owner|s=part-owners
 perished|p=perished|d=perished
 plastic|s=plastics
 polden|s=poldens
-precipitate|s=precipitates|3=precipitates|p=precipitated|d=precipitated|i=precipitating
+precipitate|s=precipitates|3=precipitates|p=precipitated|d=precipitated|i=precipitating|n=precipitation,precipitator
 prig|s=prigs|3=prigs
 prolapse|s=prolapses|3=prolapses|p=prolapsed|d=prolapsed|i=prolapsing
 recode|p=recoded|d=recoded|i=recoding

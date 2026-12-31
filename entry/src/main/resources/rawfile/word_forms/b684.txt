@@ -1,4 +1,4 @@
-agree|3=agrees|p=agreed|d=agreed|i=agreeing
+agree|3=agrees|p=agreed|d=agreed|i=agreeing|n=agreement
 ambling|s=amblings|i=ambling
 amphitheater|s=amphitheaters
 ashtray|s=ashtrays
@@ -24,12 +24,12 @@ philtre|s=philtres
 pinking|i=pinking
 polytechnicien|s=polytechniciens
 preceptor|s=preceptors
-proprietor|s=proprietors
-quarter|s=quarters|3=quarters|p=quartered|d=quartered|i=quartering
+proprietor|s=proprietors|j=proprietorial
+quarter|s=quarters|3=quarters|p=quartered|d=quartered|i=quartering|j=quarterly
 raunchy|r=raunchier|t=raunchiest
-reinsert|p=reinserted|d=reinserted|i=reinserting
+reinsert|p=reinserted|d=reinserted|i=reinserting|n=reinsertion
 rephrase|3=rephrases|p=rephrased|d=rephrased|i=rephrasing
-reproach|s=reproaches|3=reproaches|p=reproached|d=reproached|i=reproaching
+reproach|s=reproaches|3=reproaches|p=reproached|d=reproached|i=reproaching|j=reproachful
 rooke|s=rookes
 rossi|s=rossi
 saudi|s=saudis

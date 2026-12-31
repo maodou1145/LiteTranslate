@@ -9,8 +9,8 @@ clough|s=cloughs
 conciliation|s=conciliations
 culling|s=cullings|i=culling
 doner|s=doners
-extort|3=extorts|p=extorted|d=extorted|i=extorting
-fear|s=fears|3=fears|p=feared|d=feared|i=fearing
+extort|3=extorts|p=extorted|d=extorted|i=extorting|n=extortion
+fear|s=fears|3=fears|p=feared|d=feared|i=fearing|j=fearful,fearless
 gastroscopy|s=gastroscopies
 gift|s=gifts|3=gifts|p=gifted|d=gifted|i=gifting
 ground-plan|s=ground-plans
@@ -18,7 +18,7 @@ hohenstaufen|s=hohenstaufens
 intermission|s=intermissions
 intervener|s=interveners
 iy|s=iys
-localise|3=localises|p=localised|d=localised|i=localising
+localise|3=localises|p=localised|d=localised|i=localising|n=localisation
 lollard|s=lollards
 malfunction|s=malfunctions|3=malfunctions|p=malfunctioned|d=malfunctioned|i=malfunctioning
 mansi|s=mansi
@@ -31,13 +31,13 @@ plunging|s=plungings|i=plunging
 quoin|s=quoins
 rain-maker|s=rain-makers
 reductionism|s=reductionisms
-return|s=returns|3=returns|p=returned|d=returned|i=returning
+return|s=returns|3=returns|p=returned|d=returned|i=returning|n=returner
 riblet|s=riblets
 rolling-pin|s=rolling-pins
 sauvage|3=sauvages
 self-description|s=self-descriptions
 sentimentalist|s=sentimentalists
-sojourn|s=sojourns|3=sojourns|p=sojourned|d=sojourned|i=sojourning
+sojourn|s=sojourns|3=sojourns|p=sojourned|d=sojourned|i=sojourning|n=sojourner
 spelt|p=spelted
 squib|s=squibs
 step-family|s=step-families

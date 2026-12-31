@@ -8,13 +8,13 @@ joiner|s=joiners|i=joinering
 jollify|3=jollifies|p=jollified|d=jollified|i=jollifying
 landholder|s=landholders
 lock-set|s=lock-sets
-monarchy|s=monarchies
+monarchy|s=monarchies|j=monarchical,monarchic
 non-word|s=non-words
-pretreat|p=pretreated|d=pretreated
+pretreat|p=pretreated|d=pretreated|n=pretreatment
 prod|s=prods|3=prods|p=prodded|d=prodded|i=prodding
 queried|p=queried
 reassess|3=reassesses|p=reassessed|d=reassessed|i=reassessing
-recant|3=recants|p=recanted|d=recanted|i=recanting
+recant|3=recants|p=recanted|d=recanted|i=recanting|n=recantation
 reconnect|3=reconnects|p=reconnected|d=reconnected|i=reconnecting
 ripost|p=riposted
 semi-vowel|s=semi-vowels
@@ -27,5 +27,5 @@ untie|3=unties|p=untied|d=untied|i=untying
 vermiculate|3=vermiculates|p=vermiculated|d=vermiculated|i=vermiculating
 visconti|s=visconti
 washing-line|s=washing-lines
-wee|s=wees|3=wees|p=weed|d=weed|i=weeing|r=weer|t=weest
+wee|s=wees|3=wees|p=weed|d=weed|i=weeing|r=weer|t=weest|j=weary
 whacko|s=whackos

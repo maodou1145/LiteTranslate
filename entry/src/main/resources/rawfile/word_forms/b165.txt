@@ -1,4 +1,4 @@
-ambulate|3=ambulates|p=ambulated|d=ambulated|i=ambulating
+ambulate|3=ambulates|p=ambulated|d=ambulated|i=ambulating|n=ambulation
 barrelled|d=barrelled
 bas-relief|s=bas-reliefs
 bfi|s=bfi
@@ -10,7 +10,7 @@ distracted|p=distracted|d=distracted
 dockerty|s=dockertys
 drainer|s=drainers
 ell|s=ells|3=ells
-equilibrate|3=equilibrates|p=equilibrated|d=equilibrated|i=equilibrating
+equilibrate|3=equilibrates|p=equilibrated|d=equilibrated|i=equilibrating|n=equilibration
 equilibria|s=equilibria
 evergreen|s=evergreens
 fabric|s=fabrics
@@ -31,6 +31,6 @@ sublimation|s=sublimations
 subsection|s=subsections
 tessier|s=tessiers
 umbellifer|s=umbellifers|3=umbellifers
-vend|3=vends|p=vended|d=vended|i=vending
+vend|3=vends|p=vended|d=vended|i=vending|n=vendor,vending
 wallflower|s=wallflowers
 wobbly|s=wobblies

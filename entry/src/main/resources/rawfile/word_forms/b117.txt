@@ -21,12 +21,12 @@ hervey|s=herveys
 hurdling|i=hurdling
 leotard|s=leotards
 merchanter|s=merchanters
-motor|s=motors|3=motors|p=motored|d=motored|i=motoring
+motor|s=motors|3=motors|p=motored|d=motored|i=motoring|j=motoric|n=motoring
 nazify|3=nazifies|p=nazified|d=nazified|i=nazifying
 neogastropod|s=neogastropods
 non-ionic|s=non-ionics
 o-level|s=o-levels
-option|s=options
+option|s=options|j=optional
 proficiency|s=proficiencies
 quadruplet|s=quadruplets
 ring-pull|s=ring-pulls
@@ -37,7 +37,7 @@ shredder|s=shredders
 stash|s=stashes|3=stashes|p=stashed|d=stashed|i=stashing
 stonecrop|s=stonecrops
 sub-band|s=sub-bands
-teach|3=teaches|p=taught|d=taught|i=teaching
+teach|3=teaches|p=taught|d=taught|i=teaching|n=teacher,teaching
 thi|s=thi
 transgressor|s=transgressors
 treponeme|s=treponemes

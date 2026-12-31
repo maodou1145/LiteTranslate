@@ -18,14 +18,14 @@ hor|s=hors
 italicise|p=italicised|d=italicised|i=italicising
 mischance|s=mischances
 misconceive|3=misconceives|p=misconceived|d=misconceived|i=misconceiving
-monograph|s=monographs
+monograph|s=monographs|j=monographic
 multiplexor|s=multiplexors
 octobrist|s=octobrists
 orifice|s=orifices
 placer|s=placers
 poofter|s=poofters
 preparer|s=preparers
-resent|3=resents|p=resented|d=resented|i=resenting
+resent|3=resents|p=resented|d=resented|i=resenting|n=resentment
 sali|s=sali
 salinity|s=salinities
 scorpion|s=scorpions

@@ -1,12 +1,12 @@
 adsorb|s=adsorbs|3=adsorbs|p=adsorbed|d=adsorbed|i=adsorbing
 ap|s=aps|p=aped|d=aped|i=aping
 authenticated|p=authenticated|d=authenticated
-balloon|s=balloons|3=balloons|p=ballooned|d=ballooned|i=ballooning
-billow|s=billows|3=billows|p=billowed|d=billowed|i=billowing
+balloon|s=balloons|3=balloons|p=ballooned|d=ballooned|i=ballooning|n=ballooning
+billow|s=billows|3=billows|p=billowed|d=billowed|i=billowing|j=billowy
 bishopric|s=bishoprics
 breezy|t=breeziest
 buzzing|s=buzzings|i=buzzing
-callous|3=callouses|p=calloused|d=calloused|i=callousing
+callous|3=callouses|p=calloused|d=calloused|i=callousing|n=callousness
 camaro|s=camaros
 cephalosporin|s=cephalosporins
 dairying|i=dairying
@@ -14,7 +14,7 @@ drive-in|s=drive-ins
 duckling|s=ducklings
 evaluator|s=evaluators
 faddist|s=faddists
-gnash|3=gnashes|p=gnashed|d=gnashed|i=gnashing
+gnash|3=gnashes|p=gnashed|d=gnashed|i=gnashing|n=gnashing
 gruesome|t=gruesomest
 hoodmould|s=hoodmoulds
 littermate|s=littermates
@@ -30,7 +30,7 @@ revulsion|s=revulsions
 spoon-feed|s=spoon-feeds
 stewing|i=stewing
 sub-process|s=sub-processes
-substantiate|3=substantiates|p=substantiated|d=substantiated|i=substantiating
+substantiate|3=substantiates|p=substantiated|d=substantiated|i=substantiating|n=substantiation
 tapered|p=tapered
 tent-pole|s=tent-poles
 tintinnabulation|s=tintinnabulations

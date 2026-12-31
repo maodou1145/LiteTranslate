@@ -14,8 +14,8 @@ forager|s=foragers
 governorate|s=governorates
 harmonised|p=harmonised|d=harmonised
 heresiarch|s=heresiarchs
-hypertrophy|3=hypertrophies|p=hypertrophied|d=hypertrophied|i=hypertrophying
-instinct|s=instincts
+hypertrophy|3=hypertrophies|p=hypertrophied|d=hypertrophied|i=hypertrophying|j=hypertrophic
+instinct|s=instincts|j=instinctive
 khalifa|s=khalifas
 kitemark|s=kitemarks|d=kitemarked
 lensman|s=lensmen

@@ -15,16 +15,16 @@ enfantin|s=enfantins
 euphorbia|s=euphorbias
 facilite|s=facilites
 flying|i=flying
-full|r=fuller|t=fullest
+full|r=fuller|t=fullest|n=fullness,fuller
 gasbag|s=gasbags
-ghost|s=ghosts|3=ghosts|p=ghosted|d=ghosted|i=ghosting
+ghost|s=ghosts|3=ghosts|p=ghosted|d=ghosted|i=ghosting|j=ghostly
 hah|s=hahs
 haole|s=haoles
 heated|p=heated|d=heated
 hybridisation|s=hybridisations
 ici|s=ici
 immunoreactivity|s=immunoreactivities
-impinge|3=impinges|p=impinged|d=impinged|i=impinging
+impinge|3=impinges|p=impinged|d=impinged|i=impinging|n=impingement
 inferno|s=infernos
 kiev|s=kievs
 lisle|s=lisles
@@ -32,7 +32,7 @@ mortal|s=mortals
 neum|s=neums
 obstacle|s=obstacles
 odometer|s=odometers
-page|s=pages|3=pages|p=paged|d=paged|i=paging
+page|s=pages|3=pages|p=paged|d=paged|i=paging|n=paging
 pasta|s=pastas
 people|s=peoples|3=peoples|p=peopled|d=peopled|i=peopling
 plausibility|s=plausibilities
@@ -41,7 +41,7 @@ propeller|s=propellers
 realm|s=realms
 repressed|p=repressed|d=repressed
 request|s=requests|3=requests|p=requested|d=requested|i=requesting
-sing|3=sings|p=sang|d=sung|i=singing
+sing|3=sings|p=sang|d=sung|i=singing|n=singer,singing
 ssap|s=ssaps
 tike|s=tikes
 ud|s=uds|3=uds|p=uded|i=uding

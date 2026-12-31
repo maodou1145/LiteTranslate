@@ -4,9 +4,9 @@ coba|s=cobas
 compound|s=compounds|3=compounds|p=compounded|d=compounded|i=compounding
 cruciferae|s=cruciferae
 defibrillator|s=defibrillators
-delete|3=deletes|p=deleted|d=deleted|i=deleting
+delete|3=deletes|p=deleted|d=deleted|i=deleting|n=deletion
 dicer|s=dicers
-dry|s=dries|3=dries|p=dried|d=dried|i=drying|r=drier|t=driest
+dry|s=dries|3=dries|p=dried|d=dried|i=drying|r=drier|t=driest|j=dryish|n=dryer,dryness
 duke|s=dukes
 endangered|p=endangered|d=endangered
 energy-loss|s=energy-losses
@@ -23,7 +23,7 @@ logo|s=logos
 madeiran|s=madeirans
 marigold|s=marigolds
 mdb|s=mdbs
-migrate|3=migrates|p=migrated|d=migrated|i=migrating
+migrate|3=migrates|p=migrated|d=migrated|i=migrating|n=migration
 mobility|s=mobilities
 musette|s=musettes
 non-customer|s=non-customers

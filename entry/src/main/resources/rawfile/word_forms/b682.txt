@@ -14,7 +14,7 @@ cognoscenti|s=cognoscenti
 discotheque|s=discotheques
 draper|s=drapers
 eel-pout|s=eel-pouts
-encamp|3=encamps|p=encamped|d=encamped|i=encamping
+encamp|3=encamps|p=encamped|d=encamped|i=encamping|n=encampment
 eskenazi|s=eskenazi
 finagle|3=finagles|p=finagled|d=finagled|i=finagling
 frocked|p=frocked
@@ -25,10 +25,10 @@ immunoblotting|i=immunoblotting
 lapsing|i=lapsing
 levant|3=levants|p=levanted|d=levanted|i=levanting
 mainlining|i=mainlining
-molt|3=molts|p=molted|d=molted|i=molting
+molt|3=molts|p=molted|d=molted|i=molting|j=molten
 nocturnal|s=nocturnals
 noir|s=noirs
-offense|s=offenses
+offense|s=offenses|j=offensive
 oil-lamp|s=oil-lamps
 operetta|s=operettas
 over-swing|i=over-swinging

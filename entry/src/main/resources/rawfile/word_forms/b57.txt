@@ -1,9 +1,10 @@
 amidine|s=amidines
-antiphon|s=antiphons
+antiphon|s=antiphons|j=antiphonal
 basin|s=basins|3=basins
 bomblet|s=bomblets
 burbling|s=burblings
 clothed|d=clothed
+cybercrime|s=cybercrimes
 deinstitutionalise|d=deinstitutionalised
 dithiadiazole|s=dithiadiazoles
 fading|i=fading
@@ -20,7 +21,7 @@ lookalike|s=lookalikes
 massaged|p=massaged
 memento|s=mementoes
 microcopy|s=microcopies|3=microcopies|p=microcopied|d=microcopied|i=microcoping
-moralize|3=moralizes|p=moralized|d=moralized|i=moralizing
+moralize|3=moralizes|p=moralized|d=moralized|i=moralizing|n=moralizing
 nitty-gritty|s=nitty-gritties
 non-party|s=non-parties
 pastel|s=pastels
@@ -29,7 +30,7 @@ playmate|s=playmates
 playwright|s=playwrights|i=playwrighting
 pounder|s=pounders
 precepting|i=precepting
-psychopath|s=psychopaths
+psychopath|s=psychopaths|j=psychopathic
 quadrilateral|s=quadrilaterals
 quoting|i=quoting
 rbi|s=rbi
@@ -43,6 +44,6 @@ soil-type|s=soil-types
 splicing|i=splicing
 strickle|3=strickles|p=strickled|d=strickled|i=strickling
 subpoena|s=subpoenas|3=subpoenas|p=subpoenaed|d=subpoenaed|i=subpoenaing
-technocrat|s=technocrats
+technocrat|s=technocrats|j=technocratic
 towering|i=towering
 typesetter|s=typesetters

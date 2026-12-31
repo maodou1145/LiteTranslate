@@ -5,12 +5,12 @@ bookseller|s=booksellers
 chauffeured|p=chauffeured
 chitchat|3=chitchats|p=chitchatted|d=chitchatted|i=chitchatting
 clustering|s=clusterings|i=clustering
-corn|s=corns|3=corns|p=corned|d=corned|i=corning
+corn|s=corns|3=corns|p=corned|d=corned|i=corning|j=cornish,corny|n=corner
 counterfoil|s=counterfoils|3=counterfoils
 danby|s=danbys
-disproportion|s=disproportions
+disproportion|s=disproportions|j=disproportional
 drawl|s=drawls|3=drawls|p=drawled|d=drawled|i=drawling
-eradicate|3=eradicates|p=eradicated|d=eradicated|i=eradicating
+eradicate|3=eradicates|p=eradicated|d=eradicated|i=eradicating|n=eradication
 estancia|s=estancias
 exhumation|s=exhumations
 flagship|s=flagships
@@ -20,7 +20,7 @@ goff|s=goffs
 guttersnipe|s=guttersnipes
 hangman|s=hangmen
 hypocaust|s=hypocausts
-ideate|3=ideates|p=ideated|d=ideated|i=ideating
+ideate|3=ideates|p=ideated|d=ideated|i=ideating|n=ideation
 ilk|s=ilks
 landowner|s=landowners
 migrating|i=migrating
@@ -43,7 +43,7 @@ seminary|s=seminaries
 sloping|i=sloping
 szeged|p=szeged
 teleworker|s=teleworkers
-titillate|3=titillates|p=titillated|d=titillated|i=titillating
+titillate|3=titillates|p=titillated|d=titillated|i=titillating|n=titillation
 topper|s=toppers
 trolly|s=trollies|3=trollies
 usurer|s=usurers

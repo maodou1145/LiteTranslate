@@ -3,10 +3,10 @@ autographed|p=autographed|d=autographed
 breakneck|i=breaknecking
 courgette|s=courgettes
 danakil|s=danakils
-decoct|3=decocts|p=decocted|d=decocted|i=decocting
+decoct|3=decocts|p=decocted|d=decocted|i=decocting|n=decoction
 dolphin|s=dolphins
 hen-coop|s=hen-coops
-impoverish|3=impoverishes|p=impoverished|d=impoverished|i=impoverishing
+impoverish|3=impoverishes|p=impoverished|d=impoverished|i=impoverishing|n=impoverishment
 industry|s=industries
 informant|s=informants
 initiand|s=initiands

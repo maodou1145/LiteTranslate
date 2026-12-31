@@ -1,7 +1,8 @@
-arouse|3=arouses|p=aroused|d=aroused|i=arousing
+arouse|3=arouses|p=aroused|d=aroused|i=arousing|n=arousal
 assai|s=assai
-assist|3=assists|p=assisted|d=assisted|i=assisting
+assist|3=assists|p=assisted|d=assisted|i=assisting|j=assistive|n=assistance
 autopilot|s=autopilots
+ballpark|s=ballparks
 bermudian|s=bermudians
 bongo|s=bongos
 cachou|s=cachous
@@ -34,7 +35,7 @@ p.c.|s=p.c.s
 plantagenet|s=plantagenets
 pro-lifer|s=pro-lifers
 quantifying|i=quantifying
-refuel|3=refuels|p=refuelled|d=refuelled|i=refuelling
+refuel|3=refuels|p=refuelled|d=refuelled|i=refuelling|n=refueling
 rotated|d=rotated
 saboteur|s=saboteurs
 startled|p=startled|d=startled

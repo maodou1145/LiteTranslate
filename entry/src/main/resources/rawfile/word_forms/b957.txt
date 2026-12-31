@@ -13,7 +13,7 @@ fluster|3=flusters|p=flustered|d=flustered|i=flustering
 galilean|s=galileans
 high-up|s=high-ups
 jerboa|s=jerboas
-job|s=jobs|3=jobs|p=jobbed|d=jobbed|i=jobbing
+job|s=jobs|3=jobs|p=jobbed|d=jobbed|i=jobbing|j=jobless|n=jobber
 maron|s=marons
 maronite|s=maronites
 microwave|s=microwaves|3=microwaves|p=microwaved|d=microwaved|i=microwaving

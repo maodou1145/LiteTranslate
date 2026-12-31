@@ -23,7 +23,7 @@ geoscience|s=geosciences
 hammerer|s=hammerers
 infiltration|s=infiltrations
 jewel-case|s=jewel-cases
-journalist|s=journalists
+journalist|s=journalists|j=journalistic
 manned|p=manned|d=manned
 maximise|3=maximises|p=maximised|d=maximised|i=maximising
 microgramme|s=microgrammes
@@ -34,14 +34,14 @@ pc|s=pcs
 posed|p=posed|d=posed
 redd|3=redds
 refectory|s=refectories
-refract|3=refracts|p=refracted|d=refracted|i=refracting
+refract|3=refracts|p=refracted|d=refracted|i=refracting|n=refractor,refraction
 ridley|s=ridleys
 rookery|s=rookeries
-routinize|p=routinized|d=routinized|i=routinizing
+routinize|p=routinized|d=routinized|i=routinizing|n=routinization
 shirtfront|s=shirtfronts
 sidetracked|p=sidetracked
 sociologist|s=sociologists
-soul|s=souls
+soul|s=souls|j=soulful,soulless
 stated|p=stated|d=stated
 torso|s=torsos
 tutee|s=tutees

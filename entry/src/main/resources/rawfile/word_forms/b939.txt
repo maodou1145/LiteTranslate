@@ -6,7 +6,7 @@ clamouring|s=clamourings|i=clamouring
 counselling|i=counselling
 cromlech|s=cromlechs
 crony|s=cronies
-dough|s=doughs
+dough|s=doughs|j=doughy
 failsafe|s=failsafes
 fault-block|s=fault-blocks
 fron|s=frons
@@ -23,4 +23,4 @@ salvager|s=salvagers
 snitch|3=snitches|p=snitched|d=snitched|i=snitching
 subsidy|s=subsidies
 surfactant|s=surfactants
-tax|s=taxes|3=taxes|p=taxed|d=taxed|i=taxing
+tax|s=taxes|3=taxes|p=taxed|d=taxed|i=taxing|n=taxation,taxer

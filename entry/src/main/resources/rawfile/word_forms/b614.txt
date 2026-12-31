@@ -12,7 +12,7 @@ escargot|s=escargots
 glucocorticoid|s=glucocorticoids
 handclasp|s=handclasps
 infant|s=infants
-islamize|3=islamizes|p=islamized|d=islamized|i=islamizing
+islamize|3=islamizes|p=islamized|d=islamized|i=islamizing|n=islamization
 mutilation|s=mutilations
 one|s=ones
 overpopulated|p=overpopulated

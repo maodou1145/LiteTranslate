@@ -1,6 +1,6 @@
 api|s=api
 assistantship|s=assistantships
-atheist|s=atheists
+atheist|s=atheists|j=atheistic
 besieged|p=besieged|d=besieged
 bouse|3=bouses|p=boused|d=boused|i=bousing
 bridgework|s=bridgeworks
@@ -28,11 +28,11 @@ overbuild|i=overbuilding
 pist|p=pisted
 pitchman|s=pitchmen
 recitation|s=recitations
-reel|s=reels|3=reels|p=reeled|d=reeled|i=reeling
+reel|s=reels|3=reels|p=reeled|d=reeled|i=reeling|n=reeling
 rowboat|s=rowboats
 slamming|i=slamming
 sprayer|s=sprayers
-sprint|s=sprints|3=sprints|p=sprinted|d=sprinted|i=sprinting
+sprint|s=sprints|3=sprints|p=sprinted|d=sprinted|i=sprinting|n=sprinter
 stocktaking|s=stocktakings
 telerobotic|s=telerobotics
 threat|s=threats
@@ -40,5 +40,5 @@ touch-up|s=touch-ups
 translator|s=translators
 trivet|s=trivets
 unclog|3=unclogs|p=unclogged|d=unclogged|i=unclogging
-unfold|3=unfolds|p=unfolded|d=unfolded|i=unfolding
+unfold|3=unfolds|p=unfolded|d=unfolded|i=unfolding|n=unfolding
 wannabe|s=wannabes|3=wannabes

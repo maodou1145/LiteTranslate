@@ -31,7 +31,7 @@ mapping|s=mappings|i=mapping
 market-town|s=market-towns
 martingale|s=martingales
 nightclub|s=nightclubs|i=nightclubbing
-novelist|s=novelists
+novelist|s=novelists|j=novelistic
 obsessional|s=obsessionals
 pca|s=pcas
 piece-rate|s=piece-rates
@@ -40,5 +40,5 @@ saturnalia|s=saturnalias
 smacked|p=smacked
 tweeze|3=tweezes|p=tweezed|d=tweezed|i=tweezing
 unpollute|i=unpolluting
-well|s=wells|3=wells|p=welled|d=welled|i=welling
+well|s=wells|3=wells|p=welled|d=welled|i=welling|n=wellness,welly
 wilderness|s=wildernesses

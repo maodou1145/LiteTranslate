@@ -6,7 +6,7 @@ cross-link|s=cross-links
 declared|p=declared|d=declared
 embalming|i=embalming
 experienced|p=experienced|d=experienced
-falsify|3=falsifies|p=falsified|d=falsified|i=falsifying
+falsify|3=falsifies|p=falsified|d=falsified|i=falsifying|n=falsification
 flowered|p=flowered|d=flowered
 footstep|s=footsteps
 fylde|s=fyldes
@@ -26,9 +26,9 @@ nuclide|s=nuclides
 outvoter|s=outvoters
 palliate|3=palliates|p=palliated|d=palliated|i=palliating
 polysorbate|s=polysorbates
-presbyter|s=presbyters
+presbyter|s=presbyters|j=presbyterian
 protostar|s=protostars
-reinterpret|s=reinterprets|3=reinterprets|p=reinterpreted|d=reinterpreted|i=reinterpreting
+reinterpret|s=reinterprets|3=reinterprets|p=reinterpreted|d=reinterpreted|i=reinterpreting|n=reinterpretation
 reliability|s=reliabilities
 romanticised|d=romanticised
 ruining|i=ruining

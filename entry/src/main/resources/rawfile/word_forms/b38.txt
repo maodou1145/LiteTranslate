@@ -5,12 +5,12 @@ boggle|3=boggles|p=boggled|d=boggled|i=boggling
 brash|d=brashed|r=brasher|t=brashest
 burgeoning|i=burgeoning
 cepheid|s=cepheids
-collate|3=collates|p=collated|d=collated|i=collating
+collate|3=collates|p=collated|d=collated|i=collating|n=collation
 contruct|d=contructed
 coupon|s=coupons
 cross-question|p=cross-questioned|d=cross-questioned
 deathblow|s=deathblows
-dither|s=dithers|3=dithers|p=dithered|d=dithered|i=dithering
+dither|s=dithers|3=dithers|p=dithered|d=dithered|i=dithering|n=dithering
 entanglement|s=entanglements
 euro-credit|s=euro-credits
 euro-sceptic|s=euro-sceptics
@@ -19,7 +19,7 @@ godparent|s=godparents
 incoming|s=incomings
 kilohm|s=kilohms
 lapwing|s=lapwings
-letter|s=letters|3=letters|p=lettered|d=lettered|i=lettering
+letter|s=letters|3=letters|p=lettered|d=lettered|i=lettering|n=lettering
 meerschaum|s=meerschaums
 molesting|i=molesting
 nanny|s=nannies|d=nannied|i=nannying
@@ -38,7 +38,7 @@ shamrock|s=shamrocks
 shoulder-width|s=shoulder-widths
 subassembly|s=subassemblies
 unremember|i=unremembering
-uplift|s=uplifts|3=uplifts|p=uplifted|d=uplifted|i=uplifting
-vire|s=vires|3=vires|i=viring
+uplift|s=uplifts|3=uplifts|p=uplifted|d=uplifted|i=uplifting|n=uplifting
+vire|s=vires|3=vires|i=viring|j=viral
 waymarking|i=waymarking
 wonderland|s=wonderlands

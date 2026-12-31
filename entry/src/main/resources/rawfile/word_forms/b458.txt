@@ -4,12 +4,12 @@ arbalest|s=arbalests
 aristophane|s=aristophanes
 blare|s=blares|3=blares|p=blared|d=blared|i=blaring
 body-search|s=body-searches
-bow|s=bows|3=bows|p=bowed|d=bowed|i=bowing
+bow|s=bows|3=bows|p=bowed|d=bowed|i=bowing|n=bower,bowing
 camerounian|s=camerounians
 carling|i=carling
-censor|s=censors|3=censors|p=censored|d=censored|i=censoring
+censor|s=censors|3=censors|p=censored|d=censored|i=censoring|n=censoring
 cockram|s=cockrams
-commercialize|3=commercializes|p=commercialized|d=commercialized|i=commercializing
+commercialize|3=commercializes|p=commercialized|d=commercialized|i=commercializing|n=commercialization
 conventicle|s=conventicles
 cyclodextrin|s=cyclodextrins
 decretal|s=decretals
@@ -31,9 +31,9 @@ salesian|s=salesians
 striping|i=striping
 succour|s=succours|3=succours|p=succoured|d=succoured|i=succouring
 superheated|p=superheated
-tidy|s=tidies|3=tidies|p=tidied|d=tidied|i=tidying|r=tidier|t=tidiest
+tidy|s=tidies|3=tidies|p=tidied|d=tidied|i=tidying|r=tidier|t=tidiest|j=tidal|n=tidiness
 torre|s=torres
 trackball|s=trackballs
 untrustworthy|s=untrustworthies
 vice-chairman|s=vice-chairmen
-wall|s=walls|3=walls|p=walled|d=walled|i=walling
+wall|s=walls|3=walls|p=walled|d=walled|i=walling|j=wally|n=wally,waller

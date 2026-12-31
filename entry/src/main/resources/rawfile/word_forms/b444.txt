@@ -1,4 +1,4 @@
-agglomerate|s=agglomerates|3=agglomerates|p=agglomerated|d=agglomerated|i=agglomerating
+agglomerate|s=agglomerates|3=agglomerates|p=agglomerated|d=agglomerated|i=agglomerating|n=agglomeration
 berk|s=berks
 boi|s=boi
 bromide|s=bromides
@@ -26,7 +26,7 @@ scotsman|s=scotsmen
 scythed|p=scythed
 sexing|i=sexing
 shoe-polish|s=shoe-polishes
-spy|s=spies|3=spies|p=spied|d=spied|i=spying
+spy|s=spies|3=spies|p=spied|d=spied|i=spying|n=spying
 stencil|s=stencils|3=stencils|p=stencilled|d=stencilled|i=stencilling
 stupefy|3=stupefies|p=stupefied|d=stupefied|i=stupefying
 sundae|s=sundaes

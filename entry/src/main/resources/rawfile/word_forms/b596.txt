@@ -1,5 +1,5 @@
 andro|s=andros
-annex|s=annexes|3=annexes|p=annexed|d=annexed|i=annexing
+annex|s=annexes|3=annexes|p=annexed|d=annexed|i=annexing|n=annexation
 antimicrobial|s=antimicrobials
 are|s=ares
 artilleryman|s=artillerymen
@@ -18,7 +18,7 @@ masted|p=masted
 mistletoe|s=mistletoes
 orchestrion|s=orchestrions
 pander|3=panders|p=pandered|d=pandered|i=pandering
-prejudge|3=prejudges|p=prejudged|d=prejudged|i=prejudging
+prejudge|3=prejudges|p=prejudged|d=prejudged|i=prejudging|n=prejudgment
 psychographic|s=psychographics
 puppy|s=puppies
 receiving-station|s=receiving-stations

@@ -20,7 +20,7 @@ ethnicity|s=ethnicities
 footwork|s=footworks
 half-equation|s=half-equations
 handout|s=handouts
-hellene|s=hellenes
+hellene|s=hellenes|j=hellenic
 honourable|s=honourables
 lovely|s=lovelies|r=lovelier|t=loveliest
 mercerised|p=mercerised|d=mercerised
@@ -34,7 +34,7 @@ ratteen|s=ratteens
 scrunched|p=scrunched|d=scrunched
 semi-pro|s=semi-pros
 setter|s=setters
-soil|s=soils|3=soils|p=soiled|d=soiled|i=soiling
+soil|s=soils|3=soils|p=soiled|d=soiled|i=soiling|n=soiling
 spirituality|s=spiritualities
 synchronism|s=synchronisms
 tensioner|s=tensioners

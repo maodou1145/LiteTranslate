@@ -1,13 +1,13 @@
-asymmetry|s=asymmetries
-average|s=averages|3=averages|p=averaged|d=averaged|i=averaging
+asymmetry|s=asymmetries|j=asymmetrical,asymmetric
+average|s=averages|3=averages|p=averaged|d=averaged|i=averaging|n=averageness
 caseinate|s=caseinates
 ceremonial|s=ceremonials
-collectivize|3=collectivizes|p=collectivized|d=collectivized|i=collectivizing
+collectivize|3=collectivizes|p=collectivized|d=collectivized|i=collectivizing|n=collectivization
 corking|i=corking
 derived|p=derived|d=derived
 discomfited|p=discomfited
 endive|s=endives
-epistemology|s=epistemologies
+epistemology|s=epistemologies|j=epistemological
 ever-increasing|i=ever-increasing
 exuviate|3=exuviates|p=exuviated|d=exuviated|i=exuviating
 falafel|s=falafels
@@ -26,7 +26,7 @@ nix|3=nixes|p=nixed
 pelham|s=pelhams
 railway|s=railways
 railwayman|s=railwaymen
-realise|3=realises|p=realised|d=realised|i=realising
+realise|3=realises|p=realised|d=realised|i=realising|n=realisation
 roadshow|s=roadshows
 rossite|r=rossiter
 scuffing|i=scuffing

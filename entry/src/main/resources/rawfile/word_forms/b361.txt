@@ -10,13 +10,13 @@ chrysoprase|s=chrysoprases
 damselfly|s=damselflies
 demulsifier|s=demulsifiers
 descale|3=descales|p=descaled|d=descaled|i=descaling
-dynast|s=dynasts
+dynast|s=dynasts|j=dynastic
 esterify|3=esterifies|p=esterified|d=esterified|i=esterifying
 euro-market|s=euro-markets
 fishwife|s=fishwives
-flint|s=flints
+flint|s=flints|j=flinty
 gadfly|s=gadflies
-ideograph|s=ideographs
+ideograph|s=ideographs|j=ideographic
 infusion|s=infusions
 kickoff|s=kickoffs
 kohm|s=kohms

@@ -6,7 +6,7 @@ budgerigar|s=budgerigars|3=budgerigars
 caustic|s=caustics
 chorale|s=chorales
 code-sheet|s=code-sheets
-dash|s=dashes|3=dashes|p=dashed|d=dashed|i=dashing
+dash|s=dashes|3=dashes|p=dashed|d=dashed|i=dashing|n=dasher
 derwentwater|s=derwentwaters
 destabilising|i=destabilising
 digger|s=diggers
@@ -30,7 +30,7 @@ persecuted|d=persecuted
 plotted|p=plotted
 producer|s=producers
 radiolabelled|p=radiolabelled
-rail|s=rails|3=rails|p=railed|d=railed|i=railing
+rail|s=rails|3=rails|p=railed|d=railed|i=railing|n=railing
 rater|s=raters
 re-deliver|p=re-delivered|i=re-delivering
 regularity|s=regularities
@@ -42,4 +42,4 @@ strapping|s=strappings|i=strapping
 threesome|s=threesomes
 trouser-leg|s=trouser-legs
 under-insure|p=under-insured|d=under-insured
-world|s=worlds
+world|s=worlds|j=worldly

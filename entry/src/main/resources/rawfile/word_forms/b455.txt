@@ -1,4 +1,4 @@
-accentuate|3=accentuates|p=accentuated|d=accentuated|i=accentuating
+accentuate|3=accentuates|p=accentuated|d=accentuated|i=accentuating|n=accentuation
 anga|s=angas
 become|3=becomes|p=became|d=become|i=becoming
 besieging|s=besiegings|i=besieging
@@ -6,10 +6,10 @@ blarney|3=blarneys|p=blarneyed|d=blarneyed|i=blarneying
 bot|s=bots|3=bots|i=botting
 box-file|s=box-files
 brooking|s=brookings
-calle|s=calles
+calle|s=calles|j=callous
 campanologist|s=campanologists
 circulation|s=circulations
-computation|s=computations
+computation|s=computations|j=computational
 co-owner|s=co-owners
 countermarch|3=countermarches|p=countermarched|d=countermarched|i=countermarching
 cribber|s=cribbers
@@ -17,14 +17,14 @@ defective|s=defectives
 editorial|s=editorials
 endomembrane|s=endomembranes
 firefighter|s=firefighters
-grate|s=grates|3=grates|p=grated|d=grated|i=grating
+grate|s=grates|3=grates|p=grated|d=grated|i=grating|j=grateful|n=grating,grater
 growth|s=growths
 heini|s=heini
 inquiry|s=inquiries
 institutionalist|s=institutionalists
 kopje|s=kopjes
 lavender|s=lavenders
-listen|3=listens|p=listened|d=listened|i=listening
+listen|3=listens|p=listened|d=listened|i=listening|n=listener,listening
 memoirist|s=memoirists
 mexican-american|s=mexican-americans
 neutral|s=neutrals
@@ -37,7 +37,7 @@ premultiply|d=premultiplied|i=premultiplying|r=premultiplier
 preordained|p=preordained
 resurrection|s=resurrections
 retreat|s=retreats|3=retreats|p=retreated|d=retreated|i=retreating
-rod|s=rods|i=rodding
+rod|s=rods|i=rodding|j=roddy
 shell-like|s=shell-likes
 shew|s=shews|3=shews|p=shewed|d=shewn|i=shewing
 superintend|3=superintends|p=superintended|d=superintended|i=superintending

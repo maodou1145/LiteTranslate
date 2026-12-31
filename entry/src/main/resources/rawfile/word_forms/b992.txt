@@ -1,15 +1,15 @@
 aestivate|3=aestivates|p=aestivated|d=aestivated|i=aestivating
-appall|s=appalls|3=appalls|p=appalled|d=appalled|i=appalling
+appall|s=appalls|3=appalls|p=appalled|d=appalled|i=appalling|n=appalling
 appertain|s=appertains|3=appertains|p=appertained|d=appertained|i=appertaining
 butterhead|s=butterheads
 change-point|s=change-points
 confusing|i=confusing
-conglomerate|s=conglomerates|3=conglomerates|p=conglomerated|d=conglomerated|i=conglomerating
+conglomerate|s=conglomerates|3=conglomerates|p=conglomerated|d=conglomerated|i=conglomerating|n=conglomeration
 depilate|3=depilates|p=depilated|d=depilated|i=depilating
-discuss|3=discusses|p=discussed|d=discussed|i=discussing
+discuss|3=discusses|p=discussed|d=discussed|i=discussing|n=discussion
 ducting|i=ducting
 efa|s=efas
-endoscope|s=endoscopes|d=endoscoped|i=endoscoping
+endoscope|s=endoscopes|d=endoscoped|i=endoscoping|j=endoscopic
 fullerene|s=fullerenes
 guilder|s=guilders
 haggler|s=hagglers
@@ -17,7 +17,7 @@ hypnotize|3=hypnotizes|p=hypnotized|d=hypnotized|i=hypnotizing
 imponderable|s=imponderables
 intercalate|s=intercalates|3=intercalates|p=intercalated|d=intercalated|i=intercalating
 kangaroo|s=kangaroos
-limp|s=limps|3=limps|p=limped|d=limped|i=limping|t=limpest
+limp|s=limps|3=limps|p=limped|d=limped|i=limping|t=limpest|n=limpness
 para|s=paras
 parter|s=parters
 pottage|s=pottages
@@ -25,7 +25,7 @@ readjustment|s=readjustments
 rose-hip|s=rose-hips
 scrunch|s=scrunches|3=scrunches|p=scrunched|d=scrunched|i=scrunching
 sniping|s=snipings
-splint|s=splints|3=splints|p=splinted|d=splinted|i=splinting
+splint|s=splints|3=splints|p=splinted|d=splinted|i=splinting|n=splinter
 tape-recorder|s=tape-recorders
 tempered|p=tempered|d=tempered
 tie-clip|s=tie-clips

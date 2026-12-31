@@ -1,4 +1,4 @@
-air|s=airs|3=airs|p=aired|d=aired|i=airing
+air|s=airs|3=airs|p=aired|d=aired|i=airing|j=airy,airless|n=airing
 airscrew|s=airscrews
 airstream|s=airstreams
 apparentement|s=apparentements
@@ -7,13 +7,13 @@ bondsman|s=bondsmen
 caco|s=cacos
 casuist|s=casuists
 cladding|i=cladding
-collude|3=colludes|p=colluded|d=colluded|i=colluding
+collude|3=colludes|p=colluded|d=colluded|i=colluding|n=collusion
 county|s=counties
 debility|s=debilities
 deficit|s=deficits
 devitrify|3=devitrifies|p=devitrified|d=devitrified|i=devitrifying
 enmity|s=enmities
-etiology|s=etiologies
+etiology|s=etiologies|j=etiological,etiologic
 existentialist|s=existentialists
 horologist|s=horologists
 indit|i=inditing
@@ -26,8 +26,8 @@ nasserist|s=nasserists
 partisan|s=partisans
 prograde|p=prograded|d=prograded
 saker|s=sakers
-scale|s=scales|3=scales|p=scaled|d=scaled|i=scaling
+scale|s=scales|3=scales|p=scaled|d=scaled|i=scaling|n=scaling
 showerhead|s=showerheads
-subscribe|3=subscribes|p=subscribed|d=subscribed|i=subscribing
-toe|s=toes|3=toes|p=toed|d=toed|i=toeing
+subscribe|3=subscribes|p=subscribed|d=subscribed|i=subscribing|n=subscriber
+toe|s=toes|3=toes|p=toed|d=toed|i=toeing|n=toy
 tramroad|s=tramroads

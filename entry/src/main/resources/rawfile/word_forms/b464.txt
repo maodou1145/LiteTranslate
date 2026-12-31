@@ -4,9 +4,9 @@ cast-off|s=cast-offs
 circumfuse|3=circumfuses|p=circumfused|d=circumfused|i=circumfusing
 downhiller|s=downhillers
 enfranchised|d=enfranchised
-essence|s=essences
+essence|s=essences|j=essential
 gerrymandering|i=gerrymandering
-glaciate|3=glaciates|p=glaciated|d=glaciated|i=glaciating
+glaciate|3=glaciates|p=glaciated|d=glaciated|i=glaciating|n=glaciation
 hardhat|s=hardhats
 head-in-the-sand|s=head-in-the-sands
 indexing|i=indexing

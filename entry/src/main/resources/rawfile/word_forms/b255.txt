@@ -1,6 +1,6 @@
 abkhazian|s=abkhazians
 afterimage|s=afterimages
-age|s=ages|3=ages|p=aged|d=aged|i=ageing
+age|s=ages|3=ages|p=aged|d=aged|i=ageing|j=ageless|n=aging
 air-vent|s=air-vents
 alkylate|p=alkylated|i=alkylating
 ansell|s=ansells|3=ansells
@@ -12,7 +12,7 @@ barmy|r=barmier
 bedding|i=bedding
 bicycle|s=bicycles|3=bicycles|p=bicycled|d=bicycled|i=bicycling
 bif|s=bifs
-break|s=breaks|3=breaks|p=broke|d=broken|i=breaking
+break|s=breaks|3=breaks|p=broke|d=broken|i=breaking|n=breaker
 bret|s=brets
 buggered|d=buggered
 carton|s=cartons
@@ -29,17 +29,17 @@ filing-cabinet|s=filing-cabinets
 fingernail|s=fingernails
 hi-jacked|d=hi-jacked
 homebuilt|s=homebuilts|3=homebuilts
-hybridise|s=hybridises|3=hybridises|p=hybridised|d=hybridised|i=hybridising
+hybridise|s=hybridises|3=hybridises|p=hybridised|d=hybridised|i=hybridising|n=hybridisation
 immure|3=immures|p=immured|d=immured|i=immuring
 imperfection|s=imperfections
 imploring|s=implorings|i=imploring
 indexer|s=indexers
 leg-muscle|s=leg-muscles
-lent|s=lents|p=lent
+lent|s=lents|p=lent|j=lenten
 outyield|p=outyielded
 platoon|s=platoons
 playscript|s=playscripts
-potentiate|3=potentiates|p=potentiated|d=potentiated|i=potentiating
+potentiate|3=potentiates|p=potentiated|d=potentiated|i=potentiating|n=potentiation
 quality|s=qualities
 re-offend|p=re-offended|i=re-offending
 rutting|i=rutting
@@ -52,5 +52,5 @@ tautonym|s=tautonyms
 tepee|s=tepees
 theft|s=thefts
 upended|p=upended
-vomit|s=vomits|3=vomits|p=vomited|d=vomited|i=vomiting
+vomit|s=vomits|3=vomits|p=vomited|d=vomited|i=vomiting|n=vomiting
 witter|p=wittered|i=wittering

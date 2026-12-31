@@ -16,7 +16,7 @@ hemstitch|3=hemstitches|p=hemstitched|d=hemstitched|i=hemstitching
 hobbesian|s=hobbesians
 ime|s=imes
 immortalize|3=immortalizes|p=immortalized|d=immortalized|i=immortalizing
-inquisitor|s=inquisitors
+inquisitor|s=inquisitors|j=inquisitorial
 kernal|s=kernals
 legislation|s=legislations
 macroeconomic|s=macroeconomics
@@ -24,7 +24,7 @@ matrix|s=matrices
 mendelian|s=mendelians
 mentor|s=mentors|3=mentors|p=mentored|d=mentored|i=mentoring
 mui|s=mui
-naturalist|s=naturalists
+naturalist|s=naturalists|j=naturalistic
 neo-keynesian|s=neo-keynesians
 own-brand|s=own-brands
 paean|s=paeans
@@ -33,14 +33,14 @@ porting|i=porting
 promontory|s=promontories
 racer|s=racers
 rice-field|s=rice-fields
-sabbat|s=sabbats
+sabbat|s=sabbats|j=sabbatical
 separatism|s=separatisms
-sequence|s=sequences|3=sequences|p=sequenced|d=sequenced|i=sequencing
+sequence|s=sequences|3=sequences|p=sequenced|d=sequenced|i=sequencing|j=sequential|n=sequencer
 snag|s=snags|3=snags|p=snagged|d=snagged|i=snagging
 soldering|i=soldering
-swell|s=swells|3=swells|p=swelled|d=swollen|i=swelling
+swell|s=swells|3=swells|p=swelled|d=swollen|i=swelling|n=swelling
 telephoning|i=telephoning
-totem|s=totems
+totem|s=totems|j=totemic
 udp|s=udps|3=udps
-verge|s=verges|3=verges|p=verged|d=verged|i=verging
+verge|s=verges|3=verges|p=verged|d=verged|i=verging|n=verger
 whippy|r=whippier

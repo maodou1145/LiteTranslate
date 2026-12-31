@@ -2,7 +2,7 @@ acknowledgement|s=acknowledgements
 all-rounder|s=all-rounders
 autoroute|s=autoroutes
 blocker|s=blockers
-blood|s=bloods|3=bloods|p=blooded|d=blooded|i=blooding
+blood|s=bloods|3=bloods|p=blooded|d=blooded|i=blooding|j=bloody,bloodless
 bloodstream|s=bloodstreams
 bypassing|i=bypassing
 call-girl|s=call-girls
@@ -35,7 +35,7 @@ rhyne|s=rhynes
 rotor|s=rotors
 sentimentalize|3=sentimentalizes|p=sentimentalized|d=sentimentalized|i=sentimentalizing
 shovelful|s=shovelfuls
-slop|s=slops|3=slops|p=slopped|d=slopped|i=slopping
+slop|s=slops|3=slops|p=slopped|d=slopped|i=slopping|j=sloppy
 spurt|s=spurts|3=spurts|p=spurted|d=spurted|i=spurting
 strikebreaker|s=strikebreakers
 tamale|s=tamales

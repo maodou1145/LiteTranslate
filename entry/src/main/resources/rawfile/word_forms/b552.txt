@@ -8,7 +8,7 @@ concretion|s=concretions
 deflating|i=deflating
 frenchwoman|s=frenchwomen
 guidon|s=guidons
-handle|s=handles|3=handles|p=handled|d=handled|i=handling
+handle|s=handles|3=handles|p=handled|d=handled|i=handling|n=handling,handler
 infinity|s=infinities
 jenner|s=jenners
 killigrew|s=killigrews

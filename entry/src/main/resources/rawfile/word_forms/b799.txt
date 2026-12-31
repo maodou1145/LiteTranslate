@@ -2,7 +2,8 @@ andiron|s=andirons
 beleaguered|d=beleaguered
 best-practice|s=best-practices
 booter|s=booters
-cataclysm|s=cataclysms
+burnout|s=burnouts
+cataclysm|s=cataclysms|j=cataclysmic
 consignee|s=consignees
 crammer|s=crammers
 dancer|s=dancers
@@ -32,7 +33,7 @@ shunned|p=shunned|d=shunned
 slip-on|s=slip-ons
 sporran|s=sporrans
 t-bar|s=t-bars
-tinker|s=tinkers|3=tinkers|p=tinkered|d=tinkered|i=tinkering
+tinker|s=tinkers|3=tinkers|p=tinkered|d=tinkered|i=tinkering|n=tinkerer
 waistcoat|s=waistcoats
 wavelength|s=wavelengths
 wawl|3=wawls|p=wawled|d=wawled|i=wawling

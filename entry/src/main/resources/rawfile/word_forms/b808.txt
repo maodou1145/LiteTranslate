@@ -1,7 +1,7 @@
-algebra|s=algebras
+algebra|s=algebras|j=algebraic
 bartel|s=bartels
 browser|s=browsers
-chauvinist|s=chauvinists
+chauvinist|s=chauvinists|j=chauvinistic
 cohabitee|s=cohabitees
 colonised|d=colonised
 day-labourer|s=day-labourers
@@ -18,7 +18,7 @@ okrug|s=okrugs
 pheasant|s=pheasants
 polypodium|s=polypodiums
 preordain|3=preordains|p=preordained|d=preordained|i=preordaining
-represent|3=represents|p=represented|d=represented|i=representing
+represent|3=represents|p=represented|d=represented|i=representing|n=representation
 reserved|p=reserved|d=reserved
 seeming|s=seemings|i=seeming
 sermonize|3=sermonizes|p=sermonized|d=sermonized|i=sermonizing

@@ -1,5 +1,5 @@
 annalist|s=annalists
-aviate|3=aviates|p=aviated|d=aviated|i=aviating
+aviate|3=aviates|p=aviated|d=aviated|i=aviating|n=aviation,aviator
 caldera|s=calderas
 calendar|s=calendars|3=calendars|p=calendared|d=calendared|i=calendaring
 clawed|p=clawed
@@ -7,7 +7,7 @@ colourist|s=colourists
 commented|p=commented|d=commented
 concocted|p=concocted|d=concocted
 conferer|s=conferers
-crud|s=cruds
+crud|s=cruds|j=cruddy
 drool|s=drools|3=drools|p=drooled|d=drooled|i=drooling
 fiord|s=fiords
 fuddy-duddy|s=fuddy-duddies
@@ -26,7 +26,7 @@ polar|s=polars
 polycation|s=polycations
 printwork|s=printworks
 prizefight|s=prizefights|i=prizefighting
-recruit|s=recruits|3=recruits|p=recruited|d=recruited|i=recruiting
+recruit|s=recruits|3=recruits|p=recruited|d=recruited|i=recruiting|n=recruitment,recruiter
 rename|3=renames|p=renamed|d=renamed|i=renaming
 royce|s=royces|3=royces
 seethe|3=seethes|p=seethed|d=seethed|i=seething

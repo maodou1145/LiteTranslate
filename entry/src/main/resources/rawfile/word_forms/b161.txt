@@ -1,9 +1,9 @@
 acetate|s=acetates
-add|3=adds|p=added|d=added|i=adding
+add|3=adds|p=added|d=added|i=adding|n=adder
 backyard|s=backyards
 bedpost|s=bedposts
 befriend|3=befriends|p=befriended|d=befriended|i=befriending
-bumble|s=bumbles|3=bumbles|p=bumbled|d=bumbled|i=bumbling
+bumble|s=bumbles|3=bumbles|p=bumbled|d=bumbled|i=bumbling|n=bumbler
 creamed|p=creamed
 decomposer|s=decomposers
 deported|p=deported|d=deported
@@ -30,7 +30,7 @@ relabel|p=relabelled|i=relabelling
 relieving|i=relieving
 ret|s=rets|3=rets|p=retted|d=retted|i=retting
 shifted|p=shifted|d=shifted
-silence|s=silences|3=silences|p=silenced|d=silenced|i=silencing
+silence|s=silences|3=silences|p=silenced|d=silenced|i=silencing|n=silencer,silencing
 trapline|s=traplines
 trickster|s=tricksters
 unknot|s=unknots|3=unknots|i=unknotting

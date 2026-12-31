@@ -5,7 +5,7 @@ containerize|3=containerizes|p=containerized|d=containerized|i=containerizing
 corresponding|i=corresponding
 defeat|s=defeats|3=defeats|p=defeated|d=defeated|i=defeating
 encounter|s=encounters|3=encounters|p=encountered|d=encountered|i=encountering
-eukaryote|s=eukaryotes
+eukaryote|s=eukaryotes|j=eukaryotic
 euphemism|s=euphemisms
 feline|s=felines
 free-thinker|s=free-thinkers
@@ -17,12 +17,12 @@ ingression|s=ingressions
 montagnard|s=montagnards
 namesake|s=namesakes
 oligosaccharide|s=oligosaccharides
-organization|s=organizations
+organization|s=organizations|j=organizational
 peccary|s=peccaries
 pinge|p=pinged|d=pinged
 plumed|d=plumed
-plunge|s=plunges|3=plunges|p=plunged|d=plunged|i=plunging
-regiment|s=regiments|3=regiments|p=regimented|d=regimented|i=regimenting
+plunge|s=plunges|3=plunges|p=plunged|d=plunged|i=plunging|n=plunger
+regiment|s=regiments|3=regiments|p=regimented|d=regimented|i=regimenting|j=regimental|n=regimental,regimentation
 richness|s=richnesses
 ritualized|d=ritualized
 romancer|s=romancers

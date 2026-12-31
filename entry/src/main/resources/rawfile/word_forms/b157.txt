@@ -11,11 +11,11 @@ cordelia|s=cordelias
 disincentive|s=disincentives
 distortion|s=distortions
 eb|s=ebs|i=ebbing
-elope|s=elopes|3=elopes|p=eloped|d=eloped|i=eloping
-emancipate|3=emancipates|p=emancipated|d=emancipated|i=emancipating
+elope|s=elopes|3=elopes|p=eloped|d=eloped|i=eloping|n=elopement
+emancipate|3=emancipates|p=emancipated|d=emancipated|i=emancipating|n=emancipation,emancipator
 flasher|s=flashers
 flayed|p=flayed|d=flayed
-gentleman|s=gentlemen
+gentleman|s=gentlemen|j=gentlemanly
 globin|s=globins
 instructor|s=instructors
 ironstone|s=ironstones
@@ -24,7 +24,7 @@ monotype|s=monotypes
 nosey-parker|s=nosey-parkers
 organometallic|s=organometallics
 overdub|s=overdubs|3=overdubs|p=overdubbed|i=overdubbing
-pan|s=pans|3=pans|p=panned|d=panned|i=panning
+pan|s=pans|3=pans|p=panned|d=panned|i=panning|j=panic
 pentagram|s=pentagrams
 peridotite|s=peridotites
 pootle|p=pootled|i=pootling

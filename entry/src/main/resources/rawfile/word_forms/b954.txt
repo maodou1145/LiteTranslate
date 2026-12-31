@@ -1,12 +1,12 @@
 artisan|s=artisans
 boa-constrictor|s=boa-constrictors
-brutalize|3=brutalizes|p=brutalized|d=brutalized|i=brutalizing
+brutalize|3=brutalizes|p=brutalized|d=brutalized|i=brutalizing|n=brutalization
 calender|s=calenders|3=calenders|p=calendered|d=calendered|i=calendering
 clearer|s=clearers
 cranberry|s=cranberries
 cuckoo|s=cuckoos|3=cuckoos|p=cuckooed|d=cuckooed|i=cuckooing
-decay|s=decays|3=decays|p=decayed|d=decayed|i=decaying
-demoralize|3=demoralizes|p=demoralized|d=demoralized|i=demoralizing
+decay|s=decays|3=decays|p=decayed|d=decayed|i=decaying|n=decaying
+demoralize|3=demoralizes|p=demoralized|d=demoralized|i=demoralizing|n=demoralization
 de-registration|s=de-registrations
 forebrain|s=forebrains
 four-in-hand|s=four-in-hands
@@ -26,7 +26,7 @@ pranny|s=prannies
 representing|i=representing
 re-regulate|i=re-regulating
 routier|s=routiers
-sensor|s=sensors
+sensor|s=sensors|j=sensory
 single-seater|s=single-seaters
 snuff|s=snuffs|3=snuffs|p=snuffed|d=snuffed|i=snuffing
 stoppered|p=stoppered

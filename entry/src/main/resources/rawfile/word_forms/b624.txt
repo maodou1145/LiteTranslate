@@ -1,9 +1,9 @@
 abdullahi|s=abdullahi
 angevin|s=angevins
-arts|s=arts
-cleric|s=clerics
+arts|s=arts|j=artsy
+cleric|s=clerics|j=clerical
 connoted|p=connoted|d=connoted
-dye|s=dyes|3=dyes|p=dyed|d=dyed|i=dyeing
+dye|s=dyes|3=dyes|p=dyed|d=dyed|i=dyeing|n=dyer
 enginer|i=enginering
 feminism|s=feminisms
 fitter|s=fitters
@@ -23,7 +23,7 @@ lithium|s=lithiums
 moorland|s=moorlands
 motivating|i=motivating
 reallocate|s=reallocates|3=reallocates|p=reallocated|d=reallocated|i=reallocating
-resign|3=resigns|p=resigned|d=resigned|i=resigning
+resign|3=resigns|p=resigned|d=resigned|i=resigning|n=resignation
 scarred|p=scarred|d=scarred
 seismograph|s=seismographs|3=seismographs
 stickleback|s=sticklebacks|i=sticklebacking

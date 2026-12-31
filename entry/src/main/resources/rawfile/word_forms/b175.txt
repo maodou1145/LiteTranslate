@@ -1,15 +1,15 @@
 adr|s=adrs
 cabochon|s=cabochons
-cavitate|d=cavitated
+cavitate|d=cavitated|n=cavitation
 coarse|i=coarsing|r=coarser|t=coarsest
 conquering|i=conquering
 criticality|s=criticalities
 cuppa|s=cuppas
 duca|s=ducas
 dyke|s=dykes|3=dykes|p=dyked|d=dyked|i=dyking
-enquire|3=enquires|p=enquired|d=enquired|i=enquiring
+enquire|3=enquires|p=enquired|d=enquired|i=enquiring|n=enquiry,enquirer
 etruscan|s=etruscans
-familiarize|3=familiarizes|p=familiarized|d=familiarized|i=familiarizing
+familiarize|3=familiarizes|p=familiarized|d=familiarized|i=familiarizing|n=familiarization
 finite|s=finites
 foolishness|s=foolishnesses
 gash|s=gashes|3=gashes|p=gashed|d=gashed|i=gashing
@@ -29,7 +29,7 @@ poring|i=poring
 pulvilli|s=pulvilli
 ramshackle|d=ramshackled
 sarny|s=sarnies
-sentiment|s=sentiments
+sentiment|s=sentiments|j=sentimental
 shifter|s=shifters
 softening|s=softenings|i=softening
 specked|d=specked
@@ -38,4 +38,4 @@ stench|s=stenches
 subway|s=subways
 venule|s=venules
 wach|3=wachs
-wisp|s=wisps|p=wisped|i=wisping
+wisp|s=wisps|p=wisped|i=wisping|j=wispy

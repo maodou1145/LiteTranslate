@@ -1,8 +1,8 @@
-allot|3=allots|p=allotted|d=allotted|i=allotting
+allot|3=allots|p=allotted|d=allotted|i=allotting|n=allotment
 arpel|s=arpels
-assert|3=asserts|p=asserted|d=asserted|i=asserting
+assert|3=asserts|p=asserted|d=asserted|i=asserting|n=assertion
 bife|s=bifes
-bleep|s=bleeps|3=bleeps|p=bleeped|d=bleeped|i=bleeping
+bleep|s=bleeps|3=bleeps|p=bleeped|d=bleeped|i=bleeping|n=bleeper
 capture|s=captures|3=captures|p=captured|d=captured|i=capturing
 carping|i=carping
 chelate|s=chelates|3=chelates|p=chelated|d=chelated|i=chelating
@@ -16,7 +16,7 @@ grid|s=grids|p=gridded
 lapidify|3=lapidifies|p=lapidified|d=lapidified|i=lapidifying
 loi|s=loi
 mainsheet|s=mainsheets
-mutate|s=mutates|3=mutates|p=mutated|d=mutated|i=mutating
+mutate|s=mutates|3=mutates|p=mutated|d=mutated|i=mutating|n=mutation
 noggin|s=noggins
 offside|s=offsides
 orchestrated|p=orchestrated|d=orchestrated
@@ -34,7 +34,7 @@ shirt-tail|s=shirt-tails
 shouter|s=shouters
 spaniel|s=spaniels
 stepson|s=stepsons
-stereotypy|s=stereotypies
+stereotypy|s=stereotypies|j=stereotypical
 tachyon|s=tachyons
 tea-tray|s=tea-trays
 tendency|s=tendencies

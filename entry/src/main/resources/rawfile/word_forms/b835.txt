@@ -8,15 +8,15 @@ bolero|s=boleros
 burgled|d=burgled
 catalyze|s=catalyzes|3=catalyzes|p=catalyzed|d=catalyzed|i=catalyzing
 communion|s=communions
-consequence|s=consequences
+consequence|s=consequences|j=consequential
 contraption|s=contraptions
 decision-problem|s=decision-problems
 epitaph|s=epitaphs
 federation|s=federations
 five-years-old|s=five-years-olds
-fizz|3=fizzes|p=fizzed|d=fizzed|i=fizzing
+fizz|3=fizzes|p=fizzed|d=fizzed|i=fizzing|j=fizzy
 fluoroquinolone|s=fluoroquinolones
-freight|s=freights|3=freights|p=freighted|d=freighted|i=freighting
+freight|s=freights|3=freights|p=freighted|d=freighted|i=freighting|n=freighter
 griot|s=griots
 hasten|3=hastens|p=hastened|d=hastened|i=hastening
 in-between|s=in-betweens
@@ -43,7 +43,7 @@ sorrel|s=sorrels
 spiking|i=spiking
 spillway|s=spillways
 stail|3=stails
-sterilize|3=sterilizes|p=sterilized|d=sterilized|i=sterilizing
+sterilize|3=sterilizes|p=sterilized|d=sterilized|i=sterilizing|n=sterilization,sterilizer
 stinging-cell|s=stinging-cells
 subgenre|s=subgenres
 subsidizing|i=subsidizing

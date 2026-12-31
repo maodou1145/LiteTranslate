@@ -15,7 +15,7 @@ copying|s=copyings|i=copying
 cornflake|s=cornflakes
 dicynodont|s=dicynodonts
 gigolo|s=gigolos
-glean|3=gleans|p=gleaned|d=gleaned|i=gleaning
+glean|3=gleans|p=gleaned|d=gleaned|i=gleaning|n=gleaner,gleaning
 halyard|s=halyards
 hama|s=hamas
 hohn|r=hohner

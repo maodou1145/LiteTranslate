@@ -13,7 +13,7 @@ corporal|s=corporals
 cottonwood|s=cottonwoods
 counterfactual|s=counterfactuals
 detent|s=detents
-devil|s=devils|3=devils|p=devilled|d=devilled|i=devilling
+devil|s=devils|3=devils|p=devilled|d=devilled|i=devilling|j=devilish|n=devilment
 diplomatist|s=diplomatists
 endotherm|s=endotherms
 evenki|s=evenkis
@@ -41,8 +41,8 @@ snake-bark|s=snake-barks
 stereo|s=stereos
 stringfellow|s=stringfellows|3=stringfellows
 taipei|s=taipei
-thomist|s=thomists
-tune|s=tunes|3=tunes|p=tuned|d=tuned|i=tuning
+thomist|s=thomists|j=thomistic
+tune|s=tunes|3=tunes|p=tuned|d=tuned|i=tuning|j=tuneful,tuneless|n=tuning,tuner
 t-unit|s=t-units
 unsatisfying|i=unsatisfying
 upheaval|s=upheavals

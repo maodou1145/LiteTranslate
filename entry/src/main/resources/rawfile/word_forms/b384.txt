@@ -31,11 +31,11 @@ insolvent|s=insolvents
 intellect|s=intellects
 meow|s=meows|3=meows|p=meowed|d=meowed|i=meowing
 mopping|i=mopping
-pentagon|s=pentagons
+pentagon|s=pentagons|j=pentagonal
 poind|d=poinded|i=poinding
 reeky|s=reekies
 repealer|s=repealers
-snot|s=snots
+snot|s=snots|j=snotty
 sprawled|p=sprawled|d=sprawled
 tittering|i=tittering
 tree-root|s=tree-roots

@@ -25,7 +25,7 @@ mimic|s=mimics|3=mimics|p=mimicked|d=mimicked|i=mimicking
 papered|p=papered
 practise|s=practises|3=practises|p=practised|d=practised|i=practising
 ragworm|s=ragworms
-rebound|s=rebounds|3=rebounds|p=rebounded|d=rebounded|i=rebounding
+rebound|s=rebounds|3=rebounds|p=rebounded|d=rebounded|i=rebounding|n=rebounding
 rigging|i=rigging
 seamer|s=seamers
 socialising|i=socialising

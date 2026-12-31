@@ -7,7 +7,7 @@ breakout|s=breakouts
 bulling|i=bulling
 cringing|i=cringing
 dedicated|p=dedicated|d=dedicated
-democratize|3=democratizes|p=democratized|d=democratized|i=democratizing
+democratize|3=democratizes|p=democratized|d=democratized|i=democratizing|n=democratization,democratizer
 fabian|s=fabians
 gbyte|s=gbytes
 gethsemane|s=gethsemanes
@@ -24,11 +24,11 @@ receiver|s=receivers
 renounce|3=renounces|p=renounced|d=renounced|i=renouncing
 rpm|s=rpms
 screw-up|s=screw-ups
-shrimp|s=shrimps|3=shrimps|p=shrimped|d=shrimped|i=shrimping
+shrimp|s=shrimps|3=shrimps|p=shrimped|d=shrimped|i=shrimping|n=shrimper
 sloe|s=sloes
 sozzled|p=sozzled
 steamed|p=steamed|d=steamed
-supercharge|3=supercharges|p=supercharged|d=supercharged|i=supercharging
+supercharge|3=supercharges|p=supercharged|d=supercharged|i=supercharging|n=supercharger
 tailcoat|s=tailcoats|p=tailcoated
 topoi|s=topoi
 trade-name|s=trade-names

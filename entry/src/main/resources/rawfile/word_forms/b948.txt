@@ -1,6 +1,6 @@
 apostolate|s=apostolates
 autobahn|s=autobahns
-bear|s=bears|3=bears|p=bore|d=born|i=bearing
+bear|s=bears|3=bears|p=bore|d=born|i=bearing|j=bearish|n=bearing,bearer
 bible|s=bibles
 bourgeoise|s=bourgeoises|p=bourgeoised
 candied|p=candied
@@ -12,7 +12,7 @@ enlister|s=enlisters
 everson|s=eversons
 exceed|3=exceeds|p=exceeded|d=exceeded|i=exceeding
 exertion|s=exertions
-export|s=exports|3=exports|p=exported|d=exported|i=exporting
+export|s=exports|3=exports|p=exported|d=exported|i=exporting|n=exporter,exporting
 fang|s=fangs
 fellow-student|s=fellow-students
 fertilized|p=fertilized|d=fertilized
@@ -37,7 +37,7 @@ peseta|s=pesetas
 quarter-staff|s=quarter-staffs
 quira|i=quiraing
 sequestrated|p=sequestrated
-shut|3=shuts|p=shut|d=shut|i=shutting
+shut|3=shuts|p=shut|d=shut|i=shutting|n=shutter
 speleologist|s=speleologists
 subdue|3=subdues|p=subdued|d=subdued|i=subduing
 telo|s=telos

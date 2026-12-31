@@ -11,12 +11,12 @@ diaper|s=diapers|p=diapered
 dishearten|3=disheartens|p=disheartened|d=disheartened|i=disheartening
 double-act|s=double-acts
 farmland|s=farmlands
-fetishist|s=fetishists
+fetishist|s=fetishists|j=fetishistic
 filibuster|s=filibusters|3=filibusters|p=filibustered|d=filibustered|i=filibustering
 foist|s=foists|3=foists|p=foisted|d=foisted|i=foisting
 guatemalan|s=guatemalans
 gyve|s=gyves
-hack|s=hacks|3=hacks|p=hacked|d=hacked|i=hacking
+hack|s=hacks|3=hacks|p=hacked|d=hacked|i=hacking|n=hacker
 heathen|s=heathens
 hiss|s=hisses|3=hisses|p=hissed|d=hissed|i=hissing
 interdigitate|s=interdigitates|i=interdigitating
@@ -39,4 +39,4 @@ selectin|s=selectins
 sprawling|i=sprawling
 subplot|s=subplots
 turquoise|s=turquoises
-zip|s=zips|3=zips|p=zipped|d=zipped|i=zipping
+zip|s=zips|3=zips|p=zipped|d=zipped|i=zipping|j=zippy|n=zipper

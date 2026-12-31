@@ -7,7 +7,7 @@ debugger|s=debuggers
 dfc|s=dfcs
 disqualification|s=disqualifications
 ethnographer|s=ethnographers
-forme|s=formes
+forme|s=formes|j=formal,formic
 galvanized|d=galvanized
 gob-stopper|s=gob-stoppers
 inter-company|s=inter-companies
@@ -19,12 +19,12 @@ malcontent|s=malcontents
 newspaperman|s=newspapermen
 opaque|s=opaques|p=opaqued
 oxide|s=oxides
-pick|s=picks|3=picks|p=picked|d=picked|i=picking
+pick|s=picks|3=picks|p=picked|d=picked|i=picking|j=picky|n=picker,picking
 picking|s=pickings|i=picking
-pluck|s=plucks|3=plucks|p=plucked|d=plucked|i=plucking
+pluck|s=plucks|3=plucks|p=plucked|d=plucked|i=plucking|j=plucky|n=plucking
 plucking|s=pluckings|i=plucking
 proline|s=prolines
-rap|s=raps|3=raps|p=rapped|d=rapped|i=rapping
+rap|s=raps|3=raps|p=rapped|d=rapped|i=rapping|n=rapper,raper
 raping|i=raping
 seconder|s=seconders
 self-consciousness|s=self-consciousnesses

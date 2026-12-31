@@ -23,7 +23,7 @@ lymphokine|s=lymphokines|3=lymphokines
 mandolin|s=mandolins
 multiprocessing|i=multiprocessing
 obviate|3=obviates|p=obviated|d=obviated|i=obviating
-offend|3=offends|p=offended|d=offended|i=offending
+offend|3=offends|p=offended|d=offended|i=offending|n=offender
 ordinate|s=ordinates|p=ordinated|i=ordinating
 pea|s=peas
 phosphatase|s=phosphatases
@@ -35,8 +35,8 @@ squarial|s=squarials
 staggered|p=staggered|d=staggered
 stocking|s=stockings|i=stocking
 superconductor|s=superconductors
-technology|s=technologies
+technology|s=technologies|j=technological,technologic
 thicket|s=thickets
-titan|s=titans
+titan|s=titans|j=titanic
 titled|d=titled
 turbo-alternator|s=turbo-alternators

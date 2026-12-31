@@ -15,9 +15,9 @@ extreme|s=extremes|t=extremest
 gase|s=gases|i=gasing
 gospel|s=gospels
 hapc|s=hapcs
-impregnate|3=impregnates|p=impregnated|d=impregnated|i=impregnating
+impregnate|3=impregnates|p=impregnated|d=impregnated|i=impregnating|n=impregnation
 incognito|s=incognitos
-indent|s=indents|3=indents|p=indented|d=indented|i=indenting
+indent|s=indents|3=indents|p=indented|d=indented|i=indenting|n=indentation,indenture
 lab-coat|s=lab-coats
 maculate|3=maculates|p=maculated|d=maculated|i=maculating
 malthusian|s=malthusians
@@ -26,13 +26,13 @@ objectified|p=objectified
 pewterer|s=pewterers
 pop-up|s=pop-ups
 pull-back|s=pull-backs
-reflex|s=reflexes
+reflex|s=reflexes|j=reflexive
 resolution|s=resolutions
 retentionist|s=retentionists
 sha|s=shas
 sheikhdom|s=sheikhdoms
 sparge|3=sparges|p=sparged|d=sparged|i=sparging
-talk|s=talks|3=talks|p=talked|d=talked|i=talking
+talk|s=talks|3=talks|p=talked|d=talked|i=talking|j=talky|n=talking,talker
 tarry|3=tarries|p=tarried|d=tarried|i=tarrying
 transfusion|s=transfusions
 vice-chancellor|s=vice-chancellors

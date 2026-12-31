@@ -1,13 +1,13 @@
 aerating|i=aerating
 amoeba|s=amoebae
-appoint|3=appoints|p=appointed|d=appointed|i=appointing
+appoint|3=appoints|p=appointed|d=appointed|i=appointing|n=appointment
 apse|s=apses
 asshole|s=assholes
 bandstand|s=bandstands
 belly-land|d=belly-landed
 bombed|p=bombed|d=bombed
 boogie|3=boogies|p=boogied|d=boogied|i=boogieing
-celebrator|s=celebrators
+celebrator|s=celebrators|j=celebratory
 chain|s=chains|3=chains|p=chained|d=chained|i=chaining
 chamfered|d=chamfered
 cicada|s=cicadas
@@ -20,10 +20,10 @@ cyclostyle|3=cyclostyles|p=cyclostyled|d=cyclostyled|i=cyclostyling
 dioptre|s=dioptres
 dirty-trick|s=dirty-tricks
 falangist|s=falangists
-florist|s=florists
+florist|s=florists|j=floristic
 foray|s=forays|3=forays|p=forayed|d=forayed|i=foraying
 fulmar|s=fulmars
-gender|s=genders|p=gendered|d=gendered
+gender|s=genders|p=gendered|d=gendered|j=genderless|n=gendering
 grinder|s=grinders
 hopeful|s=hopefuls
 incubator|s=incubators
@@ -32,7 +32,7 @@ kennel|s=kennels|3=kennels|p=kennelled|d=kennelled|i=kennelling
 marimba|s=marimbas
 matter|s=matters|3=matters|p=mattered|d=mattered
 mover|s=movers
-nob|s=nobs
+nob|s=nobs|j=nobby
 osteospermum|s=osteospermums
 outfox|3=outfoxes|p=outfoxed|d=outfoxed|i=outfoxing
 que|s=ques|i=quing

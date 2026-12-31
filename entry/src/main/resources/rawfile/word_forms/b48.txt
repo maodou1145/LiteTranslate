@@ -1,7 +1,7 @@
 airbrush|s=airbrushes|3=airbrushes|p=airbrushed|d=airbrushed|i=airbrushing
 armrest|s=armrests
-ascertain|3=ascertains|p=ascertained|d=ascertained|i=ascertaining
-beer|s=beers
+ascertain|3=ascertains|p=ascertained|d=ascertained|i=ascertaining|n=ascertainment
+beer|s=beers|j=beery
 bewail|3=bewails|p=bewailed|d=bewailed|i=bewailing
 binoculars|s=binoculars
 buckled|p=buckled|d=buckled
@@ -15,9 +15,9 @@ didgeridoo|s=didgeridoos
 dissected|p=dissected|d=dissected
 distiller|s=distillers
 dogmatize|3=dogmatizes|p=dogmatized|d=dogmatized|i=dogmatizing
-dynasty|s=dynasties
+dynasty|s=dynasties|j=dynastic
 electrophorese|p=electrophoresed|d=electrophoresed
-equip|3=equips|p=equipped|d=equipped|i=equipping
+equip|3=equips|p=equipped|d=equipped|i=equipping|n=equipment
 fibber|s=fibbers
 flirtation|s=flirtations
 garryowen|s=garryowens
@@ -27,9 +27,9 @@ headmistress|s=headmistresses
 heinkel|s=heinkels
 home-base|s=home-bases
 incursion|s=incursions
-irrupt|3=irrupts|p=irrupted|d=irrupted|i=irrupting
+irrupt|3=irrupts|p=irrupted|d=irrupted|i=irrupting|n=irruption
 keyway|s=keyways
-labor|s=labors|3=labors|p=labored|d=labored|i=laboring
+labor|s=labors|3=labors|p=labored|d=labored|i=laboring|n=laborer
 non-sentence|s=non-sentences
 pathname|s=pathnames
 pathologist|s=pathologists

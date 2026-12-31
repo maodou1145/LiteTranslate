@@ -6,7 +6,7 @@ brain-cell|s=brain-cells
 canvas|s=canvases|3=canvases|p=canvassed|d=canvassed|i=canvassing
 casanova|s=casanovas
 complexion|s=complexions
-contrive|3=contrives|p=contrived|d=contrived|i=contriving
+contrive|3=contrives|p=contrived|d=contrived|i=contriving|n=contrivance
 credited|p=credited|d=credited
 curfew|s=curfews
 day-bug|s=day-bugs
@@ -15,7 +15,7 @@ ere|s=eres
 furnace|s=furnaces
 goings-on|s=goings-on
 haut|3=hauts
-involute|s=involutes|p=involuted|d=involuted
+involute|s=involutes|p=involuted|d=involuted|n=involution
 lignify|3=lignifies|p=lignified|d=lignified|i=lignifying
 messiah|s=messiahs
 opening|s=openings|i=opening

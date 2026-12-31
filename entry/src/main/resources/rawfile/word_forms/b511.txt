@@ -1,5 +1,5 @@
 angler|s=anglers
-ball|s=balls|3=balls|p=balled|d=balled|i=balling
+ball|s=balls|3=balls|p=balled|d=balled|i=balling|j=bally
 bogy|s=bogies|i=bogying
 callisthenic|s=callisthenics
 canadien|s=canadiens
@@ -7,7 +7,7 @@ catering|i=catering
 children|s=childrens
 cso|s=csos
 dimerize|i=dimerizing
-disturb|3=disturbs|p=disturbed|d=disturbed|i=disturbing
+disturb|3=disturbs|p=disturbed|d=disturbed|i=disturbing|n=disturbance,disturber
 dropout|s=dropouts
 exoner|s=exoners
 foreclosure|s=foreclosures
@@ -46,5 +46,5 @@ street-market|s=street-markets
 stricture|s=strictures|p=strictured|i=stricturing
 tallboy|s=tallboys
 thermoset|s=thermosets
-titrate|3=titrates|p=titrated|d=titrated|i=titrating
+titrate|3=titrates|p=titrated|d=titrated|i=titrating|n=titration
 wuther|i=wuthering

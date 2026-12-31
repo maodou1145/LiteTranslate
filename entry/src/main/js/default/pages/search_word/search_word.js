@@ -673,7 +673,7 @@ export default {
             if (!that._alive()) { return; }
             var arr = [baseItem];
             if (forms && forms.length > 0) {
-                for (var i = 0; i < forms.length && arr.length < 9; i++) {
+                for (var i = 0; i < forms.length && arr.length < 13; i++) {
                     var f = forms[i];
                     if (!f || !f.w) { continue; }
                     arr.push({ words: f.w, sub: f.label || '' });

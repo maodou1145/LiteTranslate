@@ -8,16 +8,16 @@ data-collection|s=data-collections
 discolouring|s=discolourings|i=discolouring
 duddy|s=duddies
 entrapping|s=entrappings
-equivocate|s=equivocates|3=equivocates|p=equivocated|d=equivocated|i=equivocating
+equivocate|s=equivocates|3=equivocates|p=equivocated|d=equivocated|i=equivocating|n=equivocation
 estopped|p=estopped
 fogged|p=fogged
 galling|i=galling
 handwritten|d=handwritten
-harmonise|3=harmonises|p=harmonised|d=harmonised|i=harmonising
+harmonise|3=harmonises|p=harmonised|d=harmonised|i=harmonising|n=harmonisation
 hurtle|s=hurtles|3=hurtles|p=hurtled|d=hurtled|i=hurtling
 informed|p=informed|d=informed
 intercalator|s=intercalators
-interject|3=interjects|p=interjected|d=interjected|i=interjecting
+interject|3=interjects|p=interjected|d=interjected|i=interjecting|n=interjection
 kissogram|s=kissograms|d=kissogrammed
 koko|s=kokos
 merchant|s=merchants|i=merchanting
@@ -35,5 +35,5 @@ undernourish|3=undernourishes|p=undernourished|d=undernourished|i=undernourishin
 upgraded|p=upgraded|d=upgraded
 vitalize|3=vitalizes|p=vitalized|d=vitalized|i=vitalizing
 wilting|i=wilting
-winkle|s=winkles|3=winkles|p=winkled|d=winkled|i=winkling
+winkle|s=winkles|3=winkles|p=winkled|d=winkled|i=winkling|n=winkler
 womanist|s=womanists

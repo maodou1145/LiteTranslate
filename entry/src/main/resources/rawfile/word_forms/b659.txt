@@ -1,4 +1,4 @@
-adhere|3=adheres|p=adhered|d=adhered|i=adhering
+adhere|3=adheres|p=adhered|d=adhered|i=adhering|n=adherence
 baptized|p=baptized|d=baptized
 blueprint|s=blueprints|3=blueprints|p=blueprinted|d=blueprinted|i=blueprinting
 capacitate|3=capacitates|p=capacitated|d=capacitated|i=capacitating
@@ -6,8 +6,8 @@ closeup|s=closeups
 collage|s=collages|p=collaged|d=collaged
 dissertation|s=dissertations
 elite|s=elites
-explore|3=explores|p=explored|d=explored|i=exploring
-generalise|3=generalises|p=generalised|d=generalised|i=generalising
+explore|3=explores|p=explored|d=explored|i=exploring|n=exploration,explorer
+generalise|3=generalises|p=generalised|d=generalised|i=generalising|n=generalisation
 great-grandson|s=great-grandsons
 grove|s=groves
 hal|s=hals
@@ -15,7 +15,7 @@ hand-rear|p=hand-reared|d=hand-reared
 imagining|s=imaginings|i=imagining
 jen|s=jens|r=jenner
 labeled|p=labeled
-lip|s=lips|d=lipped
+lip|s=lips|d=lipped|j=lipless,lippy
 liquidiser|s=liquidisers
 luxembourger|s=luxembourgers
 malpractice|s=malpractices
@@ -24,12 +24,12 @@ massed|p=massed|d=massed
 microinjection|s=microinjections
 microsleep|s=microsleeps
 nanobot|s=nanobots
-paste|s=pastes|3=pastes|p=pasted|d=pasted|i=pasting
+paste|s=pastes|3=pastes|p=pasted|d=pasted|i=pasting|n=pastor,pasture
 prefect|s=prefects
-recalculate|3=recalculates|p=recalculated|d=recalculated|i=recalculating
-recycle|3=recycles|p=recycled|d=recycled|i=recycling
+recalculate|3=recalculates|p=recalculated|d=recalculated|i=recalculating|n=recalculation
+recycle|3=recycles|p=recycled|d=recycled|i=recycling|n=recycling
 shiftwork|i=shiftworking
-sink|s=sinks|3=sinks|p=sank|d=sunk|i=sinking
+sink|s=sinks|3=sinks|p=sank|d=sunk|i=sinking|n=sinking,sinker
 skidoo|3=skidoos
 ssat|s=ssats
 stunned|p=stunned|d=stunned

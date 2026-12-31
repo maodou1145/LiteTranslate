@@ -3,7 +3,7 @@ analgesic|s=analgesics
 automation|s=automations
 avanti|s=avanti
 booming|i=booming
-bulge|s=bulges|3=bulges|p=bulged|d=bulged|i=bulging
+bulge|s=bulges|3=bulges|p=bulged|d=bulged|i=bulging|n=bulger
 circ|s=circs
 clitoridectomy|s=clitoridectomies
 corinthian|s=corinthians
@@ -22,8 +22,8 @@ motor-vehicle|s=motor-vehicles
 notched|p=notched|d=notched
 oink|s=oinks|3=oinks|p=oinked|d=oinked|i=oinking
 olympian|s=olympians
-orang|s=orangs|3=orangs
-orgasm|s=orgasms|3=orgasms|p=orgasmed
+orang|s=orangs|3=orangs|j=orangish
+orgasm|s=orgasms|3=orgasms|p=orgasmed|j=orgasmic
 pel|s=pels
 pump-prime|s=pump-primes
 regalia|s=regalia
@@ -35,7 +35,7 @@ sultan|s=sultans
 sunny|s=sunnies|r=sunnier|t=sunniest
 theropod|s=theropods
 ventriloquist|s=ventriloquists
-water|s=waters|3=waters|p=watered|d=watered|i=watering
+water|s=waters|3=waters|p=watered|d=watered|i=watering|j=watery,waterless|n=watering
 water-table|s=water-tables
 weighted|p=weighted|d=weighted
 whorled|p=whorled

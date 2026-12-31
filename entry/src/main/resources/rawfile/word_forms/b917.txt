@@ -14,7 +14,7 @@ frying|i=frying
 geri|s=geri
 goer|s=goers|i=goering
 haemocyte|s=haemocytes
-homeopath|s=homeopaths
+homeopath|s=homeopaths|j=homeopathic
 indwelling|i=indwelling
 koy|s=koies
 loafer|s=loafers
@@ -31,8 +31,8 @@ scrutinise|s=scrutinises|3=scrutinises|p=scrutinised|d=scrutinised|i=scrutinisin
 sisson|s=sissons
 solecism|s=solecisms
 speedster|s=speedsters
-tab|s=tabs|p=tabbed|d=tabbed|i=tabbing
-tack|s=tacks|3=tacks|p=tacked|d=tacked|i=tacking
+tab|s=tabs|p=tabbed|d=tabbed|i=tabbing|j=tabby
+tack|s=tacks|3=tacks|p=tacked|d=tacked|i=tacking|j=tacky
 tapping|s=tappings|i=tapping
 treasured|d=treasured
 upperpart|s=upperparts|3=upperparts

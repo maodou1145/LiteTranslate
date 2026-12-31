@@ -9,7 +9,7 @@ caucus|3=caucuses|p=caucused|d=caucused|i=caucusing
 condensate|s=condensates
 debenture-holder|s=debenture-holders
 depositary|s=depositaries
-desire|s=desires|3=desires|p=desired|d=desired|i=desiring
+desire|s=desires|3=desires|p=desired|d=desired|i=desiring|j=desirous
 eating-disorder|s=eating-disorders
 fae|s=fae
 firebombing|s=firebombings|i=firebombing
@@ -28,7 +28,7 @@ low-tide|s=low-tides
 mol|s=mols
 raggy|s=raggies
 recommence|3=recommences|p=recommenced|d=recommenced|i=recommencing
-scribe|s=scribes|3=scribes|p=scribed|d=scribed|i=scribing
+scribe|s=scribes|3=scribes|p=scribed|d=scribed|i=scribing|j=scribal
 sculpted|p=sculpted|d=sculpted
 sighter|s=sighters
 subscale|s=subscales
@@ -38,7 +38,7 @@ ticker|s=tickers
 tinsmith|s=tinsmiths
 verbascum|s=verbascums
 war-crime|s=war-crimes
-withdraw|3=withdraws|p=withdrew|d=withdrawn|i=withdrawing
+withdraw|3=withdraws|p=withdrew|d=withdrawn|i=withdrawing|n=withdrawal
 woodchopper|s=woodchoppers
-word|s=words|3=words|p=worded|d=worded|i=wording
+word|s=words|3=words|p=worded|d=worded|i=wording|j=wordless,wordy|n=wording
 yc|s=ycs

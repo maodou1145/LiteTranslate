@@ -9,7 +9,7 @@ definite|s=definites
 denouement|s=denouements
 derrick|s=derricks
 farmyard|s=farmyards
-flight|s=flights|3=flights|p=flighted|d=flighted|i=flighting
+flight|s=flights|3=flights|p=flighted|d=flighted|i=flighting|j=flighty,flightless
 f-word|s=f-words
 genii|s=genii
 glutamine|s=glutamines

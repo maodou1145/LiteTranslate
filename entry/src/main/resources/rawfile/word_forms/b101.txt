@@ -1,6 +1,6 @@
 abrash|s=abrashes|3=abrashes
 adored|p=adored|d=adored
-altercate|3=altercates|p=altercated|d=altercated|i=altercating
+altercate|3=altercates|p=altercated|d=altercated|i=altercating|n=altercation
 applaud|3=applauds|p=applauded|d=applauded|i=applauding
 awarding|i=awarding
 candy|s=candies|3=candies|p=candied|d=candied|i=candying
@@ -17,7 +17,7 @@ craniate|s=craniates
 deduction|s=deductions
 developing|i=developing
 diaspora|s=diasporas
-diffract|3=diffracts|p=diffracted|d=diffracted|i=diffracting
+diffract|3=diffracts|p=diffracted|d=diffracted|i=diffracting|n=diffraction
 direction-finder|s=direction-finders
 engorged|p=engorged|d=engorged
 gambling|i=gambling
@@ -35,10 +35,10 @@ psychoanalysed|d=psychoanalysed
 rickets|s=rickets
 scrivener|s=scriveners
 scull|3=sculls|p=sculled|d=sculled|i=sculling
-sew|3=sews|p=sewed|d=sewn|i=sewing
+sew|3=sews|p=sewed|d=sewn|i=sewing|n=sewer,sewing
 shared|p=shared|d=shared
 stoddard|s=stoddards
-stone|s=stones|3=stones|p=stoned|d=stoned|i=stoning
+stone|s=stones|3=stones|p=stoned|d=stoned|i=stoning|n=stoner,stoning
 strong-arm|s=strong-arms|3=strong-arms|p=strong-armed|d=strong-armed|i=strong-arming
 supposed|p=supposed|d=supposed
 suppository|s=suppositories

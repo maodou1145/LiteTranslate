@@ -7,14 +7,14 @@ belgian|s=belgians
 canary|s=canaries
 carbamate|s=carbamates
 commuter|s=commuters
-conjugate|s=conjugates|3=conjugates|p=conjugated|d=conjugated|i=conjugating
+conjugate|s=conjugates|3=conjugates|p=conjugated|d=conjugated|i=conjugating|n=conjugation
 conman|s=conmen
 deckhand|s=deckhands
 degreaser|s=degreasers
 descry|s=descries|3=descries|p=descried|d=descried|i=descrying
 disgorger|s=disgorgers
-dowd|i=dowding
-drink|s=drinks|3=drinks|p=drank|d=drunk|i=drinking
+dowd|i=dowding|j=dowdy
+drink|s=drinks|3=drinks|p=drank|d=drunk|i=drinking|n=drinking,drinker
 ebonize|3=ebonizes|p=ebonized|d=ebonized|i=ebonizing
 goshawk|s=goshawks
 hairbrush|s=hairbrushes

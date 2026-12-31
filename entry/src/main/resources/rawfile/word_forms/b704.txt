@@ -1,4 +1,4 @@
-accord|s=accords|3=accords|p=accorded|d=accorded|i=according
+accord|s=accords|3=accords|p=accorded|d=accorded|i=according|n=accordance,accordion
 algae|s=algaes
 alpinist|s=alpinists
 buzzer|s=buzzers
@@ -8,7 +8,7 @@ cassidy|s=cassidys
 cavalli|s=cavalli
 chain-store|s=chain-stores
 cog-wheel|s=cog-wheels
-confirm|3=confirms|p=confirmed|d=confirmed|i=confirming
+confirm|3=confirms|p=confirmed|d=confirmed|i=confirming|n=confirmation
 della|s=dellas
 drink-driver|s=drink-drivers
 embezzled|p=embezzled
@@ -22,12 +22,12 @@ lopsided|p=lopsided|d=lopsided
 minnelli|s=minnelli
 noter|s=noters
 overcapitalize|3=overcapitalizes|p=overcapitalized|d=overcapitalized|i=overcapitalizing
-overindulge|3=overindulges|p=overindulged|d=overindulged|i=overindulging
+overindulge|3=overindulges|p=overindulged|d=overindulged|i=overindulging|n=overindulgence
 quinolone|s=quinolones|3=quinolones
 retreatant|s=retreatants
 rooky|s=rookies|3=rookies
 scathe|p=scathed
-scribble|s=scribbles|3=scribbles|p=scribbled|d=scribbled|i=scribbling
+scribble|s=scribbles|3=scribbles|p=scribbled|d=scribbled|i=scribbling|n=scribbler
 simulated|p=simulated|d=simulated
 skidmark|s=skidmarks
 skillet|s=skillets
@@ -39,7 +39,7 @@ strip-search|3=strip-searches|p=strip-searched|i=strip-searching
 stultify|3=stultifies|p=stultified|d=stultified|i=stultifying
 tenor|s=tenors
 terrorize|3=terrorizes|p=terrorized|d=terrorized|i=terrorizing
-theorize|3=theorizes|p=theorized|d=theorized|i=theorizing
+theorize|3=theorizes|p=theorized|d=theorized|i=theorizing|n=theorization
 time-capsule|s=time-capsules
 timeframe|s=timeframes
 tom-tom|s=tom-toms

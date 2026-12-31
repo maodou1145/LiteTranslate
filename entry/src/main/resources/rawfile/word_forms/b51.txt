@@ -2,13 +2,13 @@ achieved|p=achieved|d=achieved
 beget|s=begets|3=begets|p=begot|d=begotten|i=begetting
 behaviour-pattern|s=behaviour-patterns
 calque|s=calques|d=calqued
-clinch|s=clinches|3=clinches|p=clinched|d=clinched|i=clinching
+clinch|s=clinches|3=clinches|p=clinched|d=clinched|i=clinching|n=clincher
 crutch|s=crutches
 degenerating|i=degenerating
 deracialize|d=deracialized
 detainee|s=detainees
 dozing|i=dozing
-exonerate|3=exonerates|p=exonerated|d=exonerated|i=exonerating
+exonerate|3=exonerates|p=exonerated|d=exonerated|i=exonerating|n=exoneration
 factoring|i=factoring
 feather-brain|s=feather-brains
 flockmaster|s=flockmasters
@@ -21,7 +21,7 @@ intensity|s=intensities
 licenced|p=licenced
 lilliputian|s=lilliputians
 livery|s=liveries|p=liveried|d=liveried
-marsh|s=marshes
+marsh|s=marshes|j=marshy
 midland|s=midlands
 moaning|s=moanings|i=moaning
 overuse|3=overuses|p=overused|d=overused|i=overusing
@@ -30,8 +30,8 @@ periodicity|s=periodicities
 polio|s=polios
 pricking|s=prickings|i=pricking
 referendum|s=referendums
-refute|s=refutes|3=refutes|p=refuted|d=refuted|i=refuting
-reverberate|s=reverberates|3=reverberates|p=reverberated|d=reverberated|i=reverberating
+refute|s=refutes|3=refutes|p=refuted|d=refuted|i=refuting|n=refutation
+reverberate|s=reverberates|3=reverberates|p=reverberated|d=reverberated|i=reverberating|n=reverberation
 stealing|i=stealing
 suppurate|3=suppurates|p=suppurated|d=suppurated|i=suppurating
 thickener|s=thickeners

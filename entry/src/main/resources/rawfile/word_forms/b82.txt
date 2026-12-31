@@ -8,11 +8,11 @@ compartment|s=compartments|p=compartmented|d=compartmented
 contamination|s=contaminations
 cruelty|s=cruelties
 cruising|i=cruising
-curate|s=curates|p=curated|d=curated|i=curating
+curate|s=curates|p=curated|d=curated|i=curating|j=curative
 dimmer|s=dimmers
 hardback|s=hardbacks|p=hardbacked|d=hardbacked
 hassle|s=hassles|3=hassles|p=hassled|d=hassled|i=hassling
-hibernate|s=hibernates|3=hibernates|p=hibernated|d=hibernated|i=hibernating
+hibernate|s=hibernates|3=hibernates|p=hibernated|d=hibernated|i=hibernating|n=hibernation
 hoy|s=hoys|p=hoyed
 huaca|s=huacas
 incunabula|s=incunabula
@@ -25,7 +25,7 @@ logjam|s=logjams
 loosening|i=loosening
 mayan|s=mayans
 milk-yield|s=milk-yields
-mind|s=minds|3=minds|p=minded|d=minded|i=minding
+mind|s=minds|3=minds|p=minded|d=minded|i=minding|j=mindful,mindless|n=minder
 minuet|s=minuets
 oval|s=ovals
 pacesetter|s=pacesetters|3=pacesetters

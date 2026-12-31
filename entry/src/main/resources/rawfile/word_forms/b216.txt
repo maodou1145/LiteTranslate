@@ -1,7 +1,7 @@
-abyss|s=abysses
-apportion|3=apportions|p=apportioned|d=apportioned|i=apportioning
-appreciate|3=appreciates|p=appreciated|d=appreciated|i=appreciating
-blubber|3=blubbers|p=blubbered|d=blubbered|i=blubbering
+abyss|s=abysses|j=abyssal
+apportion|3=apportions|p=apportioned|d=apportioned|i=apportioning|n=apportionment
+appreciate|3=appreciates|p=appreciated|d=appreciated|i=appreciating|n=appreciation,appreciator
+blubber|3=blubbers|p=blubbered|d=blubbered|i=blubbering|j=blubbery
 bonking|i=bonking
 boomer|s=boomers
 broadcloth|s=broadcloths
@@ -23,8 +23,8 @@ inspirer|s=inspirers
 millennium|s=millenniums
 netto|s=nettos
 randomise|d=randomised
-sin|s=sins|3=sins|p=sinned|d=sinned|i=sinning
-sociolinguist|s=sociolinguists
+sin|s=sins|3=sins|p=sinned|d=sinned|i=sinning|j=sinful,sinless|n=sinner
+sociolinguist|s=sociolinguists|j=sociolinguistic
 sponger|s=spongers
 thirtysomething|s=thirtysomethings|i=thirtysomething
 twyn|i=twyning

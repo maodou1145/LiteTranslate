@@ -6,7 +6,7 @@ bldg|s=bldgs
 burdened|d=burdened
 chambermaid|s=chambermaids|i=chambermaiding
 clae|s=claes
-clear|3=clears|p=cleared|d=cleared|i=clearing|r=clearer|t=clearest
+clear|3=clears|p=cleared|d=cleared|i=clearing|r=clearer|t=clearest|n=clearance,clearing
 cockle|s=cockles|3=cockles|p=cockled|d=cockled|i=cockling
 corry|s=corries
 devaluing|s=devaluings|i=devaluing
@@ -25,7 +25,7 @@ mothers-in-law|s=mothers-in-law
 pol|s=pols
 punched|p=punched|d=punched
 roller-skating|i=roller-skating
-sepulchre|s=sepulchres
+sepulchre|s=sepulchres|j=sepulchral
 sketchy|r=sketchier|t=sketchiest
 sprog|s=sprogs
 straining|i=straining

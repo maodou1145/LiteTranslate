@@ -1,10 +1,10 @@
 affair|s=affairs
 bedraggle|3=bedraggles|p=bedraggled|d=bedraggled|i=bedraggling
-carpe|s=carpes
+carpe|s=carpes|j=carpal
 carper|s=carpers
 coronae|s=coronae
 diaphragm|s=diaphragms
-distaste|s=distastes
+distaste|s=distastes|j=distasteful
 doubter|s=doubters
 fetish|s=fetishes
 fo|s=fos|t=foest
@@ -12,7 +12,7 @@ heye|s=heyes
 intermarry|3=intermarries|p=intermarried|d=intermarried|i=intermarrying
 intermesh|s=intermeshes|3=intermeshes|p=intermeshed|d=intermeshed|i=intermeshing
 joint-venture|s=joint-ventures
-lull|s=lulls|3=lulls|p=lulled|d=lulled|i=lulling
+lull|s=lulls|3=lulls|p=lulled|d=lulled|i=lulling|n=lully
 meteorologist|s=meteorologists
 mindfuck|i=mindfucking
 moralization|s=moralizations
@@ -25,4 +25,4 @@ slugger|s=sluggers
 synapomorphy|s=synapomorphies
 tami|s=tami
 throw-off|s=throw-offs
-update|s=updates|3=updates|p=updated|d=updated|i=updating
+update|s=updates|3=updates|p=updated|d=updated|i=updating|n=updating

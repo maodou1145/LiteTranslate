@@ -15,7 +15,7 @@ cyclopaedia|s=cyclopaedias
 disembody|s=disembodies|3=disembodies|p=disembodied|d=disembodied|i=disembodying
 elegance|s=elegances
 enlivened|p=enlivened
-expense|s=expenses
+expense|s=expenses|j=expensive
 fascism|s=fascisms
 flora|s=floras
 gosub|s=gosubs
@@ -40,8 +40,8 @@ ring-handle|s=ring-handles
 soured|p=soured
 superstructure|s=superstructures
 tailwind|d=tailwinded
-tautology|s=tautologies
+tautology|s=tautologies|j=tautological,tautologous
 tenpin|s=tenpins
 thriller|s=thrillers
-thrust|s=thrusts|3=thrusts|p=thrust|d=thrust|i=thrusting
+thrust|s=thrusts|3=thrusts|p=thrust|d=thrust|i=thrusting|n=thruster
 wakening|s=wakenings|i=wakening

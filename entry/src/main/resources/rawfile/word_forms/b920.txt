@@ -6,7 +6,7 @@ bookstore|s=bookstores
 chirwa|s=chirwas
 compounder|s=compounders
 convolution|s=convolutions
-cooperate|3=cooperates|p=cooperated|d=cooperated|i=cooperating
+cooperate|3=cooperates|p=cooperated|d=cooperated|i=cooperating|n=cooperation,cooperator
 creepy|r=creepier
 depository|s=depositories
 dryer|s=dryers
@@ -17,7 +17,7 @@ grass-root|s=grass-roots
 hammick|s=hammicks
 havering|s=haverings|i=havering
 inadvertency|s=inadvertencies
-insight|s=insights
+insight|s=insights|j=insightful
 klystron|s=klystrons
 non-communist|s=non-communists
 optoelectronic|s=optoelectronics
@@ -25,7 +25,7 @@ outspan|3=outspans|p=outspanned|d=outspanned|i=outspanning
 plea|s=pleas
 preserved|p=preserved|d=preserved
 rattlesnake|s=rattlesnakes|3=rattlesnakes
-re-import|p=re-imported|d=re-imported
+re-import|p=re-imported|d=re-imported|n=reimportation
 role-mapping|s=role-mappings
 sense-experience|s=sense-experiences
 sulphite|s=sulphites

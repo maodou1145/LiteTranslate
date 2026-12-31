@@ -2,8 +2,8 @@ actuator|s=actuators
 alberti|s=alberti
 amphibian|s=amphibians
 auberge|s=auberges
-betray|3=betrays|p=betrayed|d=betrayed|i=betraying
-busy|3=busies|p=busied|d=busied|i=busying|r=busier|t=busiest
+betray|3=betrays|p=betrayed|d=betrayed|i=betraying|n=betrayal,betrayer
+busy|3=busies|p=busied|d=busied|i=busying|r=busier|t=busiest|n=business,busyness
 chickweed|s=chickweeds
 cotte|s=cottes
 crotch|s=crotches
@@ -26,7 +26,7 @@ heliograph|s=heliographs|3=heliographs|p=heliographed|d=heliographed|i=heliograp
 lockmaker|s=lockmakers
 lucidity|s=lucidities
 pauper|s=paupers|d=paupered
-pi|s=pis
+pi|s=pis|j=pious
 positive|s=positives
 quango|s=quangos
 requisite|s=requisites
@@ -35,7 +35,7 @@ rugosa|s=rugosas
 scalding|i=scalding
 short-story|s=short-stories
 slater|s=slaters
-sour|3=sours|p=soured|d=soured|i=souring|r=sourer|t=sourest
+sour|3=sours|p=soured|d=soured|i=souring|r=sourer|t=sourest|n=sourness,souring
 spurs|s=spurs
 staircase|s=staircases
 staphylococci|s=staphylococci

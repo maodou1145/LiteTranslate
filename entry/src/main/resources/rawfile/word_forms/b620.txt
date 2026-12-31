@@ -3,7 +3,7 @@ bolstered|p=bolstered
 carteron|s=carterons
 castalian|s=castalians
 dance-hall|s=dance-halls
-depend|3=depends|p=depended|d=depended|i=depending
+depend|3=depends|p=depended|d=depended|i=depending|n=dependence
 dicky|s=dickies
 dollop|s=dollops
 draggle|3=draggles|p=draggled|d=draggled|i=draggling
@@ -11,7 +11,7 @@ enthymeme|s=enthymemes
 fact|s=facts
 flunk|3=flunks|p=flunked|d=flunked|i=flunking
 fraternity|s=fraternities
-free|3=frees|p=freed|d=freed|i=freeing|r=freer
+free|3=frees|p=freed|d=freed|i=freeing|r=freer|n=freedom,frey
 herodian|s=herodians
 hued|p=hued
 ineducable|s=ineducables
@@ -40,8 +40,8 @@ smug|r=smugger|t=smuggest
 station-house|s=station-houses
 supply-sider|s=supply-siders
 swashbuckler|s=swashbucklers
-therm|s=therms
-treacher|s=treachers
+therm|s=therms|j=thermal
+treacher|s=treachers|j=treacherous
 trotskyist|s=trotskyists
 tumefy|3=tumefies|p=tumefied|d=tumefied|i=tumefying
 ultra-nationalist|s=ultra-nationalists

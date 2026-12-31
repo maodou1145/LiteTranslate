@@ -2,8 +2,8 @@ adhering|i=adhering
 aileron|s=ailerons
 belongings|s=belongings
 bullace|s=bullaces
-crop|s=crops|3=crops|p=cropped|d=cropped|i=cropping
-curtail|3=curtails|p=curtailed|d=curtailed|i=curtailing
+crop|s=crops|3=crops|p=cropped|d=cropped|i=cropping|n=cropper
+curtail|3=curtails|p=curtailed|d=curtailed|i=curtailing|n=curtailment
 exploring|i=exploring
 fhsa|s=fhsas
 gelada|s=geladas
@@ -13,7 +13,7 @@ goldring|i=goldring
 greenfly|s=greenflies
 hai|s=hai
 icelandic|s=icelandics
-justify|3=justifies|p=justified|d=justified|i=justifying
+justify|3=justifies|p=justified|d=justified|i=justifying|n=justification
 lim|s=lims|3=lims
 machi|s=machi
 medina|s=medinas
@@ -29,7 +29,7 @@ quarto|s=quartos
 rack-rent|s=rack-rents
 recycling|i=recycling
 redistributed|d=redistributed
-relax|3=relaxes|p=relaxed|d=relaxed|i=relaxing
+relax|3=relaxes|p=relaxed|d=relaxed|i=relaxing|n=relaxation,relaxer
 squeezer|s=squeezers
 steadying|i=steadying
 steamboat|s=steamboats|i=steamboating
@@ -41,7 +41,7 @@ trademarked|p=trademarked
 twilight|s=twilights
 ue|s=ues
 unclench|3=unclenches|p=unclenched|i=unclenching
-undulate|s=undulates|3=undulates|p=undulated|d=undulated|i=undulating
+undulate|s=undulates|3=undulates|p=undulated|d=undulated|i=undulating|n=undulation
 veiling|i=veiling
 winning|s=winnings|i=winning
 zener|s=zeners

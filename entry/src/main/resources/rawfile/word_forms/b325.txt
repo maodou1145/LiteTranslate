@@ -1,8 +1,8 @@
-aim|s=aims|3=aims|p=aimed|d=aimed|i=aiming
+aim|s=aims|3=aims|p=aimed|d=aimed|i=aiming|j=aimless
 alleluia|s=alleluias
 angeleno|s=angelenos
 bouncing|s=bouncings|i=bouncing
-canonize|3=canonizes|p=canonized|d=canonized|i=canonizing
+canonize|3=canonizes|p=canonized|d=canonized|i=canonizing|n=canonization
 chlorinator|s=chlorinators
 christened|d=christened
 clotted|p=clotted
@@ -10,7 +10,7 @@ cmo|s=cmos
 convector|s=convectors
 dabbing|s=dabbings|i=dabbing
 dalmatian|s=dalmatians
-democrat|s=democrats
+democrat|s=democrats|j=democratic
 endoscopist|s=endoscopists
 eprom|s=eproms
 exponential|s=exponentials
@@ -26,7 +26,7 @@ lobefin|s=lobefins
 metalworker|s=metalworkers
 misdescription|s=misdescriptions
 photo-finish|s=photo-finishes
-polytheist|s=polytheists
+polytheist|s=polytheists|j=polytheistic
 propagule|s=propagules
 purveying|i=purveying
 relish|s=relishes|3=relishes|p=relished|d=relished|i=relishing
@@ -41,4 +41,4 @@ smartphone|s=smartphones
 spraddle|p=spraddled
 synoptic|s=synoptics
 tampering|i=tampering
-trace|s=traces|3=traces|p=traced|d=traced|i=tracing
+trace|s=traces|3=traces|p=traced|d=traced|i=tracing|n=traction,tracy

@@ -1,5 +1,5 @@
 about-face|s=about-faces
-anticipate|3=anticipates|p=anticipated|d=anticipated|i=anticipating
+anticipate|3=anticipates|p=anticipated|d=anticipated|i=anticipating|n=anticipation
 antonelli|s=antonelli
 authored|p=authored
 back-translation|s=back-translations
@@ -24,10 +24,10 @@ hula-hoop|s=hula-hoops
 jacobi|s=jacobi
 kiss-curl|s=kiss-curls
 leafleter|s=leafleters
-lear|i=learing
+lear|i=learing|j=leary
 life-cycle|s=life-cycles
 love-bite|s=love-bites
-magnet|s=magnets
+magnet|s=magnets|j=magnetic
 maintained|p=maintained|d=maintained
 minify|3=minifies|p=minified|d=minified|i=minifying
 mro|s=mros

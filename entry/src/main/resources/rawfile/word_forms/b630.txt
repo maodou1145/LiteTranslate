@@ -1,8 +1,8 @@
 arty|t=artiest
-ash|s=ashes
+ash|s=ashes|j=ashen,ashy
 back-projection|s=back-projections
 basophil|s=basophils
-calligraphy|s=calligraphies
+calligraphy|s=calligraphies|j=calligraphic
 came|s=cames|3=cames
 coal-heaver|s=coal-heavers
 courts-martial|s=courts-martial
@@ -13,14 +13,14 @@ despairing|i=despairing
 diversified|p=diversified|d=diversified
 dorrit|s=dorrits
 dyk|p=dyked|i=dyking
-electromagnet|s=electromagnets
+electromagnet|s=electromagnets|j=electromagnetic
 epilogue|s=epilogues
 filer|s=filers
 gemstone|s=gemstones
 gleneagle|s=gleneagles
 ibo|s=ibos
 ingrain|3=ingrains|p=ingrained|d=ingrained|i=ingraining
-knob|s=knobs|p=knobbed|i=knobbing
+knob|s=knobs|p=knobbed|i=knobbing|j=knobby
 martii|s=martii
 offtake|s=offtakes
 pigeonhole|s=pigeonholes|3=pigeonholes|p=pigeonholed|d=pigeonholed|i=pigeonholing

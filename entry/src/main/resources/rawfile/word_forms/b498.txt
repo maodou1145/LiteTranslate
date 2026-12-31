@@ -4,7 +4,7 @@ biggy|s=biggies
 brushstroke|s=brushstrokes
 bulkhead|s=bulkheads
 byrne|s=byrnes|3=byrnes
-confect|3=confects|p=confected|d=confected|i=confecting
+confect|3=confects|p=confected|d=confected|i=confecting|n=confection
 dhobi|s=dhobi
 drinkable|s=drinkables
 duc|s=ducs
@@ -13,13 +13,13 @@ face-off|s=face-offs
 fish-scale|s=fish-scales
 flashing|s=flashings|i=flashing
 fogey|s=fogeys
-frag|s=frags
+frag|s=frags|n=fragment
 gargoyle|s=gargoyles|p=gargoyled
 governed|d=governed
 grazier|s=graziers
 handbell|s=handbells
 hobden|s=hobdens
-immunize|3=immunizes|p=immunized|d=immunized|i=immunizing
+immunize|3=immunizes|p=immunized|d=immunized|i=immunizing|n=immunization
 jotter|s=jotters
 minaret|s=minarets
 nutritionist|s=nutritionists
@@ -28,10 +28,10 @@ outbrave|3=outbraves|p=outbraved|d=outbraved|i=outbraving
 out-migrant|s=out-migrants
 pandy|s=pandies
 pillbox|s=pillboxes
-remunerate|3=remunerates|p=remunerated|d=remunerated|i=remunerating
+remunerate|3=remunerates|p=remunerated|d=remunerated|i=remunerating|n=remuneration
 share-swap|s=share-swaps
 sharpened|p=sharpened|d=sharpened
-skirmish|s=skirmishes|3=skirmishes|p=skirmished|d=skirmished|i=skirmishing
+skirmish|s=skirmishes|3=skirmishes|p=skirmished|d=skirmished|i=skirmishing|n=skirmisher
 souk|s=souks
 stage-dive|s=stage-dives
 subtlety|s=subtleties

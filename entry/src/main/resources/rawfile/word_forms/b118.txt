@@ -2,7 +2,7 @@ bare-bone|s=bare-bones
 battering|i=battering
 bethought|p=bethought|d=bethought
 bouzouki|s=bouzouki
-brag|3=brags|p=bragged|d=bragged|i=bragging
+brag|3=brags|p=bragged|d=bragged|i=bragging|n=bragging
 charlatan|s=charlatans
 codpiece|s=codpieces
 co-edit|p=co-edited|d=co-edited|i=co-editing
@@ -10,14 +10,14 @@ comedian|s=comedians
 consulting|i=consulting
 cultured|p=cultured|d=cultured
 cy|s=cys
-decapitate|3=decapitates|p=decapitated|d=decapitated|i=decapitating
-deconstruct|s=deconstructs|3=deconstructs|p=deconstructed|d=deconstructed|i=deconstructing
+decapitate|3=decapitates|p=decapitated|d=decapitated|i=decapitating|n=decapitation
+deconstruct|s=deconstructs|3=deconstructs|p=deconstructed|d=deconstructed|i=deconstructing|n=deconstruction
 deep-six|3=deep-sixes|p=deep-sixed|i=deep-sixing
 earn-out|s=earn-outs
 godwinian|s=godwinians
 gut-feeling|s=gut-feelings
 guttural|s=gutturals
-hank|s=hanks|p=hanked|r=hanker
+hank|s=hanks|p=hanked|r=hanker|n=hanky
 heddle|s=heddles
 herdsman|s=herdsmen
 hoarding|s=hoardings|i=hoarding
@@ -37,6 +37,6 @@ redefined|p=redefined|d=redefined
 role|s=roles
 scruple|s=scruples|3=scruples|p=scrupled|d=scrupled|i=scrupling
 shorn|d=shorned
-stimulate|3=stimulates|p=stimulated|d=stimulated|i=stimulating
+stimulate|3=stimulates|p=stimulated|d=stimulated|i=stimulating|n=stimulation,stimulator
 stranger|s=strangers
 underfeed|i=underfeeding

@@ -2,7 +2,7 @@ aac|s=aacs
 abductee|s=abductees
 anti-arrhythmic|s=anti-arrhythmics
 antille|s=antilles
-be|3=is|p=was|d=been|i=being
+be|3=is|p=was|d=been|i=being|n=beth,bing
 blimming|i=blimming
 bone-setter|s=bone-setters
 brainy|t=brainiest
@@ -14,12 +14,12 @@ craxi|s=craxi
 cross-street|s=cross-streets
 customize|3=customizes|p=customized|d=customized|i=customizing
 dissever|3=dissevers|p=dissevered|d=dissevered|i=dissevering
-distill|3=distills|p=distilled|d=distilled|i=distilling
+distill|3=distills|p=distilled|d=distilled|i=distilling|n=distiller,distillation
 eurypterid|s=eurypterids
 filter-feeder|s=filter-feeders
 foppery|s=fopperies
 inca|s=incas
-jewel|s=jewels|3=jewels|p=jewelled|d=jewelled|i=jewelling
+jewel|s=jewels|3=jewels|p=jewelled|d=jewelled|i=jewelling|n=jeweler
 lehr|3=lehrs
 licensed|p=licensed|d=licensed
 lighter|s=lighters
@@ -31,7 +31,7 @@ mummified|d=mummified
 objecting|i=objecting
 op-amp|s=op-amps
 prepackage|3=prepackages|p=prepackaged|d=prepackaged|i=prepackaging
-press|s=presses|3=presses|p=pressed|d=pressed|i=pressing
+press|s=presses|3=presses|p=pressed|d=pressed|i=pressing|n=pressure,pressing
 requirement|s=requirements
 rimer|s=rimers
 sala|s=salas
@@ -45,5 +45,5 @@ threaten|3=threatens|p=threatened|d=threatened|i=threatening
 touching|s=touchings|i=touching
 triglyceride|s=triglycerides
 underlet|d=underlet|i=underletting
-vilify|3=vilifies|p=vilified|d=vilified|i=vilifying
+vilify|3=vilifies|p=vilified|d=vilified|i=vilifying|n=vilification
 welch|p=welched

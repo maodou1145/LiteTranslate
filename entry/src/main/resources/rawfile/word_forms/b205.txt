@@ -1,7 +1,7 @@
 asid|s=asids
 brzezinski|s=brzezinski
 chieftaincy|s=chieftaincies
-conscript|s=conscripts|3=conscripts|p=conscripted|d=conscripted|i=conscripting
+conscript|s=conscripts|3=conscripts|p=conscripted|d=conscripted|i=conscripting|n=conscription
 empath|s=empaths
 emu|s=emus
 euphausiid|s=euphausiids
@@ -17,7 +17,7 @@ pneumococci|s=pneumococci
 pooper|s=poopers
 rehouse|3=rehouses|p=rehoused|d=rehoused|i=rehousing
 reincorporate|p=reincorporated|d=reincorporated
-representation|s=representations
+representation|s=representations|j=representational
 rhetorical|s=rhetoricals
 riyal|s=riyals
 shooing|i=shooing

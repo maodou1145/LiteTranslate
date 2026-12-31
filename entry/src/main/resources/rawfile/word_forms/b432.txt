@@ -7,7 +7,7 @@ bricklayer|s=bricklayers
 cloistered|p=cloistered|d=cloistered
 demonise|p=demonised|d=demonised|i=demonising
 discovery|s=discoveries
-dissertate|3=dissertates|p=dissertated|d=dissertated|i=dissertating
+dissertate|3=dissertates|p=dissertated|d=dissertated|i=dissertating|n=dissertation
 dwelling-house|s=dwelling-houses
 easy-peasy|s=easy-peasies
 egg-sac|s=egg-sacs
@@ -27,7 +27,7 @@ parasol|s=parasols
 populariser|s=popularisers
 recompilation|s=recompilations
 redcoat|s=redcoats
-rubber|s=rubbers|3=rubbers|p=rubbered|d=rubbered|i=rubbering
+rubber|s=rubbers|3=rubbers|p=rubbered|d=rubbered|i=rubbering|j=rubbery
 sawy|r=sawyer
 shrieking|s=shriekings|i=shrieking
 specified|p=specified|d=specified
@@ -38,5 +38,5 @@ suitor|s=suitors
 tanzanian|s=tanzanians
 thinking|i=thinking
 threw|p=threw
-tope|3=topes|p=toped|d=toped|i=toping
+tope|3=topes|p=toped|d=toped|i=toping|n=toper
 warmonger|s=warmongers|i=warmongering

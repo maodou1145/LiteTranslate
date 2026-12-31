@@ -5,7 +5,7 @@ bouncer|s=bouncers
 carried|p=carried|d=carried
 celebration|s=celebrations
 chartered|p=chartered|d=chartered
-churl|s=churls|3=churls
+churl|s=churls|3=churls|j=churlish
 cleft|s=clefts|p=cleft|d=cleft
 conquistador|s=conquistadores
 counter-argue|p=counter-argued|d=counter-argued
@@ -25,8 +25,8 @@ half-timber|s=half-timbers
 hermano|s=hermanos
 incubation|s=incubations
 incurve|p=incurved|i=incurving
-inspiration|s=inspirations
-instantiate|3=instantiates|p=instantiated|d=instantiated|i=instantiating
+inspiration|s=inspirations|j=inspirational
+instantiate|3=instantiates|p=instantiated|d=instantiated|i=instantiating|n=instantiation
 insulating|i=insulating
 insulin|s=insulins
 maltster|s=maltsters
@@ -40,7 +40,7 @@ perennate|3=perennates|p=perennated|d=perennated|i=perennating
 plebeian|s=plebeians
 protractor|s=protractors
 recitative|s=recitatives
-reply|s=replies|3=replies|p=replied|d=replied|i=replying
+reply|s=replies|3=replies|p=replied|d=replied|i=replying|n=replication
 rhynchosaur|s=rhynchosaurs|3=rhynchosaurs
 roome|s=roomes
 rotter|s=rotters
@@ -50,8 +50,8 @@ slasher|s=slashers
 stent|s=stents|3=stents|p=stented|d=stented|i=stenting
 stillson|s=stillsons
 sub-tenant|s=sub-tenants
-thank|3=thanks|p=thanked|d=thanked|i=thanking
+thank|3=thanks|p=thanked|d=thanked|i=thanking|j=thankful,thankless
 totality|s=totalities
-vote|s=votes|3=votes|p=voted|d=voted|i=voting
+vote|s=votes|3=votes|p=voted|d=voted|i=voting|j=votive|n=voter,voting
 wat|r=watter
 whodunit|s=whodunits

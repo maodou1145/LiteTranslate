@@ -1,6 +1,6 @@
 accessing|i=accessing
 alkali|s=alkalis
-articulate|3=articulates|p=articulated|d=articulated|i=articulating
+articulate|3=articulates|p=articulated|d=articulated|i=articulating|n=articulation,articulator
 bewitching|i=bewitching
 brocade|s=brocades|3=brocades|p=brocaded|d=brocaded|i=brocading
 cephei|s=cephei
@@ -14,12 +14,12 @@ electra|s=electras
 embrasure|s=embrasures
 fazed|p=fazed|d=fazed
 fire-iron|s=fire-irons
-flood|s=floods|3=floods|p=flooded|d=flooded|i=flooding
+flood|s=floods|3=floods|p=flooded|d=flooded|i=flooding|n=flooding
 high-flyer|s=high-flyers
 hindering|i=hindering
 hirer|s=hirers
 lino|s=linos
-lug|s=lugs|3=lugs|p=lugged|d=lugged|i=lugging
+lug|s=lugs|3=lugs|p=lugged|d=lugged|i=lugging|n=luger,lugger
 lysander|s=lysanders
 macro-policy|s=macro-policies
 magnifier|s=magnifiers
@@ -41,5 +41,5 @@ toddler|s=toddlers
 tunk|s=tunks|3=tunks
 ufo|s=ufos
 under-belly|s=under-bellies
-understand|3=understands|p=understood|d=understood|i=understanding
+understand|3=understands|p=understood|d=understood|i=understanding|n=understanding
 women|s=womens|3=womens

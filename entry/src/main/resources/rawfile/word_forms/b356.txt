@@ -1,6 +1,6 @@
-access|s=accesses|3=accesses|p=accessed|d=accessed|i=accessing
+access|s=accesses|3=accesses|p=accessed|d=accessed|i=accessing|n=accession
 bestialize|3=bestializes|p=bestialized|d=bestialized|i=bestializing
-bewitch|3=bewitches|p=bewitched|d=bewitched|i=bewitching
+bewitch|3=bewitches|p=bewitched|d=bewitched|i=bewitching|n=bewitchment
 blandishments|s=blandishments
 boarding-house|s=boarding-houses
 chanteuse|s=chanteuses
@@ -8,7 +8,7 @@ croquette|s=croquettes
 decentralized|p=decentralized|d=decentralized
 designing|i=designing
 epilator|s=epilators
-evangelize|3=evangelizes|p=evangelized|d=evangelized|i=evangelizing
+evangelize|3=evangelizes|p=evangelized|d=evangelized|i=evangelizing|n=evangelization
 fallen|d=fallen
 field-marshal|s=field-marshals
 fusilli|s=fusilli
@@ -25,8 +25,8 @@ non-emergency|s=non-emergencies
 overcrop|3=overcrops|p=overcropped|d=overcropped|i=overcropping
 packhorse|s=packhorses
 peet|s=peets
-prompt|s=prompts|3=prompts|p=prompted|d=prompted|i=prompting|r=prompter
-recover|3=recovers|p=recovered|d=recovered|i=recovering
+prompt|s=prompts|3=prompts|p=prompted|d=prompted|i=prompting|r=prompter|n=prompting,prompter
+recover|3=recovers|p=recovered|d=recovered|i=recovering|n=recovery
 ripper|s=rippers
 seated|p=seated|d=seated
 servitor|s=servitors
@@ -35,7 +35,7 @@ squawking|i=squawking
 switchblade|s=switchblades
 technician|s=technicians
 technosphere|s=technospheres
-trade|s=trades|3=trades|p=traded|d=traded|i=trading
+trade|s=trades|3=trades|p=traded|d=traded|i=trading|n=trading,trader
 trick-or-treat|s=trick-or-treats
 tweezer|p=tweezered
 unclothe|3=unclothes|p=unclothed|d=unclothed|i=unclothing

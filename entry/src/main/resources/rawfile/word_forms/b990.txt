@@ -2,7 +2,7 @@ abutment|s=abutments
 acclamation|s=acclamations
 ageratum|s=ageratums
 batted|p=batted
-chart|s=charts|3=charts|p=charted|d=charted|i=charting
+chart|s=charts|3=charts|p=charted|d=charted|i=charting|n=charter
 cleverness|s=clevernesses
 contredanse|s=contredanses
 coping|s=copings|i=coping
@@ -12,7 +12,7 @@ curlew|s=curlews
 customer|s=customers
 debenture|s=debentures
 deer-stalker|s=deer-stalkers
-deforest|3=deforests|p=deforested|d=deforested|i=deforesting
+deforest|3=deforests|p=deforested|d=deforested|i=deforesting|n=deforestation
 de-horning|i=de-horning
 dismantling|s=dismantlings|i=dismantling
 doorcase|s=doorcases
@@ -25,7 +25,7 @@ fermenter|s=fermenters
 filming|i=filming
 fusing|i=fusing
 grab-rail|s=grab-rails
-gratify|3=gratifies|p=gratified|d=gratified|i=gratifying
+gratify|3=gratifies|p=gratified|d=gratified|i=gratifying|n=gratification
 grievance|s=grievances
 hain|s=hains|i=haining|r=hainer
 jelly|s=jellies|3=jellies|p=jellied|d=jellied|i=jellying
@@ -37,7 +37,7 @@ music-hall|s=music-halls
 mutability|s=mutabilities
 mycologist|s=mycologists
 panner|s=panners
-participate|3=participates|p=participated|d=participated|i=participating
+participate|3=participates|p=participated|d=participated|i=participating|n=participation,participator
 pentad|s=pentads
 pepsinogen|s=pepsinogens
 polychromed|p=polychromed

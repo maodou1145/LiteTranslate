@@ -1,6 +1,6 @@
-affine|s=affines|3=affines
+affine|s=affines|3=affines|j=affinal
 arrhythmia|s=arrhythmias
-beast|s=beasts
+beast|s=beasts|j=beastly
 bluey|r=blueyer
 bramble|s=brambles|i=brambling
 car-owner|s=car-owners
@@ -8,11 +8,11 @@ chuntering|i=chuntering
 coaxing|i=coaxing
 code-breaker|s=code-breakers
 cognate|s=cognates
-colon|s=colons
+colon|s=colons|j=colonial,colonic
 confirmed|p=confirmed|d=confirmed
 criteria|s=criterias
 decussate|3=decussates|p=decussated|d=decussated|i=decussating
-disorientate|3=disorientates|p=disoriented|d=disorientated|i=disorientating
+disorientate|3=disorientates|p=disoriented|d=disorientated|i=disorientating|n=disorientation
 dweller|s=dwellers
 fess|d=fessed
 flipping|i=flipping
@@ -26,7 +26,7 @@ mauser|s=mausers
 miasm|s=miasms
 micromole|s=micromoles
 milkman|s=milkmen
-outwork|s=outworks|i=outworking
+outwork|s=outworks|i=outworking|n=outworker
 petrographer|s=petrographers
 plaudit|s=plaudits|3=plaudits
 pyroxenite|s=pyroxenites
@@ -36,5 +36,5 @@ shana|s=shanas
 simmering|i=simmering
 squelching|i=squelching
 technican|s=technicans
-undertake|3=undertakes|p=undertook|d=undertaken|i=undertaking
+undertake|3=undertakes|p=undertook|d=undertaken|i=undertaking|n=undertaking,undertaker
 valley|s=valleys

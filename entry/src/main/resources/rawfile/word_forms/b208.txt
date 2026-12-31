@@ -1,13 +1,13 @@
 angling|i=angling
 arterialize|3=arterializes|p=arterialized|d=arterialized|i=arterializing
-assort|3=assorts|p=assorted|d=assorted|i=assorting
+assort|3=assorts|p=assorted|d=assorted|i=assorting|n=assortment
 baconer|s=baconers
 blunted|p=blunted|d=blunted
 bombarded|p=bombarded
 categorisation|s=categorisations
 circle|s=circles|3=circles|p=circled|d=circled|i=circling
 civ|s=civs
-crab|s=crabs|3=crabs|p=crabbed|d=crabbed|i=crabbing
+crab|s=crabs|3=crabs|p=crabbed|d=crabbed|i=crabbing|j=crabby
 crinkle|s=crinkles|3=crinkles|p=crinkled|d=crinkled|i=crinkling
 cultist|s=cultists
 dark-blue|s=dark-blues
@@ -42,5 +42,5 @@ quashing|i=quashing
 rejoicing|s=rejoicings|i=rejoicing
 rowling|s=rowlings
 subcrop|i=subcropping
-tamp|3=tamps|p=tamped|d=tamped|i=tamping
+tamp|3=tamps|p=tamped|d=tamped|i=tamping|n=tamper
 truant|s=truants|d=truanted|i=truanting

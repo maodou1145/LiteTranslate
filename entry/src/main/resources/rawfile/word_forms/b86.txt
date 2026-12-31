@@ -1,6 +1,6 @@
 afghani|s=afghanis
-arch|s=arches|3=arches|p=arched|d=arched|i=arching
-axon|s=axons
+arch|s=arches|3=arches|p=arched|d=arched|i=arching|n=archer
+axon|s=axons|j=axonal
 backdrop|s=backdrops|p=backdropped
 baking|s=bakings|i=baking
 bootheel|s=bootheels
@@ -10,7 +10,7 @@ columbine|s=columbines
 combinatoric|s=combinatorics
 constrained|p=constrained|d=constrained
 desulphurize|3=desulphurizes|p=desulphurized|d=desulphurized|i=desulphurizing
-dysfunction|s=dysfunctions
+dysfunction|s=dysfunctions|j=dysfunctional
 flooring|s=floorings|i=flooring
 foodstuff|s=foodstuffs
 fribble|i=fribbling
@@ -32,7 +32,7 @@ publican|s=publicans
 reclaimer|s=reclaimers
 reformed|p=reformed|d=reformed
 reverberation|s=reverberations
-salt|s=salts|3=salts|p=salted|d=salted|i=salting
+salt|s=salts|3=salts|p=salted|d=salted|i=salting|j=salty|n=salter
 sponsorship|s=sponsorships
 squillion|s=squillions
 suppuration|s=suppurations

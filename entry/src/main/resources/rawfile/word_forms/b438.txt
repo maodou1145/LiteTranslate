@@ -4,7 +4,7 @@ bere|s=beres
 cheetah|s=cheetahs
 compassion|s=compassions
 coney|s=coneys
-contraction|s=contractions
+contraction|s=contractions|j=contractionary
 cooler|s=coolers
 debtor|s=debtors
 denudate|3=denudates|p=denudated|d=denudated|i=denudating
@@ -13,9 +13,9 @@ escalator|s=escalators
 fanshaped|d=fanshaped
 finger-mark|s=finger-marks
 fornication|s=fornications
-fuel|s=fuels|3=fuels|p=fuelled|d=fuelled|i=fuelling
+fuel|s=fuels|3=fuels|p=fuelled|d=fuelled|i=fuelling|n=fueling
 furler|s=furlers
-grass|s=grasses|3=grasses|p=grassed|d=grassed|i=grassing
+grass|s=grasses|3=grasses|p=grassed|d=grassed|i=grassing|j=grassy,grassless
 graticule|s=graticules
 harrovian|s=harrovians
 hunting-ground|s=hunting-grounds
@@ -35,10 +35,10 @@ rainbow|s=rainbows
 remixer|s=remixers
 rip-off|s=rip-offs
 spun|p=spun|d=spun
-statist|s=statists
+statist|s=statists|j=statistical,statistic
 stumped|d=stumped
 sulfate|s=sulfates|3=sulfates|p=sulfated|d=sulfated|i=sulfating
 suncream|s=suncreams
-tide|s=tides|3=tides|p=tided|d=tided|i=tiding
+tide|s=tides|3=tides|p=tided|d=tided|i=tiding|j=tidal|n=tidy
 videofit|s=videofits
 windpipe|s=windpipes

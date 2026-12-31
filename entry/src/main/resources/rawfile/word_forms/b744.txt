@@ -1,9 +1,9 @@
-advise|3=advises|p=advised|d=advised|i=advising
+advise|3=advises|p=advised|d=advised|i=advising|n=adviser,advisor
 alli|s=alli
 antagonize|3=antagonizes|p=antagonized|d=antagonized|i=antagonizing
 bodega|s=bodegas
 contrary|s=contraries
-convey|3=conveys|p=conveyed|d=conveyed|i=conveying
+convey|3=conveys|p=conveyed|d=conveyed|i=conveying|n=conveyance,conveyor
 created|p=created|d=created
 czar|s=czars
 disable|3=disables|p=disabled|d=disabled|i=disabling
@@ -41,6 +41,6 @@ silkworm|s=silkworms
 telly|s=tellies
 twin|s=twins|3=twins|p=twinned|d=twinned|i=twinning
 typeset|3=typesets|p=typeset|d=typeset|i=typesetting
-velvet|s=velvets
-war|s=wars|3=wars|p=warred|d=warred|i=warring
+velvet|s=velvets|j=velvety
+war|s=wars|3=wars|p=warred|d=warred|i=warring|j=wary|n=waring
 wigwag|3=wigwags|p=wigwagged|d=wigwagged|i=wigwagging

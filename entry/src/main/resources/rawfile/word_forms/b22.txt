@@ -1,5 +1,5 @@
 a-grade|s=a-grades
-alter|3=alters|p=altered|d=altered|i=altering
+alter|3=alters|p=altered|d=altered|i=altering|n=alteration
 backbencher|s=backbenchers
 bau|s=baus
 behemoth|s=behemoths
@@ -10,8 +10,8 @@ codec|s=codecs
 co-parent|p=co-parented
 crespi|s=crespi
 cypriot|s=cypriots
-dew|s=dews|p=dewed|d=dewed
-exalt|3=exalts|p=exalted|d=exalted|i=exalting
+dew|s=dews|p=dewed|d=dewed|j=dewy
+exalt|3=exalts|p=exalted|d=exalted|i=exalting|n=exaltation
 exorcism|s=exorcisms
 femininity|s=femininities
 gleaming|i=gleaming
@@ -30,9 +30,9 @@ opti|s=opti
 pasture|s=pastures|3=pastures|p=pastured|d=pastured|i=pasturing
 photosynthesizer|s=photosynthesizers
 polystyrene|s=polystyrenes
-poof|s=poofs
-prophecy|s=prophecies
-pursue|3=pursues|p=pursued|d=pursued|i=pursuing
+poof|s=poofs|j=poofy
+prophecy|s=prophecies|j=prophetic
+pursue|3=pursues|p=pursued|d=pursued|i=pursuing|n=pursuer,pursuance
 ragamuffin|s=ragamuffins
 reappropriate|s=reappropriates|3=reappropriates|i=reappropriating
 rehabilitated|p=rehabilitated
@@ -43,7 +43,7 @@ separative|s=separatives
 slating|i=slating
 steam-hammer|s=steam-hammers
 stratigrapher|s=stratigraphers
-surf|s=surfs|3=surfs|p=surfed|d=surfed|i=surfing
+surf|s=surfs|3=surfs|p=surfed|d=surfed|i=surfing|n=surfer,surfing
 tayloe|s=tayloes
 thatching|i=thatching
 thigh|s=thighs

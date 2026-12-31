@@ -20,7 +20,7 @@ judged|p=judged|d=judged
 kickback|s=kickbacks
 logbook|s=logbooks
 moped|s=mopeds|3=mopeds|p=moped
-orientate|3=orientates|p=orientated|d=orientated|i=orientating
+orientate|3=orientates|p=orientated|d=orientated|i=orientating|n=orientation
 osred|p=osred
 outgrown|d=outgrown
 patrician|s=patricians

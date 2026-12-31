@@ -9,9 +9,9 @@ cleavage|s=cleavages
 councillor|s=councillors
 cowbell|s=cowbells
 csec|s=csecs
-deceit|s=deceits
+deceit|s=deceits|j=deceitful
 decurve|p=decurved
-devotion|s=devotions
+devotion|s=devotions|j=devotional
 disinter|3=disinters|p=disinterred|d=disinterred|i=disinterring
 encoded|p=encoded|d=encoded
 etten|3=ettens

@@ -15,15 +15,15 @@ downland|s=downlands
 electrode|s=electrodes|3=electrodes
 footed|p=footed
 gardening|i=gardening
-glow|s=glows|3=glows|p=glowed|d=glowed|i=glowing
+glow|s=glows|3=glows|p=glowed|d=glowed|i=glowing|n=glower
 glueing|s=glueings
 gopher|s=gophers
 handicraftsman|s=handicraftsmen
 handwriting|s=handwritings
-hawk|s=hawks|3=hawks|p=hawked|d=hawked|i=hawking
+hawk|s=hawks|3=hawks|p=hawked|d=hawked|i=hawking|j=hawkish|n=hawker,hawking
 imprisonment|s=imprisonments
-jolt|s=jolts|3=jolts|p=jolted|d=jolted|i=jolting
-lab|s=labs
+jolt|s=jolts|3=jolts|p=jolted|d=jolted|i=jolting|n=jolting
+lab|s=labs|j=labial
 lampe|s=lampes
 lapping|s=lappings|i=lapping
 ly|s=lys|3=lys
@@ -32,7 +32,7 @@ molluscicide|s=molluscicides
 mongoose|s=mongooses
 ned|s=neds
 occlusion|s=occlusions
-ossify|3=ossifies|p=ossified|d=ossified|i=ossifying
+ossify|3=ossifies|p=ossified|d=ossified|i=ossifying|n=ossification
 pelling|s=pellings|i=pelling
 phantasmagoria|s=phantasmagorias
 predicated|d=predicated
@@ -45,5 +45,5 @@ spinny|s=spinnys
 subpopulation|s=subpopulations
 supersaturation|s=supersaturations
 surgeon|s=surgeons
-sybarite|s=sybarites
+sybarite|s=sybarites|j=sybaritic
 wing-commander|s=wing-commanders

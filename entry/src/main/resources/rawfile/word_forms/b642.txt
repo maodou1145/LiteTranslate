@@ -1,4 +1,4 @@
-allergen|s=allergens
+allergen|s=allergens|j=allergenic
 bola|s=bolas
 broad|s=broads|r=broader|t=broadest
 bus-stop|s=bus-stops
@@ -16,7 +16,7 @@ eliminated|p=eliminated|d=eliminated
 feild|i=feilding
 flugelhorn|s=flugelhorns
 headset|s=headsets|3=headsets
-inoculate|3=inoculates|p=inoculated|d=inoculated|i=inoculating
+inoculate|3=inoculates|p=inoculated|d=inoculated|i=inoculating|n=inoculation
 lamentation|s=lamentations
 life-situation|s=life-situations
 mating|s=matings|i=mating
@@ -27,11 +27,11 @@ overdoor|s=overdoors
 peeping|s=peepings|i=peeping
 pentecostal|s=pentecostals
 pinstriped|p=pinstriped
-punk|s=punks
+punk|s=punks|j=punky
 registered|p=registered|d=registered
 re-people|p=re-peopled|d=re-peopled
 repin|p=repinned
-rue|s=rues|3=rues|p=rued|d=rued|i=ruing
+rue|s=rues|3=rues|p=rued|d=rued|i=ruing|j=rueful
 squeezed|p=squeezed|d=squeezed
 swig|s=swigs|3=swigs|p=swigged|d=swigged|i=swigging
 tribal|s=tribals

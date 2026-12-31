@@ -1,0 +1,17 @@
+Chinese|语文
+maths|数学
+English|英语
+physics|物理
+chemistry|化学
+biology|生物
+history|历史
+geography|地理
+politics|政治
+music|音乐
+art|美术
+PE|体育
+science|科学
+computer|计算机
+philosophy|哲学
+psychology|心理学
+economics|经济学

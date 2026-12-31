@@ -13,7 +13,7 @@ dallam|s=dallams
 demur|s=demurs|3=demurs|p=demurred|d=demurred|i=demurring
 denier|s=deniers
 doom|s=dooms|3=dooms|p=doomed|d=doomed|i=dooming
-drift|s=drifts|3=drifts|p=drifted|d=drifted|i=drifting
+drift|s=drifts|3=drifts|p=drifted|d=drifted|i=drifting|n=drifter,drifting
 extinguished|p=extinguished|d=extinguished
 factotum|s=factotums
 folk-belief|s=folk-beliefs
@@ -23,7 +23,7 @@ hectolitre|s=hectolitres
 hypochondriac|s=hypochondriacs
 ill|s=ills
 individualized|p=individualized
-investigator|s=investigators
+investigator|s=investigators|j=investigatory
 itchy|t=itchiest
 job-holder|s=job-holders
 lessing|i=lessing
@@ -36,7 +36,7 @@ pandemic|s=pandemics
 parameter|s=parameters
 pelvis|s=pelvises
 porpoise|s=porpoises|p=porpoised|i=porpoising
-prearrange|3=prearranges|p=prearranged|d=prearranged|i=prearranging
+prearrange|3=prearranges|p=prearranged|d=prearranged|i=prearranging|n=prearrangement
 proselytizing|i=proselytizing
 retired|p=retired|d=retired
 satyagrahi|s=satyagrahi
@@ -44,6 +44,6 @@ shui|s=shui
 stability|s=stabilities
 townsfolk|s=townsfolk
 trouncing|s=trouncings|i=trouncing
-vex|s=vexes|3=vexes|p=vexed|d=vexed|i=vexing
+vex|s=vexes|3=vexes|p=vexed|d=vexed|i=vexing|n=vexation
 vote-winner|s=vote-winners
 whole-tone|s=whole-tones

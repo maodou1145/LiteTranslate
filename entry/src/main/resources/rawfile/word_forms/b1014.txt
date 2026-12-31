@@ -6,7 +6,7 @@ consumer|s=consumers
 cross-motion|s=cross-motions
 davo|s=davos
 dealing|s=dealings|i=dealing
-degrade|s=degrades|3=degrades|p=degraded|d=degraded|i=degrading
+degrade|s=degrades|3=degrades|p=degraded|d=degraded|i=degrading|n=degradation
 depravity|s=depravities
 divaricate|3=divaricates|p=divaricated|d=divaricated|i=divaricating
 fullback|s=fullbacks
@@ -38,4 +38,4 @@ tens|r=tenser
 vocalisation|s=vocalisations
 watered|p=watered|d=watered
 work-in|s=work-ins
-yeast|s=yeasts
+yeast|s=yeasts|j=yeasty

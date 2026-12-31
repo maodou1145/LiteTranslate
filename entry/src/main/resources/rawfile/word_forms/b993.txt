@@ -7,7 +7,7 @@ bike|s=bikes|3=bikes|p=biked|d=biked|i=biking
 bridling|i=bridling
 byword|s=bywords
 co-contractor|s=co-contractors
-confess|3=confesses|p=confessed|d=confessed|i=confessing
+confess|3=confesses|p=confessed|d=confessed|i=confessing|n=confession,confessor
 co-option|s=co-options
 cushioning|i=cushioning
 de-emphasize|3=de-emphasizes|p=de-emphasized|d=de-emphasized|i=de-emphasizing
@@ -18,11 +18,11 @@ eye-ring|s=eye-rings
 fatale|s=fatales
 goldbrick|s=goldbricks|3=goldbricks|p=goldbricked|d=goldbricked|i=goldbricking
 hallow|s=hallows|3=hallows|p=hallowed|d=hallowed|i=hallowing
-interpellate|3=interpellates|p=interpellated|d=interpellated|i=interpellating
+interpellate|3=interpellates|p=interpellated|d=interpellated|i=interpellating|n=interpellation
 jigsaw|s=jigsaws
 leem|i=leeming
 lowly|r=lowlier|t=lowliest
-muffle|3=muffles|p=muffled|d=muffled|i=muffling
+muffle|3=muffles|p=muffled|d=muffled|i=muffling|n=muffler
 negotiation|s=negotiations
 nervous-system|s=nervous-systems
 overwhelm|3=overwhelms|p=overwhelmed|d=overwhelmed|i=overwhelming

@@ -4,14 +4,14 @@ astrocyte|s=astrocytes
 boatload|s=boatloads
 cairned|p=cairned
 chargeman|s=chargemen
-christen|3=christens|p=christened|d=christened|i=christening
+christen|3=christens|p=christened|d=christened|i=christening|n=christendom,christening
 claiming|i=claiming
 coinsure|3=coinsures|p=coinsured|d=coinsured|i=coinsuring
-complement|s=complements|3=complements|p=complemented|d=complemented|i=complementing
-counterfeit|s=counterfeits|3=counterfeits|p=counterfeited|d=counterfeited|i=counterfeiting
+complement|s=complements|3=complements|p=complemented|d=complemented|i=complementing|j=complementary
+counterfeit|s=counterfeits|3=counterfeits|p=counterfeited|d=counterfeited|i=counterfeiting|n=counterfeiter,counterfeiting
 countershock|s=countershocks|3=countershocks
 destined|d=destined
-dialect|s=dialects
+dialect|s=dialects|j=dialectic,dialectical
 enfeebled|p=enfeebled
 fathers-in-law|s=fathers-in-law
 feetham|s=feethams
@@ -31,7 +31,7 @@ nonamer|s=nonamers
 outstation|s=outstations
 overrider|s=overriders
 pallister|s=pallisters
-pathogen|s=pathogens
+pathogen|s=pathogens|j=pathogenic
 perfused|p=perfused|d=perfused
 phonolite|s=phonolites
 porpoising|i=porpoising
@@ -45,7 +45,7 @@ sub-question|s=sub-questions
 suspending|i=suspending
 swan-song|s=swan-songs
 swither|p=swithered
-tabulate|3=tabulates|p=tabulated|d=tabulated|i=tabulating
+tabulate|3=tabulates|p=tabulated|d=tabulated|i=tabulating|n=tabulation
 tankship|s=tankships
 telegraphist|s=telegraphists
 thew|s=thews

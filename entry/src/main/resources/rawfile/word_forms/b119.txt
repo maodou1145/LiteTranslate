@@ -14,10 +14,10 @@ hoplite|s=hoplites
 larvicide|s=larvicides
 lollygag|3=lollygags|p=lollygagged|d=lollygagged|i=lollygagging
 mander|s=manders
-margine|i=margining
+margine|i=margining|j=marginal
 moabite|s=moabites
 opener|s=openers
-paginate|3=paginates|p=paginated|d=paginated|i=paginating
+paginate|3=paginates|p=paginated|d=paginated|i=paginating|n=pagination
 patroness|s=patronesses
 pember|s=pembers
 perjurer|s=perjurers
@@ -30,7 +30,7 @@ self-reflection|s=self-reflections
 sonatina|s=sonatinas
 sucker|s=suckers|p=suckered|d=suckered|i=suckering
 synapsid|s=synapsids
-synchronise|3=synchronises|p=synchronised|d=synchronised|i=synchronising
+synchronise|3=synchronises|p=synchronised|d=synchronised|i=synchronising|n=synchronisation
 transducer|s=transducers
 twang|s=twangs|3=twangs|p=twanged|d=twanged|i=twanging
 undercoat|s=undercoats|3=undercoats|p=undercoated|d=undercoated|i=undercoating

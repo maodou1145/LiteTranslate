@@ -1,6 +1,6 @@
 arising|s=arisings
 attacked|p=attacked|d=attacked
-back|s=backs|3=backs|p=backed|d=backed|i=backing
+back|s=backs|3=backs|p=backed|d=backed|i=backing|j=backless|n=backing,backer
 bandaging|i=bandaging
 barrow|s=barrows|p=barrowed|i=barrowing
 canister|s=canisters
@@ -10,7 +10,7 @@ certified|s=certifieds|p=certified|d=certified
 conditioning|i=conditioning
 crocked|d=crocked
 crude|s=crudes|r=cruder|t=crudest
-deploy|3=deploys|p=deployed|d=deployed|i=deploying
+deploy|3=deploys|p=deployed|d=deployed|i=deploying|n=deployment
 despoliation|s=despoliations
 drug-pusher|s=drug-pushers
 enp|s=enps

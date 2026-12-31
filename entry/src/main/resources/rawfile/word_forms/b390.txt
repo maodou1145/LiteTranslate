@@ -3,13 +3,13 @@ add-in|s=add-ins
 barre|s=barres
 bunny|s=bunnies|p=bunnied
 chapman|s=chapmen
-dissipate|3=dissipates|p=dissipated|d=dissipated|i=dissipating
-distract|3=distracts|p=distracted|d=distracted|i=distracting
+dissipate|3=dissipates|p=dissipated|d=dissipated|i=dissipating|n=dissipation
+distract|3=distracts|p=distracted|d=distracted|i=distracting|n=distraction,distractor
 eggplant|s=eggplants
 est|r=ester
 fenne|s=fennes
 foreshadowing|s=foreshadowings
-german|s=germans
+german|s=germans|j=germanic
 goitre|s=goitres
 gradgrind|s=gradgrinds
 inviting|i=inviting
@@ -23,7 +23,7 @@ overstrike|s=overstrikes|i=overstriking
 particularise|p=particularised|d=particularised|i=particularising
 pervading|i=pervading
 pouring|i=pouring
-precede|3=precedes|p=preceded|d=preceded|i=preceding
+precede|3=precedes|p=preceded|d=preceded|i=preceding|n=precedence
 reprocessing|i=reprocessing
 riching|s=richings
 scoreline|s=scorelines

@@ -3,10 +3,10 @@ calligrapher|s=calligraphers
 conjuration|s=conjurations
 dauphine|s=dauphines
 derriere|s=derrieres
-disassociate|3=disassociates|p=disassociated|d=disassociated|i=disassociating
+disassociate|3=disassociates|p=disassociated|d=disassociated|i=disassociating|n=disassociation
 feigned|p=feigned
 flavoured|p=flavoured|d=flavoured
-fragment|s=fragments|3=fragments|p=fragmented|d=fragmented|i=fragmenting
+fragment|s=fragments|3=fragments|p=fragmented|d=fragmented|i=fragmenting|j=fragmentary
 gannetry|s=gannetries
 graf|s=grafs
 hatti|s=hatti

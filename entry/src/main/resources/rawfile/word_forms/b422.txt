@@ -12,9 +12,9 @@ dereliction|s=derelictions
 dishwasher|s=dishwashers
 dobra|s=dobras
 dressing-room|s=dressing-rooms
-emigrate|3=emigrates|p=emigrated|d=emigrated|i=emigrating
+emigrate|3=emigrates|p=emigrated|d=emigrated|i=emigrating|n=emigration
 escapist|s=escapists
-feel|3=feels|p=felt|d=felt|i=feeling
+feel|3=feels|p=felt|d=felt|i=feeling|n=feeling,feeler
 femme|s=femmes
 hearken|3=hearkens|p=hearkened|d=hearkened|i=hearkening
 heroine|s=heroines

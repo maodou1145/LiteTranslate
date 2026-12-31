@@ -17,7 +17,7 @@ haggle|s=haggles|3=haggles|p=haggled|d=haggled|i=haggling
 hendrick|s=hendricks
 hogmanay|s=hogmanays
 indigo|s=indigos
-kip|3=kips|p=kipped|d=kipped|i=kipping
+kip|3=kips|p=kipped|d=kipped|i=kipping|n=kipper
 linklater|s=linklaters
 lobworm|s=lobworms
 lychee|s=lychees
@@ -26,13 +26,13 @@ middle-of-the-roader|s=middle-of-the-roaders
 multi-pack|s=multi-packs
 nutty|s=nutties
 pandit|s=pandits
-perorate|3=perorates|p=perorated|d=perorated|i=perorating
+perorate|3=perorates|p=perorated|d=perorated|i=perorating|n=peroration
 pragmatist|s=pragmatists
 ravening|i=ravening
 repossessed|d=repossessed
 rocker|s=rockers
 schoolkid|s=schoolkids
-sleek|3=sleeks|p=sleeked|d=sleeked|i=sleeking|r=sleeker|t=sleekest
+sleek|3=sleeks|p=sleeked|d=sleeked|i=sleeking|r=sleeker|t=sleekest|n=sleekness
 sonorant|s=sonorants
 statute|s=statutes
 stockmarket|s=stockmarkets
@@ -41,4 +41,4 @@ swallower|s=swallowers
 table-mat|s=table-mats
 tannin|s=tannins
 wi|s=wi
-wreck|s=wrecks|3=wrecks|p=wrecked|d=wrecked|i=wrecking
+wreck|s=wrecks|3=wrecks|p=wrecked|d=wrecked|i=wrecking|n=wrecking,wrecker

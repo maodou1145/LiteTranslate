@@ -2,7 +2,7 @@ anglo-saxon|s=anglo-saxons
 baby-walker|s=baby-walkers
 boddy|s=boddys
 borough|s=boroughs
-bubble|s=bubbles|3=bubbles|p=bubbled|d=bubbled|i=bubbling
+bubble|s=bubbles|3=bubbles|p=bubbled|d=bubbled|i=bubbling|n=bubbly
 cabernet|s=cabernets
 carouse|s=carouses|3=carouses|p=caroused|d=caroused|i=carousing
 caulking|i=caulking
@@ -12,7 +12,7 @@ clutched|d=clutched
 countercheck|s=counterchecks|3=counterchecks|p=counterchecked|d=counterchecked|i=counterchecking
 counterion|s=counterions
 desensitised|d=desensitised
-discriminate|3=discriminates|p=discriminated|d=discriminated|i=discriminating
+discriminate|3=discriminates|p=discriminated|d=discriminated|i=discriminating|n=discrimination,discriminator
 ecstatic|s=ecstatics
 field-test|s=field-tests|3=field-tests|p=field-tested|d=field-tested|i=field-testing
 first-aid|p=first-aid
@@ -36,9 +36,9 @@ paten|3=patens
 polysyllable|s=polysyllables|3=polysyllables
 sand-dune|s=sand-dunes
 satisfaction|s=satisfactions
-scene|s=scenes
+scene|s=scenes|j=scenic
 stalker|s=stalkers
 survivalist|s=survivalists
 taler|s=talers
-vaporize|3=vaporizes|p=vaporized|d=vaporized|i=vaporizing
+vaporize|3=vaporizes|p=vaporized|d=vaporized|i=vaporizing|n=vaporizer,vaporization
 wisecracking|i=wisecracking

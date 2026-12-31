@@ -36,8 +36,8 @@ sham|s=shams|3=shams|p=shammed|d=shammed|i=shamming
 shipwright|s=shipwrights
 shoplifting|i=shoplifting
 signification|s=significations
-soot|3=soots|p=sooted|d=sooted|i=sooting
-summarize|3=summarizes|p=summarized|d=summarized|i=summarizing
+soot|3=soots|p=sooted|d=sooted|i=sooting|j=sooty
+summarize|3=summarizes|p=summarized|d=summarized|i=summarizing|n=summarization
 superannuated|d=superannuated
 unappetising|i=unappetising
 voider|s=voiders

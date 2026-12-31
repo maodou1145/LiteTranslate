@@ -1,4 +1,4 @@
-aerate|s=aerates|3=aerates|p=aerated|d=aerated|i=aerating
+aerate|s=aerates|3=aerates|p=aerated|d=aerated|i=aerating|n=aeration,aerator
 agca|s=agcas
 aleksandra|s=aleksandras
 augmentation|s=augmentations
@@ -6,7 +6,7 @@ batchelor|s=batchelors
 bladder|s=bladders|p=bladdered
 cathect|d=cathected|i=cathecting
 coalitionist|s=coalitionists
-come|3=comes|p=came|d=come|i=coming
+come|3=comes|p=came|d=come|i=coming|n=comment,coming
 concertante|s=concertantes
 counter-balanced|p=counter-balanced|d=counter-balanced
 coverlet|s=coverlets
@@ -17,7 +17,7 @@ dislocated|p=dislocated|d=dislocated
 flush|s=flushes|3=flushes|p=flushed|d=flushed|i=flushing
 grandaddy|s=grandaddies
 gunmaker|s=gunmakers
-habitue|s=habitues
+habitue|s=habitues|j=habitual
 hemline|s=hemlines
 imported|p=imported|d=imported
 latin|s=latins
@@ -30,7 +30,7 @@ partnership|s=partnerships
 philhellene|s=philhellenes
 politeness|s=politenesses
 pui|s=pui
-reconstruct|3=reconstructs|p=reconstructed|d=reconstructed|i=reconstructing
+reconstruct|3=reconstructs|p=reconstructed|d=reconstructed|i=reconstructing|n=reconstruction
 reinvade|p=reinvaded|d=reinvaded|i=reinvading
 releasing|s=releasings
 repolish|p=repolished|d=repolished|i=repolishing
@@ -39,7 +39,7 @@ scuffed|p=scuffed
 sub-domain|s=sub-domains
 sub-form|s=sub-forms
 termination|s=terminations
-tongue|s=tongues|3=tongues|p=tongued|d=tongued|i=tonguing
+tongue|s=tongues|3=tongues|p=tongued|d=tongued|i=tonguing|j=tongueless
 underwriting|i=underwriting
 unmaking|i=unmaking
 vermouth|s=vermouths

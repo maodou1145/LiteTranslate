@@ -2,7 +2,7 @@ accuser|s=accusers
 additive|s=additives
 antiquate|3=antiquates|p=antiquated|d=antiquated|i=antiquating
 arching|i=arching
-avocation|s=avocations
+avocation|s=avocations|j=avocational
 beshrew|3=beshrews|p=beshrewed|d=beshrewed|i=beshrewing
 buckwheat|s=buckwheats
 coffee|s=coffees
@@ -12,9 +12,9 @@ eel|s=eels|i=eeling
 entomologist|s=entomologists
 fossil|s=fossils
 g.i.|s=g.i.s
-gin|s=gins|3=gins|p=ginned|d=ginned|i=ginning
+gin|s=gins|3=gins|p=ginned|d=ginned|i=ginning|j=ginny
 greyer|s=greyers
-imp|s=imps
+imp|s=imps|j=impish
 lockpick|i=lockpicking
 macro|s=macros
 malinowski|s=malinowski
@@ -22,7 +22,7 @@ moule|s=moules|3=moules
 no-name|s=no-names
 override|s=overrides|3=overrides|p=overrode|d=overridden|i=overriding
 plaza|s=plazas
-plead|3=pleads|p=pleaded|d=pleaded|i=pleading
+plead|3=pleads|p=pleaded|d=pleaded|i=pleading|n=pleading,pleader
 poly|s=polys
 prospective|s=prospectives
 rationalizer|s=rationalizers
@@ -42,7 +42,7 @@ spin-out|s=spin-outs
 spreadsheet|s=spreadsheets|i=spreadsheeting
 steeplechaser|s=steeplechasers
 struck|p=struck|d=struck
-underlay|s=underlays|3=underlays|p=underlaid|d=underlaid|i=underlaying
-versify|3=versifies|p=versified|d=versified|i=versifying
+underlay|s=underlays|3=underlays|p=underlaid|d=underlaid|i=underlaying|n=underlayer,underlayment
+versify|3=versifies|p=versified|d=versified|i=versifying|n=versification
 wildcat|s=wildcats|i=wildcatting
 windsock|s=windsocks

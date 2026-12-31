@@ -9,7 +9,7 @@ faded|p=faded|d=faded
 faller|s=fallers
 felid|s=felids
 footlight|s=footlights
-grandfather|s=grandfathers
+grandfather|s=grandfathers|j=grandfatherly
 gs-ana|s=gs-anas
 gumshield|s=gumshields
 have|3=has|p=had|d=had|i=having
@@ -22,7 +22,7 @@ overdeveloped|p=overdeveloped
 patent|s=patents|3=patents|p=patented|d=patented|i=patenting
 paving-stone|s=paving-stones
 previse|3=previses|p=prevised|d=prevised|i=prevising
-pride|s=prides|3=prides|p=prided|d=prided|i=priding
+pride|s=prides|3=prides|p=prided|d=prided|i=priding|j=prideful
 quadrivalent|s=quadrivalents
 quantisation|s=quantisations
 quoted|p=quoted|d=quoted
@@ -35,7 +35,7 @@ spawner|s=spawners
 spliced|p=spliced
 synectic|s=synectics
 terabyte|s=terabytes
-ure|s=ures
+ure|s=ures|j=ural,uric
 walk-on|s=walk-ons
 weaner|s=weaners
 white-eye|s=white-eyes

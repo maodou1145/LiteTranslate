@@ -1,5 +1,5 @@
-acclimatise|p=acclimatised|d=acclimatised|i=acclimatising
-addict|s=addicts|3=addicts|p=addicted|d=addicted|i=addicting
+acclimatise|p=acclimatised|d=acclimatised|i=acclimatising|n=acclimatisation
+addict|s=addicts|3=addicts|p=addicted|d=addicted|i=addicting|j=addictive|n=addiction,addicting
 advocated|p=advocated
 amalgamation|s=amalgamations
 array|s=arrays|3=arrays|p=arrayed|d=arrayed|i=arraying
@@ -20,7 +20,7 @@ evaporator|s=evaporators
 flophouse|s=flophouses
 freemasonry|s=freemasonries
 glucosinolate|s=glucosinolates
-imply|3=implies|p=implied|d=implied|i=implying
+imply|3=implies|p=implied|d=implied|i=implying|n=implication
 indenter|s=indenters
 keynesian|s=keynesians
 maggot|s=maggots
@@ -28,11 +28,11 @@ malformation|s=malformations
 marginal|s=marginals
 netsuke|s=netsukes
 nondescript|s=nondescripts
-opacify|3=opacifies|p=opacified|d=opacified|i=opacifying
+opacify|3=opacifies|p=opacified|d=opacified|i=opacifying|n=opacification
 overprint|s=overprints|3=overprints|p=overprinted|d=overprinted|i=overprinting
 pirate|s=pirates|3=pirates|p=pirated|d=pirated|i=pirating
 piss-hole|s=piss-holes
-pox|p=poxed
+pox|p=poxed|j=poxy
 praesidium|s=praesidiums
 puma|s=pumas
 ravine|s=ravines
@@ -40,7 +40,7 @@ sextant|s=sextants
 shantytown|s=shantytowns
 shopped|p=shopped|d=shopped
 silo|s=silos
-stay|s=stays|3=stays|p=stayed|d=stayed|i=staying
+stay|s=stays|3=stays|p=stayed|d=stayed|i=staying|n=staying,stayer
 storming|i=storming
 talker|s=talkers
 t-connector|s=t-connectors

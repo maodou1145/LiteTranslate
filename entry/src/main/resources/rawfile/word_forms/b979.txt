@@ -1,5 +1,5 @@
 achievement-oriented|p=achievement-oriented
-bactericide|s=bactericides
+bactericide|s=bactericides|j=bactericidal
 bimbo|s=bimbos
 bohemian|s=bohemians
 brawler|s=brawlers
@@ -8,7 +8,7 @@ capstone|s=capstones
 card-reader|s=card-readers
 catastrophize|i=catastrophizing
 comintern|s=cominterns
-commentate|3=commentates|p=commentated|d=commentated|i=commentating
+commentate|3=commentates|p=commentated|d=commentated|i=commentating|n=commentator
 court-martial|s=court-martials|3=court-martials|p=court-martialed|d=court-martialled|i=court-martialling
 crossbar|s=crossbars
 desertion|s=desertions
@@ -24,7 +24,7 @@ moneylending|i=moneylending
 monkey|s=monkeys|3=monkeys|p=monkeyed|d=monkeyed|i=monkeying
 nabataean|s=nabataeans
 neurobiologist|s=neurobiologists
-nose|s=noses|3=noses|p=nosed|d=nosed|i=nosing
+nose|s=noses|3=noses|p=nosed|d=nosed|i=nosing|n=nosy
 opera|s=operas
 philanthropist|s=philanthropists
 platero|s=plateros
@@ -38,7 +38,7 @@ shepherding|i=shepherding
 sodomy|s=sodomies
 strangeness|s=strangenesses
 sub-environment|s=sub-environments
-twitch|s=twitches|3=twitches|p=twitched|d=twitched|i=twitching
+twitch|s=twitches|3=twitches|p=twitched|d=twitched|i=twitching|j=twitchy|n=twitcher
 veneer|s=veneers|3=veneers|p=veneered|d=veneered|i=veneering
 weatherbeaten|d=weatherbeaten
 wie|p=wied

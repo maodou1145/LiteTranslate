@@ -3,7 +3,7 @@ bedouin|s=bedouins
 blocky|r=blockier
 blood-test|s=blood-tests
 bus-ticket|s=bus-tickets
-celestion|s=celestions
+celestion|s=celestions|j=celestial
 coasting|i=coasting
 consultee|s=consultees
 cox|s=coxes|3=coxes|p=coxed|d=coxed|i=coxing
@@ -13,16 +13,16 @@ iodophor|s=iodophors
 lasting|i=lasting
 laval|s=lavals
 luncheon-party|s=luncheon-parties
-mission|s=missions
+mission|s=missions|j=missionary|n=missioner
 needling|i=needling
-overproduce|3=overproduces|p=overproduced|d=overproduced|i=overproducing
-paper|s=papers|3=papers|p=papered|d=papered|i=papering
-pie|s=pies
+overproduce|3=overproduces|p=overproduced|d=overproduced|i=overproducing|n=overproduction
+paper|s=papers|3=papers|p=papered|d=papered|i=papering|j=papery,paperless
+pie|s=pies|j=pious
 playing-field|s=playing-fields
-prospect|s=prospects|3=prospects|p=prospected|d=prospected|i=prospecting
+prospect|s=prospects|3=prospects|p=prospected|d=prospected|i=prospecting|j=prospective|n=prospector,prospecting
 quotation|s=quotations
 reflectance|s=reflectances
-rewrite|3=rewrites|p=rewrote|d=rewritten|i=rewriting
+rewrite|3=rewrites|p=rewrote|d=rewritten|i=rewriting|n=rewriting
 selection|s=selections
 shreeve|s=shreeves|3=shreeves
 sinning|i=sinning
@@ -31,4 +31,4 @@ thunderflash|s=thunderflashes
 unrolling|i=unrolling
 vandal|s=vandals
 wall-light|s=wall-lights
-yell|s=yells|3=yells|p=yelled|d=yelled|i=yelling
+yell|s=yells|3=yells|p=yelled|d=yelled|i=yelling|n=yelling,yeller

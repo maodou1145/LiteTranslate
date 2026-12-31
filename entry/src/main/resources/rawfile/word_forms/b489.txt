@@ -29,13 +29,14 @@ norlander|s=norlanders
 ox|s=oxen|r=oxer
 penchant|s=penchants
 ple|s=ples|p=pled|d=pled
-procreate|3=procreates|p=procreated|d=procreated|i=procreating
+procreate|3=procreates|p=procreated|d=procreated|i=procreating|n=procreation
 projectile|s=projectiles
 reclaim|3=reclaims|p=reclaimed|d=reclaimed|i=reclaiming
 rhymed|p=rhymed
 secularized|p=secularized
 sticky|s=stickies|d=stickied|r=stickier|t=stickiest
-telecast|s=telecasts|3=telecasts|p=telecast|d=telecast|i=telecasting
+telecast|s=telecasts|3=telecasts|p=telecast|d=telecast|i=telecasting|n=telecaster
 thresher|s=threshers
 tipster|s=tipsters
 tournament|s=tournaments
+voicemail|s=voicemails

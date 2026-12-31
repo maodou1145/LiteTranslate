@@ -10,7 +10,7 @@ carpark|s=carparks
 chakra|s=chakras
 debutante|s=debutantes
 deli|s=delis
-design|s=designs|3=designs|p=designed|d=designed|i=designing
+design|s=designs|3=designs|p=designed|d=designed|i=designing|n=designer,designation
 diagnose|s=diagnoses|3=diagnoses|p=diagnosed|d=diagnosed|i=diagnosing
 diocese|s=dioceses
 edition|s=editions
@@ -19,12 +19,12 @@ escapade|s=escapades|3=escapades
 fini|s=fini
 fiscal|s=fiscals
 gyp|3=gyps|p=gypped|d=gypped|i=gyping
-liberalise|3=liberalises|p=liberalised|d=liberalised|i=liberalising
+liberalise|3=liberalises|p=liberalised|d=liberalised|i=liberalising|n=liberalisation
 marantaceae|s=marantaceae
 marina|s=marinas
 memsahib|s=memsahibs
 nune|s=nunes
-overpopulate|p=overpopulated|d=overpopulated|i=overpopulating
+overpopulate|p=overpopulated|d=overpopulated|i=overpopulating|n=overpopulation
 pavement|s=pavements
 peaked|p=peaked|d=peaked
 peelite|s=peelites
@@ -32,7 +32,7 @@ pin-tuck|s=pin-tucks
 plastique|s=plastiques
 project-manage|3=project-manages
 semicircle|s=semicircles
-sensation|s=sensations
+sensation|s=sensations|j=sensational
 skidder|s=skidders
 specifier|s=specifiers
 squawk|s=squawks|3=squawks|p=squawked|d=squawked|i=squawking
@@ -41,6 +41,6 @@ summarizing|i=summarizing
 supplied|p=supplied|d=supplied
 talon|s=talons|p=taloned|d=taloned
 tea-table|s=tea-tables
-thirst|s=thirsts|3=thirsts|p=thirsted|d=thirsted|i=thirsting
+thirst|s=thirsts|3=thirsts|p=thirsted|d=thirsted|i=thirsting|j=thirsty
 tone-colour|s=tone-colours
 uncork|3=uncorks|p=uncorked|d=uncorked|i=uncorking

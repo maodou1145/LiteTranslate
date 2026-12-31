@@ -5,7 +5,7 @@ atoll|s=atolls|3=atolls
 burthen|s=burthens|3=burthens|p=burthened|d=burthened|i=burthening
 cable-cutter|s=cable-cutters
 capsulize|3=capsulizes|p=capsulized|d=capsulized|i=capsulizing
-child|s=children
+child|s=children|j=childish,childless
 chimaera|s=chimaeras
 clearance|s=clearances
 compassionate|3=compassionates|p=compassionated|d=compassionated|i=compassionating
@@ -24,7 +24,7 @@ floe|s=floes
 flustered|p=flustered
 gastroscope|s=gastroscopes
 gnasher|s=gnashers
-grant|s=grants|3=grants|p=granted|d=granted|i=granting
+grant|s=grants|3=grants|p=granted|d=granted|i=granting|n=grantor
 gti|s=gti
 gymnasium|s=gymnasiums
 helice|s=helices|3=helices
@@ -35,12 +35,12 @@ inclusion|s=inclusions
 indecency|s=indecencies
 instrumentality|s=instrumentalities
 kidney|s=kidneys
-kurd|s=kurds
+kurd|s=kurds|j=kurdish
 miniskirt|s=miniskirts
-mitt|s=mitts
+mitt|s=mitts|n=mitty
 moisturiser|s=moisturisers
 nao|s=naos
-observe|3=observes|p=observed|d=observed|i=observing
+observe|3=observes|p=observed|d=observed|i=observing|n=observation,observer
 out-herod|3=out-herods|p=out-heroded|d=out-heroded|i=out-heroding
 parallelism|s=parallelisms
 ritzy|r=ritzier

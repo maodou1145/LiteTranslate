@@ -19,10 +19,10 @@ lapsed|p=lapsed|d=lapsed
 lutheran|s=lutherans
 mauling|s=maulings|i=mauling
 microfilariae|s=microfilariae
-mistranslate|3=mistranslates|p=mistranslated|d=mistranslated|i=mistranslating
+mistranslate|3=mistranslates|p=mistranslated|d=mistranslated|i=mistranslating|n=mistranslation
 parvenu|s=parvenus
 prefiguration|s=prefigurations
-quake|s=quakes|3=quakes|p=quaked|d=quaked|i=quaking
+quake|s=quakes|3=quakes|p=quaked|d=quaked|i=quaking|n=quaker,quaking
 rebounding|i=rebounding
 receipted|d=receipted
 remagnetize|p=remagnetized|d=remagnetized

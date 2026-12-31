@@ -1,11 +1,11 @@
-administrate|s=administrates|3=administrates|p=administrated|d=administrated|i=administrating
+administrate|s=administrates|3=administrates|p=administrated|d=administrated|i=administrating|n=administration,administrator
 binning|i=binning
 blanched|p=blanched|d=blanched
 bulger|s=bulgers
 chain-link|s=chain-links
 charge-off|s=charge-offs
 chevron|s=chevrons|p=chevroned
-christianize|d=christianized|i=christianizing
+christianize|d=christianized|i=christianizing|n=christianization
 churchwoman|s=churchwomen
 closure|s=closures|3=closures|p=closured|d=closured|i=closuring
 cum|s=cums|p=cum|d=cum|i=cumming
@@ -13,7 +13,7 @@ disconnected|p=disconnected|d=disconnected
 displeasure|s=displeasures
 etiolate|3=etiolates|p=etiolated|d=etiolated|i=etiolating
 find-spot|s=find-spots
-formalist|s=formalists
+formalist|s=formalists|j=formalistic
 giggle|s=giggles|3=giggles|p=giggled|d=giggled|i=giggling
 hasher|s=hashers
 hotfoot|3=hotfoots|p=hotfooted|d=hotfooted|i=hotfooting

@@ -1,4 +1,4 @@
-abominate|3=abominates|p=abominated|d=abominated|i=abominating
+abominate|3=abominates|p=abominated|d=abominated|i=abominating|n=abomination
 acetylate|3=acetylates|p=acetylated|d=acetylated|i=acetylating
 befit|3=befits|p=befitted|d=befitted|i=befitting
 bell-bottom|s=bell-bottoms
@@ -9,7 +9,7 @@ breadboard|i=breadboarding
 concertize|3=concertizes|p=concertized|d=concertized|i=concertizing
 counter-proposal|s=counter-proposals
 deer|i=deering
-destabilize|3=destabilizes|p=destabilized|d=destabilized|i=destabilizing
+destabilize|3=destabilizes|p=destabilized|d=destabilized|i=destabilizing|n=destabilization
 dissolving|i=dissolving
 duelling|i=duelling
 elevator|s=elevators
@@ -20,7 +20,7 @@ handjob|s=handjobs
 hand-mirror|s=hand-mirrors
 hardy|r=hardier|t=hardiest
 highjacker|s=highjackers
-indigenize|d=indigenized
+indigenize|d=indigenized|n=indigenization
 legionary|s=legionaries
 mayfly|s=mayflies
 multi-machine|s=multi-machines

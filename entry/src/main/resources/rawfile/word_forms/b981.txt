@@ -1,4 +1,4 @@
-admonish|3=admonishes|p=admonished|d=admonished|i=admonishing
+admonish|3=admonishes|p=admonished|d=admonished|i=admonishing|n=admonishment
 aline|3=alines|p=alined|d=alined|i=alining
 apology|s=apologies
 ararat|3=ararats
@@ -25,7 +25,7 @@ palaeoclimate|s=palaeoclimates
 palpitation|s=palpitations
 pimple|s=pimples
 pinhole|s=pinholes
-prejudice|s=prejudices|3=prejudices|p=prejudiced|d=prejudiced|i=prejudicing
+prejudice|s=prejudices|3=prejudices|p=prejudiced|d=prejudiced|i=prejudicing|j=prejudicial
 protease|s=proteases|3=proteases
 psychotherapy|s=psychotherapies
 ransack|3=ransacks|p=ransacked|d=ransacked|i=ransacking
@@ -40,4 +40,4 @@ sugarcoat|3=sugarcoats|p=sugarcoated|d=sugarcoated|i=sugarcoating
 sulzberger|s=sulzbergers
 tanning|i=tanning
 temptation|s=temptations
-wig|s=wigs|i=wigging
+wig|s=wigs|i=wigging|j=wiggy

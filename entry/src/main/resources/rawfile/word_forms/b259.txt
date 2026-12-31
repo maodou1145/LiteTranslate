@@ -11,7 +11,7 @@ channel|s=channels|3=channels|p=channelled|d=channelled|i=channelling
 chinned|p=chinned
 curvy|r=curvier
 decoupled|p=decoupled|d=decoupled
-despot|s=despots|3=despots
+despot|s=despots|3=despots|j=despotic
 detonation|s=detonations
 divulging|i=divulging
 externality|s=externalities
@@ -27,13 +27,13 @@ hyphenation|s=hyphenations
 libertarian|s=libertarians
 luggable|s=luggables
 middle-class|s=middle-classes
-moderate|s=moderates|3=moderates|p=moderated|d=moderated|i=moderating
+moderate|s=moderates|3=moderates|p=moderated|d=moderated|i=moderating|n=moderation,moderator
 motte|s=mottes
-parody|s=parodies|3=parodies|p=parodied|d=parodied|i=parodying
+parody|s=parodies|3=parodies|p=parodied|d=parodied|i=parodying|j=parodic
 prompted|p=prompted|d=prompted
 recovered|p=recovered|d=recovered
 repellent|s=repellents
-retail|s=retails|3=retails|p=retailed|d=retailed|i=retailing
+retail|s=retails|3=retails|p=retailed|d=retailed|i=retailing|n=retailer,retailing
 right-back|s=right-backs
 semi-desert|s=semi-deserts
 skep|s=skeps

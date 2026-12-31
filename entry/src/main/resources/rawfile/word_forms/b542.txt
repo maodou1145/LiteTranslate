@@ -1,9 +1,9 @@
 accessoriser|s=accessorisers
 animatic|s=animatics
-antagonist|s=antagonists
+antagonist|s=antagonists|j=antagonistic
 believer|s=believers
 cobweb|s=cobwebs|p=cobwebbed
-conspirator|s=conspirators
+conspirator|s=conspirators|j=conspiratorial
 counter-attacking|i=counter-attacking
 cto|s=ctos
 deteriorated|p=deteriorated
@@ -14,7 +14,7 @@ glossary|s=glossaries
 gothicize|i=gothicizing
 gunge|i=gungeing
 hammock|s=hammocks|p=hammocked
-homology|s=homologies
+homology|s=homologies|j=homologous
 hydromedusae|s=hydromedusae
 i-band|s=i-bands
 illegalize|3=illegalizes|p=illegalized|d=illegalized|i=illegalizing
@@ -25,7 +25,7 @@ numeral|s=numerals
 predefine|p=predefined|d=predefined
 press-up|s=press-ups
 protoplast|s=protoplasts
-ramify|3=ramifies|p=ramified|d=ramified|i=ramifying
+ramify|3=ramifies|p=ramified|d=ramified|i=ramifying|n=ramification
 reep|i=reeping
 regarded|d=regarded
 revegetate|d=revegetated

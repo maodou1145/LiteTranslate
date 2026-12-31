@@ -5,7 +5,7 @@ anointing|i=anointing
 asset-stripper|s=asset-strippers
 attempting|i=attempting
 birdcage|s=birdcages
-borrow|3=borrows|p=borrowed|d=borrowed|i=borrowing
+borrow|3=borrows|p=borrowed|d=borrowed|i=borrowing|n=borrowing,borrower
 circus|s=circuses
 cooker|s=cookers
 cse|s=cses
@@ -25,7 +25,7 @@ pained|p=pained|d=pained
 parma|s=parmas
 pe|s=pes
 precipitant|s=precipitants
-prefecture|s=prefectures
+prefecture|s=prefectures|j=prefectural
 rat-tail|s=rat-tails
 rossiter|s=rossiters
 scrolling|i=scrolling
@@ -33,8 +33,8 @@ stanza|s=stanzas
 superhero|s=superheroes
 surgery|s=surgeries
 tiff|s=tiffs|3=tiffs
-transcribe|3=transcribes|p=transcribed|d=transcribed|i=transcribing
-vitriol|3=vitriols|p=vitrioled|d=vitrioled|i=vitrioling
+transcribe|3=transcribes|p=transcribed|d=transcribed|i=transcribing|n=transcriber
+vitriol|3=vitriols|p=vitrioled|d=vitrioled|i=vitrioling|j=vitriolic
 vocalist|s=vocalists
 warhorse|s=warhorses|3=warhorses
 wattage|s=wattages

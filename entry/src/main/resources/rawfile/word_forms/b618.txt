@@ -5,7 +5,7 @@ coalmine|s=coalmines|3=coalmines|i=coalmining
 counterparty|s=counterparties
 crimper|s=crimpers
 de-ice|i=de-icing
-doctrine|s=doctrines
+doctrine|s=doctrines|j=doctrinal
 equivalent|s=equivalents
 forepaw|s=forepaws
 greenback|s=greenbacks
@@ -18,11 +18,11 @@ manipulated|p=manipulated|d=manipulated
 medium-pacer|s=medium-pacers
 pennyworth|s=pennyworths
 power-seeker|s=power-seekers
-rally|s=rallies|3=rallies|p=rallied|d=rallied|i=rallying
+rally|s=rallies|3=rallies|p=rallied|d=rallied|i=rallying|n=rallying
 readiness|s=readinesses
-revenge|s=revenges|3=revenges|p=revenged|d=revenged|i=revenging
+revenge|s=revenges|3=revenges|p=revenged|d=revenged|i=revenging|j=revengeful
 rhipidistia|s=rhipidistias
-robot|s=robots
+robot|s=robots|j=robotic
 screamy|t=screamiest
 sedum|s=sedums
 seeking|s=seekings|i=seeking
@@ -32,7 +32,7 @@ splurge|s=splurges|3=splurges|p=splurged|d=splurged|i=splurging
 sterilise|3=sterilises|p=sterilised|d=sterilised|i=sterilising
 stonehenge|s=stonehenges
 superpower|s=superpowers
-theocracy|s=theocracies
+theocracy|s=theocracies|j=theocratic
 tove|s=toves
 trammel|s=trammels|3=trammels|p=trammelled|d=trammelled|i=trammelling
 trimmed|p=trimmed|d=trimmed

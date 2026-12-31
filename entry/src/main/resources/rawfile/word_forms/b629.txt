@@ -1,5 +1,5 @@
-abandon|3=abandons|p=abandoned|d=abandoned|i=abandoning
-allude|3=alludes|p=alluded|d=alluded|i=alluding
+abandon|3=abandons|p=abandoned|d=abandoned|i=abandoning|n=abandonment
+allude|3=alludes|p=alluded|d=alluded|i=alluding|n=allusion
 antibacterial|s=antibacterials
 auditioning|i=auditioning
 belly-dancer|s=belly-dancers

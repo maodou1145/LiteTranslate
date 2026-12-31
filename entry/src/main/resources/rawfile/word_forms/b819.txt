@@ -1,10 +1,10 @@
-aesthete|s=aesthetes
+aesthete|s=aesthetes|j=aesthetic
 assize|s=assizes
-cash|3=cashes|p=cashed|d=cashed|i=cashing
+cash|3=cashes|p=cashed|d=cashed|i=cashing|j=cashless
 catenate|3=catenates|p=catenated|d=catenated|i=catenating
 degrading|i=degrading
 dormer|s=dormers|p=dormered
-emend|3=emends|p=emended|d=emended|i=emending
+emend|3=emends|p=emended|d=emended|i=emending|n=emendation
 flame|s=flames|3=flames|p=flamed|d=flamed|i=flaming
 gdp|s=gdps
 hose-reel|s=hose-reels
@@ -20,10 +20,10 @@ pyroclast|s=pyroclasts
 raincoat|s=raincoats|p=raincoated
 rerouting|i=rerouting
 scrawled|p=scrawled|d=scrawled
-segment|s=segments|3=segments|p=segmented|d=segmented|i=segmenting
+segment|s=segments|3=segments|p=segmented|d=segmented|i=segmenting|j=segmental,segmentary|n=segmentation
 sherpa|s=sherpas
 shipway|s=shipways
-stanch|3=stanches|p=stanched|d=stanched|i=stanching
+stanch|3=stanches|p=stanched|d=stanched|i=stanching|n=stanchion
 substructure|s=substructures
 telefax|p=telefaxed
 v-sign|s=v-signs

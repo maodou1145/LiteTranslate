@@ -8,7 +8,7 @@ cartouch|s=cartouches
 dodgy|r=dodgier|t=dodgiest
 enhancing|i=enhancing
 ephesian|s=ephesians
-expatriate|s=expatriates|3=expatriates|p=expatriated|d=expatriated|i=expatriating
+expatriate|s=expatriates|3=expatriates|p=expatriated|d=expatriated|i=expatriating|n=expatriation
 eyeglass|s=eyeglasses
 fetishize|3=fetishizes|p=fetishized|d=fetishized|i=fetishizing
 friesian|s=friesians
@@ -30,14 +30,14 @@ pushchair|s=pushchairs
 quarried|p=quarried
 relicensing|i=relicensing
 rhodian|s=rhodians
-say|3=says|p=said|d=said|i=saying
+say|3=says|p=said|d=said|i=saying|n=saying,sayer
 scatterer|s=scatterers
 scrying|i=scrying
 submersible|s=submersibles
 superheat|p=superheated|d=superheated
 tiling|i=tiling
-tinkle|s=tinkles|3=tinkles|p=tinkled|d=tinkled|i=tinkling
+tinkle|s=tinkles|3=tinkles|p=tinkled|d=tinkled|i=tinkling|n=tinkling
 trade-union|s=trade-unions
-transfer|s=transfers|3=transfers|p=transferred|d=transferred|i=transferring
+transfer|s=transfers|3=transfers|p=transferred|d=transferred|i=transferring|n=transference,transferor
 wishbone|s=wishbones
 wooing|i=wooing

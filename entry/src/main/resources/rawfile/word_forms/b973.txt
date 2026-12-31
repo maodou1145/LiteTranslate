@@ -8,14 +8,14 @@ chomp|s=chomps|3=chomps|p=chomped|d=chomped|i=chomping
 clipper|s=clippers
 coelenterate|s=coelenterates|3=coelenterates
 corrector|s=correctors
-cost|s=costs|3=costs|p=cost|d=cost|i=costing
+cost|s=costs|3=costs|p=cost|d=cost|i=costing|j=costly,costless|n=costing
 countermove|s=countermoves
 curly|s=curlies|3=curlies|r=curlier|t=curliest
-fabricate|3=fabricates|p=fabricated|d=fabricated|i=fabricating
+fabricate|3=fabricates|p=fabricated|d=fabricated|i=fabricating|n=fabrication,fabricator
 felony|s=felonies
 gallant|s=gallants
 gypsum|s=gypsums
-impeach|3=impeaches|p=impeached|d=impeached|i=impeaching
+impeach|3=impeaches|p=impeached|d=impeached|i=impeaching|n=impeachment
 imploding|i=imploding
 investing|i=investing
 milli|s=milli
@@ -34,7 +34,7 @@ rough-and-tumble|s=rough-and-tumbles
 sacramental|s=sacramentals
 scholia|s=scholia
 secured|p=secured|d=secured
-sphere|s=spheres
+sphere|s=spheres|j=spheric
 swordtail|s=swordtails
 tchadienne|s=tchadiennes
 tempter|s=tempters

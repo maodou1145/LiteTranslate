@@ -10,7 +10,7 @@ broider|3=broiders|p=broidered|d=broidered|i=broidering
 bulky|r=bulkier|t=bulkiest
 bulletin|s=bulletins|3=bulletins|p=bulletined|d=bulletined|i=bulletining
 chemic|s=chemics
-church|s=churches|3=churches|p=churched|d=churched|i=churching
+church|s=churches|3=churches|p=churched|d=churched|i=churching|j=churchy,churchly
 cornelian|s=cornelians
 dairyman|s=dairymen
 dinkin|s=dinkins
@@ -35,7 +35,7 @@ niebuhr|s=niebuhrs
 paddling|i=paddling
 poisoned|p=poisoned|d=poisoned
 pontifical|s=pontificals
-salvage|s=salvages|3=salvages|p=salvaged|d=salvaged|i=salvaging
+salvage|s=salvages|3=salvages|p=salvaged|d=salvaged|i=salvaging|n=salvager
 shieling|s=shielings
 toadying|i=toadying
 uncleanness|s=uncleannesses

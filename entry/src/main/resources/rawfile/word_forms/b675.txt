@@ -5,7 +5,7 @@ atv|s=atvs
 calculating|i=calculating
 chrono|s=chronos
 despatcher|s=despatchers
-detect|3=detects|p=detected|d=detected|i=detecting
+detect|3=detects|p=detected|d=detected|i=detecting|n=detector,detection
 distributed|p=distributed|d=distributed
 facility|s=facilities
 fallow|s=fallows|i=fallowing
@@ -18,7 +18,7 @@ jurist|s=jurists
 littlewood|s=littlewoods
 needy|t=neediest
 one-dayer|s=one-dayers
-orthography|s=orthographies
+orthography|s=orthographies|j=orthographic
 oxidant|s=oxidants
 permutate|p=permutated|i=permutating
 reconstructed|p=reconstructed|d=reconstructed

@@ -1,6 +1,6 @@
-adventure|s=adventures|3=adventures|p=adventured|d=adventured|i=adventuring
+adventure|s=adventures|3=adventures|p=adventured|d=adventured|i=adventuring|j=adventurous|n=adventurer
 archlute|s=archlutes
-authorise|3=authorises|p=authorised|d=authorised|i=authorising
+authorise|3=authorises|p=authorised|d=authorised|i=authorising|n=authorisation
 barded|p=barded
 belief-system|s=belief-systems
 braque|s=braques
@@ -8,7 +8,7 @@ card|s=cards|3=cards|p=carded|d=carded|i=carding
 caregiver|s=caregivers
 corvette|s=corvettes
 dashing|i=dashing
-disafforest|3=disafforests|p=disafforested|d=disafforested|i=disafforesting
+disafforest|3=disafforests|p=disafforested|d=disafforested|i=disafforesting|n=disafforestment
 dojo|s=dojos
 ensnare|3=ensnares|p=ensnared|d=ensnared|i=ensnaring
 expat|s=expats
@@ -16,13 +16,13 @@ finnmark|s=finnmarks
 galaxy|s=galaxies
 hanni|s=hanni
 hem|s=hems|3=hems|p=hemmed|d=hemmed|i=hemming
-implode|s=implodes|3=implodes|p=imploded|d=imploded|i=imploding
+implode|s=implodes|3=implodes|p=imploded|d=imploded|i=imploding|n=implosion
 insulation|s=insulations
 interleukin|s=interleukins
 mid-iron|s=mid-irons
 misrepresented|p=misrepresented
 molluscan|s=molluscans
-mor|s=mors
+mor|s=mors|j=moral
 nieman|s=niemen
 ost|s=osts
 other|s=others
@@ -30,7 +30,7 @@ petroglyph|s=petroglyphs
 petunia|s=petunias
 precode|p=precoded|d=precoded
 railing|s=railings|i=railing
-raven|s=ravens|3=ravens|p=ravened|d=ravened|i=ravening
+raven|s=ravens|3=ravens|p=ravened|d=ravened|i=ravening|j=ravenous
 reface|3=refaces|p=refaced|d=refaced|i=refacing
 refueller|s=refuellers
 sausage-roll|s=sausage-rolls

@@ -5,8 +5,8 @@ attractor|s=attractors
 bicyclist|s=bicyclists
 bloodlust|i=bloodlusting
 budgeted|p=budgeted|d=budgeted
-cant|s=cants|p=canted|d=canted|i=canting|r=canter
-catastrophe|s=catastrophes
+cant|s=cants|p=canted|d=canted|i=canting|r=canter|n=canter,cantor
+catastrophe|s=catastrophes|j=catastrophic
 civil-liberty|s=civil-liberties
 claystone|s=claystones
 cleanup|s=cleanups
@@ -27,7 +27,7 @@ ingenuity|s=ingenuities
 jabber|3=jabbers|p=jabbered|d=jabbered|i=jabbering
 j-type|s=j-types
 kha|i=khaing
-loop|s=loops|3=loops|p=looped|d=looped|i=looping
+loop|s=loops|3=loops|p=looped|d=looped|i=looping|j=loopy|n=looper
 ology|s=ologies
 polder|s=polders
 prink|s=prinks|3=prinks|p=prinked|d=prinked|i=prinking
@@ -37,7 +37,7 @@ re-compute|p=re-computed
 reprieved|p=reprieved
 sayle|s=sayles
 shopman|s=shopmen
-slouch|s=slouches|3=slouches|p=slouched|d=slouched|i=slouching
+slouch|s=slouches|3=slouches|p=slouched|d=slouched|i=slouching|j=slouchy
 stained|p=stained|d=stained
 sunfish|s=sunfishes|p=sunfished
 tippet|s=tippets

@@ -18,7 +18,7 @@ escorted|p=escorted|d=escorted
 granddad|s=granddads
 hurley|s=hurleys
 inarch|i=inarching
-incur|3=incurs|p=incurred|d=incurred|i=incurring
+incur|3=incurs|p=incurred|d=incurred|i=incurring|n=incursion
 lasagne|s=lasagnes
 liberalising|i=liberalising
 liquify|3=liquifies|p=liquified|d=liquified|i=liquifying
@@ -30,9 +30,9 @@ poeticism|s=poeticisms
 reinterpretation|s=reinterpretations
 sabah|s=sabahs
 sauced|p=sauced
-shrive|3=shrives|p=shrove|d=shrived|i=shriving
+shrive|3=shrives|p=shrove|d=shrived|i=shriving|n=shriver
 sicky|s=sickies
-tint|s=tints|3=tints|p=tinted|d=tinted|i=tinting
+tint|s=tints|3=tints|p=tinted|d=tinted|i=tinting|n=tinting
 transformant|s=transformants
 unhappen|i=unhappening
 weiss|s=weisses

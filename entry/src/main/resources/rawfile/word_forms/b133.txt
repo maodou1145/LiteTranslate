@@ -23,7 +23,7 @@ merit|s=merits|3=merits|p=merited|d=merited|i=meriting
 middlefield|s=middlefields
 nganasan|s=nganasans
 night-sight|s=night-sights
-obsess|3=obsesses|p=obsessed|d=obsessed|i=obsessing
+obsess|3=obsesses|p=obsessed|d=obsessed|i=obsessing|n=obsession
 pelting|i=pelting
 preventer|s=preventers
 reenter|3=reenters|p=reentered|i=reentering
@@ -37,7 +37,7 @@ summiteer|s=summiteers
 sweaty|r=sweatier|t=sweatiest
 thy|s=thys|r=thier
 typescript|s=typescripts
-underdevelop|3=underdevelops|p=underdeveloped|d=underdeveloped|i=underdeveloping
+underdevelop|3=underdevelops|p=underdeveloped|d=underdeveloped|i=underdeveloping|n=underdevelopment
 variant|s=variants
-wire|s=wires|3=wires|p=wired|d=wired|i=wiring
+wire|s=wires|3=wires|p=wired|d=wired|i=wiring|j=wireless|n=wiring
 wrapped|p=wrapped|d=wrapped

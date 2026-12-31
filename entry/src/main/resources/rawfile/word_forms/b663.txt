@@ -1,4 +1,4 @@
-arabi|s=arabi
+arabi|s=arabi|j=arabian
 bacterize|3=bacterizes|p=bacterized|d=bacterized|i=bacterizing
 chocaholic|s=chocaholics
 cochlea|s=cochleas
@@ -7,16 +7,16 @@ dissection|s=dissections
 equinox|s=equinoxes
 eristic|s=eristics
 faulty|r=faultier|t=faultiest
-freeze|s=freezes|3=freezes|p=froze|d=frozen|i=freezing
-grizzle|s=grizzles|3=grizzles|p=grizzled|d=grizzled|i=grizzling
-hap|s=haps|3=haps|p=happed|d=happed|i=happing
+freeze|s=freezes|3=freezes|p=froze|d=frozen|i=freezing|n=freezer
+grizzle|s=grizzles|3=grizzles|p=grizzled|d=grizzled|i=grizzling|n=grizzly
+hap|s=haps|3=haps|p=happed|d=happed|i=happing|j=happy,hapless
 haptic|s=haptics
 helminth|s=helminths
 hindoo|s=hindoos
 indexical|s=indexicals|3=indexicals
 integrator|s=integrators
 labelled|p=labelled|d=labelled
-liberalize|3=liberalizes|p=liberalized|d=liberalized|i=liberalizing
+liberalize|3=liberalizes|p=liberalized|d=liberalized|i=liberalizing|n=liberalization
 lit|s=lits
 mola|s=molas
 mortise|s=mortises|3=mortises|p=mortised|d=mortised|i=mortising
@@ -31,7 +31,7 @@ prescribed|p=prescribed|d=prescribed
 profiterole|s=profiteroles
 reim|s=reims|3=reims
 sandpit|s=sandpits
-schedule|s=schedules|3=schedules|p=scheduled|d=scheduled|i=scheduling
+schedule|s=schedules|3=schedules|p=scheduled|d=scheduled|i=scheduling|n=scheduling,scheduler
 show-reel|s=show-reels
 stressor|s=stressors
 strong|r=stronger|t=strongest

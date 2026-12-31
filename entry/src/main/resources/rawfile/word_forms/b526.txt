@@ -11,7 +11,7 @@ cortisone|s=cortisones
 deflected|p=deflected|d=deflected
 disillusioned|p=disillusioned|d=disillusioned
 drafter|s=drafters
-dunk|s=dunks|3=dunks|p=dunked|d=dunked|i=dunking
+dunk|s=dunks|3=dunks|p=dunked|d=dunked|i=dunking|n=dunker
 etching|s=etchings|i=etching
 ewok|s=ewoks
 fainting|s=faintings|i=fainting
@@ -19,10 +19,10 @@ flash-flood|s=flash-floods
 friar|s=friars
 galley|s=galleys
 groundsman|s=groundsmen
-hyperventilate|3=hyperventilates|p=hyperventilated|i=hyperventilating
-interfere|3=interferes|p=interfered|d=interfered|i=interfering
+hyperventilate|3=hyperventilates|p=hyperventilated|i=hyperventilating|n=hyperventilation
+interfere|3=interferes|p=interfered|d=interfered|i=interfering|n=interference
 laver|i=lavering
-leg|s=legs
+leg|s=legs|j=legal,leggy|n=legion,legging
 meaty|r=meatier
 motorcycling|i=motorcycling
 mouldy|t=mouldiest
@@ -35,10 +35,10 @@ parsonage|s=parsonages
 pish|p=pished
 plush|r=plusher|t=plushest
 power-structure|s=power-structures
-rehabilitate|3=rehabilitates|p=rehabilitated|d=rehabilitated|i=rehabilitating
+rehabilitate|3=rehabilitates|p=rehabilitated|d=rehabilitated|i=rehabilitating|n=rehabilitation,rehabilitator
 reprographic|s=reprographics
 responsibility|s=responsibilities
-rivet|s=rivets|3=rivets|p=riveted|d=riveted|i=riveting
+rivet|s=rivets|3=rivets|p=riveted|d=riveted|i=riveting|n=riveter
 ronda|s=rondas
 savory|s=savories
 starburst|s=starbursts

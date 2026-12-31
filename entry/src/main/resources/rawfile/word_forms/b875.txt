@@ -5,7 +5,7 @@ breastfeed|s=breastfeeds|3=breastfeeds|p=breastfed|d=breastfed|i=breastfeeding
 bullrush|s=bullrushes
 cabin-trunk|s=cabin-trunks
 casual|s=casuals
-caution|s=cautions|3=cautions|p=cautioned|d=cautioned|i=cautioning
+caution|s=cautions|3=cautions|p=cautioned|d=cautioned|i=cautioning|j=cautionary
 chauncy|s=chauncys
 chiffonnier|s=chiffonniers
 coloured|s=coloureds|p=coloured|d=coloured

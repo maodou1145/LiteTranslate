@@ -4,7 +4,7 @@ anti-vivisectionist|s=anti-vivisectionists
 area|s=areas
 artemisia|s=artemisias
 besprinkle|3=besprinkles|p=besprinkled|d=besprinkled|i=besprinkling
-block|s=blocks|3=blocks|p=blocked|d=blocked|i=blocking
+block|s=blocks|3=blocks|p=blocked|d=blocked|i=blocking|j=blocky|n=blocking,blocker
 collector|s=collectors
 counterpose|3=counterposes|p=counterposed|d=counterposed|i=counterposing
 craven|s=cravens
@@ -29,13 +29,13 @@ paratha|s=parathas
 petting|i=petting
 pfennig|s=pfennigs
 poodle|s=poodles|p=poodled|i=poodling
-rationalise|3=rationalises|p=rationalised|d=rationalised|i=rationalising
+rationalise|3=rationalises|p=rationalised|d=rationalised|i=rationalising|n=rationalisation
 spivvy|r=spivvier
-splinter|s=splinters|3=splinters|p=splintered|d=splintered|i=splintering
+splinter|s=splinters|3=splinters|p=splintered|d=splintered|i=splintering|j=splintery
 sterlet|s=sterlets
 stich|s=stiches|d=stiched
-strikebreak|i=strikebreaking
+strikebreak|i=strikebreaking|n=strikebreaker
 tenant-farmer|s=tenant-farmers
 tipping|i=tipping
 tormenting|i=tormenting
-woe|s=woes
+woe|s=woes|j=woeful

@@ -8,7 +8,7 @@ clacking|i=clacking
 comparing|i=comparing
 consignor|s=consignors
 demolisher|s=demolishers
-depress|3=depresses|p=depressed|d=depressed|i=depressing
+depress|3=depresses|p=depressed|d=depressed|i=depressing|n=depression,depressor
 disordering|i=disordering
 dwindling|i=dwindling
 eclectic|s=eclectics
@@ -17,7 +17,7 @@ flabbergasted|p=flabbergasted|d=flabbergasted
 formfeed|s=formfeeds
 galumph|3=galumphs|p=galumphed|d=galumphed|i=galumphing
 gimbal|p=gimballed
-golf|s=golfs|3=golfs|p=golfed|d=golfed|i=golfing
+golf|s=golfs|3=golfs|p=golfed|d=golfed|i=golfing|n=golfer,golfing
 hlca|s=hlcas
 irk|3=irks|p=irked|d=irked|i=irking
 kelt|s=kelts
@@ -26,7 +26,7 @@ land-surface|s=land-surfaces
 llano|s=llanos
 lubrication|s=lubrications
 mallory|s=mallorys
-mint|s=mints|3=mints|p=minted|d=minted|i=minting
+mint|s=mints|3=mints|p=minted|d=minted|i=minting|j=minty|n=minter
 moody|s=moodys|r=moodier|t=moodiest
 multithreaded|p=multithreaded
 non-person|s=non-persons
@@ -37,9 +37,9 @@ petechiae|s=petechiae
 pussyfoot|3=pussyfoots|p=pussyfooted|d=pussyfooted|i=pussyfooting
 remarking|i=remarking
 screed|s=screeds|i=screeding
-set|s=sets|3=sets|p=set|d=set|i=setting
+set|s=sets|3=sets|p=set|d=set|i=setting|n=setting,setter
 slighted|p=slighted
-start|s=starts|3=starts|p=started|d=started|i=starting
+start|s=starts|3=starts|p=started|d=started|i=starting|n=starting,starter
 stoneware|s=stonewares
 streaming|i=streaming
 sublimated|p=sublimated

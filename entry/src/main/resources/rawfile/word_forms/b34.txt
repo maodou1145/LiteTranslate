@@ -1,4 +1,4 @@
-abstract|s=abstracts|3=abstracts|p=abstracted|d=abstracted|i=abstracting
+abstract|s=abstracts|3=abstracts|p=abstracted|d=abstracted|i=abstracting|n=abstraction,abstractness
 ac|s=acs
 advanced|p=advanced|d=advanced
 agnostic|s=agnostics
@@ -26,13 +26,13 @@ poor|r=poorer|t=poorest
 pressed|p=pressed|d=pressed
 rapport|s=rapports
 revitalise|3=revitalises|p=revitalised|d=revitalised|i=revitalising
-sacrament|s=sacraments
+sacrament|s=sacraments|j=sacramental
 scandalize|3=scandalizes|p=scandalized|d=scandalized|i=scandalizing
 sectarian|s=sectarians
 silicate|s=silicates|3=silicates
-sociology|s=sociologies
+sociology|s=sociologies|j=sociological
 threatened|p=threatened|d=threatened
-tranquilize|3=tranquilizes|p=tranquilized|d=tranquilized|i=tranquilizing
-trim|s=trims|3=trims|p=trimmed|d=trimmed|i=trimming|r=trimmer
+tranquilize|3=tranquilizes|p=tranquilized|d=tranquilized|i=tranquilizing|n=tranquilizer
+trim|s=trims|3=trims|p=trimmed|d=trimmed|i=trimming|r=trimmer|n=trimming,trimmer
 two-piece|s=two-pieces
 upregulate|d=upregulated|i=upregulating

@@ -1,8 +1,8 @@
-archetype|s=archetypes
+archetype|s=archetypes|j=archetypal
 attunement|s=attunements
 blustering|i=blustering
 bootlace|s=bootlaces
-cavern|s=caverns|3=caverns|p=caverned|d=caverned|i=caverning
+cavern|s=caverns|3=caverns|p=caverned|d=caverned|i=caverning|j=cavernous
 choleric|s=cholerics
 choreographer|s=choreographers
 cicatrice|s=cicatrices
@@ -11,7 +11,7 @@ concerto|s=concertos
 consultation|s=consultations
 corrected|p=corrected|d=corrected
 decomposition|s=decompositions
-demonize|3=demonizes|p=demonized|d=demonized|i=demonizing
+demonize|3=demonizes|p=demonized|d=demonized|i=demonizing|n=demonization
 espalier|s=espaliers|p=espaliered
 flashy|s=flashies|r=flashier|t=flashiest
 gilmour|s=gilmours
@@ -34,7 +34,7 @@ pourer|s=pourers
 practiced|p=practiced
 primo|s=primos
 re-inter|d=re-interred
-sauce|s=sauces|3=sauces|p=sauced|d=sauced|i=saucing
+sauce|s=sauces|3=sauces|p=sauced|d=sauced|i=saucing|n=saucer
 songline|s=songlines
 starlet|s=starlets
 think-tanker|s=think-tankers

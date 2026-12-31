@@ -14,8 +14,8 @@ dehesa|s=dehesas
 dem|s=dems|3=dems
 disorganised|p=disorganised|d=disorganised
 electro|s=electros
-endanger|3=endangers|p=endangered|d=endangered|i=endangering
-floor|s=floors|3=floors|p=floored|d=floored|i=flooring
+endanger|3=endangers|p=endangered|d=endangered|i=endangering|n=endangerment
+floor|s=floors|3=floors|p=floored|d=floored|i=flooring|n=flooring
 gainsay|3=gainsays|p=gainsaid|d=gainsaid|i=gainsaying
 hubby|s=hubbies
 induced|p=induced|d=induced
@@ -24,7 +24,7 @@ muricacean|s=muricaceans
 near-equal|s=near-equals
 pantomime|s=pantomimes|3=pantomimes|p=pantomimed|d=pantomimed|i=pantomiming
 parasitoid|s=parasitoids
-pedagogy|s=pedagogies
+pedagogy|s=pedagogies|j=pedagogical,pedagogic
 pillager|s=pillagers
 pneumatic|s=pneumatics
 prebook|p=prebooked|d=prebooked
@@ -33,7 +33,7 @@ restraint|s=restraints
 rodenticide|s=rodenticides
 serving|s=servings|i=serving
 sideband|s=sidebands
-spectre|s=spectres
+spectre|s=spectres|j=spectral
 springy|r=springier|t=springiest
 surfing|i=surfing
 tailplane|s=tailplanes

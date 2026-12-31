@@ -1,10 +1,10 @@
 african-american|s=african-americans
 arcaded|d=arcaded
-blank|s=blanks|3=blanks|p=blanked|d=blanked|i=blanking|r=blanker
+blank|s=blanks|3=blanks|p=blanked|d=blanked|i=blanking|r=blanker|n=blankness
 borrowed|p=borrowed|d=borrowed
 clientage|s=clientages
 coronet|s=coronets
-covenant|s=covenants|3=covenants|p=covenanted|d=covenanted|i=covenanting
+covenant|s=covenants|3=covenants|p=covenanted|d=covenanted|i=covenanting|j=covenantal
 death-rate|s=death-rates
 declassified|d=declassified
 diamond|s=diamonds
@@ -12,11 +12,11 @@ diarist|s=diarists
 drift-net|s=drift-nets
 duodenoscope|s=duodenoscopes
 editorialise|p=editorialised
-epiphyte|s=epiphytes
+epiphyte|s=epiphytes|j=epiphytic
 era|s=eras
-etch|s=etches|3=etches|p=etched|d=etched|i=etching
+etch|s=etches|3=etches|p=etched|d=etched|i=etching|n=etching,etcher
 evacuated|p=evacuated|d=evacuated
-faint|s=faints|3=faints|p=fainted|d=fainted|i=fainting|r=fainter|t=faintest
+faint|s=faints|3=faints|p=fainted|d=fainted|i=fainting|r=fainter|t=faintest|n=fainting,faintness
 gun-carriage|s=gun-carriages
 homogenise|p=homogenised|d=homogenised|i=homogenising
 informal|s=informals
@@ -26,7 +26,7 @@ lily-trotter|s=lily-trotters
 meany|s=meanies
 misplaced|p=misplaced|d=misplaced
 nci|s=nci
-neutralise|s=neutralises|3=neutralises|p=neutralised|d=neutralised|i=neutralising
+neutralise|s=neutralises|3=neutralises|p=neutralised|d=neutralised|i=neutralising|n=neutralisation
 organochlorine|s=organochlorines
 pento|s=pentos
 predetermined|d=predetermined

@@ -2,7 +2,7 @@ bellbird|s=bellbirds
 bonnet|s=bonnets
 claim|s=claims|3=claims|p=claimed|d=claimed|i=claiming
 clothesline|s=clotheslines
-decelerate|s=decelerates|3=decelerates|p=decelerated|d=decelerated|i=decelerating
+decelerate|s=decelerates|3=decelerates|p=decelerated|d=decelerated|i=decelerating|n=deceleration
 digitalize|3=digitalizes|p=digitalized|d=digitalized|i=digitalizing
 d-notice|s=d-notices
 dote|3=dotes|p=doted|d=doted|i=doting
@@ -12,7 +12,7 @@ grosbeak|s=grosbeaks
 halo|s=haloes|p=haloed|d=haloed|i=haloing
 hoc|s=hocs
 lubricating|i=lubricating
-market|s=markets|3=markets|p=marketed|d=marketed|i=marketing
+market|s=markets|3=markets|p=marketed|d=marketed|i=marketing|n=marketing,marketer
 megaphone|s=megaphones
 meranti|s=meranti
 milligramme|s=milligrammes
@@ -22,15 +22,15 @@ non-diabetic|s=non-diabetics
 offspring|s=offsprings
 ragger|s=raggers
 realizer|s=realizers
-retrieve|3=retrieves|p=retrieved|d=retrieved|i=retrieving
+retrieve|3=retrieves|p=retrieved|d=retrieved|i=retrieving|n=retrieval,retriever
 rigour|s=rigours
 shantung|p=shantung
 sleeved|p=sleeved
 snapping|i=snapping
-steroid|s=steroids
+steroid|s=steroids|j=steroidal
 suspend|3=suspends|p=suspended|d=suspended|i=suspending
 swatch|s=swatches|3=swatches
-thresh|s=threshes|3=threshes|p=threshed|d=threshed|i=threshing
+thresh|s=threshes|3=threshes|p=threshed|d=threshed|i=threshing|n=threshing,thresher
 ulceration|s=ulcerations
 waged|d=waged
 woodcarver|s=woodcarvers|3=woodcarvers

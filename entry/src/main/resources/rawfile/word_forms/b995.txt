@@ -1,10 +1,10 @@
-affirm|s=affirms|3=affirms|p=affirmed|d=affirmed|i=affirming
+affirm|s=affirms|3=affirms|p=affirmed|d=affirmed|i=affirming|n=affirmation
 anthology|s=anthologies
 babee|s=babees
 befoul|3=befouls|p=befouled|d=befouled|i=befouling
 catsuit|s=catsuits
 come-on|s=come-ons
-confuse|3=confuses|p=confused|d=confused|i=confusing
+confuse|3=confuses|p=confused|d=confused|i=confusing|n=confusion
 determination|s=determinations
 double-test|s=double-tests
 enrichment|s=enrichments
@@ -22,7 +22,7 @@ sitcom|s=sitcoms
 skipping-rope|s=skipping-ropes
 smooching|i=smooching
 sneezing|i=sneezing
-snipe|s=snipes|3=snipes|p=sniped|d=sniped|i=sniping
+snipe|s=snipes|3=snipes|p=sniped|d=sniped|i=sniping|n=sniper
 stalking|i=stalking
 symbolise|3=symbolises|p=symbolised|d=symbolised|i=symbolising
 thurible|s=thuribles

@@ -1,6 +1,6 @@
-acrobat|s=acrobats|3=acrobats
+acrobat|s=acrobats|3=acrobats|j=acrobatic
 agonise|3=agonises|p=agonised|d=agonised|i=agonising
-backhand|s=backhands|3=backhands|p=backhanded|d=backhanded|i=backhanding|r=backhander
+backhand|s=backhands|3=backhands|p=backhanded|d=backhanded|i=backhanding|r=backhander|n=backhander
 bailey|s=baileys
 barmkin|s=barmkins
 cardboard|s=cardboards
@@ -12,7 +12,7 @@ crip|s=crips|3=crips
 exteriorize|3=exteriorizes|p=exteriorized|d=exteriorized|i=exteriorizing
 film-star|s=film-stars
 flue|s=flues|3=flues|i=flueing
-gloam|i=gloaming
+gloam|i=gloaming|n=gloaming
 greasing|i=greasing
 greeny|s=greenies
 hande|s=handes
@@ -20,7 +20,7 @@ harvester|s=harvesters
 informer|s=informers
 invaginate|3=invaginates|p=invaginated|d=invaginated|i=invaginating
 lorry|s=lorries
-men|s=mens|3=mens
+men|s=mens|3=mens|j=menial
 motorbike|s=motorbikes|i=motorbiking
 neon|s=neons
 oe|s=oes
@@ -42,5 +42,5 @@ thumb|s=thumbs|3=thumbs|p=thumbed|d=thumbed|i=thumbing
 typesetting|i=typesetting
 upgrader|s=upgraders
 wall-washer|s=wall-washers
-worship|s=worships|3=worships|p=worshipped|d=worshipped|i=worshipping
+worship|s=worships|3=worships|p=worshipped|d=worshipped|i=worshipping|j=worshipful|n=worshiper
 wrick|3=wricks|p=wricked|d=wricked|i=wricking

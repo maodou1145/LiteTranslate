@@ -1,11 +1,11 @@
 acrylate|s=acrylates
 armoured|d=armoured
-ban|s=bans|3=bans|p=banned|d=banned|i=banning
+ban|s=bans|3=bans|p=banned|d=banned|i=banning|j=banal|n=banner
 bathing|i=bathing
 benthamite|s=benthamites
 bowler|s=bowlers
 catechism|s=catechisms
-circumference|s=circumferences
+circumference|s=circumferences|j=circumferential
 concave|s=concaves
 contrariant|s=contrariants
 counter-adaptation|s=counter-adaptations
@@ -25,7 +25,7 @@ haka|s=hakas
 handcart|s=handcarts
 humiliation|s=humiliations
 humped|p=humped
-hurt|s=hurts|3=hurts|p=hurt|d=hurt|i=hurting
+hurt|s=hurts|3=hurts|p=hurt|d=hurt|i=hurting|j=hurtful
 iou|s=ious
 keill|s=keills
 linearize|p=linearized|d=linearized|i=linearizing

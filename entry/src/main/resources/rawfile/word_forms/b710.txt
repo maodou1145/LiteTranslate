@@ -15,12 +15,12 @@ enchanter|s=enchanters
 firewatcher|s=firewatchers
 forestership|s=foresterships
 generality|s=generalities
-hammer|s=hammers|3=hammers|p=hammered|d=hammered|i=hammering
+hammer|s=hammers|3=hammers|p=hammered|d=hammered|i=hammering|n=hammering
 harta|s=hartas
 hype|s=hypes|3=hypes
 icam|s=icams|3=icams
 incinerator|s=incinerators
-kid|s=kids|3=kids|p=kidded|d=kidded|i=kidding
+kid|s=kids|3=kids|p=kidded|d=kidded|i=kidding|n=kidding
 laird|s=lairds
 light-day|s=light-days
 liquefied|p=liquefied
@@ -42,7 +42,7 @@ sobbing|s=sobbings|i=sobbing
 speedball|s=speedballs
 starker|s=starkers
 sub-space|s=sub-spaces
-swashbuckle|3=swashbuckles|i=swashbuckling
+swashbuckle|3=swashbuckles|i=swashbuckling|n=swashbuckling,swashbuckler
 tail-light|s=tail-lights
 tended|p=tended
 trojan|s=trojans

@@ -25,9 +25,9 @@ melon|s=melons
 moved|p=moved|d=moved
 mufti|s=muftis
 mumbling|s=mumblings
-opt|3=opts|p=opted|d=opted|i=opting
+opt|3=opts|p=opted|d=opted|i=opting|n=option
 owner|s=owners
-parse|s=parses|3=parses|p=parsed|d=parsed|i=parsing
+parse|s=parses|3=parses|p=parsed|d=parsed|i=parsing|n=parser
 part-payment|s=part-payments
 placozoan|s=placozoans
 pompeian|s=pompeians
@@ -40,6 +40,6 @@ snuffle|s=snuffles|3=snuffles|p=snuffled|d=snuffled|i=snuffling
 soaker|s=soakers
 stabilising|i=stabilising
 suffering|s=sufferings|i=suffering
-terminology|s=terminologies
+terminology|s=terminologies|j=terminological
 tip-toeing|i=tip-toeing
 upthrust|s=upthrusts|i=upthrusting

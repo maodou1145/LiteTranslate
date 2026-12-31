@@ -2,7 +2,7 @@ avatar|s=avatars
 batched|p=batched
 brickfield|s=brickfields
 brushed|p=brushed|d=brushed
-bunt|3=bunts|p=bunted|d=bunted|i=bunting
+bunt|3=bunts|p=bunted|d=bunted|i=bunting|n=bunting,bunter
 chigoe|s=chigoes
 demurring|i=demurring
 depleter|s=depleters
@@ -23,7 +23,7 @@ moccasin|s=moccasins
 money-spinner|s=money-spinners
 monoplane|s=monoplanes
 nepeta|s=nepetas
-occlude|3=occludes|p=occluded|d=occluded|i=occluding
+occlude|3=occludes|p=occluded|d=occluded|i=occluding|n=occlusion
 perceiver|s=perceivers|3=perceivers
 quasiparticle|s=quasiparticles
 rechristen|p=rechristened|d=rechristened|i=rechristening
@@ -37,7 +37,7 @@ steelmaker|s=steelmakers
 stravaig|s=stravaigs
 strongpoint|s=strongpoints
 superstation|s=superstations
-tot|s=tots|3=tots|p=totted|d=totted|i=totting
+tot|s=tots|3=tots|p=totted|d=totted|i=totting|j=total|n=total,totter
 unwrought|d=unwrought
 upwelling|s=upwellings|i=upwelling
 waterlogged|d=waterlogged

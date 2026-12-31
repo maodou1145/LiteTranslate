@@ -1,5 +1,5 @@
 abigail|s=abigails
-accrete|3=accretes|p=accreted|d=accreted|i=accreting
+accrete|3=accretes|p=accreted|d=accreted|i=accreting|n=accretion
 adhesive|s=adhesives
 adjudication|s=adjudications
 andorran|s=andorrans
@@ -12,7 +12,7 @@ clinking|i=clinking
 convening|i=convening
 correlated|p=correlated|d=correlated
 damming|i=damming
-denomination|s=denominations
+denomination|s=denominations|j=denominational
 eff|3=effs|p=effed|d=effed|i=effing
 effusion|s=effusions
 eigenstate|s=eigenstates

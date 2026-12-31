@@ -8,8 +8,8 @@ dystrophy|s=dystrophies
 filch|3=filches|p=filched|d=filched|i=filching
 goulden|s=gouldens
 governor-generalship|s=governor-generalships
-instigate|s=instigates|3=instigates|p=instigated|d=instigated|i=instigating
-lurch|s=lurches|3=lurches|p=lurched|d=lurched|i=lurching
+instigate|s=instigates|3=instigates|p=instigated|d=instigated|i=instigating|n=instigation,instigator
+lurch|s=lurches|3=lurches|p=lurched|d=lurched|i=lurching|n=lurcher
 matchbook|s=matchbooks
 memorialist|s=memorialists
 microfibre|s=microfibres
@@ -28,6 +28,6 @@ skyway|s=skyways
 sliding|i=sliding
 stock-level|s=stock-levels
 styling|s=stylings|i=styling
-suicide|s=suicides
+suicide|s=suicides|j=suicidal
 taxy|s=taxies|p=taxied|d=taxied|i=taxying
 time-horizon|s=time-horizons

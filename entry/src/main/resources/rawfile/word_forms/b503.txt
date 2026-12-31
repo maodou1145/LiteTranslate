@@ -1,5 +1,5 @@
 aoe|s=aoes
-bald|d=balded|i=balding|r=balder|t=baldest
+bald|d=balded|i=balding|r=balder|t=baldest|n=baldness,baldy
 book-lover|s=book-lovers
 bootlegging|i=bootlegging
 cassoulet|s=cassoulets
@@ -22,7 +22,7 @@ hydrangea|s=hydrangeas
 in-fighting|i=in-fighting
 invalid|s=invalids|3=invalids|p=invalided|d=invalided|i=invaliding
 kindled|p=kindled|d=kindled
-lacerate|3=lacerates|p=lacerated|d=lacerated|i=lacerating
+lacerate|3=lacerates|p=lacerated|d=lacerated|i=lacerating|n=laceration
 lumbering|i=lumbering
 malteser|s=maltesers
 mix-up|s=mix-ups
@@ -36,9 +36,9 @@ rill|s=rills|p=rilled
 scintilla|s=scintillas
 shipowner|s=shipowners
 shortfall|s=shortfalls
-soup|s=soups|3=soups|p=souped|d=souped|i=souping
+soup|s=soups|3=soups|p=souped|d=souped|i=souping|j=soupy
 torn|d=torn
-trouble|s=troubles|3=troubles|p=troubled|d=troubled|i=troubling
+trouble|s=troubles|3=troubles|p=troubled|d=troubled|i=troubling|n=troubling
 ultra-leftist|s=ultra-leftists
 windbreak|s=windbreaks
 wraith|s=wraiths

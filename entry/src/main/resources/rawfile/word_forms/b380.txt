@@ -16,7 +16,7 @@ disease|s=diseases
 disoblige|3=disobliges|p=disobliged|d=disobliged|i=disobliging
 elapsed|p=elapsed|d=elapsed
 fantasised|d=fantasised
-file|s=files|3=files|p=filed|d=filed|i=filing
+file|s=files|3=files|p=filed|d=filed|i=filing|n=filing,filer
 folle|s=folles
 forested|p=forested|d=forested
 lure|s=lures|3=lures|p=lured|d=lured|i=luring
@@ -35,7 +35,7 @@ principle|s=principles
 refusenik|s=refuseniks
 screwdriver|s=screwdrivers
 sessioneer|s=sessioneers
-skim|s=skims|3=skims|p=skimmed|d=skimmed|i=skimming
+skim|s=skims|3=skims|p=skimmed|d=skimmed|i=skimming|n=skimmer
 spokesperson|s=spokespersons
 standard-setter|s=standard-setters
 stocking-filler|s=stocking-fillers

@@ -10,7 +10,7 @@ decoration|s=decorations
 detailed|p=detailed|d=detailed
 disaturated|p=disaturated
 doorstop|s=doorstops
-fier|s=fiers
+fier|s=fiers|j=fiery
 gaudy|s=gaudies|r=gaudier|t=gaudiest
 goldmining|i=goldmining
 heaving|s=heavings|i=heaving
@@ -34,7 +34,7 @@ sedge|s=sedges|3=sedges
 skirmishing|i=skirmishing
 smuggled|p=smuggled
 stormy|r=stormier|t=stormiest
-stud|s=studs|3=studs|p=studded|d=studded|i=studding
+stud|s=studs|3=studs|p=studded|d=studded|i=studding|n=study
 submariner|s=submariners
 sunglass|s=sunglasses
 superalloy|s=superalloys

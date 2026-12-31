@@ -2,7 +2,7 @@ addicted|d=addicted
 apatite|s=apatites
 arrayed|d=arrayed
 backfilling|i=backfilling
-battle|s=battles|3=battles|p=battled|d=battled|i=battling
+battle|s=battles|3=battles|p=battled|d=battled|i=battling|n=battlement,battling
 biometric|s=biometrics
 bodysurf|p=bodysurfed
 byproduct|s=byproducts|3=byproducts
@@ -14,7 +14,7 @@ dedication|s=dedications
 disharmony|s=disharmonies
 end-result|s=end-results
 freon|s=freons
-grub|s=grubs|3=grubs|p=grubbed|d=grubbed|i=grubbing
+grub|s=grubs|3=grubs|p=grubbed|d=grubbed|i=grubbing|j=grubby
 hirple|p=hirpled|i=hirpling
 isopleth|s=isopleths
 iud|s=iuds
@@ -27,7 +27,7 @@ psychoanalyze|3=psychoanalyzes|p=psychoanalyzed|d=psychoanalyzed|i=psychoanalyzi
 quintan|s=quintans
 replica|s=replicas
 signature|s=signatures
-sled|s=sleds|3=sleds|p=sledded|d=sledded|i=sledding
+sled|s=sleds|3=sleds|p=sledded|d=sledded|i=sledding|n=sledding
 stenting|i=stenting
 thumbs-up|s=thumbs-up
 tummy|s=tummies

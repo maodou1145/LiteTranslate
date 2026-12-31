@@ -6,7 +6,7 @@ bookbinder|s=bookbinders
 botanica|s=botanicas
 bullshit|3=bullshits|p=bullshitted|d=bullshitted|i=bullshitting
 burr|s=burrs|3=burrs|p=burred|d=burred
-butcher|3=butchers|p=butchered|d=butchered|i=butchering
+butcher|3=butchers|p=butchered|d=butchered|i=butchering|n=butchery
 chimney-sweep|s=chimney-sweeps
 constellation|s=constellations
 economique|s=economiques
@@ -21,7 +21,7 @@ militia|s=militias
 misrule|p=misruled|d=misruled
 nurserymaid|s=nurserymaids
 nurturer|s=nurturers
-ob|s=obs|3=obs|p=obed
+ob|s=obs|3=obs|p=obed|j=obese
 over-educated|d=over-educated
 partida|s=partidas
 pollarded|p=pollarded
@@ -34,7 +34,7 @@ semiochemical|s=semiochemicals
 sheil|i=sheiling
 shrinkwrap|3=shrinkwraps|p=shrinkwrapped|d=shrinkwrapped|i=shrinkwrapping
 sturdy|r=sturdier|t=sturdiest
-transit|s=transits|3=transits|p=transited|d=transitted|i=transiting
+transit|s=transits|3=transits|p=transited|d=transitted|i=transiting|j=transitive|n=transition
 trefoil|s=trefoils|p=trefoiled
 tuberose|s=tuberoses
 videophone|s=videophones

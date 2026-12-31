@@ -1,4 +1,4 @@
-antigen|s=antigens
+antigen|s=antigens|j=antigenic
 antithesis|s=antitheses
 appurtenance|s=appurtenances
 architectonic|s=architectonics
@@ -22,15 +22,15 @@ necessitate|3=necessitates|p=necessitated|d=necessitated|i=necessitating
 over-gild|i=over-gilding
 pawnbroking|i=pawnbroking
 playset|s=playsets
-proceed|s=proceeds|3=proceeds|p=proceeded|d=proceeded|i=proceeding
+proceed|s=proceeds|3=proceeds|p=proceeded|d=proceeded|i=proceeding|n=proceeding
 reinterview|p=reinterviewed|d=reinterviewed
 remanufacture|3=remanufactures|p=remanufactured|d=remanufactured|i=remanufacturing
 revolting|i=revolting
 schoolyard|s=schoolyards
 spewed|p=spewed
 stiletto|s=stilettos
-stub|s=stubs|3=stubs|p=stubbed|d=stubbed|i=stubbing
-supplicate|3=supplicates|p=supplicated|d=supplicated|i=supplicating
+stub|s=stubs|3=stubs|p=stubbed|d=stubbed|i=stubbing|j=stubby
+supplicate|3=supplicates|p=supplicated|d=supplicated|i=supplicating|n=supplication
 supported|p=supported|d=supported
 termite|s=termites
 unbolt|s=unbolts|3=unbolts|p=unbolted|d=unbolted|i=unbolting

@@ -4,10 +4,10 @@ banter|3=banters|p=bantered|d=bantered|i=bantering
 brakesman|s=brakesmen
 butchered|p=butchered
 clodhopper|s=clodhoppers
-cringe|3=cringes|p=cringed|d=cringed|i=cringing
+cringe|3=cringes|p=cringed|d=cringed|i=cringing|n=cringing
 crusading|i=crusading
 disfigured|p=disfigured|d=disfigured
-dishevel|3=dishevels|p=dishevelled|d=dishevelled|i=dishevelling
+dishevel|3=dishevels|p=dishevelled|d=dishevelled|i=dishevelling|n=dishevelment
 drei|s=drei
 ego-trip|s=ego-trips
 fabbri|s=fabbri
@@ -17,7 +17,7 @@ gas-guzzler|s=gas-guzzlers
 genealogist|s=genealogists
 gieve|s=gieves
 grunting|s=gruntings|i=grunting
-innervate|3=innervates|p=innervated|d=innervated|i=innervating
+innervate|3=innervates|p=innervated|d=innervated|i=innervating|n=innervation
 kilobase|s=kilobases|3=kilobases
 koala|s=koalas
 metaller|s=metallers
@@ -34,6 +34,6 @@ roped|p=roped|d=roped
 scribbler|s=scribblers
 signalman|s=signalmen
 simple|r=simpler|t=simplest
-smog|s=smogs|3=smogs
+smog|s=smogs|3=smogs|j=smoggy
 spo|s=spos
 tributary|s=tributaries

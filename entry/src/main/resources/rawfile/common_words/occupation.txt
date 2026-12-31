@@ -1,0 +1,24 @@
+teacher|教师
+doctor|医生
+nurse|护士
+farmer|农民
+worker|工人
+driver|司机
+police officer|警察
+soldier|士兵
+engineer|工程师
+lawyer|律师
+scientist|科学家
+writer|作家
+artist|艺术家
+singer|歌手
+actor|演员
+cook|厨师
+waiter|服务员
+firefighter|消防员
+postman|邮递员
+businessman|商人
+pilot|飞行员
+programmer|程序员
+dentist|牙医
+librarian|图书管理员

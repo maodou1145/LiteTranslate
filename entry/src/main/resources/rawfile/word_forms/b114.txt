@@ -1,15 +1,15 @@
-annunciate|3=annunciates|p=annunciated|d=annunciated|i=annunciating
+annunciate|3=annunciates|p=annunciated|d=annunciated|i=annunciating|n=annunciation
 aroma|s=aromas
 blockading|i=blockading
 blogger|s=bloggers
-buccaneer|s=buccaneers
+buccaneer|s=buccaneers|n=buccaneering
 case-law|s=case-laws
-cation|s=cations
+cation|s=cations|j=cationic
 chuffing|i=chuffing
 commiseration|s=commiserations
 dear|s=dears|r=dearer|t=dearest
 dental|s=dentals
-desalinize|3=desalinizes|p=desalinized|d=desalinized|i=desalinizing
+desalinize|3=desalinizes|p=desalinized|d=desalinized|i=desalinizing|n=desalinization
 detested|p=detested|d=detested
 dinner|s=dinners
 dog-walker|s=dog-walkers
@@ -17,8 +17,8 @@ enfranchisement|s=enfranchisements
 entry|s=entries
 fairlight|s=fairlights
 finished|p=finished|d=finished
-geometry|s=geometries
-hang|3=hangs|p=hung|d=hung|i=hanging
+geometry|s=geometries|j=geometric,geometrical
+hang|3=hangs|p=hung|d=hung|i=hanging|n=hanging,hanger
 indemnifier|s=indemnifiers
 kilim|s=kilims
 landsman|s=landsmen
@@ -31,7 +31,7 @@ overfeed|3=overfeeds|p=overfed|d=overfed|i=overfeeding
 over-pricing|i=over-pricing
 oxyhydroxide|s=oxyhydroxides
 panegyric|s=panegyrics
-pore|s=pores|3=pores|p=pored|d=pored|i=poring
+pore|s=pores|3=pores|p=pored|d=pored|i=poring|j=porous|n=portion
 pubber|s=pubbers
 public-affair|s=public-affairs
 railhead|s=railheads
@@ -45,4 +45,4 @@ time-path|s=time-paths
 tulip|s=tulips
 unhinged|d=unhinged
 victualling|s=victuallings
-whop|3=whops|p=whopped|d=whopped|i=whopping
+whop|3=whops|p=whopped|d=whopped|i=whopping|n=whopper

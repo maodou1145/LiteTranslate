@@ -20,13 +20,13 @@ overspend|3=overspends|p=overspent|d=overspent|i=overspending
 paranoiac|s=paranoiacs
 paren|s=parens
 paymaster|s=paymasters
-pretend|3=pretends|p=pretended|d=pretended|i=pretending
+pretend|3=pretends|p=pretended|d=pretended|i=pretending|n=pretender
 procrastination|s=procrastinations
 pull-off|s=pull-offs
 ria|s=rias
 rushing|s=rushings|i=rushing
 scorching|i=scorching
-skew|s=skews|3=skews|p=skewed|d=skewed|i=skewing
+skew|s=skews|3=skews|p=skewed|d=skewed|i=skewing|n=skewer
 sofa-bed|s=sofa-beds
 summariser|s=summarisers
 unpredictability|s=unpredictabilities

@@ -10,7 +10,7 @@ fussed|p=fussed|d=fussed
 glen|s=glens
 grinding|s=grindings|i=grinding
 heartened|p=heartened|d=heartened
-infer|3=infers|p=inferred|d=inferred|i=inferring
+infer|3=infers|p=inferred|d=inferred|i=inferring|n=inference
 inhabited|p=inhabited|d=inhabited
 innocent|s=innocents
 internship|s=internships
@@ -29,7 +29,7 @@ resonance|s=resonances
 sculptor|s=sculptors
 seine|s=seines|3=seines|p=seined|d=seined|i=seining
 single-strand|d=single-stranded
-slav|s=slavs
+slav|s=slavs|j=slavic,slavish
 snack|s=snacks|3=snacks|p=snacked|d=snacked|i=snacking
 sneaking|s=sneakings
 subjugated|p=subjugated|d=subjugated

@@ -3,8 +3,8 @@ ampullae|s=ampullae
 booking-office|s=booking-offices
 brogan|s=brogans
 browned|p=browned
-center|s=centers|3=centers|p=centered|d=centered|i=centering
-clerk|s=clerks|3=clerks|p=clerked|d=clerked|i=clerking
+center|s=centers|3=centers|p=centered|d=centered|i=centering|n=centering
+clerk|s=clerks|3=clerks|p=clerked|d=clerked|i=clerking|j=clerkly
 communicator|s=communicators
 congratulations|s=congratulations
 daughter-in-law|s=daughters-in-law
@@ -19,7 +19,7 @@ majority|s=majorities
 misreading|s=misreadings|i=misreading
 mizzle|3=mizzles|p=mizzled|d=mizzled|i=mizzling
 nike|s=nikes
-notion|s=notions
+notion|s=notions|j=notional
 pancake|s=pancakes|d=pancaked
 patristic|s=patristics
 peninsula|s=peninsulas

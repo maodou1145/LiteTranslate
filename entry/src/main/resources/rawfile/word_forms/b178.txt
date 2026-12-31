@@ -1,11 +1,11 @@
 addendum|s=addendums
 aimer|s=aimers
-balsam|s=balsams
+balsam|s=balsams|j=balsamic
 bell-wether|3=bell-wethers
 butte|s=buttes
 carom|s=caroms|3=caroms|p=caromed|d=caromed|i=caroming
 categoriser|s=categorisers
-characterise|3=characterises|p=characterised|d=characterised|i=characterising
+characterise|3=characterises|p=characterised|d=characterised|i=characterising|n=characterisation
 cheated|p=cheated|d=cheated
 cigar|s=cigars
 counter-punch|p=counter-punched|d=counter-punched|i=counter-punching
@@ -13,7 +13,7 @@ coupler|s=couplers
 cuff|s=cuffs|3=cuffs|p=cuffed|d=cuffed|i=cuffing
 destruction|s=destructions
 dipper|s=dippers
-dissimulate|3=dissimulates|p=dissimulated|d=dissimulated|i=dissimulating
+dissimulate|3=dissimulates|p=dissimulated|d=dissimulated|i=dissimulating|n=dissimulation
 doper|s=dopers
 dragone|s=dragones
 dtac|s=dtacs
@@ -31,7 +31,7 @@ malfunctioning|i=malfunctioning
 opposed|p=opposed|d=opposed
 promoter|s=promoters
 reagent|s=reagents
-realign|s=realigns|3=realigns|p=realigned|d=realigned|i=realigning
+realign|s=realigns|3=realigns|p=realigned|d=realigned|i=realigning|n=realignment
 remunerated|p=remunerated
 requestor|s=requestors
 returning|s=returnings|i=returning
@@ -44,6 +44,6 @@ symbolic|s=symbolics
 testee|s=testees
 uli|s=uli
 underthrusting|i=underthrusting
-wack|d=wacked|i=wacking
+wack|d=wacked|i=wacking|j=wacky
 x-ray|s=x-rays|3=x-rays|p=x-rayed|d=x-rayed|i=x-raying
 yachty|s=yachties

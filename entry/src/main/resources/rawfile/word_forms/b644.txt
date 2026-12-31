@@ -1,6 +1,6 @@
 aircraftman|s=aircraftmen
-classify|3=classifies|p=classified|d=classified|i=classifying
-codify|3=codifies|p=codified|d=codified|i=codifying
+classify|3=classifies|p=classified|d=classified|i=classifying|n=classification,classifier
+codify|3=codifies|p=codified|d=codified|i=codifying|n=codification
 commando|s=commandos
 contaminant|s=contaminants
 costumed|p=costumed
@@ -9,10 +9,10 @@ criticising|i=criticising
 daemon|s=daemons
 davit|s=davits
 discarding|i=discarding
-distribution|s=distributions
+distribution|s=distributions|j=distributional
 diversifier|s=diversifiers
 extenuating|i=extenuating
-fever|s=fevers|p=fevered
+fever|s=fevers|p=fevered|j=feverish
 hound|s=hounds|3=hounds|p=hounded|d=hounded|i=hounding
 irreverent|s=irreverents
 knop|s=knops
@@ -34,6 +34,6 @@ standpipe|s=standpipes|3=standpipes
 stockman|s=stockmen
 sub-licensee|s=sub-licensees
 subroutine|s=subroutines
-tube|s=tubes|3=tubes|p=tubed|d=tubed|i=tubing
+tube|s=tubes|3=tubes|p=tubed|d=tubed|i=tubing|j=tubal,tubeless|n=tubing,tuber
 windward|s=windwards
 wristband|s=wristbands

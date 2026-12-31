@@ -6,13 +6,13 @@ arab-american|s=arab-americans
 bana|s=banas
 battle-cry|s=battle-cries
 best-of-seven|t=best-of-seven
-bitch|s=bitches|3=bitches|p=bitched|d=bitched|i=bitching
+bitch|s=bitches|3=bitches|p=bitched|d=bitched|i=bitching|j=bitchy
 co-conspirator|s=co-conspirators
 conquered|p=conquered|d=conquered
 corsage|s=corsages|3=corsages
-cragg|s=craggs
+cragg|s=craggs|j=craggy
 disoriented|d=disoriented
-escalate|3=escalates|p=escalated|d=escalated|i=escalating
+escalate|3=escalates|p=escalated|d=escalated|i=escalating|n=escalation,escalator
 forwarder|s=forwarders
 foxtrot|s=foxtrots|i=foxtrotting
 free-associate|s=free-associates
@@ -46,5 +46,5 @@ trident|s=tridents
 twisty|r=twistier
 unhinge|3=unhinges|p=unhinged|d=unhinged|i=unhinging
 vary|3=varies|p=varied|d=varied|i=varying
-vault|s=vaults|3=vaults|p=vaulted|d=vaulted|i=vaulting
+vault|s=vaults|3=vaults|p=vaulted|d=vaulted|i=vaulting|n=vaulting,vaulter
 zay|p=zayed

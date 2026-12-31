@@ -1,7 +1,7 @@
 aat|s=aats
 adenine|s=adenines
-aggress|3=aggresses|p=aggressed|d=aggressed|i=aggressing
-blotch|s=blotches|3=blotches|p=blotched|d=blotched|i=blotching
+aggress|3=aggresses|p=aggressed|d=aggressed|i=aggressing|n=aggression,aggressor
+blotch|s=blotches|3=blotches|p=blotched|d=blotched|i=blotching|j=blotchy
 blundering|s=blunderings|i=blundering
 body-blow|s=body-blows
 boroughmonger|s=boroughmongers
@@ -14,7 +14,7 @@ dahabeeyah|s=dahabeeyahs
 demolished|d=demolished
 derecognise|d=derecognised
 dilly|s=dillys|p=dillied|i=dillying
-dogfight|s=dogfights|i=dogfighting
+dogfight|s=dogfights|i=dogfighting|n=dogfighting
 drop-in|s=drop-ins
 easiest|r=easiest
 embryologist|s=embryologists
@@ -24,10 +24,10 @@ marksman|s=marksmen
 marocain|s=marocains
 misled|d=misled
 oxidized|p=oxidized|d=oxidized
-redistribute|3=redistributes|p=redistributed|d=redistributed|i=redistributing
+redistribute|3=redistributes|p=redistributed|d=redistributed|i=redistributing|n=redistribution
 rotovator|s=rotovators
 sapping|i=sapping
-screw|s=screws|3=screws|p=screwed|d=screwed|i=screwing
+screw|s=screws|3=screws|p=screwed|d=screwed|i=screwing|j=screwy|n=screwing
 siding|s=sidings|i=siding
 thinned|p=thinned|d=thinned
 vist|p=visted|i=visting

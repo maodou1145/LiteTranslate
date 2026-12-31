@@ -1,9 +1,9 @@
-abolish|3=abolishes|p=abolished|d=abolished|i=abolishing
+abolish|3=abolishes|p=abolished|d=abolished|i=abolishing|n=abolishment
 alloantigen|s=alloantigens
 bailment|s=bailments
-balm|s=balms|p=balmed
+balm|s=balms|p=balmed|j=balmy
 bombing|s=bombings|i=bombing
-butter|s=butters|3=butters|p=buttered|d=buttered|i=buttering
+butter|s=butters|3=butters|p=buttered|d=buttered|i=buttering|j=buttery|n=buttery
 chamfering|i=chamfering
 chionodoxa|s=chionodoxas
 composted|p=composted
@@ -26,8 +26,8 @@ incivility|s=incivilities
 izumi|s=izumi
 market-watcher|s=market-watchers
 marram|s=marrams
-moment|s=moments
-musk|s=musks|3=musks
+moment|s=moments|j=momentous,momentary
+musk|s=musks|3=musks|j=musky
 nuisance|s=nuisances
 poo-poo|s=poo-poos
 poppadom|s=poppadoms
@@ -39,7 +39,7 @@ sharpener|s=sharpeners
 shocking|i=shocking
 super-delegate|s=super-delegates
 syntactic|s=syntactics
-tenderize|3=tenderizes|p=tenderized|d=tenderized|i=tenderizing
+tenderize|3=tenderizes|p=tenderized|d=tenderized|i=tenderizing|n=tenderizer
 usurpation|s=usurpations
 valium|s=valiums
 wand|s=wands

@@ -14,7 +14,7 @@ dorp|s=dorps|d=dorpped
 durability|s=durabilities
 establishing|i=establishing
 familiarity|s=familiarities
-fil|s=fils
+fil|s=fils|j=filial
 floater|s=floaters
 foll|d=folled
 four-way|s=four-ways
@@ -22,7 +22,7 @@ gascon|s=gascons
 great-grandparent|s=great-grandparents
 haile|s=hailes
 hamburger|s=hamburgers
-imprint|s=imprints|3=imprints|p=imprinted|d=imprinted|i=imprinting
+imprint|s=imprints|3=imprints|p=imprinted|d=imprinted|i=imprinting|n=imprinting
 intertext|s=intertexts
 ladderback|s=ladderbacks
 logical|s=logicals
@@ -39,7 +39,7 @@ phosphatidylcholine|s=phosphatidylcholines
 photographer|s=photographers
 plunderer|s=plunderers
 porphyrin|s=porphyrins
-portray|3=portrays|p=portrayed|d=portrayed|i=portraying
+portray|3=portrays|p=portrayed|d=portrayed|i=portraying|n=portrayal
 preserving|i=preserving
 refloat|3=refloats|p=refloated|d=refloated|i=refloating
 rejection|s=rejections

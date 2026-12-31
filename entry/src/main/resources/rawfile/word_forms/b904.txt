@@ -14,7 +14,7 @@ endopleurite|s=endopleurites
 enemy|s=enemies
 entertainment|s=entertainments
 forcast|3=forcasts|d=forcast
-gloom|s=glooms|p=gloomed|d=gloomed|i=glooming
+gloom|s=glooms|p=gloomed|d=gloomed|i=glooming|j=gloomy
 goanna|s=goannas
 gurgled|p=gurgled
 hii|s=hii
@@ -35,7 +35,7 @@ researcher|s=researchers
 rouser|s=rousers
 sandpaper|3=sandpapers|p=sandpapered|d=sandpapered|i=sandpapering
 self-evaluation|s=self-evaluations
-send|3=sends|p=sent|d=sent|i=sending
+send|3=sends|p=sent|d=sent|i=sending|n=sender,sending
 sower|s=sowers
 sprinting|i=sprinting
 steeple|s=steeples|p=steepled|i=steepling

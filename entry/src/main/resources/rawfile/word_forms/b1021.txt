@@ -14,8 +14,8 @@ damned|p=damned|d=damned
 depiction|s=depictions
 deponent|s=deponents
 dietetic|s=dietetics
-experiment|s=experiments|3=experiments|p=experimented|d=experimented|i=experimenting
-forbear|s=forbears|3=forbears|p=forbore|d=forborne|i=forbearing
+experiment|s=experiments|3=experiments|p=experimented|d=experimented|i=experimenting|j=experimental|n=experimentation,experimenter
+forbear|s=forbears|3=forbears|p=forbore|d=forborne|i=forbearing|n=forbearance
 grandpa|s=grandpas
 grilled|p=grilled|d=grilled
 herr|s=herrs
@@ -31,7 +31,7 @@ nigerian|s=nigerians
 pre-teen|s=pre-teens
 reign|s=reigns|3=reigns|p=reigned|d=reigned|i=reigning
 remarriage|s=remarriages
-reorganise|3=reorganises|p=reorganised|d=reorganised|i=reorganising
+reorganise|3=reorganises|p=reorganised|d=reorganised|i=reorganising|n=reorganisation
 saddled|p=saddled
 skyscraper|s=skyscrapers
 stadium|s=stadia

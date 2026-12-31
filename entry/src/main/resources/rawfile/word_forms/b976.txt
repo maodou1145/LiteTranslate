@@ -4,7 +4,7 @@ appreciator|s=appreciators
 arsenical|s=arsenicals
 biscuit-tin|s=biscuit-tins
 bunkhouse|s=bunkhouses
-can|s=cans|3=can|p=could
+can|s=cans|3=can|p=could|j=canny|n=canal,canning
 cloak|s=cloaks|3=cloaks|p=cloaked|d=cloaked|i=cloaking
 competitive-strength|s=competitive-strengths
 contig|s=contigs
@@ -25,7 +25,7 @@ madhouse|s=madhouses
 mauve|s=mauves
 mercy|s=mercies
 merino|s=merinos
-misuse|s=misuses|3=misuses|p=misused|d=misused|i=misusing
+misuse|s=misuses|3=misuses|p=misused|d=misused|i=misusing|n=misuser
 mouli|s=mouli
 necrotise|i=necrotising
 nosing|s=nosings|i=nosing
@@ -43,7 +43,7 @@ scyphozoan|s=scyphozoans
 smarty|s=smarties
 sprained|p=sprained
 subverted|p=subverted
-summate|3=summates|p=summated|d=summated|i=summating
+summate|3=summates|p=summated|d=summated|i=summating|n=summation
 theorization|s=theorizations
 viol|s=viols
 wrecking|i=wrecking

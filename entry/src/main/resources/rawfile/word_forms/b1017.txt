@@ -15,7 +15,7 @@ detune|s=detunes|p=detuned|d=detuned
 emergent|s=emergents
 excruciate|3=excruciates|p=excruciated|d=excruciated|i=excruciating
 facilitating|i=facilitating
-flex|s=flexes|3=flexes|p=flexed|d=flexed|i=flexing
+flex|s=flexes|3=flexes|p=flexed|d=flexed|i=flexing|n=flexion,flexor
 forbidden|d=forbidden
 forero|s=foreros
 furling|i=furling
@@ -54,5 +54,5 @@ trencher|s=trenchers
 vivify|3=vivifies|p=vivified|d=vivified|i=vivifying
 wallet|s=wallets
 waxwing|s=waxwings
-weep|3=weeps|p=wept|d=wept|i=weeping
+weep|3=weeps|p=wept|d=wept|i=weeping|j=weepy|n=weeping,weepy
 zingiberaceae|s=zingiberaceae

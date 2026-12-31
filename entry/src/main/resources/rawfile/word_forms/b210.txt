@@ -3,7 +3,7 @@ beringed|p=beringed
 blastoid|s=blastoids
 bottle-washer|s=bottle-washers
 campaigning|i=campaigning
-collocate|s=collocates|3=collocates|p=collocated|d=collocated|i=collocating
+collocate|s=collocates|3=collocates|p=collocated|d=collocated|i=collocating|n=collocation
 commove|3=commoves|p=commoved|d=commoved|i=commoving
 crime-rate|s=crime-rates
 demobilized|p=demobilized
@@ -12,14 +12,14 @@ dustcart|s=dustcarts
 fawn|s=fawns|3=fawns|p=fawned|d=fawned|i=fawning
 finger-end|s=finger-ends
 gerrymander|3=gerrymanders|p=gerrymandered|d=gerrymandered|i=gerrymandering
-gyrate|3=gyrates|p=gyrated|d=gyrated|i=gyrating
+gyrate|3=gyrates|p=gyrated|d=gyrated|i=gyrating|n=gyration
 happenstance|s=happenstances
 hello|s=hellos
 ignored|p=ignored|d=ignored
-incident|s=incidents
-incline|s=inclines|3=inclines|p=inclined|d=inclined|i=inclining
-index|s=indices|3=indexes|p=indexed|d=indexed|i=indexing
-jury|s=juries
+incident|s=incidents|j=incidental
+incline|s=inclines|3=inclines|p=inclined|d=inclined|i=inclining|n=inclination
+index|s=indices|3=indexes|p=indexed|d=indexed|i=indexing|j=indexical|n=indexing,indexation
+jury|s=juries|j=jural
 knap|s=knaps|3=knaps|p=knapped|d=knapped|i=knapping
 maori|s=maoris
 maslin|s=maslins
@@ -30,7 +30,7 @@ mob-cap|s=mob-caps
 mongoloid|s=mongoloids
 near-drowning|s=near-drownings
 neurosurgeon|s=neurosurgeons
-organism|s=organisms
+organism|s=organisms|j=organismal
 parodied|p=parodied
 peeing|i=peeinging
 peewit|s=peewits|p=peewitted

@@ -3,10 +3,10 @@ aerify|3=aerifies|p=aerified|d=aerified|i=aerifying
 almoner|s=almoners
 alps|s=alps
 anaesthetised|p=anaesthetised|d=anaesthetised
-apply|3=applies|p=applied|d=applied|i=applying
+apply|3=applies|p=applied|d=applied|i=applying|n=application
 cagot|s=cagots
-cartoon|s=cartoons|d=cartooned|i=cartooning
-childmind|i=childminding
+cartoon|s=cartoons|d=cartooned|i=cartooning|j=cartoonish
+childmind|i=childminding|n=childminder
 citify|3=citifies|p=citified|d=citified|i=citifying
 clarion|3=clarions|p=clarioned|d=clarioned|i=clarioning
 coiled|p=coiled
@@ -23,10 +23,10 @@ instrumentation|s=instrumentations
 latticed|p=latticed
 man-hater|s=man-haters
 meat-hook|s=meat-hooks
-meteorite|s=meteorites
+meteorite|s=meteorites|j=meteoritic
 mothproof|3=moth-proofs|p=mothproofed|d=moth-proofed|i=moth-proofing
 non-durable|s=non-durables
-oblige|3=obliges|p=obliged|d=obliged|i=obliging
+oblige|3=obliges|p=obliged|d=obliged|i=obliging|n=obligation
 obscurity|s=obscurities
 overdosing|i=overdosing
 preferment|s=preferments

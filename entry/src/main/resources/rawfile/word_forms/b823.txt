@@ -6,7 +6,7 @@ cliffside|s=cliffsides
 conserved|p=conserved
 dependence|s=dependences
 depth-charge|s=depth-charges
-depute|s=deputes|3=deputes|p=deputed|d=deputed|i=deputing
+depute|s=deputes|3=deputes|p=deputed|d=deputed|i=deputing|n=deputy,deputation
 ensuing|i=ensuing
 espy|3=espies|p=espied|d=espied|i=espying
 ethicist|s=ethicists

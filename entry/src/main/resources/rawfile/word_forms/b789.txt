@@ -1,9 +1,9 @@
 activator|s=activators
 adhesion|s=adhesions
-affect|s=affects|3=affects|p=affected|d=affected|i=affecting
+affect|s=affects|3=affects|p=affected|d=affected|i=affecting|j=affective,affectless|n=affection,affectation
 anionic|s=anionics
 annualize|p=annualized
-boast|s=boasts|3=boasts|p=boasted|d=boasted|i=boasting
+boast|s=boasts|3=boasts|p=boasted|d=boasted|i=boasting|j=boastful
 brainbox|s=brainboxes
 businessperson|s=businesspersons
 chequerboard|s=chequerboards
@@ -24,12 +24,12 @@ her|i=hering
 jabberwocky|3=jabberwockies
 lemmata|s=lemmata
 lightheaded|p=lightheaded|d=lightheaded
-lose|3=loses|p=lost|d=lost|i=losing
+lose|3=loses|p=lost|d=lost|i=losing|n=loser,losing
 lungworm|s=lungworms|3=lungworms
-mow|3=mows|p=mowed|d=mowed|i=mowing
+mow|3=mows|p=mowed|d=mowed|i=mowing|n=mower,mowing
 multiplexer|s=multiplexers
 osy|r=osier
-parget|3=pargets|p=pargeted|d=pargeted|i=pargeting
+parget|3=pargets|p=pargeted|d=pargeted|i=pargeting|n=pargeter
 pipe-dream|s=pipe-dreams
 rapier|s=rapiers|p=rapiered
 seafarer|s=seafarers

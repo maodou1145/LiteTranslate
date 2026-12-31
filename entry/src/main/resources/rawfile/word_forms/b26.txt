@@ -1,8 +1,8 @@
 atomised|d=atomised
 authoress|s=authoresses
-bay|s=bays|3=bays|p=bayed|d=bayed|i=baying
+bay|s=bays|3=bays|p=bayed|d=bayed|i=baying|n=baying
 boatman|s=boatmen
-carburet|3=carburets|p=carburetted|d=carburetted|i=carburetting
+carburet|3=carburets|p=carburetted|d=carburetted|i=carburetting|n=carburetor
 consent|s=consents|3=consents|p=consented|d=consented|i=consenting
 dissatisfaction|s=dissatisfactions
 esoteric|s=esoterics
@@ -29,7 +29,7 @@ side-street|s=side-streets
 spiky|r=spikier
 sublease|s=subleases|3=subleases|p=subleased|d=subleased|i=subleasing
 territory|s=territories
-treat|s=treats|3=treats|p=treated|d=treated|i=treating
+treat|s=treats|3=treats|p=treated|d=treated|i=treating|n=treatment,treaty
 tumblerful|s=tumblerfuls
 unwound|p=unwound|d=unwound
 vanne|s=vannes

@@ -1,5 +1,5 @@
-association|s=associations
-bed|s=beds|3=beds|p=bedded|d=bedded|i=bedding
+association|s=associations|j=associational
+bed|s=beds|3=beds|p=bedded|d=bedded|i=bedding|n=bedding
 boozy|r=boozier
 calypso|s=calypsos
 condon|i=condoning
@@ -12,9 +12,9 @@ deviation|s=deviations
 disputing|i=disputing
 doorway|s=doorways
 erudition|s=eruditions
-escape|s=escapes|3=escapes|p=escaped|d=escaped|i=escaping
-etymology|s=etymologies
-extract|s=extracts|3=extracts|p=extracted|d=extracted|i=extracting
+escape|s=escapes|3=escapes|p=escaped|d=escaped|i=escaping|n=escapement,escaper
+etymology|s=etymologies|j=etymological
+extract|s=extracts|3=extracts|p=extracted|d=extracted|i=extracting|j=extractive|n=extraction,extractor
 foreigner|s=foreigners
 glassful|s=glassfuls
 handrail|s=handrails|3=handrails
@@ -28,7 +28,7 @@ mantel|s=mantels
 minted|p=minted
 nitrite|s=nitrites
 poetaster|s=poetasters
-port|s=ports|3=ports|p=ported|d=ported|i=porting
+port|s=ports|3=ports|p=ported|d=ported|i=porting|j=portal,portly|n=portion,porter
 preferred|p=preferred|d=preferred
 prepackaged|d=prepackaged
 radiation|s=radiations
@@ -39,7 +39,7 @@ rupture|s=ruptures|3=ruptures|p=ruptured|d=ruptured|i=rupturing
 salad|s=salads
 shawl|s=shawls|p=shawled
 solder|s=solders|3=solders|p=soldered|d=soldered|i=soldering
-starve|3=starves|p=starved|d=starved|i=starving
+starve|3=starves|p=starved|d=starved|i=starving|n=starvation
 swelling|s=swellings|i=swelling
 tree-farmer|s=tree-farmers
 ubiquinone|s=ubiquinones

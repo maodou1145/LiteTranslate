@@ -1,4 +1,4 @@
-analogy|s=analogies
+analogy|s=analogies|j=analogous,analogical
 apic|s=apics
 arme|s=armes
 back-to-back|s=back-to-backs
@@ -21,7 +21,7 @@ iate|i=iating
 life-area|s=life-areas
 magician|s=magicians
 morphogen|s=morphogens
-nationalise|p=nationalised|d=nationalised|i=nationalising
+nationalise|p=nationalised|d=nationalised|i=nationalising|n=nationalisation
 overriding|s=overridings|i=overriding
 personalised|p=personalised|d=personalised
 pib|s=pibs|3=pibs
@@ -29,7 +29,7 @@ poisson|s=poissons
 reconsideration|s=reconsiderations
 skin-colour|s=skin-colours
 speckle|s=speckles|3=speckles|p=speckled|d=speckled|i=speckling
-stenograph|3=stenographs|p=stenographed|d=stenographed|i=stenographing
+stenograph|3=stenographs|p=stenographed|d=stenographed|i=stenographing|n=stenographer
 synapse|s=synapses|3=synapses|i=synapsing
 syndicalist|s=syndicalists
 tabulation|s=tabulations

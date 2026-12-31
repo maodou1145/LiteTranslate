@@ -5,7 +5,7 @@ botched|p=botched
 car-key|s=car-keys
 cipher|s=ciphers|3=ciphers|p=ciphered|d=ciphered|i=ciphering
 co-ed|s=co-eds
-coexist|3=coexists|p=coexisted|d=coexisted|i=coexisting
+coexist|3=coexists|p=coexisted|d=coexisted|i=coexisting|n=coexistence
 congeal|3=congeals|p=congealed|d=congealed|i=congealing
 connon|s=connons
 cretan|s=cretans
@@ -18,16 +18,16 @@ gillen|s=gillens
 hairspray|s=hairsprays
 hatchet-man|s=hatchet-men
 ideologist|s=ideologists
-in-fight|s=in-fights
+in-fight|s=in-fights|n=infighting
 intersystem|3=intersystems
-jab|s=jabs|3=jabs|p=jabbed|d=jabbed|i=jabbing
+jab|s=jabs|3=jabs|p=jabbed|d=jabbed|i=jabbing|n=jabber
 kellar|s=kellars
 knife-point|s=knife-points
 lagomorph|s=lagomorphs
 langoustine|s=langoustines
 led|s=leds
 lollipop|s=lollipops
-lumber|s=lumbers|3=lumbers|p=lumbered|d=lumbered|i=lumbering
+lumber|s=lumbers|3=lumbers|p=lumbered|d=lumbered|i=lumbering|n=lumbering
 maran|s=marans
 melodize|3=melodizes|p=melodized|d=melodized|i=melodizing
 misplay|s=misplays|3=misplays|p=misplayed|d=misplayed|i=misplaying
@@ -41,7 +41,7 @@ regionalist|s=regionalists
 repaint|s=repaints|3=repaints|p=repainted|d=repainted|i=repainting
 ripping|s=rippings|i=ripping
 screened|p=screened
-slander|s=slanders|3=slanders|p=slandered|d=slandered|i=slandering
+slander|s=slanders|3=slanders|p=slandered|d=slandered|i=slandering|j=slanderous
 slosh|s=sloshes|3=sloshes|p=sloshed|d=sloshed|i=sloshing
 spherulite|s=spherulites
 ten-foot|3=ten-foots

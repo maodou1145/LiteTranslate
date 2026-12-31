@@ -13,13 +13,13 @@ hellenise|p=hellenised
 hugging|s=huggings|i=hugging
 inducing|i=inducing
 innervation|s=innervations
-institute|s=institutes|3=institutes|p=instituted|d=instituted|i=instituting
+institute|s=institutes|3=institutes|p=instituted|d=instituted|i=instituting|n=institution
 intreat|d=intreated|i=intreating
-island|s=islands
+island|s=islands|n=islander
 leaper|s=leapers
 len|i=lening
 lower-ranking|r=lower-ranking
-nip|s=nips|3=nips|p=nipped|d=nipped|i=nipping
+nip|s=nips|3=nips|p=nipped|d=nipped|i=nipping|j=nippy|n=nipper
 ordinance|s=ordinances
 orgy|s=orgies
 pot-hunter|s=pot-hunters
@@ -29,8 +29,8 @@ prosodic|s=prosodics
 resected|p=resected
 scattergram|s=scattergrams
 strip-show|s=strip-shows
-sublime|s=sublimes|3=sublimes|p=sublimed|d=sublimed|i=subliming|t=sublimest
+sublime|s=sublimes|3=sublimes|p=sublimed|d=sublimed|i=subliming|t=sublimest|n=sublimation
 substantiated|d=substantiated
-usurp|3=usurps|p=usurped|d=usurped|i=usurping
+usurp|3=usurps|p=usurped|d=usurped|i=usurping|n=usurper,usurpation
 wandering|s=wanderings|i=wandering
 whoof|i=whoofing

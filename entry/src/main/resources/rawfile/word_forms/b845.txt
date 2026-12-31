@@ -1,10 +1,10 @@
 admixture|s=admixtures
-approve|3=approves|p=approved|d=approved|i=approving
+approve|3=approves|p=approved|d=approved|i=approving|n=approval,approver
 cabriole|s=cabrioles
 cello|s=cellos
 cerebrate|3=cerebrates|p=cerebrated|d=cerebrated|i=cerebrating
 chai|s=chais
-coop|s=coops|p=cooped|d=cooped
+coop|s=coops|p=cooped|d=cooped|n=cooper
 disregard|s=disregards|3=disregards|p=disregarded|d=disregarded|i=disregarding
 dudley|s=dudleys
 endgame|s=endgames
@@ -23,11 +23,11 @@ population|s=populations
 propagandise|d=propagandised|i=propagandising
 prorogue|3=prorogues|p=prorogued|d=prorogued|i=proroguing
 proscribed|d=proscribed
-qualify|3=qualifies|p=qualified|d=qualified|i=qualifying
+qualify|3=qualifies|p=qualified|d=qualified|i=qualifying|n=qualification,qualifier
 rage|s=rages|3=rages|p=raged|d=raged|i=raging
-reinvent|3=reinvents|p=reinvented|d=reinvented|i=reinventing
+reinvent|3=reinvents|p=reinvented|d=reinvented|i=reinventing|n=reinvention
 reiver|s=reivers
-reproduce|3=reproduces|p=reproduced|d=reproduced|i=reproducing
+reproduce|3=reproduces|p=reproduced|d=reproduced|i=reproducing|n=reproduction,reproducer
 resistor|s=resistors
 resurvey|s=resurveys|p=resurveyed|d=resurveyed|i=resurveying
 schematic|s=schematics
@@ -35,4 +35,4 @@ seaborne|d=seaborne
 spermicide|s=spermicides
 teaching|s=teachings|i=teaching
 trice|3=trices|p=triced|d=triced|i=tricing
-virgin|s=virgins
+virgin|s=virgins|j=virginal

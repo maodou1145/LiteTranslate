@@ -1,4 +1,4 @@
-aid|s=aids|3=aids|p=aided|d=aided|i=aiding
+aid|s=aids|3=aids|p=aided|d=aided|i=aiding|n=aider
 amelioration|s=ameliorations
 burial-ground|s=burial-grounds
 carpenter|s=carpenters|3=carpenters|p=carpentered|d=carpentered|i=carpentering
@@ -7,14 +7,14 @@ chime|s=chimes|3=chimes|p=chimed|d=chimed|i=chiming
 deluged|d=deluged
 detox|s=detoxes|3=detoxes|p=detoxed|d=detoxed|i=detoxing
 disagreement|s=disagreements
-dog|s=dogs|3=dogs|p=dogged|d=dogged|i=dogging
+dog|s=dogs|3=dogs|p=dogged|d=dogged|i=dogging|j=doggy
 expectancy|s=expectancies
-fiddle|s=fiddles|3=fiddles|p=fiddled|d=fiddled|i=fiddling
+fiddle|s=fiddles|3=fiddles|p=fiddled|d=fiddled|i=fiddling|n=fiddler
 giga|s=gigas
 g-protein|s=g-proteins
 homegrown|s=homegrowns|d=homegrown
-hope|s=hopes|3=hopes|p=hoped|d=hoped|i=hoping
-hover|3=hovers|p=hovered|d=hovered|i=hovering
+hope|s=hopes|3=hopes|p=hoped|d=hoped|i=hoping|j=hopeful,hopeless
+hover|3=hovers|p=hovered|d=hovered|i=hovering|n=hovering
 indenture|s=indentures|3=indentures|p=indentured|d=indentured|i=indenturing
 initiation|s=initiations
 joystick|s=joysticks

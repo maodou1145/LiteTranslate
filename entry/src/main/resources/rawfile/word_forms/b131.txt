@@ -4,10 +4,10 @@ appellant|s=appellants
 avena|s=avenas
 batting|i=batting
 brabham|s=brabhams
-brat|s=brats
+brat|s=brats|j=bratty
 canard|s=canards
 case-definition|s=case-definitions
-conversation|s=conversations
+conversation|s=conversations|j=conversational
 daley|s=daleys
 disambiguate|s=disambiguates|3=disambiguates|p=disambiguated|d=disambiguated|i=disambiguating
 dismast|d=dismasted|i=dismasting
@@ -29,7 +29,7 @@ nilt|s=nilts
 nominated|p=nominated|d=nominated
 nose-ring|s=nose-rings
 overseeing|i=overseeing
-percept|s=percepts
+percept|s=percepts|j=perceptive
 prepossess|3=prepossesses|p=prepossessed|d=prepossessed|i=prepossessing
 raindrop|s=raindrops
 reincarnation|s=reincarnations

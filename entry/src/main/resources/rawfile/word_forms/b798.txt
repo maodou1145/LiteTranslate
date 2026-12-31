@@ -1,4 +1,4 @@
-associate|s=associates|3=associates|p=associated|d=associated|i=associating
+associate|s=associates|3=associates|p=associated|d=associated|i=associating|j=associative|n=association
 axel|s=axels
 banned|p=banned|d=banned
 bi-gram|s=bi-grams
@@ -6,10 +6,10 @@ breton|s=bretons
 carr|s=carrs
 cock-a-doodle-doo|s=cock-a-doodle-doos
 cross-connection|s=cross-connections
-deviate|s=deviates|3=deviates|p=deviated|d=deviated|i=deviating
+deviate|s=deviates|3=deviates|p=deviated|d=deviated|i=deviating|n=deviation
 enticement|s=enticements
 excrescence|s=excrescences
-fail|3=fails|p=failed|d=failed|i=failing
+fail|3=fails|p=failed|d=failed|i=failing|n=failure,failing
 fay|s=fays|p=fayed
 fody|s=fodies
 foreman|s=foremen
@@ -29,13 +29,13 @@ over-wrap|i=over-wrapping
 portmanteau|s=portmanteaus
 potentize|p=potentized|i=potentizing
 quaternion|s=quaternions
-radiate|3=radiates|p=radiated|d=radiated|i=radiating
+radiate|3=radiates|p=radiated|d=radiated|i=radiating|n=radiation,radiator
 reasoning|s=reasonings|i=reasoning
 remaking|i=remaking
 restr|i=restring
 retention|s=retentions
 retransfer|i=retransferring
-revalue|3=revalues|p=revalued|d=revalued|i=revaluing
+revalue|3=revalues|p=revalued|d=revalued|i=revaluing|n=revaluation
 service-book|s=service-books
 solebar|s=solebars
 sumerian|s=sumerians

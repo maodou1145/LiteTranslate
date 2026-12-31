@@ -9,7 +9,7 @@ cherokee|s=cherokees
 circumscription|s=circumscriptions
 cockade|s=cockades|p=cockaded
 contesting|i=contesting
-deflation|s=deflations
+deflation|s=deflations|j=deflationary
 demidov|s=demidovs
 disprove|3=disproves|p=disproved|d=disproved|i=disproving
 fluffed|p=fluffed
@@ -35,7 +35,7 @@ shampooed|d=shampooed
 stan|s=stans
 stinger|s=stingers
 stylesheet|s=stylesheets
-sup|3=sups|p=supped|d=supped|i=supping
+sup|3=sups|p=supped|d=supped|i=supping|n=super,supper
 vitta|s=vittas
 washerman|s=washermen
 woolpack|s=woolpacks

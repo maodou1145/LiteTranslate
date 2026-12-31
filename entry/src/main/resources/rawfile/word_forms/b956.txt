@@ -18,12 +18,12 @@ marrow|s=marrows
 measurement|s=measurements
 member-country|s=member-countries
 mercat|s=mercats
-merce|3=merces|p=merced
+merce|3=merces|p=merced|n=mercy,mercer
 momzer|s=momzers
-mud|s=muds|3=muds|p=mudded|d=mudded|i=mudding
+mud|s=muds|3=muds|p=mudded|d=mudded|i=mudding|j=muddy
 mumbler|s=mumblers
 nativist|s=nativists
-norm|s=norms
+norm|s=norms|j=normal,norman
 poli|s=poli
 presumption|s=presumptions
 purple|s=purples|3=purples|p=purpled|d=purpled|i=purpling|r=purpler|t=purplest
@@ -39,4 +39,4 @@ train-shed|s=train-sheds
 twentieth-century|s=twentieth-centuries
 walke|3=walkes
 wardrobe|s=wardrobes
-whit|s=whits|p=whited
+whit|s=whits|p=whited|j=whitish

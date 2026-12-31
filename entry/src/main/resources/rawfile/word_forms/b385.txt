@@ -14,7 +14,7 @@ gendering|i=gendering
 hairwash|i=hairwashing
 haunted|p=haunted|d=haunted
 hobday|d=hobdayed|i=hobdaying
-interview|s=interviews|3=interviews|p=interviewed|d=interviewed|i=interviewing
+interview|s=interviews|3=interviews|p=interviewed|d=interviewed|i=interviewing|n=interviewer
 intriguer|s=intriguers
 jasper|s=jaspers
 mangelwurzel|s=mangelwurzels
@@ -34,7 +34,7 @@ schematize|3=schematizes|p=schematized|d=schematized|i=schematizing
 softness|s=softnesses
 sterilized|p=sterilized
 stop-press|s=stop-presses
-systole|s=systoles
+systole|s=systoles|j=systolic
 thuggee|s=thuggees
 transept|s=transepts
 unitarian|s=unitarians

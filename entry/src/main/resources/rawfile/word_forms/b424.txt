@@ -3,7 +3,7 @@ bewildering|i=bewildering
 bridegroom|s=bridegrooms
 cent|s=cents
 chrysanthemum|s=chrysanthemums
-civilise|3=civilises|p=civilised|d=civilised|i=civilising
+civilise|3=civilises|p=civilised|d=civilised|i=civilising|n=civilisation
 confined|d=confined
 cooled|p=cooled|d=cooled
 cpu|s=cpus
@@ -13,8 +13,8 @@ electrified|p=electrified|d=electrified
 fanner|s=fanners
 farran|s=farrans
 furled|p=furled
-gamble|s=gambles|3=gambles|p=gambled|d=gambled|i=gambling
-host|s=hosts|3=hosts|p=hosted|d=hosted|i=hosting
+gamble|s=gambles|3=gambles|p=gambled|d=gambled|i=gambling|n=gambling,gambler
+host|s=hosts|3=hosts|p=hosted|d=hosted|i=hosting|n=hosting
 hypermarket|s=hypermarkets
 indoctrinated|p=indoctrinated
 jinxed|p=jinxed
@@ -31,10 +31,10 @@ radicle|s=radicles
 re-armed|d=re-armed
 remixed|p=remixed
 salesgirl|s=salesgirls
-search|s=searches|3=searches|p=searched|d=searched|i=searching
+search|s=searches|3=searches|p=searched|d=searched|i=searching|n=searching,searcher
 side-effect|s=side-effects
 spe|s=spes
-still|s=stills|3=stills|p=stilled|d=stilled|i=stilling
+still|s=stills|3=stills|p=stilled|d=stilled|i=stilling|n=stillness
 sulphide|s=sulphides
 taoist|s=taoists
 wonderer|s=wonderers|p=wonderered

@@ -6,14 +6,14 @@ dicker|s=dickers|3=dickers|p=dickered|d=dickered|i=dickering
 duergar|s=duergars
 engrossed|p=engrossed|d=engrossed
 ethnomethodologist|s=ethnomethodologists
-even|3=evens|p=evened|d=evened|i=evening
+even|3=evens|p=evened|d=evened|i=evening|n=evening,evenness
 excited|p=excited|d=excited
-ferry|s=ferries|3=ferries|p=ferried|d=ferried|i=ferrying
+ferry|s=ferries|3=ferries|p=ferried|d=ferried|i=ferrying|j=ferrous,ferric
 fibrillae|s=fibrillae
 floc|s=flocs
 franchising|i=franchising
 frowsy|t=frowsiest
-gord|s=gords
+gord|s=gords|j=gordian
 gorgonian|s=gorgonians
 half-frame|s=half-frames
 handsaw|s=handsaws

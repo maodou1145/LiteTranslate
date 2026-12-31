@@ -3,7 +3,7 @@ antimetabolite|s=antimetabolites
 bail|s=bails|3=bails|p=bailed|d=bailed|i=bailing
 belgae|s=belgae
 body|s=bodies|3=bodies|p=bodied|d=bodied|i=bodying
-branch|s=branches|3=branches|p=branched|d=branched|i=branching
+branch|s=branches|3=branches|p=branched|d=branched|i=branching|j=branchial|n=branching
 bristow|s=bristows
 carnify|3=carnifies|p=carnified|d=carnified|i=carnifying
 crispy|s=crispies|t=crispiest
@@ -17,7 +17,7 @@ hedging|i=hedging
 high|s=highs|r=higher|t=highest
 korma|s=kormas
 lapper|s=lappers
-law|s=laws
+law|s=laws|j=lawful,lawless
 melanoma|s=melanomas
 mo|s=mos
 muezzin|s=muezzins
@@ -29,7 +29,7 @@ pedicle|p=pedicled
 railcard|s=railcards
 ratafia|s=ratafias
 rationed|p=rationed|d=rationed
-reap|3=reaps|p=reaped|d=reaped|i=reaping
+reap|3=reaps|p=reaped|d=reaped|i=reaping|n=reaper
 re-engineer|p=re-engineered|d=re-engineered|i=re-engineering
 saleroom|s=salerooms
 scooping|i=scooping

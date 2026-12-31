@@ -1,5 +1,5 @@
 answering|i=answering
-assess|3=assesses|p=assessed|d=assessed|i=assessing
+assess|3=assesses|p=assessed|d=assessed|i=assessing|n=assessment,assessor
 blacksmith|s=blacksmiths
 blagger|s=blaggers
 boutique|s=boutiques
@@ -21,7 +21,7 @@ likely|t=likeliest
 lollop|3=lollops|p=lolloped|d=lollopped|i=lolloping
 megagame|s=megagames
 microsociety|s=microsocieties
-mort|s=morts|3=morts
+mort|s=morts|3=morts|j=mortal
 mri|s=mri
 muggletonian|s=muggletonians
 nate|s=nates|i=nating

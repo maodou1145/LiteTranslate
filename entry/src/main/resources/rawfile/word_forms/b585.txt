@@ -6,8 +6,8 @@ carousing|i=carousing
 ceptor|s=ceptors
 chopped|p=chopped|d=chopped
 cinder|s=cinders|p=cindered
-clean|3=cleans|p=cleaned|d=cleaned|i=cleaning|r=cleaner|t=cleanest
-coagulate|s=coagulates|3=coagulates|p=coagulated|d=coagulated|i=coagulating
+clean|3=cleans|p=cleaned|d=cleaned|i=cleaning|r=cleaner|t=cleanest|j=cleanly|n=cleaning,cleaner
+coagulate|s=coagulates|3=coagulates|p=coagulated|d=coagulated|i=coagulating|n=coagulation
 convinced|p=convinced|d=convinced
 deficiency|s=deficiencies
 demagnetize|3=demagnetizes|p=demagnetized|d=demagnetized|i=demagnetizing
@@ -22,8 +22,8 @@ ginnel|s=ginnels
 heroism|s=heroisms
 hilt|s=hilts
 hypothesise|3=hypothesises|p=hypothesised|d=hypothesised|i=hypothesising
-illusionist|s=illusionists
-incandesce|3=incandesces|p=incandesced|d=incandesced|i=incandescing
+illusionist|s=illusionists|j=illusionistic
+incandesce|3=incandesces|p=incandesced|d=incandesced|i=incandescing|n=incandescence
 manc|s=mancs
 mie|s=mies
 molinari|s=molinari
@@ -32,13 +32,13 @@ patsy|s=patsies
 pedometer|s=pedometers
 phased|d=phased
 pre-selection|s=pre-selections
-pulp|s=pulps|3=pulps|p=pulped|d=pulped|i=pulping
+pulp|s=pulps|3=pulps|p=pulped|d=pulped|i=pulping|j=pulpy
 quin|s=quins
 rayed|p=rayed
 re-map|d=re-mapped|i=re-mapping
 requisitioner|s=requisitioners
 reread|3=rereads|p=reread|d=reread|i=rereading
-route|s=routes|3=routes|p=routed|d=routed|i=routing
+route|s=routes|3=routes|p=routed|d=routed|i=routing|n=router
 sleeping-car|s=sleeping-cars
 snood|s=snoods
 stein|s=steins

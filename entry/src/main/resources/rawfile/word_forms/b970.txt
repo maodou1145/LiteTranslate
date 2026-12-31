@@ -4,9 +4,9 @@ civiliser|s=civilisers
 clapping|i=clapping
 clothes-peg|s=clothes-pegs
 condolence|s=condolences
-conflate|3=conflates|p=conflated|d=conflated|i=conflating
+conflate|3=conflates|p=conflated|d=conflated|i=conflating|n=conflation
 danegeld|s=danegelds
-daub|s=daubs|3=daubs|p=daubed|d=daubed|i=daubing
+daub|s=daubs|3=daubs|p=daubed|d=daubed|i=daubing|n=dauber
 developer|s=developers
 dovetail|s=dovetails|3=dovetails|p=dovetailed|d=dovetailed|i=dovetailing
 esquire|s=esquires
@@ -25,7 +25,7 @@ landed|p=landed|d=landed
 lighthouse|s=lighthouses
 light-switch|s=light-switches
 lily|s=lilies
-lude|3=ludes
+lude|3=ludes|j=ludic
 mind-map|s=mind-maps
 mortifying|i=mortifying
 mur|s=murs
@@ -35,7 +35,7 @@ reprisal|s=reprisals
 rumour-monger|s=rumour-mongers
 salmonella|s=salmonellas
 side-chain|s=side-chains
-snap|s=snaps|3=snaps|p=snapped|d=snapped|i=snapping
+snap|s=snaps|3=snaps|p=snapped|d=snapped|i=snapping|j=snappy|n=snapper
 teamer|s=teamers
 toolset|s=toolsets
 wild|s=wilds|r=wilder|t=wildest

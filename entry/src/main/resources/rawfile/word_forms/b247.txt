@@ -11,14 +11,14 @@ crocket|s=crockets
 defection|s=defections
 disconcerted|p=disconcerted|d=disconcerted
 executant|s=executants
-explain|3=explains|p=explained|d=explained|i=explaining
+explain|3=explains|p=explained|d=explained|i=explaining|n=explainer
 fenestrate|3=fenestrates|p=fenestrated|d=fenestrated
 fightback|s=fightbacks
 fly-drive|s=fly-drives
 frugivore|s=frugivores
 genome|s=genomes
 glycoside|s=glycosides
-harp|s=harps|3=harps|p=harped|d=harped|i=harping
+harp|s=harps|3=harps|p=harped|d=harped|i=harping|n=harper,harpy
 instar|s=instars
 intrusive|s=intrusives
 lifting|s=liftings|i=lifting

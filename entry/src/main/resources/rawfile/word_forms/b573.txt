@@ -22,7 +22,7 @@ pelt|s=pelts|3=pelts|p=pelted|d=pelted|i=pelting
 pentimenti|s=pentimenti
 pointer|s=pointers
 prose-writing|s=prose-writings
-ro|s=ros
+ro|s=ros|j=roan
 salon|s=salons
 shortcoming|s=shortcomings
 vase|s=vases

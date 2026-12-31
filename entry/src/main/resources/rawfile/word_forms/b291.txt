@@ -5,12 +5,12 @@ calming|i=calming
 chargehand|s=chargehands|3=chargehands
 clawing|s=clawings|i=clawing
 dentist|s=dentists
-disaffect|3=disaffects|p=disaffected|d=disaffected|i=disaffecting
+disaffect|3=disaffects|p=disaffected|d=disaffected|i=disaffecting|n=disaffection
 dismantled|p=dismantled|d=dismantled
 donee|s=donees
 drumroll|s=drumrolls
 earnshaw|s=earnshaws
-egotist|s=egotists
+egotist|s=egotists|j=egotistical,egotistic
 engaged|p=engaged|d=engaged
 examined|p=examined
 false|r=falser|t=falsest
@@ -20,10 +20,10 @@ fro|s=fros|i=froing
 funfair|s=funfairs
 fused|p=fused|d=fused
 hegemonize|d=hegemonized
-hook|s=hooks|3=hooks|p=hooked|d=hooked|i=hooking
+hook|s=hooks|3=hooks|p=hooked|d=hooked|i=hooking|n=hooker
 hydrogen-bond|s=hydrogen-bonds
 il|s=ils|3=ils
-implement|s=implements|3=implements|p=implemented|d=implemented|i=implementing
+implement|s=implements|3=implements|p=implemented|d=implemented|i=implementing|n=implementation,implementer
 interweaving|s=interweavings|i=interweaving
 jezebel|s=jezebels
 lymphoedema|s=lymphoedemas

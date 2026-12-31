@@ -1,5 +1,5 @@
 abseiler|s=abseilers
-acclimate|3=acclimates|p=acclimated|d=acclimated|i=acclimating
+acclimate|3=acclimates|p=acclimated|d=acclimated|i=acclimating|n=acclimation
 acronym|s=acronyms|p=acronymed
 admiralty|s=admiralties
 amo|s=amos
@@ -15,7 +15,7 @@ compilation|s=compilations
 cribben|s=cribbens
 cyclostyled|p=cyclostyled
 dive-bomber|s=dive-bombers
-finn|s=finns
+finn|s=finns|j=finnish,finny
 future|s=futures
 handover|s=handovers
 harbour|s=harbours|3=harbours|p=harboured|d=harboured|i=harbouring
@@ -36,7 +36,7 @@ pinky|s=pinkies
 punctilio|s=punctilios
 ramin|s=ramins
 ratbag|s=ratbags
-ration|s=rations|3=rations|p=rationed|d=rationed|i=rationing
+ration|s=rations|3=rations|p=rationed|d=rationed|i=rationing|j=rational|n=rational,rationing
 recessive|s=recessives
 re-issuing|i=re-issuing
 self-criticism|s=self-criticisms
@@ -45,7 +45,7 @@ sinner|s=sinners
 small-animal|s=small-animals
 steed|s=steeds
 tail-skid|s=tail-skids
-unify|3=unifies|p=unified|d=unified|i=unifying
+unify|3=unifies|p=unified|d=unified|i=unifying|n=unification,unifier
 virtuality|s=virtualities
 wale|s=wales|p=waled|i=waling
 wattle|s=wattles|3=wattles|p=wattled|d=wattled|i=wattling

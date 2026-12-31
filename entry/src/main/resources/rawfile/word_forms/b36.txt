@@ -1,7 +1,7 @@
 abbe|3=abbes
 accession|s=accessions|3=accessions|p=accessioned|d=accessioned|i=accessioning
 ballot|s=ballots|3=ballots|p=balloted|d=balloted|i=balloting
-beef|s=beefs|3=beefs|p=beefed|d=beefed|i=beefing
+beef|s=beefs|3=beefs|p=beefed|d=beefed|i=beefing|j=beefy
 between-subject|s=between-subjects
 bridle|s=bridles|3=bridles|p=bridled|d=bridled|i=bridling
 brochette|s=brochettes
@@ -13,7 +13,7 @@ dissolute|s=dissolutes
 driven|d=driven
 foraminifer|s=foraminifers
 galliard|s=galliards
-graft|s=grafts|3=grafts|p=grafted|d=grafted|i=grafting
+graft|s=grafts|3=grafts|p=grafted|d=grafted|i=grafting|n=grafting
 groupement|s=groupements
 handheld|s=handhelds
 horizontal|s=horizontals

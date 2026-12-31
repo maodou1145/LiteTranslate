@@ -11,7 +11,7 @@ deplane|3=deplanes|p=deplaned|d=deplaned|i=deplaning
 depolarizer|s=depolarizers
 disparity|s=disparities
 feudalize|3=feudalizes|p=feudalized|d=feudalized|i=feudalizing
-fret|s=frets|3=frets|p=fretted|d=fretted|i=fretting
+fret|s=frets|3=frets|p=fretted|d=fretted|i=fretting|j=fretful
 hairnet|s=hairnets
 hardcard|s=hardcards
 hurling|i=hurling
@@ -35,5 +35,5 @@ satrap|s=satraps
 sensei|s=sensei
 storage|s=storages
 thirsty|r=thirstier|t=thirstiest
-vanish|3=vanishes|p=vanished|d=vanished|i=vanishing
+vanish|3=vanishes|p=vanished|d=vanished|i=vanishing|n=vanishing
 verandah|s=verandahs

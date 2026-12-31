@@ -18,7 +18,7 @@ four-seater|s=four-seaters
 half-truth|s=half-truths
 hardwood|s=hardwoods
 harlot|s=harlots
-herbe|s=herbes
+herbe|s=herbes|j=herbal
 hinny|s=hinnies
 interbreed|3=interbreeds|p=interbred|d=interbred|i=interbreeding
 kart|s=karts|i=karting
@@ -42,7 +42,7 @@ scary|r=scarier|t=scariest
 skyraider|3=skyraiders
 sligo|s=sligos
 sourcing|i=sourcing
-squeak|s=squeaks|3=squeaks|p=squeaked|d=squeaked|i=squeaking
+squeak|s=squeaks|3=squeaks|p=squeaked|d=squeaked|i=squeaking|j=squeaky|n=squeaker,squeaking
 sub-function|s=sub-functions
 swaggering|i=swaggering
 tatar|s=tatars
@@ -51,4 +51,4 @@ truckle|s=truckles|3=truckles|p=truckled|d=truckled|i=truckling
 tubby|s=tubbies|r=tubbier
 vesture|3=vestures|p=vestured|d=vestured|i=vesturing
 woodland|s=woodlands
-young|r=younger|t=youngest
+young|r=younger|t=youngest|j=youngish

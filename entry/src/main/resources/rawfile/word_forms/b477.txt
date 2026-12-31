@@ -1,7 +1,7 @@
 casserole|s=casseroles|p=casseroled|i=casseroling
 chirk|3=chirks|p=chirked|d=chirked|i=chirking
 communique|s=communiques
-concentre|3=concentres|p=concentred|d=concentred|i=concentring
+concentre|3=concentres|p=concentred|d=concentred|i=concentring|n=concentration
 constraint|s=constraints
 cormorant|s=cormorants
 demi|s=demi
@@ -16,7 +16,7 @@ melancholic|s=melancholics
 offensive|s=offensives
 ol|s=ols
 ostmark|s=ostmarks
-oversimplify|3=oversimplifies|p=oversimplified|d=oversimplified|i=oversimplifying
+oversimplify|3=oversimplifies|p=oversimplified|d=oversimplified|i=oversimplifying|n=oversimplification
 quacking|s=quackings
 quieten|3=quietens|p=quietened|d=quietened|i=quietening
 re-equip|3=re-equips|p=re-equipped|d=re-equipped|i=re-equipping

@@ -2,14 +2,14 @@ cardy|s=cardies
 enrobe|3=enrobes|p=enrobed|d=enrobed|i=enrobing
 erasure|s=erasures
 exclaim|3=exclaims|p=exclaimed|d=exclaimed|i=exclaiming
-finger|s=fingers|3=fingers|p=fingered|d=fingered|i=fingering
+finger|s=fingers|3=fingers|p=fingered|d=fingered|i=fingering|j=fingerless|n=fingering
 gate-crasher|s=gate-crashers
 gecko|s=geckos
 gode|p=goded
 hand-me-down|s=hand-me-downs
-harvest|s=harvests|3=harvests|p=harvested|d=harvested|i=harvesting
+harvest|s=harvests|3=harvests|p=harvested|d=harvested|i=harvesting|n=harvester
 humbled|p=humbled|d=humbled
-inform|3=informs|p=informed|d=informed|i=informing
+inform|3=informs|p=informed|d=informed|i=informing|n=information,informer
 insomniac|s=insomniacs
 log-in|s=log-ins
 marginalized|p=marginalized
@@ -26,5 +26,5 @@ semi-consonant|s=semi-consonants
 shank|s=shanks|3=shanks|p=shanked|d=shanked|i=shanking
 shattering|i=shattering
 shaved|p=shaved|d=shaved
-shield|s=shields|3=shields|p=shielded|d=shielded|i=shielding
+shield|s=shields|3=shields|p=shielded|d=shielded|i=shielding|n=shielding
 syndicat|s=syndicats

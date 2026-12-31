@@ -7,7 +7,7 @@ andesite|s=andesites
 awareness|s=awarenesses
 baffling|i=baffling
 blood-product|s=blood-products
-bob|s=bobs|3=bobs|p=bobbed|d=bobbed|i=bobbing
+bob|s=bobs|3=bobs|p=bobbed|d=bobbed|i=bobbing|n=bobber
 buddhist|s=buddhists
 caliente|s=calientes
 cannoneer|s=cannoneers

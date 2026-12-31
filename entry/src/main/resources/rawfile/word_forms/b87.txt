@@ -1,7 +1,7 @@
-blub|s=blubs|3=blubs|p=blubbed|d=blubbed|i=blubbing
+blub|s=blubs|3=blubs|p=blubbed|d=blubbed|i=blubbing|n=blubber
 carlo|s=carlos
 credential|p=credentialed
-demerge|p=demerged|d=demerged|i=demerging
+demerge|p=demerged|d=demerged|i=demerging|n=demerger
 depraved|p=depraved|d=depraved
 desalt|3=desalts|p=desalted|d=desalted|i=desalting
 diphthong|s=diphthongs|3=diphthongs
@@ -22,7 +22,7 @@ shearling|s=shearlings|i=shearling
 skirting-board|s=skirting-boards
 stylisation|s=stylisations
 taxing|i=taxing
-thermostat|s=thermostats|d=thermostatted
+thermostat|s=thermostats|d=thermostatted|j=thermostatic
 thylacine|s=thylacines
 turion|s=turions
 water-softener|s=water-softeners

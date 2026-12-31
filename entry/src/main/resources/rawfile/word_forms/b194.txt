@@ -1,5 +1,5 @@
 abutilon|s=abutilons
-archive|s=archives|3=archives|p=archived|d=archived|i=archiving
+archive|s=archives|3=archives|p=archived|d=archived|i=archiving|j=archival
 armada|s=armadas
 babe|s=babes
 bewitchment|s=bewitchments
@@ -10,7 +10,7 @@ characterisation|s=characterisations
 clipping|s=clippings|i=clipping
 corroboree|s=corroborees
 cytogeneticist|s=cytogeneticists
-discharge|s=discharges|3=discharges|p=discharged|d=discharged|i=discharging
+discharge|s=discharges|3=discharges|p=discharged|d=discharged|i=discharging|n=discharger
 display|s=displays|3=displays|p=displayed|d=displayed|i=displaying
 distraction|s=distractions
 drudgery|s=drudgeries
@@ -23,12 +23,12 @@ fork|s=forks|3=forks|p=forked|d=forked|i=forking
 hypercolumn|s=hypercolumns
 implore|s=implores|3=implores|p=implored|d=implored|i=imploring
 incrust|3=incrusts|p=incrusted|d=incrusted|i=incrusting
-intercept|s=intercepts|3=intercepts|p=intercepted|d=intercepted|i=intercepting
+intercept|s=intercepts|3=intercepts|p=intercepted|d=intercepted|i=intercepting|n=interception,interceptor
 juri|s=juri
 mnemonic|s=mnemonics
 overhear|3=overhears|p=overheard|d=overheard|i=overhearing
-perambulate|3=perambulates|p=perambulated|d=perambulated|i=perambulating
-politicize|3=politicizes|p=politicized|d=politicized|i=politicizing
+perambulate|3=perambulates|p=perambulated|d=perambulated|i=perambulating|n=perambulation
+politicize|3=politicizes|p=politicized|d=politicized|i=politicizing|n=politicization
 power-struggle|s=power-struggles
 roof-light|s=roof-lights
 sapphire|s=sapphires|3=sapphires
@@ -36,7 +36,7 @@ scalper|s=scalpers
 semi-finalist|s=semi-finalists
 sloughing|i=sloughing
 smithe|d=smithed
-snip|s=snips|3=snips|p=snipped|d=snipped|i=snipping
+snip|s=snips|3=snips|p=snipped|d=snipped|i=snipping|j=snippy|n=sniper
 stetson|s=stetsons
 streete|s=streetes
 tempting|i=tempting
@@ -44,4 +44,4 @@ toper|s=topers
 tracing|s=tracings|i=tracing
 turnkey|s=turnkeys
 tutu|s=tutus
-violate|s=violates|3=violates|p=violated|d=violated|i=violating
+violate|s=violates|3=violates|p=violated|d=violated|i=violating|n=violation,violator

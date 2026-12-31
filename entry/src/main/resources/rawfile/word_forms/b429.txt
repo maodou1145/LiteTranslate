@@ -4,16 +4,16 @@ blusher|s=blushers
 brazier|s=braziers
 capuchin|s=capuchins
 certificated|p=certificated
-crunch|s=crunches|3=crunches|p=crunched|d=crunched|i=crunching
+crunch|s=crunches|3=crunches|p=crunched|d=crunched|i=crunching|j=crunchy
 deprave|s=depraves|3=depraves|p=depraved|d=depraved|i=depraving
 finger-bone|s=finger-bones
 horsetail|s=horsetails|3=horsetails
 institutione|s=institutiones
-interconnected|p=interconnected|d=interconnected
+interconnected|p=interconnected|d=interconnected|n=interconnectedness
 jumbly|s=jumblies
 kaiser|s=kaisers
 lie-in|s=lie-ins
-magic|s=magics
+magic|s=magics|j=magical
 marshalled|p=marshalled
 millirem|s=millirems
 minimax|d=minimaxed
@@ -31,4 +31,4 @@ touchpaper|s=touchpapers
 unkind|t=unkindest
 wage-earner|s=wage-earners
 well-equipped|p=well-equipped
-wrong|s=wrongs|3=wrongs|p=wronged|d=wronged|i=wronging
+wrong|s=wrongs|3=wrongs|p=wronged|d=wronged|i=wronging|j=wrongful

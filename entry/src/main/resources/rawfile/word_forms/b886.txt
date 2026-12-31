@@ -7,7 +7,7 @@ biotinylated|p=biotinylated
 concertina|s=concertinas|3=concertinas|p=concertinaed|d=concertinaed|i=concertinaing
 conqueror|s=conquerors
 crinoid|s=crinoids
-dark|r=darker|t=darkest
+dark|r=darker|t=darkest|j=darkish
 despatch|s=despatches|3=despatches|p=despatched|d=despatched|i=despatching
 deuce|s=deuces
 divorce-rate|s=divorce-rates
@@ -16,7 +16,7 @@ domesticize|3=domesticizes|p=domesticized|d=domesticized|i=domesticizing
 eason|s=easons
 enamoured|d=enamoured
 enhanced|p=enhanced|d=enhanced
-enlighten|3=enlightens|p=enlightened|d=enlightened|i=enlightening
+enlighten|3=enlightens|p=enlightened|d=enlightened|i=enlightening|n=enlightenment
 enrage|3=enrages|p=enraged|d=enraged|i=enraging
 ganglioside|s=gangliosides
 gramophone|s=gramophones
@@ -25,7 +25,7 @@ illegal|s=illegals
 knockdown|s=knockdowns
 leavened|d=leavened
 long-shot|s=long-shots
-mumble|s=mumbles|3=mumbles|p=mumbled|d=mumbled|i=mumbling
+mumble|s=mumbles|3=mumbles|p=mumbled|d=mumbled|i=mumbling|n=mumbling
 old-people|s=old-peoples
 one-day|s=one-days
 photocopied|p=photocopied|d=photocopied
@@ -34,7 +34,7 @@ rationalization|s=rationalizations
 restudy|s=restudies|d=restudied
 retouching|s=retouchings
 shipyard|s=shipyards
-stabilise|3=stabilises|p=stabilised|d=stabilised|i=stabilising
+stabilise|3=stabilises|p=stabilised|d=stabilised|i=stabilising|n=stabiliser
 tiled|p=tiled|d=tiled
 trailblazer|s=trailblazers
 vertical|s=verticals

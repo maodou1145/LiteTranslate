@@ -1,4 +1,4 @@
-ant|s=ants|p=anted|i=anting
+ant|s=ants|p=anted|i=anting|j=antic
 a-particle|s=a-particles
 appetiser|s=appetisers
 averaged|p=averaged|d=averaged
@@ -7,13 +7,13 @@ blue-pencil|3=blue-pencils|p=blue-pencilled|d=blue-pencilled|i=blue-pencilling
 campion|s=campions
 clerihew|s=clerihews
 collectivized|p=collectivized
-confront|3=confronts|p=confronted|d=confronted|i=confronting
+confront|3=confronts|p=confronted|d=confronted|i=confronting|n=confrontation
 cooked|p=cooked|d=cooked
 daydream|s=daydreams|3=daydreams'|p=daydreamed|d=day-dreamed|i=daydreaming
 estop|p=estopped|d=estopped
 eyre|s=eyres
 favore|p=favored|d=favored|i=favoring
-felicity|s=felicities
+felicity|s=felicities|j=felicitous
 folkway|s=folkways
 halter-top|s=halter-tops
 ilmenite|s=ilmenites
@@ -26,7 +26,7 @@ parole|s=paroles|3=paroles|p=paroled|d=paroled|i=paroling
 peasantry|s=peasantries
 plc|s=plcs
 preform|s=preforms|3=preforms|p=preformed|d=preformed|i=preforming
-procrastinate|s=procrastinates|3=procrastinates|p=procrastinated|d=procrastinated|i=procrastinating
+procrastinate|s=procrastinates|3=procrastinates|p=procrastinated|d=procrastinated|i=procrastinating|n=procrastination,procrastinator
 pruning|s=prunings|i=pruning
 reacquaint|p=reacquainted|d=reacquainted
 realised|p=realised|d=realised

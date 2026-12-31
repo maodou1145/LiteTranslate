@@ -21,7 +21,7 @@ lucubrate|3=lucubrates|p=lucubrated|d=lucubrated|i=lucubrating
 metalhead|s=metalheads
 millionairess|s=millionairesses
 misspend|3=misspends|p=misspent|d=misspent|i=misspending
-operation|s=operations
+operation|s=operations|j=operational
 ovule|s=ovules
 paling|s=palings|i=paling
 parador|s=paradors

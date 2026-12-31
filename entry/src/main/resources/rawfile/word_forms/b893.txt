@@ -8,9 +8,9 @@ clouting|i=clouting
 committee|s=committees
 concomitant|s=concomitants
 decathlete|s=decathletes
-desulphurise|d=desulphurised
+desulphurise|d=desulphurised|n=desulphurisation
 diopside|s=diopsides
-flax|s=flaxes|p=flaxed
+flax|s=flaxes|p=flaxed|j=flaxen
 gas-guzzling|i=gas-guzzling
 gatekeeper|s=gatekeepers
 gentrified|p=gentrified

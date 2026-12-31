@@ -9,11 +9,11 @@ chive|s=chives|3=chives
 chump|s=chumps
 churchman|s=churchmen
 classroom|s=classrooms
-conquer|3=conquers|p=conquered|d=conquered|i=conquering
+conquer|3=conquers|p=conquered|d=conquered|i=conquering|n=conqueror
 debug|3=debugs|p=debugged|d=debugged|i=debugging
 deprofessionalise|d=deprofessionalised|i=deprofessionalising
 disorganized|p=disorganized
-disorient|s=disorients|3=disorients|p=disoriented|d=disoriented|i=disorienting
+disorient|s=disorients|3=disorients|p=disoriented|d=disoriented|i=disorienting|n=disorientation
 fenced|p=fenced
 gerenuk|s=gerenuks
 interventionist|s=interventionists
@@ -37,8 +37,8 @@ rewarding|i=rewarding
 rumper|s=rumpers
 selectorate|s=selectorates
 sf|s=sfs
-soften|3=softens|p=softened|d=softened|i=softening
+soften|3=softens|p=softened|d=softened|i=softening|n=softening,softener
 sounding-board|s=sounding-boards
-stipulate|3=stipulates|p=stipulated|d=stipulated|i=stipulating
+stipulate|3=stipulates|p=stipulated|d=stipulated|i=stipulating|n=stipulation
 tail-feather|s=tail-feathers
 wormhole|s=wormholes

@@ -20,7 +20,7 @@ extracted|p=extracted|d=extracted
 georgic|s=georgics
 growly|t=growliest
 ignorer|s=ignorers
-incorporate|3=incorporates|p=incorporated|d=incorporated|i=incorporating
+incorporate|3=incorporates|p=incorporated|d=incorporated|i=incorporating|n=incorporation
 medicine-man|s=medicine-men
 mirv|s=mirvs
 mishap|s=mishaps
@@ -29,8 +29,8 @@ peacock|s=peacocks|i=peacocking
 peal|s=peals|3=peals|p=pealed|d=pealed|i=pealing
 phalli|s=phalli
 ported|p=ported
-produce|3=produces|p=produced|d=produced|i=producing
-rate|s=rates|3=rates|p=rated|d=rated|i=rating
+produce|3=produces|p=produced|d=produced|i=producing|n=production,producer
+rate|s=rates|3=rates|p=rated|d=rated|i=rating|n=rating,ration
 remedy|s=remedies|3=remedies|p=remedied|d=remedied|i=remedying
 roasting-pan|s=roasting-pans
 sauvignon|s=sauvignons
@@ -38,5 +38,5 @@ semidetached|p=semidetached
 severance|s=severances
 shithouse|s=shithouses
 soldered|d=soldered
-swamp|s=swamps|3=swamps|p=swamped|d=swamped|i=swamping
+swamp|s=swamps|3=swamps|p=swamped|d=swamped|i=swamping|j=swampy
 tripe|s=tripes

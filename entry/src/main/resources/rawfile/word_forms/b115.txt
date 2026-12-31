@@ -1,5 +1,5 @@
 adorer|s=adorers
-aeronaut|s=aeronauts
+aeronaut|s=aeronauts|j=aeronautical,aeronautic
 analyse|s=analyses|3=analyses|p=analysed|d=analysed|i=analysing
 biographer|s=biographers
 brad|s=brads|3=brads|p=bradded|d=bradded|i=bradding
@@ -13,11 +13,11 @@ encyclopaedist|s=encyclopaedists
 enwrap|3=enwraps|p=enwrapped|d=enwrapped|i=enwrapping
 facsimile|s=facsimiles
 firestorm|s=firestorms
-fly|s=flies|3=flies|p=flew|d=flown|i=flying
+fly|s=flies|3=flies|p=flew|d=flown|i=flying|n=flying,flier
 great-grandma|s=great-grandmas
 high-top|s=high-tops
-incarnate|3=incarnates|p=incarnated|d=incarnated|i=incarnating
-loathe|3=loathes|p=loathed|d=loathed|i=loathing
+incarnate|3=incarnates|p=incarnated|d=incarnated|i=incarnating|n=incarnation
+loathe|3=loathes|p=loathed|d=loathed|i=loathing|n=loathing
 lodger|s=lodgers
 masterwork|s=masterworks
 mislabelling|i=mislabelling
@@ -36,4 +36,4 @@ sounding|s=soundings|i=sounding
 taglioni|s=taglioni
 turd|s=turds
 withy|s=withies
-writer|s=writers
+writer|s=writers|j=writerly

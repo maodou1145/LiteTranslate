@@ -22,7 +22,7 @@ modulating|i=modulating
 netted|p=netted
 newsreader|s=newsreaders
 nigrify|3=nigrifies|p=nigrified|d=nigrified|i=nigrifying
-polarize|3=polarizes|p=polarized|d=polarized|i=polarizing
+polarize|3=polarizes|p=polarized|d=polarized|i=polarizing|n=polarization,polarizer
 power-base|s=power-bases
 rappel|3=rappels|p=rappelled|d=rappelled|i=rappelling
 ripped|p=ripped|d=ripped

@@ -27,10 +27,10 @@ leviathan|s=leviathans
 moscovici|s=moscovici
 multiprocess|i=multiprocessing
 pest|s=pests
-plate|s=plates|3=plates|p=plated|d=plated|i=plating
-refractor|s=refractors
+plate|s=plates|3=plates|p=plated|d=plated|i=plating|n=plating
+refractor|s=refractors|j=refractory
 spiced|p=spiced
-stock|s=stocks|3=stocks|p=stocked|d=stocked|i=stocking
+stock|s=stocks|3=stocks|p=stocked|d=stocked|i=stocking|j=stocky|n=stocking,stocker
 trial|s=trials|p=trialled
 waley|s=waleys
 wapentake|s=wapentakes

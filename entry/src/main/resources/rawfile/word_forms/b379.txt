@@ -1,9 +1,9 @@
 arboretum|s=arboretums
-brit|s=brits
+brit|s=brits|j=british
 charred|p=charred|d=charred
 cog|s=cogs|3=cogs|p=cogged|d=cogged|i=cogging
 colliding|i=colliding
-commodify|p=commodified|d=commodified
+commodify|p=commodified|d=commodified|n=commodification
 convince|3=convinces|p=convinced|d=convinced|i=convincing
 cosset|s=cossets|3=cossets|p=cosseted|d=cosseted|i=cosseting
 database|s=databases
@@ -34,7 +34,7 @@ re-table|i=re-tabling
 rosin|s=rosins|3=rosins|p=rosined|d=rosined|i=rosining
 self-reward|i=self-rewarding
 sextan|s=sextans
-slaver|s=slavers|3=slavers|p=slavered|d=slavered|i=slavering
+slaver|s=slavers|3=slavers|p=slavered|d=slavered|i=slavering|n=slavery
 sportsman|s=sportsmen
 strait|s=straits
 sub-limit|s=sub-limits

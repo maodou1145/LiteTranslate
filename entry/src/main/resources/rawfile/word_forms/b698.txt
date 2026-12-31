@@ -18,14 +18,14 @@ hayman|s=haymans
 hydrofluorocarbon|s=hydrofluorocarbons
 inertia|s=inertias
 infilling|i=infilling
-insure|s=insures|3=insures|p=insured|d=insured|i=insuring
+insure|s=insures|3=insures|p=insured|d=insured|i=insuring|n=insurance,insurer
 kosi|s=kosi
 leatherwork|i=leatherworking
 manchurian|s=manchurians
 nearing|i=nearing
 pixy|s=pixies
 poppadum|s=poppadums
-radicalize|3=radicalizes|p=radicalized|d=radicalized|i=radicalizing
+radicalize|3=radicalizes|p=radicalized|d=radicalized|i=radicalizing|n=radicalization
 ranging|i=ranging
 record-book|s=record-books
 roomed|p=roomed

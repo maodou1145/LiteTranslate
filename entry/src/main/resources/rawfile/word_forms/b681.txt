@@ -6,8 +6,8 @@ begrudged|p=begrudged
 computer-literate|s=computer-literates
 desking|i=desking
 doge|s=doges
-dusk|s=dusks|3=dusks|p=dusked|d=dusked|i=dusking
-explicate|s=explicates|3=explicates|p=explicated|d=explicated|i=explicating
+dusk|s=dusks|3=dusks|p=dusked|d=dusked|i=dusking|j=dusky
+explicate|s=explicates|3=explicates|p=explicated|d=explicated|i=explicating|n=explication
 gyri|s=gyri
 halfling|s=halflings|i=halfling
 heparin|s=heparins
@@ -23,7 +23,7 @@ mutation|s=mutations
 personification|s=personifications
 polyol|s=polyols
 privatisation|s=privatisations
-prolong|3=prolongs|p=prolonged|d=prolonged|i=prolonging
+prolong|3=prolongs|p=prolonged|d=prolonged|i=prolonging|n=prolongation
 promised|p=promised|d=promised
 putsch|s=putsches
 reflectogram|s=reflectograms
@@ -33,11 +33,11 @@ secrist|s=secrists
 sign-flag|s=sign-flags
 slue|3=slues|p=slued|d=slued|i=sluing
 stingray|s=stingrays
-straggle|s=straggles|3=straggles|p=straggled|d=straggled|i=straggling
+straggle|s=straggles|3=straggles|p=straggled|d=straggled|i=straggling|n=straggler
 supercoiled|p=supercoiled
 telecottage|s=telecottages
 textured|d=textured
-tuck|s=tucks|3=tucks|p=tucked|d=tucked|i=tucking
+tuck|s=tucks|3=tucks|p=tucked|d=tucked|i=tucking|n=tucker
 ultrasparc|s=ultrasparcs
 unwelcome|i=unwelcoming
 vibrio|s=vibrios

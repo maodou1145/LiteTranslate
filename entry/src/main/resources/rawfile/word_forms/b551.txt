@@ -4,14 +4,14 @@ bakewell|s=bakewells
 bucolic|s=bucolics
 conductor|s=conductors
 craftsman|s=craftsmen
-decentralise|p=decentralised|d=decentralised|i=decentralising
+decentralise|p=decentralised|d=decentralised|i=decentralising|n=decentralisation
 destroyer|s=destroyers
 detrain|3=detrains|p=detrained|d=detrained|i=detraining
 double-decker|s=double-deckers
 drib|s=dribs
 glycosaminoglycan|s=glycosaminoglycans
 harelip|s=harelips
-hustle|s=hustles|3=hustles|p=hustled|d=hustled|i=hustling
+hustle|s=hustles|3=hustles|p=hustled|d=hustled|i=hustling|n=hustler
 hyena|s=hyenas
 ice-floe|s=ice-floes
 infraction|s=infractions
@@ -26,11 +26,11 @@ megadeth|3=megadeth
 megakaryocyte|s=megakaryocytes
 missal|s=missals
 moulting|i=moulting
-old|s=olds|r=older|t=oldest
+old|s=olds|r=older|t=oldest|j=olden,oldish
 over-stressed|d=over-stressed
 panini|s=panini
 pleasing|i=pleasing
-poach|3=poaches|p=poached|d=poached|i=poaching
+poach|3=poaches|p=poached|d=poached|i=poaching|n=poacher,poaching
 predigest|3=predigests|p=predigested|d=predigested|i=predigesting
 professional|s=professionals
 rathbone|s=rathbones
@@ -43,5 +43,5 @@ splay|s=splays|3=splays|p=splayed|d=splayed|i=splaying
 straw|s=straws|3=straws|p=strawed|d=strawed|i=strawing
 subtend|3=subtends|p=subtended|d=subtended|i=subtending
 supernova|s=supernovas
-toast|s=toasts|3=toasts|p=toasted|d=toasted|i=toasting
+toast|s=toasts|3=toasts|p=toasted|d=toasted|i=toasting|j=toasty|n=toaster,toasting
 transmogrify|3=transmogrifies|p=transmogrified|d=transmogrified|i=transmogrifying

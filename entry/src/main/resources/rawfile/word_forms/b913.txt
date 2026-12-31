@@ -17,13 +17,13 @@ humectant|s=humectants
 idling|i=idling
 instigation|s=instigations
 maturity|s=maturities
-meddle|3=meddles|p=meddled|d=meddled|i=meddling
+meddle|3=meddles|p=meddled|d=meddled|i=meddling|n=meddling,meddler
 microsphere|s=microspheres
 multi-language|s=multi-languages
 newshound|s=newshounds
 partizan|s=partizans
 pillowcase|s=pillowcases
-pronate|3=pronates|p=pronated|d=pronated|i=pronating
+pronate|3=pronates|p=pronated|d=pronated|i=pronating|n=pronation
 p-selectin|s=p-selectins
 purchaser|s=purchasers
 redresser|s=redressers
@@ -31,6 +31,6 @@ relief|s=reliefs
 rochet|s=rochets
 sense-group|s=sense-groups
 snelgrove|s=snelgroves
-stiffen|3=stiffens|p=stiffened|d=stiffened|i=stiffening
+stiffen|3=stiffens|p=stiffened|d=stiffened|i=stiffening|n=stiffening,stiffener
 telegrapher|s=telegraphers
 triplane|s=triplanes

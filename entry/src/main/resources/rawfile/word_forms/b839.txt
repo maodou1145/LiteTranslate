@@ -1,6 +1,6 @@
 airshow|s=airshows|3=airshows
-artist|s=artists
-assure|3=assures|p=assured|d=assured|i=assuring
+artist|s=artists|j=artistic
+assure|3=assures|p=assured|d=assured|i=assuring|n=assurance
 bemused|p=bemused
 berserker|s=berserkers
 biff|s=biffs|3=biffs|p=biffed|d=biffed|i=biffing
@@ -15,7 +15,7 @@ crum|s=crums
 crushing|s=crushings|i=crushing
 delaunay|s=delaunays
 dismembered|p=dismembered|d=dismembered
-dramatize|3=dramatizes|p=dramatized|d=dramatized|i=dramatizing
+dramatize|3=dramatizes|p=dramatized|d=dramatized|i=dramatizing|n=dramatization
 exsert|3=exserts|p=exserted|d=exserted|i=exserting
 gee|3=gees|p=geed|d=geed|i=geeing|t=geest
 geomancer|s=geomancers
@@ -28,7 +28,7 @@ king-cup|s=king-cups
 landing-stage|s=landing-stages
 lovey|s=loveys
 namer|s=namers
-nation|s=nations
+nation|s=nations|j=national
 nosebleed|s=nosebleeds|3=nosebleeds
 oocyte|s=oocytes
 orthoepist|s=orthoepists
@@ -38,11 +38,11 @@ parmesan|s=parmesans
 payed|p=payed
 pisan|s=pisans
 powwow|3=powwows|p=powwowed|d=powwowed|i=powwowing
-prefigure|3=prefigures|p=prefigured|d=prefigured|i=prefiguring
+prefigure|3=prefigures|p=prefigured|d=prefigured|i=prefiguring|n=prefiguration
 shanty|s=shanties
-site|s=sites|3=sites|p=sited|d=sited|i=siting
-squish|3=squishes|p=squished|d=squished|i=squishing
+site|s=sites|3=sites|p=sited|d=sited|i=siting|n=siting
+squish|3=squishes|p=squished|d=squished|i=squishing|j=squishy
 toile|s=toiles
 trifurcate|3=trifurcates|p=trifurcated|d=trifurcated|i=trifurcating
 triumphing|i=triumphing
-victor|s=victors
+victor|s=victors|j=victorian

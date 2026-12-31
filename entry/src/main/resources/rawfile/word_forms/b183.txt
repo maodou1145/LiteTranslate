@@ -19,7 +19,7 @@ ocarina|s=ocarinas
 occurence|s=occurences
 presiding|i=presiding
 quartier|s=quartiers
-ratify|3=ratifies|p=ratified|d=ratified|i=ratifying
+ratify|3=ratifies|p=ratified|d=ratified|i=ratifying|n=ratification,ratifier
 rear-end|s=rear-ends|3=rear-ends|p=rear-ended|d=rear-ended|i=rear-ending
 rigorist|s=rigorists
 samovar|s=samovars

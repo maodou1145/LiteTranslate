@@ -7,7 +7,7 @@ balsa|s=balsas
 bookkeeper|s=bookkeepers
 busybody|s=busybodies
 cabby|s=cabbies
-chalk|s=chalks|3=chalks|p=chalked|d=chalked|i=chalking
+chalk|s=chalks|3=chalks|p=chalked|d=chalked|i=chalking|j=chalky
 closeted|d=closeted
 computer|s=computers
 conveyancer|s=conveyancers
@@ -21,7 +21,7 @@ harlequin|s=harlequins
 hearer|s=hearers
 hex|s=hexes|3=hexes|p=hexed|d=hexed|i=hexing
 keymer|s=keymers
-loiter|s=loiters|3=loiters|p=loitered|d=loitered|i=loitering
+loiter|s=loiters|3=loiters|p=loitered|d=loitered|i=loitering|n=loiterer
 microgram|s=micrograms
 overstatement|s=overstatements
 perishable|s=perishables|3=perishables
@@ -30,7 +30,7 @@ predestinarian|s=predestinarians
 priesthood|s=priesthoods
 solitude|s=solitudes
 supergrass|s=supergrasses|3=supergrasses
-symphony|s=symphonies
+symphony|s=symphonies|j=symphonic
 tempo|s=tempos
 thessalonian|s=thessalonians
 ulnae|s=ulnae

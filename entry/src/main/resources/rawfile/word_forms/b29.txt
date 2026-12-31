@@ -2,7 +2,7 @@ aircraftsman|s=aircraftsmen
 armourer|s=armourers
 asylum|s=asylums
 broadsheet|s=broadsheets
-collar|s=collars|3=collars|p=collared|d=collared|i=collaring
+collar|s=collars|3=collars|p=collared|d=collared|i=collaring|j=collarless
 concourse|s=concourses
 consignment|s=consignments
 copter|s=copters|p=coptered|d=coptered
@@ -10,7 +10,7 @@ culmination|s=culminations
 dose|s=doses|3=doses|p=dosed|d=dosed|i=dosing
 exorcist|s=exorcists
 fireback|s=firebacks
-forest|s=forests|3=forests|p=forested|d=forested|i=foresting
+forest|s=forests|3=forests|p=forested|d=forested|i=foresting|j=forestal|n=forester
 gullet|s=gullets
 honouring|i=honouring
 housewarming|i=housewarming
@@ -22,13 +22,13 @@ liberating|i=liberating
 maison|s=maisons
 minicar|s=minicars
 moralising|s=moralisings|i=moralising
-neighbour|s=neighbours|3=neighbours|p=neighboured|d=neighboured|i=neighbouring
+neighbour|s=neighbours|3=neighbours|p=neighboured|d=neighboured|i=neighbouring|j=neighbourly
 perimeter|s=perimeters
 pinewood|s=pinewoods
 pit-stop|s=pit-stops
 playbook|s=playbooks
 power-tool|s=power-tools
-repopulate|p=repopulated|d=repopulated|i=repopulating
+repopulate|p=repopulated|d=repopulated|i=repopulating|n=repopulation
 result|s=results|3=results|p=resulted|d=resulted|i=resulting
 retrenchment|s=retrenchments
 rightsize|i=rightsizing

@@ -1,9 +1,9 @@
 afrocentrist|s=afrocentrists
 antiquary|s=antiquaries
-aver|s=avers|3=avers|p=averred|d=averred|i=averring
+aver|s=avers|3=avers|p=averred|d=averred|i=averring|n=aversion,avery
 bearcat|s=bearcats
 benefaction|s=benefactions
-blog|s=blogs|3=blogs|p=blogged|d=blogged|i=blogging
+blog|s=blogs|3=blogs|p=blogged|d=blogged|i=blogging|n=blogger,blogging
 buffering|i=buffering
 chiding|s=chidings|i=chiding
 cobbling|i=cobbling
@@ -19,8 +19,8 @@ hooke|s=hookes
 machicolate|3=machicolates|p=machicolated|d=machicolated|i=machicolating
 mockery|s=mockeries
 mott|3=motts
-narration|s=narrations
-nave|s=naves
+narration|s=narrations|j=narrational
+nave|s=naves|j=naval
 niel|s=niels
 ossicle|s=ossicles
 papa|s=papas

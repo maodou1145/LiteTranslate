@@ -7,13 +7,13 @@ brainstorming|i=brainstorming
 carver|s=carvers
 charle|s=charles|3=charles
 ciliate|s=ciliates
-commiserate|s=commiserates|3=commiserates|p=commiserated|d=commiserated|i=commiserating
+commiserate|s=commiserates|3=commiserates|p=commiserated|d=commiserated|i=commiserating|n=commiseration
 confit|s=confits
 consultancy|s=consultancies
 demonstration|s=demonstrations
 deprived|p=deprived|d=deprived
 enabler|s=enablers
-entitle|3=entitles|p=entitled|d=entitled|i=entitling
+entitle|3=entitles|p=entitled|d=entitled|i=entitling|n=entitlement
 entrust|3=entrusts|p=entrusted|d=entrusted|i=entrusting
 film-script|s=film-scripts
 fomorian|s=fomorians

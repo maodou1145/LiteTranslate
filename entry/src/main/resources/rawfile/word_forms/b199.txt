@@ -10,8 +10,8 @@ deputation|s=deputations
 dosseret|s=dosserets
 dramatic|s=dramatics
 emo|s=emos
-enlist|3=enlists|p=enlisted|d=enlisted|i=enlisting
-equalise|s=equalises|3=equalises|p=equalised|d=equalised|i=equalising
+enlist|3=enlists|p=enlisted|d=enlisted|i=enlisting|n=enlistment
+equalise|s=equalises|3=equalises|p=equalised|d=equalised|i=equalising|n=equaliser
 eventer|s=eventers
 expander|s=expanders
 femidom|s=femidoms
@@ -27,7 +27,7 @@ hotshot|s=hotshots
 immunocompromise|d=immunocompromised
 infuriate|3=infuriates|p=infuriated|d=infuriated|i=infuriating
 millionaire|s=millionaires
-mouth|s=mouths|3=mouths|p=mouthed|d=mouthed|i=mouthing
+mouth|s=mouths|3=mouths|p=mouthed|d=mouthed|i=mouthing|j=mouthy|n=mouthing
 nuff|i=nuffing
 pby|s=pbys
 pooling-of-interest|s=pooling-of-interests

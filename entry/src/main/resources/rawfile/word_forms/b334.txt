@@ -10,7 +10,7 @@ doorpost|s=doorposts
 doy|s=doies
 filbert|s=filberts
 fleet|s=fleets|3=fleets|p=fleeted|d=fleeted|i=fleeting
-graph|s=graphs|3=graphs|p=graphed|d=graphed|i=graphing
+graph|s=graphs|3=graphs|p=graphed|d=graphed|i=graphing|j=graphic,graphical
 grenade|s=grenades|p=grenaded
 inefficiency|s=inefficiencies
 inspecting|i=inspecting
@@ -19,15 +19,15 @@ mab|s=mabs
 malling|r=mallinger
 martini|s=martinis
 martyred|d=martyred
-mend|s=mends|3=mends|p=mended|d=mended|i=mending
-occult|3=occults|p=occulted|d=occulted|i=occulting
+mend|s=mends|3=mends|p=mended|d=mended|i=mending|n=mending,mender
+occult|3=occults|p=occulted|d=occulted|i=occulting|n=occultation
 oral|s=orals
-plumb|s=plumbs|3=plumbs|p=plumbed|d=plumbed|i=plumbing
+plumb|s=plumbs|3=plumbs|p=plumbed|d=plumbed|i=plumbing|n=plumbing,plumber
 poinsettia|s=poinsettias
 potentilla|s=potentillas
 pulsatance|s=pulsatances
 rapped|p=rapped
-reanimate|3=reanimates|p=reanimated|d=reanimated|i=reanimating
+reanimate|3=reanimates|p=reanimated|d=reanimated|i=reanimating|n=reanimation
 reshape|3=reshapes|p=reshaped|d=reshaped|i=reshaping
 reversal|s=reversals
 shearer|s=shearers
@@ -37,7 +37,7 @@ sunspot|s=sunspots
 sutured|p=sutured
 toi|s=toi
 tooth-plate|s=tooth-plates
-translate|3=translates|p=translated|d=translated|i=translating
+translate|3=translates|p=translated|d=translated|i=translating|n=translation,translator
 tugrik|s=tugriks|3=tugriks
 unica|s=unicas
 vouchsafe|3=vouchsafes|p=vouchsafed|d=vouchsafed|i=vouchsafing

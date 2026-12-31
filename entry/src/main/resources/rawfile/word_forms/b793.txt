@@ -6,7 +6,7 @@ councilman|s=councilmen
 dahlia|s=dahlias
 divider|s=dividers
 engrossment|s=engrossments
-fat|s=fats|3=fats|p=fatted|d=fatted|i=fatting|r=fatter|t=fattest
+fat|s=fats|3=fats|p=fatted|d=fatted|i=fatting|r=fatter|t=fattest|j=fatal,fatty
 fielded|p=fielded|d=fielded
 film-goer|s=film-goers
 insulinoma|s=insulinomas
@@ -14,11 +14,11 @@ lugging|i=lugging
 mazurka|s=mazurkas
 mida|s=midas
 mitigating|i=mitigating
-nome|s=nomes
+nome|s=nomes|j=nomic
 overpressure|i=overpressuring
 peacemaking|i=peacemaking
 percolator|s=percolators
-project|s=projects|3=projects|p=projected|d=projected|i=projecting
+project|s=projects|3=projects|p=projected|d=projected|i=projecting|j=projective|n=projection,projector
 selvedge|s=selvedges
 servo|s=servos
 shovelling|s=shovellings|i=shovelling

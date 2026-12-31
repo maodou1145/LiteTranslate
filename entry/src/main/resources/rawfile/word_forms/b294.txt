@@ -6,8 +6,8 @@ business-cycle|s=business-cycles
 clementine|s=clementines
 clo|s=clos
 dimerise|s=dimerises|d=dimerised
-dissent|s=dissents|3=dissents|p=dissented|d=dissented|i=dissenting
-expiate|3=expiates|p=expiated|d=expiated|i=expiating
+dissent|s=dissents|3=dissents|p=dissented|d=dissented|i=dissenting|n=dissenter,dissention
+expiate|3=expiates|p=expiated|d=expiated|i=expiating|n=expiation
 fancier|s=fanciers
 faze|3=fazes|p=fazed|d=fazed|i=fazing
 fenestral|s=fenestrals
@@ -31,7 +31,7 @@ perambulator|s=perambulators
 pillage|s=pillages|3=pillages|p=pillaged|d=pillaged|i=pillaging
 power-loom|s=power-looms
 prong|s=prongs
-replenish|3=replenishes|p=replenished|d=replenished|i=replenishing
+replenish|3=replenishes|p=replenished|d=replenished|i=replenishing|n=replenishment
 rescinding|i=rescinding
 she-cat|s=she-cats
 staged|p=staged|d=staged

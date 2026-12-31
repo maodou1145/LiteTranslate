@@ -3,7 +3,7 @@ beacon|s=beacons|3=beacons|p=beaconed|d=beaconed|i=beaconing
 bullock-cart|s=bullock-carts
 burglary|s=burglaries
 capping|s=cappings|i=capping
-circulator|s=circulators
+circulator|s=circulators|j=circulatory
 climax|s=climaxes|3=climaxes|p=climaxed|d=climaxed|i=climaxing
 damning|i=damning
 deadhead|s=deadheads|i=deadheading
@@ -17,7 +17,7 @@ gigabyte|s=gigabytes
 grilling|i=grilling
 imbiber|s=imbibers
 intoxicated|p=intoxicated|d=intoxicated
-jung|p=jung|d=jung
+jung|p=jung|d=jung|j=jungly
 katydid|s=katydids
 licensee|s=licensees
 maker|s=makers

@@ -12,7 +12,7 @@ dihedral|s=dihedrals
 discordance|s=discordances
 gaiety|s=gaieties
 gill-net|s=gill-nets
-grain|s=grains|3=grains|p=grained|d=grained|i=graining
+grain|s=grains|3=grains|p=grained|d=grained|i=graining|j=grainy
 housebuilder|s=housebuilders
 inhaler|s=inhalers
 leandro|s=leandros

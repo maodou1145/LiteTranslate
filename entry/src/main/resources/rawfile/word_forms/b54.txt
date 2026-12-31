@@ -1,7 +1,7 @@
 amplification|s=amplifications
 aw|s=aws|3=aws
 bordering|i=bordering
-bruise|s=bruises|3=bruises|p=bruised|d=bruised|i=bruising
+bruise|s=bruises|3=bruises|p=bruised|d=bruised|i=bruising|n=bruiser
 canonry|s=canonries
 cantrail|s=cantrails
 chatterer|s=chatterers
@@ -12,13 +12,13 @@ delaminate|d=delaminated|i=delaminating
 denazify|3=denazifies|p=denazified|d=denazified|i=denazifying
 doctrinaire|s=doctrinaires
 emporium|s=emporia
-farm|s=farms|3=farms|p=farmed|d=farmed|i=farming
+farm|s=farms|3=farms|p=farmed|d=farmed|i=farming|n=farmer,farming
 fiat|s=fiats
 fitch|s=fitches|p=fitched
 garment|s=garments|3=garments|p=garmented|d=garmented|i=garmenting
 globule|s=globules
-grieve|3=grieves|p=grieved|d=grieved|i=grieving
-grouch|s=grouches|3=grouches|p=grouched|d=grouched|i=grouching
+grieve|3=grieves|p=grieved|d=grieved|i=grieving|n=grievance
+grouch|s=grouches|3=grouches|p=grouched|d=grouched|i=grouching|j=grouchy
 hatchling|s=hatchlings
 interdiction|s=interdictions
 korai|s=korai

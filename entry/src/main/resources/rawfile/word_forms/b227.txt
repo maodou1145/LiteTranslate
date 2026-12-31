@@ -1,9 +1,9 @@
 amber|s=ambers
 anthropologist|s=anthropologists
 argy|s=argies
-bacon|s=bacons
+bacon|s=bacons|j=baconian
 concordancer|s=concordancers
-congregate|3=congregates|p=congregated|d=congregated|i=congregating
+congregate|3=congregates|p=congregated|d=congregated|i=congregating|n=congregation
 darkening|i=darkening
 dictaphone|s=dictaphones
 emigrating|i=emigrating
@@ -33,7 +33,7 @@ silly|r=sillier|t=silliest
 smoker|s=smokers
 suffragan|s=suffragans
 supercooled|p=supercooled
-trot|s=trots|3=trots|p=trotted|d=trotted|i=trotting
+trot|s=trots|3=trots|p=trotted|d=trotted|i=trotting|n=trotter
 ultrasound|s=ultrasounds
 washing|s=washings|i=washing
 waterman|s=watermen

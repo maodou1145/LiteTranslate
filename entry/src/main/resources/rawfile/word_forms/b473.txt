@@ -1,6 +1,6 @@
 acri|s=acri
 antineutron|s=antineutrons
-bake|3=bakes|p=baked|d=baked|i=baking
+bake|3=bakes|p=baked|d=baked|i=baking|n=baker,baking
 borderer|s=borderers
 bribing|i=bribing
 calendered|p=calendered
@@ -25,8 +25,8 @@ pumpkinseed|s=pumpkinseeds
 ranker|s=rankers
 shatter|3=shatters|p=shattered|d=shattered|i=shattering
 spiller|s=spillers
-standoff|s=standoffs
+standoff|s=standoffs|j=standoffish
 sub-machine-gun|s=sub-machine-guns
-troupe|s=troupes
+troupe|s=troupes|n=trouper
 verdict|s=verdicts
 womaniser|s=womanisers

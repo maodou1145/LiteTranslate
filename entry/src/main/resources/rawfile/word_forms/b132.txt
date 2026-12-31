@@ -7,7 +7,7 @@ changeover|s=changeovers
 cold-shoulder|s=cold-shoulders|3=cold-shoulders|p=cold-shouldered|d=cold-shouldered|i=cold-shouldering
 copper-bottom|3=copper-bottoms|p=copper-bottomed|d=copper-bottomed|i=copper-bottoming
 curious|r=curiouser
-disincline|3=disinclines|p=disinclined|d=disinclined|i=disinclining
+disincline|3=disinclines|p=disinclined|d=disinclined|i=disinclining|n=disinclination
 fide|s=fides|3=fides
 gullibility|s=gullibilities
 henna|s=hennas|3=hennas|p=hennaed|d=hennaed|i=hennaing
@@ -26,12 +26,12 @@ orthodoxy|s=orthodoxies
 piper|s=pipers
 polluting|i=polluting
 radiomete|r=radiometer
-recline|s=reclines|3=reclines|p=reclined|d=reclined|i=reclining
-remove|3=removes|p=removed|d=removed|i=removing
+recline|s=reclines|3=reclines|p=reclined|d=reclined|i=reclining|n=recliner,reclining
+remove|3=removes|p=removed|d=removed|i=removing|n=removal,remover
 runway|s=runways
-sand|s=sands|3=sands|p=sanded|d=sanded|i=sanding
+sand|s=sands|3=sands|p=sanded|d=sanded|i=sanding|j=sandy|n=sandal
 savery|s=saverys
-sorrow|s=sorrows|3=sorrows|p=sorrowed|d=sorrowed|i=sorrowing
+sorrow|s=sorrows|3=sorrows|p=sorrowed|d=sorrowed|i=sorrowing|j=sorrowful|n=sorrowing
 stonewash|p=stonewashed|d=stonewashed
 tie-line|s=tie-lines
 toll-bridge|s=toll-bridges

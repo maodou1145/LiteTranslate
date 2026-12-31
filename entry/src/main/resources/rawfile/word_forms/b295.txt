@@ -1,6 +1,6 @@
 accelerated|p=accelerated|d=accelerated
 barbecued|p=barbecued
-caricature|s=caricatures|3=caricatures|p=caricatured|d=caricatured|i=caricaturing
+caricature|s=caricatures|3=caricatures|p=caricatured|d=caricatured|i=caricaturing|j=caricatural
 choirman|s=choirmen
 cockatoo|s=cockatoos
 condensed|p=condensed|d=condensed
@@ -9,7 +9,7 @@ cook-off|s=cook-offs
 djiboutian|s=djiboutians
 dripping|i=dripping
 ending|s=endings|i=ending
-flop|s=flops|3=flops|p=flopped|d=flopped|i=flopping
+flop|s=flops|3=flops|p=flopped|d=flopped|i=flopping|j=floppy
 furrier|s=furriers
 halite|s=halites
 happiness|s=happinesses
@@ -26,7 +26,7 @@ potamogeton|s=potamogetons
 puce|s=puces
 purger|s=purgers
 rectified|p=rectified|d=rectified
-salivate|3=salivates|p=salivated|d=salivated|i=salivating
+salivate|3=salivates|p=salivated|d=salivated|i=salivating|n=salivation
 scratcher|s=scratchers
 sonneteer|s=sonneteers
 sorcerer|s=sorcerers
@@ -34,7 +34,7 @@ stacked|p=stacked|d=stacked
 stolen|d=stolen
 stunter|s=stunters
 sunroom|s=sunrooms
-swinge|s=swinges|3=swinges|p=swinged|d=swinged|i=swingeing
+swinge|s=swinges|3=swinges|p=swinged|d=swinged|i=swingeing|n=swinger
 synergy|s=synergies
 technologize|p=technologized
 tenderise|3=tenderises|d=tenderised

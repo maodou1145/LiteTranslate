@@ -11,7 +11,7 @@ congress|s=congresses
 conventionalize|3=conventionalizes|p=conventionalized|d=conventionalized|i=conventionalizing
 crumpet|s=crumpets
 dataset|s=datasets
-delimitate|3=delimits|p=delimited|d=delimited|i=delimiting
+delimitate|3=delimits|p=delimited|d=delimited|i=delimiting|n=delimitation
 demonstrated|p=demonstrated|d=demonstrated
 dobermann|s=dobermanns|3=dobermanns
 efficacy|s=efficacies
@@ -20,13 +20,13 @@ evince|3=evinces|p=evinced|d=evinced|i=evincing
 eyecatching|i=eyecatching
 flummox|3=flummoxes|p=flummoxed|d=flummoxed|i=flummoxing
 fronded|p=fronded
-heath|s=heaths
+heath|s=heaths|j=heathen
 icom|s=icoms
 ill-fortune|s=ill-fortunes
 inflatable|s=inflatables
 interesting|i=interesting
 invoke|3=invokes|p=invoked|d=invoked|i=invoking
-jubilate|3=jubilates|p=jubilated|d=jubilated|i=jubilating
+jubilate|3=jubilates|p=jubilated|d=jubilated|i=jubilating|n=jubilation
 knower|s=knowers
 lambast|3=lambasts|p=lambasted|d=lambasted|i=lambasting
 lawman|s=lawmen
@@ -40,7 +40,7 @@ pimento|s=pimentos
 pissed|p=pissed|d=pissed
 pliny|s=plinys
 plucky|t=pluckiest
-pork|i=porking
+pork|i=porking|j=porky
 pouncer|s=pouncers
 punter|s=punters
 raiment|s=raiments

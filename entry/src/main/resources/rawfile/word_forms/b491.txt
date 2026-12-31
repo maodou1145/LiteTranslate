@@ -1,6 +1,6 @@
 blab|3=blabs|p=blabbed|d=blabbed|i=blabbing
 bombinate|3=bombinates|p=bombinated|d=bombinated|i=bombinating
-busk|p=busked|d=busked|i=busking
+busk|p=busked|d=busked|i=busking|n=busker
 bylaw|s=bylaws
 centreboard|s=centreboards
 cider|s=ciders
@@ -13,9 +13,9 @@ gobshite|s=gobshites
 gyle|s=gyles
 immersion|s=immersions
 incensed|p=incensed|d=incensed
-irrigate|3=irrigates|p=irrigated|d=irrigated|i=irrigating
+irrigate|3=irrigates|p=irrigated|d=irrigated|i=irrigating|n=irrigation,irrigator
 jumbled|d=jumbled
-land|s=lands|3=lands|p=landed|d=landed|i=landing
+land|s=lands|3=lands|p=landed|d=landed|i=landing|j=landless|n=landing,lander
 latino|s=latinos
 ldc|s=ldcs
 madrigal|s=madrigals
@@ -32,7 +32,7 @@ polybutadiene|s=polybutadienes
 polydiene|s=polydienes
 postgraduate|s=postgraduates
 pot-house|s=pot-houses
-protrude|3=protrudes|p=protruded|d=protruded|i=protruding
+protrude|3=protrudes|p=protruded|d=protruded|i=protruding|n=protrusion
 radley|s=radleys
 ringlet|s=ringlets|p=ringletted
 rpi|s=rpis

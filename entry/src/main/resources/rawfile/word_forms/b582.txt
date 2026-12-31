@@ -20,7 +20,7 @@ hominid|s=hominids
 implementor|s=implementors
 inst|p=insted
 ironworker|s=ironworkers
-kick|s=kicks|3=kicks|p=kicked|d=kicked|i=kicking
+kick|s=kicks|3=kicks|p=kicked|d=kicked|i=kicking|j=kicky|n=kicker,kicking
 marck|s=marcks
 milling|s=millings|i=milling
 misapplied|p=misapplied|d=misapplied

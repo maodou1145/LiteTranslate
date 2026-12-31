@@ -11,7 +11,7 @@ eraser|s=erasers
 feeding-point|s=feeding-points
 futurity|s=futurities
 gorget|s=gorgets
-hae|s=hae
+hae|s=hae|n=hay
 harre|s=harres
 hill-fort|s=hill-forts
 instate|p=instated|d=instated|i=instating
@@ -23,14 +23,14 @@ metacarpal|s=metacarpals
 midgetman|s=midgetmen
 phosphine|s=phosphines
 polemicise|d=polemicised|i=polemicising
-pound|s=pounds|3=pounds|p=pounded|d=pounded|i=pounding
+pound|s=pounds|3=pounds|p=pounded|d=pounded|i=pounding|n=pounding,pounder
 prebendary|s=prebendaries
 preen|3=preens|p=preened|d=preened|i=preening
 randomised|d=randomised
 reading|s=readings|i=reading
 reamer|s=reamers
 rendering|s=renderings|i=rendering
-respire|3=respires|p=respired|d=respired|i=respiring
+respire|3=respires|p=respired|d=respired|i=respiring|n=respiration
 satirise|3=satirises|p=satirised|d=satirised|i=satirising
 sightseeing|i=sightseeing
 spoke|s=spokes|3=spokes|p=spoked|i=spoking
@@ -40,4 +40,4 @@ tapped|p=tapped
 thaler|s=thalers
 trimphone|s=trimphones
 ua|s=uas
-wart|s=warts|p=warted
+wart|s=warts|p=warted|j=warty

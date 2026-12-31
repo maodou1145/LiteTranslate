@@ -339,8 +339,8 @@ function formsBucketOf(nk) {
     return h;
 }
 
-var FORM_KEYS = ['s', '3', 'p', 'd', 'i', 'r', 't'];
-var FORM_LABELS = { s: '复数', '3': '三单', p: '过去式', d: '过去分词', i: '现在分词', r: '比较级', t: '最高级' };
+var FORM_KEYS = ['s', '3', 'p', 'd', 'i', 'r', 't', 'j', 'n'];
+var FORM_LABELS = { s: '复数', '3': '三单', p: '过去式', d: '过去分词', i: '现在分词', r: '比较级', t: '最高级', j: '形容词', n: '名词' };
 
 function trimForm(s) {
     var str = String(s || '');
@@ -372,7 +372,7 @@ function buildForms(nk, line) {
     }
     var add = function (raw, label) {
         var w = trimForm(raw);
-        if (!w || out.length >= 8) { return; }
+        if (!w || out.length >= 12) { return; }
         var lk = w.toLowerCase();
         if (seen[lk]) { return; }
         seen[lk] = 1;

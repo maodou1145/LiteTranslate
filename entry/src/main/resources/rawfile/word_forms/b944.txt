@@ -1,7 +1,7 @@
-adopt|3=adopts|p=adopted|d=adopted|i=adopting
+adopt|3=adopts|p=adopted|d=adopted|i=adopting|n=adoption
 bean|s=beans
 bracero|s=braceros
-change|s=changes|3=changes|p=changed|d=changed|i=changing
+change|s=changes|3=changes|p=changed|d=changed|i=changing|j=changeless|n=changer
 communicating|i=communicating
 counter-charge|s=counter-charges
 counter-subject|s=counter-subjects
@@ -23,7 +23,7 @@ neighboring|i=neighboring
 overturned|p=overturned|d=overturned
 postcard|s=postcards
 pressurized|p=pressurized|d=pressurized
-probe|s=probes|3=probes|p=probed|d=probed|i=probing
+probe|s=probes|3=probes|p=probed|d=probed|i=probing|n=probation
 quenching|i=quenching
 re-litigate|d=re-litigated|i=re-litigating
 runlet|s=runlets

@@ -13,15 +13,15 @@ hardcover|s=hardcovers
 holder|s=holders
 institutionalised|d=institutionalised
 integral|s=integrals
-meteor|s=meteors
-originate|3=originates|p=originated|d=originated|i=originating
+meteor|s=meteors|j=meteoric
+originate|3=originates|p=originated|d=originated|i=originating|n=originator,origination
 overalled|p=overalled
 poplar|s=poplars
 potter|s=potters|3=potters|p=pottered|d=pottered|i=pottering
 protester|s=protesters
 purifier|s=purifiers
 reverie|s=reveries
-rove|3=roves|p=roved|d=roved|i=roving
+rove|3=roves|p=roved|d=roved|i=roving|n=rover,roving
 selkup|s=selkups
 signalize|3=signalizes|p=signalized|d=signalized|i=signalizing
 sound-image|s=sound-images
@@ -34,5 +34,5 @@ thay|p=thayed
 theatregoer|s=theatregoers
 toolmaker|s=toolmakers
 tower-top|s=tower-tops
-triangulate|3=triangulates|p=triangulated|d=triangulated|i=triangulating
+triangulate|3=triangulates|p=triangulated|d=triangulated|i=triangulating|n=triangulation
 vinestock|s=vinestocks

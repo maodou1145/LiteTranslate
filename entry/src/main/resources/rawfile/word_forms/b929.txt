@@ -11,12 +11,12 @@ debater|s=debaters
 dieter|s=dieters
 disbandment|s=disbandments
 drawe|3=drawes
-genealogy|s=genealogies
+genealogy|s=genealogies|j=genealogical
 geysir|s=geysirs
 hadlee|s=hadlees
 harrowing|i=harrowing
 landlubber|s=landlubbers
-magnify|3=magnifies|p=magnified|d=magnified|i=magnifying
+magnify|3=magnifies|p=magnified|d=magnified|i=magnifying|n=magnification,magnifier
 megaton|s=megatons
 mess-tin|s=mess-tins
 muddle|s=muddles|3=muddles|p=muddled|d=muddled|i=muddling
@@ -24,10 +24,10 @@ non-performer|s=non-performers
 paring|s=parings|i=paring
 ripened|p=ripened|d=ripened
 rucksack|s=rucksacks|p=rucksacked
-shape|s=shapes|3=shapes|p=shaped|d=shaped|i=shaping
+shape|s=shapes|3=shapes|p=shaped|d=shaped|i=shaping|j=shapely,shapeless|n=shaping,shaper
 sidewall|s=sidewalls|3=sidewalls
 square-rigger|s=square-riggers
-tan|s=tans|3=tans|p=tanned|d=tanned|i=tanning
+tan|s=tans|3=tans|p=tanned|d=tanned|i=tanning|n=tanner,tanning
 thingamajig|s=thingamajigs
 undercurrent|s=undercurrents
 uprising|s=uprisings

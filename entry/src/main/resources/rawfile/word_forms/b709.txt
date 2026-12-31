@@ -10,10 +10,10 @@ easting|s=eastings|i=easting
 equity|s=equities
 experimenting|i=experimenting
 fission|i=fissioning
-forward|s=forwards|3=forwards|p=forwarded|d=forwarded|i=forwarding
+forward|s=forwards|3=forwards|p=forwarded|d=forwarded|i=forwarding|n=forwarding
 foward|d=fowarded
-fund|s=funds|3=funds|p=funded|d=funded|i=funding
-ghoul|s=ghouls
+fund|s=funds|3=funds|p=funded|d=funded|i=funding|n=funder
+ghoul|s=ghouls|j=ghoulish
 gould|i=goulding
 headbanger|s=headbangers
 herring|s=herrings
@@ -35,7 +35,7 @@ oversail|p=oversailed|i=oversailing
 pamir|s=pamirs
 parkway|s=parkways
 praetorian|s=praetorians
-pugilist|s=pugilists
+pugilist|s=pugilists|j=pugilistic
 reigning|i=reigning
 relaunched|p=relaunched|d=relaunched
 reproducer|s=reproducers
@@ -46,7 +46,7 @@ sprite|s=sprites
 swill|s=swills|3=swills|p=swilled|d=swilled|i=swilling
 thame|s=thames
 toll-house|s=toll-houses
-tyranny|s=tyrannies
+tyranny|s=tyrannies|j=tyrannical,tyrannous
 winding-sheet|s=winding-sheets
-winter|s=winters|3=winters|p=wintered|d=wintered|i=wintering
+winter|s=winters|3=winters|p=wintered|d=wintered|i=wintering|j=wintery|n=wintering
 yank|s=yanks|3=yanks|p=yanked|d=yanked|i=yanking

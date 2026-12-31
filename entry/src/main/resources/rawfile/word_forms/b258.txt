@@ -3,13 +3,13 @@ afro-asian|s=afro-asians
 auster|s=austers
 borda|s=bordas
 bottle-bank|s=bottle-banks
-brew|s=brews|3=brews|p=brewed|d=brewed|i=brewing
+brew|s=brews|3=brews|p=brewed|d=brewed|i=brewing|n=brewer,brewing
 bullet|s=bullets
 damping|i=damping
 delegating|i=delegating
 dignity|s=dignities
-dink|s=dinks|p=dinked
-druid|s=druids
+dink|s=dinks|p=dinked|j=dinky|n=dinky
+druid|s=druids|j=druidical
 family-tree|s=family-trees
 ferra|s=ferras
 furnaceman|s=furnacemen
@@ -18,7 +18,7 @@ hawser|s=hawsers
 herniate|d=herniated
 hooked|d=hooked
 implemented|d=implemented
-innovate|3=innovates|p=innovated|d=innovated|i=innovating
+innovate|3=innovates|p=innovated|d=innovated|i=innovating|n=innovation,innovator
 liven|3=livens|p=livened|d=liven|i=livening
 lung|s=lungs|i=lunging
 masque|s=masques
@@ -34,7 +34,7 @@ refix|p=refixed|d=refixed|i=refixing
 secularise|p=secularised|d=secularised
 senora|s=senoras
 speke|3=spekes
-spot|s=spots|3=spots|p=spotted|d=spotted|i=spotting
+spot|s=spots|3=spots|p=spotted|d=spotted|i=spotting|j=spotless,spotty|n=spotter
 staffing|i=staffing
 stampe|s=stampes
 straightened|p=straightened

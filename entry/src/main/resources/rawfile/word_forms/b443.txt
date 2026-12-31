@@ -3,16 +3,16 @@ boh|s=bohs
 buckminsterfullerene|s=buckminsterfullerenes
 campina|s=campinas
 catalina|s=catalinas
-congratulate|3=congratulates|p=congratulated|d=congratulated|i=congratulating
+congratulate|3=congratulates|p=congratulated|d=congratulated|i=congratulating|n=congratulation
 crocodilian|s=crocodilians
 cross-strait|s=cross-straits
-define|3=defines|p=defined|d=defined|i=defining
+define|3=defines|p=defined|d=defined|i=defining|n=definer
 demythologizing|i=demythologizing
 drugging|s=druggings|i=drugging
 electroblot|p=electroblotted|d=electroblotted|i=electroblotting
 frontispiece|s=frontispieces
 gym|s=gyms
-homolog|s=homologs
+homolog|s=homologs|j=homologous
 milled|p=milled
 mouthing|s=mouthings|i=mouthing
 ni|s=ni
@@ -30,5 +30,5 @@ tailfin|s=tailfins
 telework|d=teleworked|i=teleworking
 tent-peg|s=tent-pegs
 trinucleotide|s=trinucleotides
-try|s=tries|3=tries|p=tried|d=tried|i=trying
+try|s=tries|3=tries|p=tried|d=tried|i=trying|n=trial,trier
 tutzing|r=tutzinger

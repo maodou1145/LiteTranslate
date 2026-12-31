@@ -1,7 +1,7 @@
 babar|s=babars
 bated|p=bated
 caramelise|s=caramelises|p=caramelised|d=caramelised
-concretize|3=concretizes|p=concretized|d=concretized|i=concretizing
+concretize|3=concretizes|p=concretized|d=concretized|i=concretizing|n=concretization
 counterweight|s=counterweights|3=counterweights|p=counterweighted|i=counterweighting
 dari|s=dari
 deceased|s=deceaseds
@@ -18,8 +18,8 @@ hilltop|s=hilltops
 immunocyte|s=immunocytes
 infected|p=infected|d=infected
 inquiline|s=inquilines
-intellectualize|p=intellectualized|d=intellectualized
-lazy|r=lazier|t=laziest
+intellectualize|p=intellectualized|d=intellectualized|n=intellectualization
+lazy|r=lazier|t=laziest|n=laziness
 maelstrom|s=maelstroms
 married|p=married|d=married
 night-scene|s=night-scenes
@@ -28,11 +28,11 @@ proposer|s=proposers
 rejuvenation|s=rejuvenations
 rootstock|s=rootstocks
 sanger|s=sangers
-school|s=schools|3=schools|p=schooled|d=schooled|i=schooling
+school|s=schools|3=schools|p=schooled|d=schooled|i=schooling|n=schooling
 smoothing|i=smoothing
 soakaway|s=soakaways
-sport|s=sports|3=sports|p=sported|d=sported|i=sporting
-streamline|3=streamlines|p=streamlined|d=streamlined|i=streamlining
+sport|s=sports|3=sports|p=sported|d=sported|i=sporting|j=sporty,sportive
+streamline|3=streamlines|p=streamlined|d=streamlined|i=streamlining|n=streamliner,streamlining
 superimposed|p=superimposed|d=superimposed
 symposium|s=symposiums
 thickness|s=thicknesses|i=thicknessing

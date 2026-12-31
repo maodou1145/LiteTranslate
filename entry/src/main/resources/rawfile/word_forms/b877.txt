@@ -3,7 +3,7 @@ ambiguity|s=ambiguities
 andrew|p=andrew
 ball-boy|s=ball-boys
 billy-goat|s=billy-goats
-boss|s=bosses|3=bosses|p=bossed|d=bossed|i=bossing
+boss|s=bosses|3=bosses|p=bossed|d=bossed|i=bossing|j=bossy
 broadland|s=broadlands
 calyx|s=calyxes
 centering|i=centering

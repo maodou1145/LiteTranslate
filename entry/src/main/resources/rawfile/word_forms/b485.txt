@@ -1,4 +1,4 @@
-agonist|s=agonists
+agonist|s=agonists|j=agonistic
 armadillo|s=armadillos
 barchan|s=barchans
 breech-cloth|s=breech-cloths
@@ -8,7 +8,7 @@ corduroy|s=corduroys
 cresset|s=cressets
 duma|s=dumas
 eutherian|s=eutherians
-flirt|s=flirts|3=flirts|p=flirted|d=flirted|i=flirting
+flirt|s=flirts|3=flirts|p=flirted|d=flirted|i=flirting|j=flirty|n=flirtation
 hammered|p=hammered|d=hammered
 harbourmaster|s=harbourmasters
 hitcher|s=hitchers
@@ -21,7 +21,7 @@ overwork|3=overworks|p=overworked|d=overworked|i=overworking
 particularized|p=particularized
 sermonizing|i=sermonizing
 smoulder|s=smoulders|3=smoulders|p=smouldered|d=smouldered|i=smouldering
-stink|s=stinks|3=stinks|p=stank|i=stinking
+stink|s=stinks|3=stinks|p=stank|i=stinking|j=stinky|n=stinker
 supplanting|i=supplanting
 syllabus|s=syllabuses
 terracotta|s=terracottas

@@ -4,11 +4,11 @@ billionth|s=billionths
 bodge|3=bodges|p=bodged|d=bodged|i=bodging
 bolt-hole|s=bolt-holes
 bullied|d=bullied
-castigate|s=castigates|3=castigates|p=castigated|d=castigated|i=castigating
-clank|s=clanks|3=clanks|p=clanked|d=clanked|i=clanking
+castigate|s=castigates|3=castigates|p=castigated|d=castigated|i=castigating|n=castigation
+clank|s=clanks|3=clanks|p=clanked|d=clanked|i=clanking|n=clanking
 clearcut|i=clearcutting
-crag|s=crags|i=cragging
-cruise|s=cruises|3=cruises|p=cruised|d=cruised|i=cruising
+crag|s=crags|i=cragging|j=craggy
+cruise|s=cruises|3=cruises|p=cruised|d=cruised|i=cruising|n=cruiser
 daghestan|s=daghestans
 ecuadorean|s=ecuadoreans
 edge-tool|s=edge-tools
@@ -29,8 +29,8 @@ parkland|s=parklands
 picnicking|i=picnicking
 pointe|s=pointes
 prodding|s=proddings|i=prodding
-provision|s=provisions|3=provisions|p=provisioned|d=provisioned|i=provisioning
-punish|3=punishes|p=punished|d=punished|i=punishing
+provision|s=provisions|3=provisions|p=provisioned|d=provisioned|i=provisioning|j=provisional
+punish|3=punishes|p=punished|d=punished|i=punishing|n=punishment,punisher
 rebelled|p=rebelled
 salamanca|s=salamancas
 sheaf|s=sheaves

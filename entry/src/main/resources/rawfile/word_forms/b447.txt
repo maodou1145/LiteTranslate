@@ -1,7 +1,7 @@
 actinian|s=actinians
-aggregate|s=aggregates|3=aggregates|p=aggregated|d=aggregated|i=aggregating
+aggregate|s=aggregates|3=aggregates|p=aggregated|d=aggregated|i=aggregating|j=aggregative|n=aggregation,aggregator
 armpit|s=armpits
-athlete|s=athletes
+athlete|s=athletes|j=athletic
 berthing|i=berthing
 bloody|3=bloodies|p=bloodied|d=bloodied|i=bloodying|t=bloodiest
 bringer|s=bringers
@@ -31,6 +31,6 @@ rothwell|s=rothwells|3=rothwells
 running|s=runnings|i=running
 safe-breaker|s=safe-breakers
 shadowed|p=shadowed|d=shadowed
-supinate|3=supinates|p=supinated|d=supinated|i=supinating
+supinate|3=supinates|p=supinated|d=supinated|i=supinating|n=supination
 wage-freeze|s=wage-freezes
 workbench|s=workbenches

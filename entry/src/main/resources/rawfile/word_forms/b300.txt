@@ -2,13 +2,13 @@ boxplot|s=boxplots
 costed|p=costed
 co-transfect|p=co-transfected|d=co-transfected|i=co-transfecting
 croustade|s=croustades
-discord|s=discords|3=discords|p=discorded|d=discorded|i=discording
+discord|s=discords|3=discords|p=discorded|d=discorded|i=discording|n=discordance
 envy|s=envies|3=envies|p=envied|d=envied|i=envying
 equivalence|s=equivalences|p=equivalenced
 geochemist|s=geochemists
 glyph|s=glyphs
 hatchery|s=hatcheries
-hoot|s=hoots|3=hoots|p=hooted|d=hooted|i=hooting
+hoot|s=hoots|3=hoots|p=hooted|d=hooted|i=hooting|n=hooter
 lightener|s=lighteners
 lil-let|3=lil-lets
 manse|s=manses
@@ -21,9 +21,9 @@ post-boy|s=post-boys
 revealed|p=revealed|d=revealed
 river-delta|s=river-deltas
 singlet|s=singlets
-sle|p=sled
+sle|p=sled|n=sling
 spiker|s=spikers
-subject|s=subjects|3=subjects|p=subjected|d=subjected|i=subjecting
+subject|s=subjects|3=subjects|p=subjected|d=subjected|i=subjecting|j=subjective|n=subjection
 trejo|s=trejos
 whitehorn|s=whitehorns
 whup|p=whupped

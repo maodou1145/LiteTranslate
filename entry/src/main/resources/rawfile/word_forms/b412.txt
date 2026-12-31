@@ -7,7 +7,7 @@ castrating|i=castrating
 clogging|i=clogging
 cpi|s=cpis
 daggerboard|s=daggerboards
-discretion|s=discretions
+discretion|s=discretions|j=discretionary
 elver|s=elvers
 favorite|s=favorites
 flyway|s=flyways
@@ -23,15 +23,15 @@ malefactor|s=malefactors
 mandible|s=mandibles
 margarita|s=margaritas
 modification|s=modifications
-numb|3=numbs|p=numbed|d=numbed|i=numbing|r=number
+numb|3=numbs|p=numbed|d=numbed|i=numbing|r=number|n=number,numbness
 oblation|s=oblations
 paintbrush|s=paintbrushes
 palmetto|s=palmettos
 possessing|i=possessing
 recruitment|s=recruitments
-redeem|3=redeems|p=redeemed|d=redeemed|i=redeeming
+redeem|3=redeems|p=redeemed|d=redeemed|i=redeeming|n=redeemer
 respiration|s=respirations
-rout|s=routs|3=routs|p=routed|d=routed|i=routing
+rout|s=routs|3=routs|p=routed|d=routed|i=routing|n=router
 self-concept|s=self-concepts
 sightseer|s=sightseers|3=sightseers
 soundtrack|s=soundtracks|i=soundtracking

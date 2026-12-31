@@ -7,7 +7,7 @@ calibration|s=calibrations
 civic|s=civics
 convenant|s=convenants|d=convenanted
 corridor|s=corridors
-cry|s=cries|3=cries|p=cried|d=cried|i=crying
+cry|s=cries|3=cries|p=cried|d=cried|i=crying|n=crying,crier
 desmond|s=desmonds
 disproportionate|i=disproportionating
 edgewood|s=edgewoods
@@ -26,7 +26,7 @@ mafia|s=mafias
 mention|s=mentions|3=mentions|p=mentioned|d=mentioned|i=mentioning
 oy|s=oys|r=oyer
 pigsty|s=pigsties
-preclude|3=precludes|p=precluded|d=precluded|i=precluding
+preclude|3=precludes|p=precluded|d=precluded|i=precluding|n=preclusion
 preprint|s=preprints|p=preprinted|d=preprinted
 quarter-light|s=quarter-lights
 quich|s=quiches

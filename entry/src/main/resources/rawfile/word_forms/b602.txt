@@ -12,11 +12,11 @@ fluidized|p=fluidized
 grained|p=grained
 hayfield|s=hayfields
 hot-rod|s=hot-rods
-impute|s=imputes|3=imputes|p=imputed|d=imputed|i=imputing
+impute|s=imputes|3=imputes|p=imputed|d=imputed|i=imputing|n=imputation
 inti|s=inti
 josh|3=joshes|p=joshed|d=joshed|i=joshing
 ket|s=kets
-lease|s=leases|3=leases|p=leased|d=leased|i=leasing
+lease|s=leases|3=leases|p=leased|d=leased|i=leasing|n=leasing
 locale|s=locales
 lungfish|s=lungfishes
 mannequin|s=mannequins

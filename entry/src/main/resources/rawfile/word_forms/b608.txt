@@ -6,12 +6,12 @@ camber|s=cambers|3=cambers|p=cambered|d=cambered|i=cambering
 camp-bed|s=camp-beds
 cannulation|s=cannulations
 cockatrice|s=cockatrices
-commune|s=communes|3=communes|p=communed|d=communed|i=communing
+commune|s=communes|3=communes|p=communed|d=communed|i=communing|j=communal|n=communion
 debut|s=debuts|3=debuts|p=debuted|d=debuted|i=debuting
 de-claw|d=de-clawed|i=de-clawing
-disseminate|3=disseminates|p=disseminated|d=disseminated|i=disseminating
+disseminate|3=disseminates|p=disseminated|d=disseminated|i=disseminating|n=dissemination,disseminator
 egg-timer|s=egg-timers
-federate|3=federates|p=federated|d=federated|i=federating
+federate|3=federates|p=federated|d=federated|i=federating|n=federation
 gallicize|p=gallicized|d=gallicized
 halfbeak|s=halfbeaks
 half-volley|s=half-volleys

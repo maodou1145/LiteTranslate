@@ -16,9 +16,9 @@ dispensation|s=dispensations
 dockyard|s=dockyards
 festinate|3=festinates|p=festinated|d=festinated|i=festinating
 frequented|d=frequented
-guts|s=guts
+guts|s=guts|j=gutsy
 hairdo|s=hairdos
-herb|s=herbs
+herb|s=herbs|j=herbal,herby
 manhunt|s=manhunts
 mercian|s=mercians
 mislay|3=mislays|p=mislaid|d=mislaid|i=mislaying
@@ -28,7 +28,7 @@ nudist|s=nudists
 phylogeny|s=phylogenies
 pitcher|s=pitchers
 promisor|s=promisors
-quixote|s=quixotes
+quixote|s=quixotes|j=quixotic
 ransacking|i=ransacking
 rupee|s=rupees
 saunt|i=saunting
@@ -38,6 +38,6 @@ shutter|s=shutters|3=shutters|p=shuttered|d=shuttered|i=shuttering
 steelmaster|s=steelmasters
 sub-account|s=sub-accounts
 sulphonylurea|s=sulphonylureas
-testament|s=testaments
+testament|s=testaments|j=testamentary
 ukranian|s=ukranians
-weed|s=weeds|3=weeds|p=weeded|d=weeded|i=weeding
+weed|s=weeds|3=weeds|p=weeded|d=weeded|i=weeding|j=weedy,weedless|n=weeding

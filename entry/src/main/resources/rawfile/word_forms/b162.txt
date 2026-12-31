@@ -9,7 +9,7 @@ dateline|3=datelines|p=datelined|d=datelined|i=datelining
 deportee|s=deportees
 devastating|i=devastating
 dielectric|s=dielectrics
-down|s=downs|3=downs|p=downed|d=downed|i=downing
+down|s=downs|3=downs|p=downed|d=downed|i=downing|j=downy
 eg|s=egs|i=egging
 eli|s=eli
 garlanded|d=garlanded
@@ -24,7 +24,7 @@ mobile|s=mobiles
 neep|s=neeps
 panellist|s=panellists
 pitching|i=pitching
-prosecute|3=prosecutes|p=prosecuted|d=prosecuted|i=prosecuting
+prosecute|3=prosecutes|p=prosecuted|d=prosecuted|i=prosecuting|n=prosecutor,prosecution
 pylon|s=pylons
 rare|i=raring|r=rarer|t=rarest
 rial|s=rials

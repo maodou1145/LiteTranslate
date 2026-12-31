@@ -7,7 +7,7 @@ bahamian|s=bahamians
 bisexual|s=bisexuals
 brick|s=bricks|d=bricked|i=bricking
 bumblebee|s=bumblebees
-congest|s=congests|3=congests|p=congested|d=congested|i=congesting
+congest|s=congests|3=congests|p=congested|d=congested|i=congesting|n=congestion
 copycat|s=copycats
 counter-pressure|s=counter-pressures
 cowl|s=cowls|3=cowls|p=cowled|d=cowled|i=cowling
@@ -19,13 +19,13 @@ evader|s=evaders
 folding|s=foldings|i=folding
 fortune|s=fortunes
 geometric|s=geometrics
-halt|s=halts|3=halts|p=halted|d=halted|i=halting
+halt|s=halts|3=halts|p=halted|d=halted|i=halting|n=halter
 handgrip|s=handgrips
 hornito|s=hornitos
 hushed|p=hushed
 inhibition|s=inhibitions
 keelboat|s=keelboats
-license|s=licenses|3=licenses|p=licensed|d=licensed|i=licensing
+license|s=licenses|3=licenses|p=licensed|d=licensed|i=licensing|n=licensure
 loofah|s=loofahs
 majorite|s=majorites
 matchboard|d=matchboarded|i=matchboarding
@@ -43,7 +43,7 @@ quelling|i=quelling
 raconteur|s=raconteurs
 reclining|i=reclining
 regression|s=regressions
-response|s=responses
+response|s=responses|j=responsive
 skald|s=skalds|p=skalded
 strength|s=strengths
 timeline|s=timelines

@@ -3,9 +3,9 @@ algerian|s=algerians
 anywhither|s=anywhithers
 bolinder|s=bolinders
 bustle|s=bustles|3=bustles|p=bustled|d=bustled|i=bustling
-chunk|s=chunks|p=chunked|d=chunked|i=chunking
+chunk|s=chunks|p=chunked|d=chunked|i=chunking|j=chunky
 concealment|s=concealments
-contribute|3=contributes|p=contributed|d=contributed|i=contributing
+contribute|3=contributes|p=contributed|d=contributed|i=contributing|n=contribution,contributor
 cornettist|s=cornettists
 cwa|s=cwas
 datura|s=daturas
@@ -21,7 +21,7 @@ ex-lover|s=ex-lovers
 ex-president|s=ex-presidents
 foretell|s=foretells|3=foretells|p=foretold|d=foretold|i=foretelling
 generosity|s=generosities
-hallucinogen|s=hallucinogens
+hallucinogen|s=hallucinogens|j=hallucinogenic
 heist|s=heists|3=heists|p=heisted|d=heisted|i=heisting
 house-surgeon|s=house-surgeons
 jitney|s=jitneys
@@ -31,11 +31,11 @@ mended|d=mended
 mewl|3=mewls|p=mewled|d=mewled|i=mewling
 phytolith|s=phytoliths
 progestogen|s=progestogens
-refine|3=refines|p=refined|d=refined|i=refining
+refine|3=refines|p=refined|d=refined|i=refining|n=refinement,refiner
 scalping|i=scalping
 shoat|s=shoats
 soliciting|i=soliciting
-somali|s=somalis
+somali|s=somalis|j=somalian
 sub-surface|s=sub-surfaces
 ta|s=tas
 washery|s=washeries

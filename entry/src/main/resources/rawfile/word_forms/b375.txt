@@ -1,5 +1,5 @@
 absolute|s=absolutes
-atlante|s=atlantes
+atlante|s=atlantes|j=atlantic
 bovine|s=bovines
 chair-arm|s=chair-arms
 chlorobenzoate|s=chlorobenzoates
@@ -13,12 +13,12 @@ entered|p=entered|d=entered
 ese|s=eses
 excuse|s=excuses|3=excuses|p=excused|d=excused|i=excusing
 footbridge|s=footbridges
-fuck|s=fucks|3=fucks|p=fucked|d=fucked|i=fucking
+fuck|s=fucks|3=fucks|p=fucked|d=fucked|i=fucking|n=fucker
 furrow|s=furrows|3=furrows|p=furrowed|d=furrowed|i=furrowing
 haltere|s=halteres
 hornblende|s=hornblendes
 hydrolase|s=hydrolases
-internalize|3=internalizes|p=internalized|d=internalized|i=internalizing
+internalize|3=internalizes|p=internalized|d=internalized|i=internalizing|n=internalization
 knowing|i=knowing
 lectern|s=lecterns
 modulus|s=moduli
@@ -31,11 +31,11 @@ pistol|s=pistols
 punting|i=punting
 rationalised|d=rationalised
 reassuring|i=reassuring
-reform|s=reforms|3=reforms|p=reformed|d=reformed|i=reforming
+reform|s=reforms|3=reforms|p=reformed|d=reformed|i=reforming|n=reformer,reformation
 rostering|i=rostering
-standardize|3=standardizes|p=standardized|d=standardized|i=standardizing
+standardize|3=standardizes|p=standardized|d=standardized|i=standardizing|n=standardization
 stegosaur|s=stegosaurs
-subsist|3=subsists|p=subsisted|d=subsisted|i=subsisting
+subsist|3=subsists|p=subsisted|d=subsisted|i=subsisting|n=subsistence
 supposition|s=suppositions
 tieback|s=tiebacks
 typing|i=typing

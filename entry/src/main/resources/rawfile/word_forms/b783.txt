@@ -1,6 +1,6 @@
 activity|s=activities
 addiction|s=addictions
-afflict|3=afflicts|p=afflicted|d=afflicted|i=afflicting
+afflict|3=afflicts|p=afflicted|d=afflicted|i=afflicting|n=affliction
 binomial|s=binomials
 budge|3=budges|p=budged|d=budged|i=budging
 churchmanship|s=churchmanships
@@ -9,7 +9,7 @@ comp|s=comps|i=comping
 contemporary|s=contemporaries
 convoluted|p=convoluted|d=convoluted
 cordyline|s=cordylines
-crank|s=cranks|3=cranks|p=cranked|d=cranked|i=cranking
+crank|s=cranks|3=cranks|p=cranked|d=cranked|i=cranking|j=cranky
 dialectologist|s=dialectologists
 distanced|d=distanced
 double-cross|d=double-crossed
@@ -34,10 +34,10 @@ paki|s=paki
 parting|s=partings|i=parting
 pestle|s=pestles|3=pestles|p=pestled|d=pestled|i=pestling
 portraitist|s=portraitists
-providence|s=providences
-put|3=puts|p=put|d=put|i=putting
+providence|s=providences|j=providential
+put|3=puts|p=put|d=put|i=putting|n=putter,putting
 resigned|p=resigned|d=resigned
-serve|s=serves|3=serves|p=served|d=served|i=serving
+serve|s=serves|3=serves|p=served|d=served|i=serving|n=server,serving
 share-out|s=share-outs
 skylark|s=skylarks|3=skylarks|p=skylarked|d=skylarked|i=skylarking
 souvenir|s=souvenirs

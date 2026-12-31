@@ -1,11 +1,12 @@
 alouette|s=alouettes
 bargained|p=bargained|d=bargained
-brisk|i=brisking|r=brisker|t=briskest
+brisk|i=brisking|r=brisker|t=briskest|n=briskness
 calorimeter|s=calorimeters
 cookbook|s=cookbooks
 cooky|s=cookies
+countdown|s=countdowns
 dering|i=dering
-eye|s=eyes|3=eyes|p=eyed|d=eyed|i=eyeing
+eye|s=eyes|3=eyes|p=eyed|d=eyed|i=eyeing|j=eyeless
 formulator|s=formulators
 groaning|s=groanings|i=groaning
 housewife|s=housewives

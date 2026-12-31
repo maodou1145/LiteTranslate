@@ -9,7 +9,7 @@ crate|s=crates|3=crates|p=crated|d=crated|i=crating
 crooning|s=croonings|i=crooning
 darky|s=darkies
 diary|s=diaries
-disband|3=disbands|p=disbanded|d=disbanded|i=disbanding
+disband|3=disbands|p=disbanded|d=disbanded|i=disbanding|n=disbandment
 disbelieving|i=disbelieving
 elbow|s=elbows|3=elbows|p=elbowed|d=elbowed|i=elbowing
 freeby|s=freebies
@@ -17,7 +17,7 @@ garner|3=garners|p=garnered|d=garnered|i=garnering
 gie|3=gies
 grafted|p=grafted|d=grafted
 griffin|s=griffins
-gush|s=gushes|3=gushes|p=gushed|d=gushed|i=gushing
+gush|s=gushes|3=gushes|p=gushed|d=gushed|i=gushing|j=gushy|n=gusher
 heterozygote|s=heterozygotes
 huddling|i=huddling
 infarct|s=infarcts
@@ -25,8 +25,8 @@ joh|s=johs
 manufactured|p=manufactured|d=manufactured
 marathoner|s=marathoners
 mascon|s=mascons
-meal|s=meals
-merchandise|p=merchandised|i=merchandising
+meal|s=meals|j=mealy
+merchandise|p=merchandised|i=merchandising|n=merchandiser
 mirroring|i=mirroring
 mustachio|s=mustachios
 pager|s=pagers

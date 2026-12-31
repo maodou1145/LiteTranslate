@@ -37,7 +37,7 @@ splashback|s=splashbacks
 stutterer|s=stutterers
 syncopated|p=syncopated
 table|s=tables|3=tables|p=tabled|d=tabled|i=tabling
-tackle|s=tackles|3=tackles|p=tackled|d=tackled|i=tackling
+tackle|s=tackles|3=tackles|p=tackled|d=tackled|i=tackling|n=tackling,tackler
 tendril|s=tendrils|p=tendrilled
 township|s=townships
 turbidite|s=turbidites

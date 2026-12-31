@@ -14,7 +14,7 @@ extraction|s=extractions
 forelock|s=forelocks
 guddle|i=guddling
 harassed|d=harassed
-instrument|s=instruments
+instrument|s=instruments|j=instrumental
 keyboard|s=keyboards|d=keyboarded|i=keyboarding
 lesbo|s=lesbos
 maximo|s=maximos
@@ -25,7 +25,7 @@ nutrient|s=nutrients
 overdevelopment|s=overdevelopments
 piggyback|s=piggybacks|3=piggybacks|p=piggybacked|d=piggybacked|i=piggybacking
 portion|s=portions|3=portions|p=portioned|d=portioned|i=portioning
-prayer|s=prayers
+prayer|s=prayers|j=prayerful
 purebred|s=purebreds|p=purebred
 racquet|s=racquets
 replay|s=replays|3=replays|p=replayed|d=replayed|i=replaying
@@ -34,9 +34,9 @@ salesroom|s=salesrooms
 sampling|s=samplings|i=sampling
 sau|s=saus
 seductress|s=seductresses
-tend|3=tends|p=tended|d=tended|i=tending
+tend|3=tends|p=tended|d=tended|i=tending|n=tender
 tossing|i=tossing
-tranship|p=transhipped|d=transhipped
+tranship|p=transhipped|d=transhipped|n=transhipment
 tunic|s=tunics
 unhappy|r=unhappier|t=unhappiest
 upset|s=upsets|3=upsets|p=upset|d=upset|i=upsetting

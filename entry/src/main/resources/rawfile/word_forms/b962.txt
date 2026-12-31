@@ -1,4 +1,4 @@
-adverb|s=adverbs
+adverb|s=adverbs|j=adverbial
 affirmed|p=affirmed
 belle|s=belles
 blastomere|s=blastomeres
@@ -16,7 +16,7 @@ haughty|t=haughtiest
 highroad|s=highroads
 hyperpolarize|3=hyperpolarizes|d=hyperpolarized|i=hyperpolarizing
 ingrate|s=ingrates
-jog|s=jogs|3=jogs|p=jogged|d=jogged|i=jogging
+jog|s=jogs|3=jogs|p=jogged|d=jogged|i=jogging|n=jogging,jogger
 keychain|s=keychains
 makeover|3=makeovers
 mango|s=mangoes
@@ -28,10 +28,10 @@ potherb|s=potherbs|3=potherbs
 pre-wash|s=pre-washes
 pummelling|i=pummelling
 remediate|i=remediating
-resuscitate|3=resuscitates|p=resuscitated|d=resuscitated|i=resuscitating
+resuscitate|3=resuscitates|p=resuscitated|d=resuscitated|i=resuscitating|n=resuscitation
 seger|s=segers|3=segers
 soci|s=soci
 subheading|s=subheadings
-urbanize|3=urbanizes|p=urbanized|d=urbanized|i=urbanizing
+urbanize|3=urbanizes|p=urbanized|d=urbanized|i=urbanizing|n=urbanization
 whiz|s=whizzes|3=whizzes|p=whizzed|d=whizzed|i=whizzing
 zwingli|s=zwingli

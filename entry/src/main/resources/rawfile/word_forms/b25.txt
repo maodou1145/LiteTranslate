@@ -2,7 +2,7 @@ ardour|s=ardours
 arrythmia|s=arrythmias
 blooded|p=blooded
 burke|3=burkes|p=burked|d=burked|i=burking
-catalog|s=catalogs|3=catalog|p=cataloged|d=cataloged|i=cataloging
+catalog|s=catalogs|3=catalog|p=cataloged|d=cataloged|i=cataloging|n=cataloger
 cavort|s=cavorts|3=cavorts|p=cavorted|d=cavorted|i=cavorting
 cesspit|s=cesspits
 clubber|s=clubbers
@@ -17,11 +17,11 @@ garderobe|s=garderobes
 goldy|s=goldies
 hawthorn|s=hawthorns
 housecleaning|s=housecleanings|i=housecleaning
-inference|s=inferences|i=inferencing
+inference|s=inferences|i=inferencing|j=inferential
 lancet|s=lancets
 letter-writer|s=letter-writers
 mede|s=medes|3=medes
-mount|s=mounts|3=mounts|p=mounted|d=mounted|i=mounting
+mount|s=mounts|3=mounts|p=mounted|d=mounted|i=mounting|n=mounting
 mulching|i=mulching
 myofilament|s=myofilaments
 omni|s=omni

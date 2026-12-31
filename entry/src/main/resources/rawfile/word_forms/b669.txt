@@ -22,8 +22,8 @@ roasting|i=roasting
 saucy|r=saucier|t=sauciest
 soppy|r=soppier
 stele|s=steles
-synod|s=synods
+synod|s=synods|j=synodic
 timescale|s=timescales
-ur|i=uring
+ur|i=uring|j=ural,uric
 windlass|s=windlasses|d=windlassed
 workout|s=workouts

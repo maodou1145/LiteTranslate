@@ -1,12 +1,12 @@
 abye|3=abys|p=abought|d=abought|i=abying
-assassinate|3=assassinates|p=assassinated|d=assassinated|i=assassinating
-bugle|s=bugles|3=bugles|p=bugled|d=bugled|i=bugling
+assassinate|3=assassinates|p=assassinated|d=assassinated|i=assassinating|n=assassination
+bugle|s=bugles|3=bugles|p=bugled|d=bugled|i=bugling|n=bugler
 clanking|s=clankings|i=clanking
 curer|s=curers
-deject|3=dejects|p=dejected|d=dejected|i=dejecting
+deject|3=dejects|p=dejected|d=dejected|i=dejecting|n=dejection
 dron|i=droning
 escallop|s=escallops|3=escallops|p=escalloped|d=escalloped|i=escalloping
-essayist|s=essayists
+essayist|s=essayists|j=essayistic
 euro|s=euros
 first-year|s=first-years
 gazetteer|s=gazetteers
@@ -31,7 +31,7 @@ rippling|s=ripplings|i=rippling
 round-neck|s=round-necks
 scooper|s=scoopers
 sincere|r=sincerer|t=sincerest
-slink|s=slinks|3=slinks|p=slinked|d=slunk|i=slinking
+slink|s=slinks|3=slinks|p=slinked|d=slunk|i=slinking|j=slinky
 stockholding|s=stockholdings
 subdivision|s=subdivisions
 sub-human|s=sub-humans

@@ -8,13 +8,13 @@ breeding-ground|s=breeding-grounds
 certifier|s=certifiers
 copyist|s=copyists
 costing|s=costings|i=costing
-creed|s=creeds
+creed|s=creeds|j=creedal
 demolish|3=demolishes|p=demolished|d=demolished|i=demolishing
 dolmen|s=dolmens
 grid-system|s=grid-systems
 haploid|s=haploids
 hub|s=hubs
-impulse|s=impulses
+impulse|s=impulses|j=impulsive
 judgement|s=judgements
 koopman|s=koopmans
 laff|s=laffs|3=laffs|p=laffed

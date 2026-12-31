@@ -30,11 +30,11 @@ pusher|s=pushers
 quad|s=quads
 recontour|3=recontours|p=recontoured|i=recontouring
 re-sel|i=re-selling
-restitute|3=restitutes|p=restituted|d=restituted|i=restituting
+restitute|3=restitutes|p=restituted|d=restituted|i=restituting|n=restitution
 ruined|p=ruined|d=ruined
-saddle|s=saddles|3=saddles|p=saddled|d=saddled|i=saddling
+saddle|s=saddles|3=saddles|p=saddled|d=saddled|i=saddling|n=saddler
 speech-community|s=speech-communities
-stead|s=steads|i=steading
+stead|s=steads|i=steading|j=steady|n=steading
 stem-cutting|s=stem-cuttings
 student-teacher|s=student-teachers
 sweetness|s=sweetnesses

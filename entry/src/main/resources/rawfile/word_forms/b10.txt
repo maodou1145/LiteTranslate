@@ -1,4 +1,4 @@
-appetite|s=appetites
+appetite|s=appetites|j=appetitive
 bai|s=bai
 bellowed|p=bellowed
 blubbering|i=blubbering
@@ -10,9 +10,9 @@ dek|s=deks|3=deks
 fim|s=fims
 fly-by|s=fly-bys
 focusing|i=focusing
-gloss|s=glosses|3=glosses|p=glossed|d=glossed|i=glossing
+gloss|s=glosses|3=glosses|p=glossed|d=glossed|i=glossing|j=glossy|n=glossy
 hard-on|s=hard-ons
-haver|s=havers|3=havers|p=havered|i=havering
+haver|s=havers|3=havers|p=havered|i=havering|n=havering
 hmo|s=hmos
 hornbill|s=hornbills
 limite|s=limites
@@ -26,7 +26,7 @@ pony|s=ponies
 porphyrio|s=porphyrios
 protozoan|s=protozoans
 radioactivity|s=radioactivities
-shrub|s=shrubs
+shrub|s=shrubs|j=shrubby
 status-symbol|s=status-symbols
 stradling|s=stradlings
 syrian|s=syrians

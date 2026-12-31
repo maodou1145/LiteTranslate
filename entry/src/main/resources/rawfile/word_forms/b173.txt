@@ -8,10 +8,10 @@ boasting|i=boasting
 body-count|s=body-counts
 collectivization|s=collectivizations
 countertransport|3=countertransports
-crowd|s=crowds|3=crowds|p=crowded|d=crowded|i=crowding
+crowd|s=crowds|3=crowds|p=crowded|d=crowded|i=crowding|n=crowding
 daywork|s=dayworks
 disinherit|3=disinherits|p=disinherited|d=disinherited|i=disinheriting
-division|s=divisions
+division|s=divisions|j=divisional
 ficer|s=ficers
 gift-horse|s=gift-horses
 grizzled|p=grizzled
@@ -31,8 +31,8 @@ scandal-sheet|s=scandal-sheets
 scheduled|d=scheduled
 scoundrel|s=scoundrels
 shushing|i=shushing
-spray|s=sprays|3=sprays|p=sprayed|d=sprayed|i=spraying
-surface|s=surfaces|3=surfaces|p=surfaced|d=surfaced|i=surfacing
-tall|r=taller|t=tallest
+spray|s=sprays|3=sprays|p=sprayed|d=sprayed|i=spraying|n=spraying,sprayer
+surface|s=surfaces|3=surfaces|p=surfaced|d=surfaced|i=surfacing|n=surfacing
+tall|r=taller|t=tallest|j=tallish
 troublemaker|s=troublemakers
 wagtail|s=wagtails|3=wagtails

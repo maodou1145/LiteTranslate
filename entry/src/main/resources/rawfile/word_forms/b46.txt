@@ -3,7 +3,7 @@ ao|s=aos
 appetizer|s=appetizers
 banknote|s=banknotes
 basic|s=basics
-beep|s=beeps|3=beeps|p=beeped|d=beeped|i=beeping
+beep|s=beeps|3=beeps|p=beeped|d=beeped|i=beeping|n=beeper
 boyz|s=boyz
 cdo|s=cdos
 constitutionalize|3=constitutionalizes|p=constitutionalized|d=constitutionalized|i=constitutionalizing
@@ -24,7 +24,7 @@ heterogeneity|s=heterogeneities
 horse-race|s=horse-races
 humanise|3=humanises|p=humanised|d=humanised|i=humanising
 jive|s=jives|3=jives|p=jived|d=jived|i=jiving
-jump|s=jumps|3=jumps|p=jumped|d=jumped|i=jumping
+jump|s=jumps|3=jumps|p=jumped|d=jumped|i=jumping|j=jumpy|n=jumper,jumping
 keepership|s=keeperships
 moye|s=moyes|3=moyes
 odd-job|s=odd-jobs

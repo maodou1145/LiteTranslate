@@ -16,7 +16,7 @@ despond|3=desponds|p=desponded|d=desponded|i=desponding
 fab|s=fabs
 fluoridize|3=fluoridizes|p=fluoridized|d=fluoridized|i=fluoridizing
 gastarbeiter|s=gastarbeiters
-gravel|s=gravels|3=gravels|p=gravelled|d=gravelled|i=gravelling
+gravel|s=gravels|3=gravels|p=gravelled|d=gravelled|i=gravelling|j=gravelly
 greer|s=greers
 hamlet|s=hamlets
 hed|d=hed

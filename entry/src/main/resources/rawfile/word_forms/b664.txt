@@ -3,11 +3,11 @@ corolla|s=corollas
 cryptogram|s=cryptograms
 cultivar|s=cultivars
 echidna|s=echidnas
-educe|3=educes|p=educed|d=educed|i=educing
+educe|3=educes|p=educed|d=educed|i=educing|n=education
 embodiment|s=embodiments
 enraptured|d=enraptured
-exhume|3=exhumes|p=exhumed|d=exhumed|i=exhuming
-expression|s=expressions
+exhume|3=exhumes|p=exhumed|d=exhumed|i=exhuming|n=exhumation
+expression|s=expressions|j=expressionless
 furuseth|3=furuseth
 haricot|s=haricots
 hoggar|s=hoggars
@@ -16,7 +16,7 @@ infiltrator|s=infiltrators
 lethal|s=lethals
 liquidize|3=liquidizes|p=liquidized|d=liquidized|i=liquidizing
 macrofossil|s=macrofossils|3=macrofossils
-maiden|s=maidens
+maiden|s=maidens|j=maidenly
 metalwork|s=metalworks
 moleskin|s=moleskins
 mottling|s=mottlings
@@ -29,8 +29,8 @@ partridge|s=partridges
 pretending|i=pretending
 protocol|s=protocols
 pyrimidine|s=pyrimidines|3=pyrimidines
-rectify|3=rectifies|p=rectified|d=rectified|i=rectifying
-rein|s=reins|3=reins|p=reined|d=reined|i=reining
+rectify|3=rectifies|p=rectified|d=rectified|i=rectifying|n=rectification,rectifier
+rein|s=reins|3=reins|p=reined|d=reined|i=reining|n=reiner
 show-jumper|s=show-jumpers
 skewing|i=skewing
 slackened|p=slackened

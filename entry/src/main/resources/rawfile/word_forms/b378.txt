@@ -7,7 +7,7 @@ beelzebub|s=beelzebubs
 bookwork|s=bookworks
 carrere|s=carreres
 closer|s=closers
-cult|s=cults
+cult|s=cults|j=cultic
 declaration|s=declarations
 dhrystone|s=dhrystones
 disco|s=discos|i=discoing
@@ -31,7 +31,7 @@ mechanized|p=mechanized
 metabolize|3=metabolizes|p=metabolized|d=metabolized|i=metabolizing
 monarda|s=monardas
 mother-in-law|s=mother-in-laws
-nitrogen|s=nitrogens
+nitrogen|s=nitrogens|j=nitrogenous
 non-conservative|s=non-conservatives
 nymph|s=nymphs
 patenting|i=patenting

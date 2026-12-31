@@ -1,4 +1,4 @@
-ancestry|s=ancestries
+ancestry|s=ancestries|j=ancestral
 bequeath|3=bequeaths|p=bequeathed|d=bequeathed|i=bequeathing
 boxing|i=boxing
 burgage|s=burgages
@@ -10,7 +10,7 @@ cui|s=cui
 cummin|s=cummins
 delving|s=delvings
 demit|3=demits|p=demitted|i=demitting
-dress|s=dresses|3=dresses|p=dressed|d=dressed|i=dressing
+dress|s=dresses|3=dresses|p=dressed|d=dressed|i=dressing|j=dressy|n=dressing,dresser
 eternalize|3=eternalizes|p=eternalized|d=eternalized|i=eternalizing
 fabricated|p=fabricated
 fire-escape|s=fire-escapes
@@ -34,11 +34,11 @@ panga|s=pangas
 pentate|s=pentates
 portfire|s=portfires
 pressman|s=pressmen
-punctuate|3=punctuates|p=punctuated|d=punctuated|i=punctuating
+punctuate|3=punctuates|p=punctuated|d=punctuated|i=punctuating|n=punctuation
 punky|r=punkier
 resiting|i=resiting
 ri|s=ri
 romanize|p=romanized
 skin-type|s=skin-types
-starch|s=starches|3=starches|p=starched|d=starched|i=starching
+starch|s=starches|3=starches|p=starched|d=starched|i=starching|j=starchy
 tractor|s=tractors

@@ -11,8 +11,8 @@ circumambulate|3=circumambulates|p=circumambulated|d=circumambulated|i=circumamb
 city-dweller|s=city-dwellers
 co-driver|s=co-drivers
 crampon|s=crampons|p=cramponed
-defame|3=defames|p=defamed|d=defamed|i=defaming
-demote|3=demotes|p=demoted|d=demoted|i=demoting
+defame|3=defames|p=defamed|d=defamed|i=defaming|n=defamation
+demote|3=demotes|p=demoted|d=demoted|i=demoting|n=demotion
 dowser|s=dowsers
 employing|i=employing
 endorsed|p=endorsed|d=endorsed
@@ -22,7 +22,7 @@ hobo|s=hobos
 ield|s=ields
 interlined|d=interlined
 jolly|3=jollies|p=jollied|d=jollied|i=jollying|r=jollier|t=jolliest
-kind|s=kinds|r=kinder|t=kindest
+kind|s=kinds|r=kinder|t=kindest|j=kindly
 lacing|s=lacings|i=lacing
 l-driver|s=l-drivers
 magazine|s=magazines
@@ -33,7 +33,7 @@ placebo|s=placebos
 pomade|s=pomades|3=pomades|p=pomaded|d=pomaded|i=pomading
 puffy|r=puffier
 racialize|3=racializes|p=racialized|d=racialized|i=racializing
-rain|s=rains|3=rains|p=rained|d=rained|i=raining
+rain|s=rains|3=rains|p=rained|d=rained|i=raining|j=rainy,rainless|n=rainer
 regurgitation|s=regurgitations
 rounding|s=roundings|i=rounding
 scoreboard|s=scoreboards
@@ -44,6 +44,6 @@ spaniard|s=spaniards
 spirale|i=spiraling
 sportsperson|s=sportspersons
 stopgap|s=stopgaps
-synthesis|s=syntheses
+synthesis|s=syntheses|j=synthetic
 tasting|s=tastings|i=tasting
 wisher|s=wishers

@@ -1,4 +1,4 @@
-accrue|3=accrues|p=accrued|d=accrued|i=accruing
+accrue|3=accrues|p=accrued|d=accrued|i=accruing|n=accrual
 albigensian|s=albigensians
 antiquaire|s=antiquaires
 atomized|p=atomized
@@ -7,7 +7,7 @@ censure|s=censures|3=censures|p=censured|d=censured|i=censuring
 chucky|s=chuckies
 clay|s=clays
 de-differentiate|p=de-differentiated|d=de-differentiated
-dilapidate|3=dilapidates|p=dilapidated|d=dilapidated|i=dilapidating
+dilapidate|3=dilapidates|p=dilapidated|d=dilapidated|i=dilapidating|n=dilapidation
 fencer|s=fencers
 foresight|s=foresights
 honorific|s=honorifics
@@ -18,7 +18,7 @@ malaria|s=malarias
 maraca|s=maracas
 megabar|s=megabars
 melly|s=mellies
-mistrust|s=mistrusts|3=mistrusts|p=mistrusted|d=mistrusted|i=mistrusting
+mistrust|s=mistrusts|3=mistrusts|p=mistrusted|d=mistrusted|i=mistrusting|j=mistrustful
 muzzle|s=muzzles|3=muzzles|p=muzzled|d=muzzled|i=muzzling
 needlepoint|s=needlepoints
 outpace|3=outpaces|p=outpaced|d=outpaced|i=outpacing
@@ -27,17 +27,17 @@ perched|d=perched
 pidgin|s=pidgins
 pillar-box|s=pillar-boxes
 readdress|p=readdressed|d=readdressed
-redact|3=redacts|p=redacted|d=redacted|i=redacting
+redact|3=redacts|p=redacted|d=redacted|i=redacting|n=redaction
 sandstone|s=sandstones
 sentenced|p=sentenced|d=sentenced
 simpleton|s=simpletons
-spank|s=spanks|3=spanks|p=spanked|d=spanked|i=spanking
+spank|s=spanks|3=spanks|p=spanked|d=spanked|i=spanking|n=spanking,spanker
 spiracle|s=spiracles
 stinging|i=stinging
 stirk|s=stirks
 surpass|s=surpasses|3=surpasses|p=surpassed|d=surpassed|i=surpassing
 taverny|r=tavernier
-terminate|3=terminates|p=terminated|d=terminated|i=terminating
+terminate|3=terminates|p=terminated|d=terminated|i=terminating|n=termination,terminator
 triglyph|s=triglyphs
-tweed|s=tweeds|p=tweeded
+tweed|s=tweeds|p=tweeded|j=tweedy
 within-subject|s=within-subjects

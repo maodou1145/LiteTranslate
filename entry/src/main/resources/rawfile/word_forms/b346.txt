@@ -1,6 +1,6 @@
 acclaim|s=acclaims|3=acclaims|p=acclaimed|d=acclaimed|i=acclaiming
 batty|r=battier
-bereave|3=bereaves|p=bereaved|d=bereaved|i=bereaving
+bereave|3=bereaves|p=bereaved|d=bereaved|i=bereaving|n=bereavement
 bo-bo|s=bo-bos
 camcorder|s=camcorders
 clart|s=clarts
@@ -19,11 +19,11 @@ israelite|s=israelites
 ke|s=kes
 kerseymere|s=kerseymeres
 loquat|s=loquats
-man|s=men|3=mans|p=manned|d=manned|i=manning
-monitor|s=monitors|3=monitors|p=monitored|d=monitored|i=monitoring
+man|s=men|3=mans|p=manned|d=manned|i=manning|j=many,manic|n=many,manner
+monitor|s=monitors|3=monitors|p=monitored|d=monitored|i=monitoring|n=monitoring
 moroni|s=moroni
 over-protected|p=over-protected|d=over-protected
-peregrinate|3=peregrinates|p=peregrinated|d=peregrinated|i=peregrinating
+peregrinate|3=peregrinates|p=peregrinated|d=peregrinated|i=peregrinating|n=peregrination
 pickle|s=pickles|3=pickles|p=pickled|d=pickled|i=pickling
 picnicker|s=picnickers
 prodder|s=prodders
@@ -35,4 +35,4 @@ train-set|s=train-sets
 transection|s=transections
 weaned|p=weaned
 weeder|s=weeders
-worshipp|s=worshipps
+worshipp|s=worshipps|n=worshipper

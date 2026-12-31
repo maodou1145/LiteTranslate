@@ -7,7 +7,7 @@ cholangioscopy|s=cholangioscopies
 cm|s=cms
 coelurosaur|s=coelurosaurs|3=coelurosaurs
 collier|s=colliers
-correct|3=corrects|p=corrected|d=corrected|i=correcting
+correct|3=corrects|p=corrected|d=corrected|i=correcting|n=correction,correctness
 crannog|s=crannogs
 dotard|s=dotards
 espoused|p=espoused|d=espoused
@@ -16,7 +16,7 @@ flim|s=flims
 forefeet|s=forefeet
 fuggy|r=fuggier
 gigot|s=gigots
-honor|s=honors|3=honors|p=honored|d=honored|i=honoring
+honor|s=honors|3=honors|p=honored|d=honored|i=honoring|j=honorary|n=honoring
 intermingle|3=intermingles|p=intermingled|d=intermingled|i=intermingling
 inter-university|s=inter-universities
 lumberjack|s=lumberjacks|i=lumberjacking
@@ -30,12 +30,12 @@ pinnace|s=pinnaces
 pyroxene|s=pyroxenes
 reassured|d=reassured
 restitution|s=restitutions
-sami|s=sami
+sami|s=sami|j=samian
 scouser|s=scousers
 scrimp|3=scrimps|p=scrimped|d=scrimped|i=scrimping
 seiter|s=seiters
-shower|s=showers|3=showers|p=showered|d=showered|i=showering
-squall|s=squalls|3=squalls|p=squalled|d=squalled|i=squalling
+shower|s=showers|3=showers|p=showered|d=showered|i=showering|j=showery
+squall|s=squalls|3=squalls|p=squalled|d=squalled|i=squalling|j=squally
 striated|p=striated
 tramcar|s=tramcars
 typed|p=typed|d=typed

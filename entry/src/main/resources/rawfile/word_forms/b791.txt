@@ -7,13 +7,13 @@ chunnel|s=chunnels
 commissioning|s=commissionings|i=commissioning
 conductress|s=conductresses
 consonant|s=consonants
-devour|3=devours|p=devoured|d=devoured|i=devouring
+devour|3=devours|p=devoured|d=devoured|i=devouring|n=devourer
 erosion|s=erosions
 far|r=further|t=furthest
 flummoxed|d=flummoxed
-foster|3=fosters|p=fostered|d=fostered|i=fostering
+foster|3=fosters|p=fostered|d=fostered|i=fostering|n=fostering
 impart|3=imparts|p=imparted|d=imparted|i=imparting
-judge|s=judges|3=judges|p=judged|d=judged|i=judging
+judge|s=judges|3=judges|p=judged|d=judged|i=judging|n=judgment,judgement
 juniper|s=junipers
 lodgings|s=lodgings
 lotion|s=lotions|p=lotioned

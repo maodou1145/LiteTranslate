@@ -8,9 +8,9 @@ constant|s=constants
 continuing|i=continuing
 cowpoke|s=cowpokes
 food-basket|s=food-baskets
-frog|s=frogs|3=frogs|p=frogged|d=frogged|i=frogging
+frog|s=frogs|3=frogs|p=frogged|d=frogged|i=frogging|j=froggy
 gasper|s=gaspers
-hedonist|s=hedonists
+hedonist|s=hedonists|j=hedonistic
 hesitancy|s=hesitancies
 holed|p=holed|d=holed
 kitchen|s=kitchens
@@ -30,6 +30,6 @@ ribber|s=ribbers
 room-key|s=room-keys
 single-hander|s=single-handers
 streaking|s=streakings|i=streaking
-throat|s=throats
-trek|s=treks|3=treks|p=trekked|d=trekked|i=trekking
+throat|s=throats|j=throaty
+trek|s=treks|3=treks|p=trekked|d=trekked|i=trekking|n=trekker
 unfettered|d=unfettered

@@ -9,7 +9,7 @@ daubing|s=daubings
 deglutition|s=deglutitions
 double-take|s=double-takes
 dovetailing|i=dovetailing
-earn|3=earns|p=earned|d=earned|i=earning
+earn|3=earns|p=earned|d=earned|i=earning|n=earner
 earphone|s=earphones|3=earphones
 engineman|s=enginemen
 ensky|3=enskies|p=enskied|d=enskied|i=enskying
@@ -17,7 +17,7 @@ entombed|p=entombed
 fatimid|s=fatimids
 floodlight|s=floodlights|3=floodlights|p=floodlit|d=floodlit|i=floodlighting
 floribunda|s=floribundas
-function|s=functions|3=functions|p=functioned|d=functioned|i=functioning
+function|s=functions|3=functions|p=functioned|d=functioned|i=functioning|j=functional,functionary|n=functioning
 handbook|s=handbooks
 inscription|s=inscriptions
 jet-ski|s=jet-skis
@@ -33,8 +33,8 @@ pinned|p=pinned|d=pinned
 roll-up|s=roll-ups
 rucker|s=ruckers
 run-time|s=run-times
-rush|s=rushes|3=rushes|p=rushed|d=rushed|i=rushing
-scorch|3=scorches|p=scorched|d=scorched|i=scorching
+rush|s=rushes|3=rushes|p=rushed|d=rushed|i=rushing|n=rusher
+scorch|3=scorches|p=scorched|d=scorched|i=scorching|n=scorcher
 sprouted|d=sprouted
 tide-table|s=tide-tables
 tormentor|s=tormentors

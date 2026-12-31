@@ -7,8 +7,8 @@ chartering|i=chartering
 decorated|p=decorated|d=decorated
 dingle|s=dingles
 exasperating|i=exasperating
-exist|3=exists|p=existed|d=existed|i=existing
-frit|s=frits
+exist|3=exists|p=existed|d=existed|i=existing|n=existence
+frit|s=frits|n=fritter
 half-and-half|s=half-and-halfs
 idea|s=ideas
 inspector|s=inspectors
@@ -17,7 +17,7 @@ lasagna|s=lasagnas
 latinise|d=latinised
 medal|s=medals
 misfortunate|s=misfortunates
-mood|s=moods
+mood|s=moods|j=moody
 munition|s=munitions|3=munitions|p=munitioned|d=munitioned|i=munitioning
 normalized|p=normalized|d=normalized
 notability|s=notabilities
@@ -27,10 +27,10 @@ papilla|s=papillas
 pediatrician|s=pediatricians
 penalise|s=penalises|3=penalises|p=penalised|d=penalised|i=penalising
 poolroom|s=poolrooms
-predator|s=predators
+predator|s=predators|j=predatory
 ravish|3=ravishes|p=ravished|d=ravished|i=ravishing
 rearrangement|s=rearrangements
-recuse|3=recuses|p=recused|d=recused|i=recusing
+recuse|3=recuses|p=recused|d=recused|i=recusing|n=recusal
 re-scale|3=re-scales|d=re-scaled|i=re-scaling
 ritt|s=ritts
 schizophrenic|s=schizophrenics

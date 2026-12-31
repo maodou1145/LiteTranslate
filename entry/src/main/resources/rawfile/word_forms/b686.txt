@@ -1,6 +1,6 @@
 anno|s=annos
 avenue|s=avenues
-belch|s=belches|3=belches|p=belched|d=belched|i=belching
+belch|s=belches|3=belches|p=belched|d=belched|i=belching|n=belcher
 burned|p=burned|d=burned
 bus-fare|s=bus-fares
 candle-end|s=candle-ends
@@ -15,7 +15,7 @@ discourtesy|s=discourtesies
 earnest|s=earnests
 elation|s=elations
 employee|s=employees
-enhance|3=enhances|p=enhanced|d=enhanced|i=enhancing
+enhance|3=enhances|p=enhanced|d=enhanced|i=enhancing|n=enhancement
 everlasting|s=everlastings
 gelatinize|3=gelatinizes|p=gelatinized|d=gelatinized|i=gelatinizing
 handful|s=handfuls
@@ -32,13 +32,13 @@ prerecording|i=prerecording
 quartet|s=quartets
 relicense|i=relicensing
 safest|r=safest
-sniff|s=sniffs|3=sniffs|p=sniffed|d=sniffed|i=sniffing
+sniff|s=sniffs|3=sniffs|p=sniffed|d=sniffed|i=sniffing|j=sniffy|n=sniffer
 soft-drink|s=soft-drinks
 solubility|s=solubilities
-spelunk|3=spelunks|p=spelunked|d=spelunked|i=spelunking
+spelunk|3=spelunks|p=spelunked|d=spelunked|i=spelunking|n=spelunker
 steeped|p=steeped|d=steeped
 stimulated|p=stimulated|d=stimulated
-tile|s=tiles|3=tiles|p=tiled|d=tiled|i=tiling
+tile|s=tiles|3=tiles|p=tiled|d=tiled|i=tiling|n=tiling,tiler
 turkey|s=turkeys
 valediction|s=valedictions
 vd|s=vds

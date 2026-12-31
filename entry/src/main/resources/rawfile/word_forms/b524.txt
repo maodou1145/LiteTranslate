@@ -6,9 +6,9 @@ blistered|p=blistered
 cincar|s=cincars
 contrived|p=contrived|d=contrived
 crowded|p=crowded|d=crowded
-demarcate|3=demarcates|p=demarcated|d=demarcated|i=demarcating
-deny|3=denies|p=denied|d=denied|i=denying
-dictator|s=dictators
+demarcate|3=demarcates|p=demarcated|d=demarcated|i=demarcating|n=demarcation
+deny|3=denies|p=denied|d=denied|i=denying|n=denial,denier
+dictator|s=dictators|j=dictatorial
 disinherited|p=disinherited
 electroencephalogram|s=electroencephalograms
 euro-issue|s=euro-issues
@@ -24,7 +24,7 @@ hurry|3=hurries|p=hurried|d=hurried|i=hurrying
 immunoassay|s=immunoassays
 infelicity|s=infelicities
 initiative|s=initiatives
-lee|s=lees
+lee|s=lees|j=leary,leal
 meth|s=meths|3=meth
 newsbreak|s=newsbreaks
 nig|s=nigs

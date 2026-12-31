@@ -11,9 +11,9 @@ diss|3=disses|p=dissed|d=dissed|i=dissing
 door-opener|s=door-openers
 dormitory|s=dormitories
 ducat|s=ducats
-europeanize|3=europeanizes|p=europeanized|d=europeanized|i=europeanizing
+europeanize|3=europeanizes|p=europeanized|d=europeanized|i=europeanizing|n=europeanization
 eyeline|s=eyelines
-factorize|3=factorizes|p=factorized|d=factorized|i=factorizing
+factorize|3=factorizes|p=factorized|d=factorized|i=factorizing|n=factorization
 farmhand|s=farmhands
 francophile|s=francophiles
 gorging|s=gorgings|i=gorging
@@ -25,13 +25,13 @@ laicize|3=laicizes|p=laicized|d=laicized|i=laicizing
 lexicographer|s=lexicographers
 mock-up|s=mock-ups
 nighthawk|s=nighthawks
-octagon|s=octagons
+octagon|s=octagons|j=octagonal
 off-beat|s=off-beats
 pecking|i=pecking
 photojournalist|s=photojournalists
 rna|s=rnas
 sawn|d=sawn
-scheme|s=schemes|3=schemes|p=schemed|d=schemed|i=scheming
+scheme|s=schemes|3=schemes|p=schemed|d=schemed|i=scheming|n=schemer
 segue|s=segues|3=segues|p=segued|d=segued|i=segueing
 shimmy|s=shimmies|3=shimmies|p=shimmied|d=shimmied|i=shimmying
 sidearm|s=sidearms

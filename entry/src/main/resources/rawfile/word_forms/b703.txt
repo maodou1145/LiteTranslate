@@ -30,4 +30,4 @@ surplice|s=surplices
 swanky|r=swankier|t=swankiest
 towner|s=towners
 veteran|s=veterans
-vocalize|3=vocalizes|p=vocalized|d=vocalized|i=vocalizing
+vocalize|3=vocalizes|p=vocalized|d=vocalized|i=vocalizing|n=vocalization

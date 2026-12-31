@@ -1,4 +1,4 @@
-acclimatize|3=acclimatises|p=acclimatized|d=acclimatized|i=acclimatizing
+acclimatize|3=acclimatises|p=acclimatized|d=acclimatized|i=acclimatizing|n=acclimatization
 admired|p=admired|d=admired
 apartment|s=apartments
 birching|i=birching
@@ -15,7 +15,7 @@ counteraction|s=counteractions
 cysteine|s=cysteines
 dissuade|3=dissuades|p=dissuaded|d=dissuaded|i=dissuading
 dratted|p=dratted
-dwell|3=dwells|p=dwelt|d=dwelt|i=dwelling
+dwell|3=dwells|p=dwelt|d=dwelt|i=dwelling|n=dwelling,dweller
 emboli|s=emboli
 fraudster|s=fraudsters
 futurize|d=futurized
@@ -31,16 +31,16 @@ mantilla|s=mantillas
 neuroleptic|s=neuroleptics
 oldy|s=oldies
 outgun|p=outgunned|d=outgunned
-palm|s=palms|3=palms|p=palmed|d=palmed|i=palming
+palm|s=palms|3=palms|p=palmed|d=palmed|i=palming|j=palmy|n=palmer
 part-timer|s=part-timers
 powerboater|s=powerboaters
 secreting|i=secreting
-spheroid|s=spheroids
+spheroid|s=spheroids|j=spheroidal
 stage-play|s=stage-plays
-stereotype|s=stereotypes|3=stereotypes|p=stereotyped|d=stereotyped|i=stereotyping
+stereotype|s=stereotypes|3=stereotypes|p=stereotyped|d=stereotyped|i=stereotyping|n=stereotypy
 systematized|p=systematized
 toasty|s=toasties
-tourist|s=tourists
+tourist|s=tourists|j=touristy,touristic
 tricked|d=tricked
 zany|r=zanier|t=zaniest
 zombify|d=zombified|i=zombifying

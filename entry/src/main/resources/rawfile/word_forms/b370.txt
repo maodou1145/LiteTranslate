@@ -1,5 +1,5 @@
 absquatulate|3=absquatulates|p=absquatulated|d=absquatulated|i=absquatulating
-adultery|s=adulteries
+adultery|s=adulteries|j=adulterous
 amputation|s=amputations
 anorthosite|s=anorthosites
 bikky|s=bikkies
@@ -8,13 +8,13 @@ buffon|s=buffons
 cave-in|s=cave-ins
 coloration|s=colorations
 copolymerize|3=copolymerizes|p=copolymerized|d=copolymerized|i=copolymerizing
-cull|s=culls|3=culls|p=culled|d=culled|i=culling
+cull|s=culls|3=culls|p=culled|d=culled|i=culling|n=culling
 defecation|s=defecations
 dehydrated|p=dehydrated|d=dehydrated
-emasculate|3=emasculates|p=emasculated|d=emasculated|i=emasculating
+emasculate|3=emasculates|p=emasculated|d=emasculated|i=emasculating|n=emasculation
 enclosure|s=enclosures
 engrain|p=engrained|d=engrained
-exacerbate|3=exacerbates|p=exacerbated|d=exacerbated|i=exacerbating
+exacerbate|3=exacerbates|p=exacerbated|d=exacerbated|i=exacerbating|n=exacerbation
 fastener|s=fasteners
 fillet|s=fillets|3=fillets|p=filleted|d=filleted|i=filleting
 frazer|s=frazers
@@ -27,9 +27,9 @@ intime|s=intimes
 kami|s=kami
 kitbag|s=kitbags
 lace-up|s=lace-ups
-mage|s=mages|3=mages|p=maged
+mage|s=mages|3=mages|p=maged|j=magic
 microlite|s=microlites
-misappropriate|3=misappropriates|p=misappropriated|d=misappropriated|i=misappropriating
+misappropriate|3=misappropriates|p=misappropriated|d=misappropriated|i=misappropriating|n=misappropriation
 ping|s=pings|3=pings|p=pinged|d=pinged|i=pinging
 plung|r=plunger
 potboiler|s=potboilers
@@ -42,9 +42,9 @@ seater|s=seaters
 sensationalise|p=sensationalised|d=sensationalised|i=sensationalising
 substantive|s=substantives
 terpenoid|s=terpenoids
-tone|s=tones|3=tones|p=toned|d=toned|i=toning
+tone|s=tones|3=tones|p=toned|d=toned|i=toning|j=tonic,tonal|n=tony,toner
 toothbrush|s=toothbrushes|i=toothbrushing
-traverse|s=traverses|3=traverses|p=traversed|d=traversed|i=traversing
+traverse|s=traverses|3=traverses|p=traversed|d=traversed|i=traversing|n=traversal
 tritiated|p=tritiated
 uro|s=uros
 voiced|p=voiced|d=voiced

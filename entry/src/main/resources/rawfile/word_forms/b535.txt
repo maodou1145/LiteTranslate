@@ -3,7 +3,7 @@ antagonism|s=antagonisms
 bivouac|s=bivouacs|3=bivouacs|p=bivouacked|d=bivouacked|i=bivouacking
 chicagoan|s=chicagoans
 chieftain|s=chieftains
-choose|3=chooses|p=chose|d=chosen|i=choosing
+choose|3=chooses|p=chose|d=chosen|i=choosing|n=chooser
 decriminalise|p=decriminalised|d=decriminalised
 definer|s=definers
 dismay|s=dismays|3=dismays|p=dismayed|d=dismayed|i=dismaying

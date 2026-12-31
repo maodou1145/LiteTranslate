@@ -1,4 +1,4 @@
-addition|s=additions
+addition|s=additions|j=additional
 add-up|s=add-ups
 blown|p=blown|d=blown
 blueberry|s=blueberries
@@ -7,12 +7,12 @@ camembert|s=camemberts
 chimney-pot|s=chimney-pots
 credentials|s=credentials
 eclair|s=eclairs
-element|s=elements
-engrave|s=engraves|3=engraves|p=engraved|d=engraved|i=engraving
+element|s=elements|j=elementary,elemental
+engrave|s=engraves|3=engraves|p=engraved|d=engraved|i=engraving|n=engraving,engraver
 frizzy|s=frizzies
 gas-cloud|s=gas-clouds
 griever|3=grievers
-guide|s=guides|3=guides|p=guided|d=guided|i=guiding
+guide|s=guides|3=guides|p=guided|d=guided|i=guiding|n=guidance,guider
 habe|3=habes
 hermitage|s=hermitages
 home-video|s=home-videos
@@ -22,7 +22,7 @@ isolationist|s=isolationists
 kievan|s=kievans
 kloster|s=klosters
 lengthener|s=lengtheners
-life|s=lives
+life|s=lives|j=lifeless
 mallow|s=mallows
 non-monopoly|s=non-monopolies
 out-drive|i=out-driving
@@ -34,10 +34,10 @@ puri|s=puri
 pyridine|s=pyridines
 rubber-necker|s=rubber-neckers
 ruffle|s=ruffles|3=ruffles|p=ruffled|d=ruffled|i=ruffling
-rule|s=rules|3=rules|p=ruled|d=ruled|i=ruling
+rule|s=rules|3=rules|p=ruled|d=ruled|i=ruling|n=ruling,ruler
 rummage|3=rummages|p=rummaged|d=rummaged|i=rummaging
 scarper|s=scarpers|3=scarpers|p=scarpered|d=scarpered|i=scarpering
-scour|3=scours|p=scoured|d=scoured|i=scouring
+scour|3=scours|p=scoured|d=scoured|i=scouring|n=scouring,scourer
 sighted|p=sighted|d=sighted
 square-neck|s=square-necks
 swine|s=swines

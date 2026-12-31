@@ -4,7 +4,7 @@ ballvalve|s=ballvalves|3=ballvalves
 blip|s=blips|3=blips|p=blipped
 bloodsucker|s=bloodsuckers
 cinema|s=cinemas
-debate|s=debates|3=debates|p=debated|d=debated|i=debating
+debate|s=debates|3=debates|p=debated|d=debated|i=debating|n=debater
 diagnosis|s=diagnoses
 fock|i=focking
 fractal|s=fractals
@@ -20,10 +20,10 @@ outage|s=outages
 overdose|s=overdoses|3=overdoses|p=overdosed|d=overdosed|i=overdosing
 overstrung|p=overstrung
 overturning|i=overturning
-pessimist|s=pessimists
+pessimist|s=pessimists|j=pessimistic
 ponce|s=ponces|i=poncing
 power-holder|s=power-holders
-regurgitate|3=regurgitates|p=regurgitated|d=regurgitated|i=regurgitating
+regurgitate|3=regurgitates|p=regurgitated|d=regurgitated|i=regurgitating|n=regurgitation
 reproof|s=reproofs|3=reproofs|p=reproofed|i=reproofing
 sea-cliff|s=sea-cliffs
 seminar|s=seminars

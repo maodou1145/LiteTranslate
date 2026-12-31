@@ -3,7 +3,7 @@ atomic|s=atomics
 automatic|s=automatics
 barrel-organ|s=barrel-organs
 bellow|3=bellows|p=bellowed|d=bellowed|i=bellowing
-bottom|s=bottoms|3=bottoms|p=bottomed|d=bottomed|i=bottoming
+bottom|s=bottoms|3=bottoms|p=bottomed|d=bottomed|i=bottoming|j=bottomless
 buy-in|s=buy-ins
 cart-track|s=cart-tracks
 charango|s=charangos
@@ -28,15 +28,15 @@ onlooker|s=onlookers
 patchouli|s=patchouli
 pni|s=pni
 printing-house|s=printing-houses
-recluse|s=recluses|3=recluses
+recluse|s=recluses|3=recluses|j=reclusive
 redemption|s=redemptions
 repetiteur|s=repetiteurs
 saviour|s=saviours
 sinistral|s=sinistrals
 skating-rink|s=skating-rinks
-stagnate|3=stagnates|p=stagnated|d=stagnated|i=stagnating
+stagnate|3=stagnates|p=stagnated|d=stagnated|i=stagnating|n=stagnation
 trussing|i=trussing
-unveil|3=unveils|p=unveiled|d=unveiled|i=unveiling
+unveil|3=unveils|p=unveiled|d=unveiled|i=unveiling|n=unveiling
 verity|s=verities
 watchman|s=watchmen
 zar|s=zars

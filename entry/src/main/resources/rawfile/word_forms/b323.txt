@@ -9,11 +9,11 @@ circumnavigation|s=circumnavigations
 corbel|s=corbels|3=corbels|p=corbelled|d=corbelled|i=corbelling
 delouse|3=delouses|p=deloused|d=deloused|i=delousing
 dilemma|s=dilemmas
-disburse|3=disburses|p=disbursed|d=disbursed|i=disbursing
-don|s=dons|3=dons|p=donned|d=donned|i=donning
+disburse|3=disburses|p=disbursed|d=disbursed|i=disbursing|n=disbursement
+don|s=dons|3=dons|p=donned|d=donned|i=donning|n=donor,donation
 feminized|p=feminized|d=feminized
 foreground|s=foregrounds|3=foregrounds|p=foregrounded|d=foregrounded|i=foregrounding
-granulate|3=granulates|p=granulated|d=granulated|i=granulating
+granulate|3=granulates|p=granulated|d=granulated|i=granulating|n=granulation
 grotesque|s=grotesques
 idolise|s=idolises|3=idolises|p=idolised|d=idolised|i=idolising
 interlard|s=interlards|3=interlards|p=interlarded|d=interlarded|i=interlarding
@@ -35,7 +35,7 @@ sati|s=sati
 sibilate|3=sibilates|p=sibilated|d=sibilated|i=sibilating
 sifted|p=sifted
 sonar|s=sonars
-suckle|s=suckles|3=suckles|p=suckled|d=suckled|i=suckling
+suckle|s=suckles|3=suckles|p=suckled|d=suckled|i=suckling|n=suckling,suckler
 takin|i=takin
 teleprint|d=teleprinted
 toughened|p=toughened|d=toughened

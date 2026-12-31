@@ -1,9 +1,9 @@
 armlet|s=armlets
 bargainer|s=bargainers
-beautify|3=beautifies|p=beautified|d=beautified|i=beautifying
+beautify|3=beautifies|p=beautified|d=beautified|i=beautifying|n=beautification
 blood-pressure|s=blood-pressures
 bonding|i=bonding
-consign|3=consigns|p=consigned|d=consigned|i=consigning
+consign|3=consigns|p=consigned|d=consigned|i=consigning|n=consignment,consignor
 defalcate|3=defalcates|p=defalcated|d=defalcated|i=defalcating
 dinnertime|s=dinnertimes
 foremost|t=foremost
@@ -15,7 +15,7 @@ overhit|i=overhitting
 overstuffed|p=overstuffed
 quid|s=quids
 resorb|3=resorbs|p=resorbed|d=resorbed|i=resorbing
-retrench|3=retrenches|p=retrenched|d=retrenched|i=retrenching
+retrench|3=retrenches|p=retrenched|d=retrenched|i=retrenching|n=retrenchment
 shouldered|p=shouldered
 snow-bank|s=snow-banks
 spoilsport|s=spoilsports

@@ -7,10 +7,10 @@ consonance|s=consonances
 deceleration|s=decelerations
 decern|s=decerns
 dishy|t=dishiest
-dispose|3=disposes|p=disposed|d=disposed|i=disposing
+dispose|3=disposes|p=disposed|d=disposed|i=disposing|n=disposal,disposer
 dog-end|s=dog-ends
 epeeist|s=epeeists
-equator|s=equators
+equator|s=equators|j=equatorial
 fascinating|i=fascinating
 fescue|s=fescues
 frenchy|s=frenchies
@@ -27,7 +27,7 @@ pachyderm|s=pachyderms
 perspiring|i=perspiring
 premiss|s=premisses|3=premisses|p=premissed|d=premissed|i=premissing
 puke|3=pukes|p=puked|d=puked|i=puking
-purse|s=purses|3=purses|p=pursed|d=pursed|i=pursing
+purse|s=purses|3=purses|p=pursed|d=pursed|i=pursing|n=purser
 radial|s=radials
 regional|s=regionals
 reprivatize|d=reprivatized

@@ -20,8 +20,8 @@ hasty|r=hastier|t=hastiest
 icy|r=icier
 interrupting|i=interrupting
 kerry|3=kerries
-labour|s=labours|3=labours|p=laboured|d=laboured|i=labouring
-look|s=looks|3=looks|p=looked|d=looked|i=looking
+labour|s=labours|3=labours|p=laboured|d=laboured|i=labouring|n=labourer,labouring
+look|s=looks|3=looks|p=looked|d=looked|i=looking|n=looking,looker
 modelling|i=modelling
 namy|s=namys|r=namier
 permissive|s=permissives
@@ -37,6 +37,6 @@ tyke|s=tykes
 undergrowth|s=undergrowths
 ut|s=uts|3=uts
 victoria|s=victorias
-wash|s=washes|3=washes|p=washed|d=washed|i=washing
+wash|s=washes|3=washes|p=washed|d=washed|i=washing|n=washing,washer
 wing-vein|s=wing-veins
 yanqui|s=yanquis

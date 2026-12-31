@@ -8,13 +8,13 @@ blaney|s=blaneys
 brandishing|i=brandishing
 canid|s=canids
 cheesy|s=cheesies
-commission|s=commissions|3=commissions|p=commissioned|d=commissioned|i=commissioning
+commission|s=commissions|3=commissions|p=commissioned|d=commissioned|i=commissioning|n=commissioner
 dating|s=datings|i=dating
 disencumber|3=disencumbers|p=disencumbered|d=disencumbered|i=disencumbering
 dybbuk|s=dybbuks|i=dybbukking
 eastender|s=eastenders
 ent|s=ents
-filtrate|s=filtrates|3=filtrates|p=filtrated|d=filtrated|i=filtrating
+filtrate|s=filtrates|3=filtrates|p=filtrated|d=filtrated|i=filtrating|n=filtration
 gladioli|s=gladioli
 handlebar|s=handlebars
 hard|r=harder|t=hardest
@@ -25,7 +25,7 @@ infirmity|s=infirmities
 initiated|p=initiated|d=initiated
 jiggered|d=jiggered
 know-it-all|s=know-it-alls
-linguist|s=linguists
+linguist|s=linguists|j=linguistic
 longhand|s=longhands
 man-eater|s=man-eaters
 notification|s=notifications

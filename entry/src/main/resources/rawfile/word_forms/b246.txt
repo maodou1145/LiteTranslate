@@ -8,10 +8,10 @@ configuration|s=configurations
 copping|i=copping
 crimi|s=crimi
 dawkin|s=dawkins|3=dawkins
-degenerate|s=degenerates|3=degenerates|p=degenerated|d=degenerated|i=degenerating
+degenerate|s=degenerates|3=degenerates|p=degenerated|d=degenerated|i=degenerating|n=degeneration
 desmid|s=desmids
 dismayed|p=dismayed|d=dismayed
-doze|s=dozes|3=dozes|p=dozed|d=dozed|i=dozing
+doze|s=dozes|3=dozes|p=dozed|d=dozed|i=dozing|n=dozer
 emsa|s=emsas
 engraver|s=engravers
 guider|s=guiders
@@ -33,7 +33,7 @@ ruffler|s=rufflers
 ruler|s=rulers
 sanctioned|p=sanctioned|d=sanctioned
 schaller|s=schallers
-smother|3=smothers|p=smothered|d=smothered|i=smothering
+smother|3=smothers|p=smothered|d=smothered|i=smothering|n=smothering
 spaceflight|s=spaceflights
 subcrystal|s=subcrystals
 survivor|s=survivors

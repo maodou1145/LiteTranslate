@@ -28,7 +28,7 @@ pollinated|p=pollinated
 pomander|s=pomanders
 pop-in|s=pop-ins
 readmission|s=readmissions
-sack|s=sacks|3=sacks|p=sacked|d=sacked|i=sacking
+sack|s=sacks|3=sacks|p=sacked|d=sacked|i=sacking|n=sacking
 shuttling|i=shuttling
 spitting|i=spitting
 sporozoite|s=sporozoites
@@ -36,4 +36,4 @@ squelchy|t=squelchiest
 street-sweeper|s=street-sweepers
 tray|s=trays
 trireme|s=triremes
-tutor|s=tutors|3=tutors|p=tutored|d=tutored|i=tutoring
+tutor|s=tutors|3=tutors|p=tutored|d=tutored|i=tutoring|j=tutorial

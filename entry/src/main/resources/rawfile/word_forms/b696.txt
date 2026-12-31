@@ -1,6 +1,6 @@
 ancient|s=ancients
-aristocrat|s=aristocrats
-bark|s=barks|3=barks|p=barked|d=barked|i=barking
+aristocrat|s=aristocrats|j=aristocratic
+bark|s=barks|3=barks|p=barked|d=barked|i=barking|n=barker
 becquerel|s=becquerels
 biotope|s=biotopes
 brogue|s=brogues
@@ -35,14 +35,14 @@ monody|s=monodies
 murky|r=murkier|t=murkiest
 opy|s=opies
 over-crowded|p=over-crowded
-pilot|s=pilots|3=pilots|p=piloted|d=piloted|i=piloting
+pilot|s=pilots|3=pilots|p=piloted|d=piloted|i=piloting|j=pilotless|n=piloting
 reseat|3=reseats|p=reseated|d=reseated|i=reseating
 scarifier|s=scarifiers
 scrabble|s=scrabbles|3=scrabbles|p=scrabbled|d=scrabbled|i=scrabbling
 seroprevalence|s=seroprevalences
 share-dealer|s=share-dealers
-slut|s=sluts
-squint|s=squints|3=squints|p=squinted|d=squinted|i=squinting
+slut|s=sluts|j=slutty
+squint|s=squints|3=squints|p=squinted|d=squinted|i=squinting|j=squinty
 steam-train|s=steam-trains
 steepen|3=steepens|p=steepened|d=steepened|i=steepening
 symphonic|s=symphonics

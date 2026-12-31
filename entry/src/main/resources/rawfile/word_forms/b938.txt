@@ -17,12 +17,12 @@ harmoniser|s=harmonisers
 honey-eater|s=honey-eaters
 indonesian|s=indonesians
 lect|s=lects
-mustard|s=mustards|d=mustarded
+mustard|s=mustards|d=mustarded|j=mustardy
 neutralizing|i=neutralizing
 niet|s=niets
 overgrazing|i=overgrazing
 privy|s=privies
-prune|s=prunes|3=prunes|p=pruned|d=pruned|i=pruning
+prune|s=prunes|3=prunes|p=pruned|d=pruned|i=pruning|n=pruning,pruner
 recrimination|s=recriminations
 regulation|s=regulations
 retiree|s=retirees

@@ -6,15 +6,15 @@ casework|i=caseworking
 clapper-board|s=clapper-boards
 craton|s=cratons
 curbed|p=curbed
-default|s=defaults|3=defaults|p=defaulted|d=defaulted|i=defaulting
+default|s=defaults|3=defaults|p=defaulted|d=defaulted|i=defaulting|n=defaulter
 doughboy|s=doughboys
 faulted|p=faulted|d=faulted
 gable|s=gables|i=gabling
 girder|s=girders
 gobbi|s=gobbi
 hamer|s=hamers
-hill|s=hills|3=hills|p=hilled|d=hilled|i=hilling
-infract|3=infracts|p=infracted|d=infracted|i=infracting
+hill|s=hills|3=hills|p=hilled|d=hilled|i=hilling|j=hilly
+infract|3=infracts|p=infracted|d=infracted|i=infracting|n=infraction
 jopling|s=joplings
 jugoslav|s=jugoslavs
 mapper|s=mappers
@@ -36,5 +36,5 @@ stage-direction|s=stage-directions
 suprasegmental|s=suprasegmentals
 varied|p=varied|d=varied
 virginity|s=virginities
-vouch|s=vouches|3=vouches|p=vouched|d=vouched|i=vouching
+vouch|s=vouches|3=vouches|p=vouched|d=vouched|i=vouching|n=voucher
 wing-beat|s=wing-beats

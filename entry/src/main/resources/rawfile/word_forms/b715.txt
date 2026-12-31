@@ -5,12 +5,12 @@ candelabra|s=candelabras
 canulate|3=canulates|p=canulated|d=canulated|i=canulating
 casuarina|s=casuarinas
 colostomy|s=colostomies
-constrict|3=constricts|p=constricted|d=constricted|i=constricting
+constrict|3=constricts|p=constricted|d=constricted|i=constricting|n=constriction,constrictor
 conveyor|s=conveyors
-cotton|s=cottons|3=cottons|p=cottoned|d=cottoned|i=cottoning
+cotton|s=cottons|3=cottons|p=cottoned|d=cottoned|i=cottoning|j=cottony
 darcy|s=darcies
 dendrogram|s=dendrograms
-describe|3=describes|p=described|d=described|i=describing
+describe|3=describes|p=described|d=described|i=describing|n=describer
 dossier|s=dossiers
 feeder|s=feeders
 finger-bowl|s=finger-bowls
@@ -28,7 +28,7 @@ overran|p=overran
 overween|i=overweening
 prego|s=pregos
 quo|s=quos
-reminisce|3=reminisces|p=reminisced|d=reminisced|i=reminiscing
+reminisce|3=reminisces|p=reminisced|d=reminisced|i=reminiscing|n=reminiscence
 self-delusion|s=self-delusions
 sighing|s=sighings|i=sighing
 sonnet|s=sonnets|3=sonnets|p=sonneted|d=sonneted|i=sonneting

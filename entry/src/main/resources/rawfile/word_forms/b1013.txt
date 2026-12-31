@@ -7,14 +7,14 @@ cleruchy|s=cleruchies
 cohort|s=cohorts|i=cohorting
 communitarian|s=communitarians
 comprehend|3=comprehends|p=comprehended|d=comprehended|i=comprehending
-convolute|s=convolutes|3=convolutes|p=convoluted|d=convoluted|i=convoluting
+convolute|s=convolutes|3=convolutes|p=convoluted|d=convoluted|i=convoluting|n=convolution
 datasheet|s=datasheets
 disciple|s=disciples|d=discipled|i=discipling
 distance|s=distances|3=distances|p=distanced|d=distanced|i=distancing
 graben|s=grabens
 harasser|s=harassers
 honky|s=honkies
-invest|3=invests|p=invested|d=invested|i=investing
+invest|3=invests|p=invested|d=invested|i=investing|n=investment,investor
 jelf|s=jelfs|3=jelfs
 litany|s=litanies
 motorist|s=motorists
@@ -33,4 +33,4 @@ takeaway|s=takeaways
 traded-option|s=traded-options
 tremble|3=trembles|p=trembled|d=trembled|i=trembling
 waxbill|s=waxbills
-wimp|s=wimps|3=wimps|i=wimping
+wimp|s=wimps|3=wimps|i=wimping|j=wimpy,wimpish

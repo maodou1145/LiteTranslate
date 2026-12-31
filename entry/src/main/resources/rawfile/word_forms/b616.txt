@@ -1,7 +1,7 @@
 ajayi|s=ajayi
 antiviral|s=antivirals
 arrowed|p=arrowed|d=arrowed
-austral|s=australs
+austral|s=australs|j=australian
 basify|3=basifies|p=basified|d=basified|i=basifying
 batching|i=batching
 bleeding|s=bleedings|i=bleeding
@@ -14,7 +14,7 @@ feminise|d=feminised|i=feminising
 filed|p=filed|d=filed
 flung|d=flung
 frowning|i=frowning
-futurist|s=futurists
+futurist|s=futurists|j=futuristic
 gagging|s=gaggings|i=gagging
 heep|s=heeps|3=heeps
 home-affair|s=home-affairs
@@ -28,7 +28,7 @@ pena|s=penas
 philippian|s=philippians
 pioneering|i=pioneering
 principled|p=principled|d=principled
-pump|s=pumps|3=pumps|p=pumped|d=pumped|i=pumping
+pump|s=pumps|3=pumps|p=pumped|d=pumped|i=pumping|n=pumping,pumper
 redness|s=rednesses
 resistate|s=resistates
 shoulder-bag|s=shoulder-bags
@@ -36,6 +36,6 @@ side-sheet|s=side-sheets
 soye|r=soyer
 sphinx|s=sphinxes
 sprinkler|s=sprinklers|d=sprinklered
-sympathize|3=sympathizes|p=sympathized|d=sympathized|i=sympathizing
+sympathize|3=sympathizes|p=sympathized|d=sympathized|i=sympathizing|n=sympathizer
 waterlogging|i=waterlogging
-yap|s=yaps|3=yaps|p=yapped|d=yapped|i=yapping
+yap|s=yaps|3=yaps|p=yapped|d=yapped|i=yapping|j=yappy

@@ -1,7 +1,7 @@
 aerodrome|s=aerodromes
 arranged|p=arranged|d=arranged
 arry|s=arrys
-bang|s=bangs|3=bangs|p=banged|d=banged|i=banging
+bang|s=bangs|3=bangs|p=banged|d=banged|i=banging|n=bangor,banger
 barracking|s=barrackings|i=barracking
 bell-jar|s=bell-jars
 brokered|p=brokered
@@ -32,7 +32,7 @@ reified|p=reified
 relationship|s=relationships
 shil|s=shils|3=shils
 squatting|i=squatting
-stroke|s=strokes|3=strokes|p=stroked|d=stroked|i=stroking
+stroke|s=strokes|3=strokes|p=stroked|d=stroked|i=stroking|n=stroking
 sty|s=sties|p=styed
 tangible|s=tangibles
 trabeated|p=trabeated

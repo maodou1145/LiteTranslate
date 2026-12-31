@@ -1,7 +1,7 @@
 baying|s=bayings
 chainsaw|s=chainsaws|d=chainsawed
 checkpoint|s=checkpoints
-click|s=clicks|3=clicks|p=clicked|d=clicked|i=clicking
+click|s=clicks|3=clicks|p=clicked|d=clicked|i=clicking|n=clicking,clicker
 combi|s=combi
 consenting|i=consenting
 consul|s=consuls
@@ -20,14 +20,14 @@ ill-equipped|d=ill-equipped
 investiture|s=investitures
 market-maker|s=market-makers
 matai|s=matai
-maxim|s=maxims
+maxim|s=maxims|j=maximal
 microform|s=microforms
 octopi|s=octopi
 pay-rate|s=pay-rates
 planed|p=planed
 proverbial|s=proverbials
 rabbiting|i=rabbiting
-reappear|3=reappears|p=reappeared|d=reappeared|i=reappearing
+reappear|3=reappears|p=reappeared|d=reappeared|i=reappearing|n=reappearance
 recommitment|s=recommitments
 renege|s=reneges|3=reneges|p=reneged|d=reneged|i=reneging
 resole|3=resoles|p=resoled|d=resoled|i=resoling

@@ -8,12 +8,12 @@ bundling|i=bundling
 distilling|i=distilling
 earwig|s=earwigs|p=earwigged|i=earwigging
 egret|s=egrets
-expansion|s=expansions
+expansion|s=expansions|j=expansionary
 falsehood|s=falsehoods
-goof|3=goofs|p=goofed|d=goofed|i=goofing
+goof|3=goofs|p=goofed|d=goofed|i=goofing|j=goofy|n=goofy
 guinea-pig|s=guinea-pigs
 halving|i=halving
-hold|s=holds|3=holds|p=held|d=held|i=holding
+hold|s=holds|3=holds|p=held|d=held|i=holding|n=holder,holding
 housecoat|s=housecoats
 humanities|s=humanities
 hungarian|s=hungarians
@@ -31,7 +31,7 @@ pacer|s=pacers
 pooped|p=pooped
 pressing|s=pressings|i=pressing
 princeling|s=princelings
-protest|s=protests|3=protests|p=protested|d=protested|i=protesting
+protest|s=protests|3=protests|p=protested|d=protested|i=protesting|n=protester,protestor
 psalm|s=psalms
 pummelled|p=pummelled
 recap|3=recaps|p=recapped|d=recaped|i=recapping
@@ -45,7 +45,7 @@ stunty|s=stunties
 superficiality|s=superficialities
 tester|s=testers
 threatening|i=threatening
-tiger|s=tigers
+tiger|s=tigers|j=tigerish
 trade-unionist|s=trade-unionists
 traveller|s=travellers
 unsurprising|i=unsurprising

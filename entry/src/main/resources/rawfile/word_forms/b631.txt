@@ -14,14 +14,14 @@ earned|p=earned|d=earned
 exploiting|i=exploiting
 feld|s=felds
 feminist|s=feminists
-gladiator|s=gladiators
+gladiator|s=gladiators|j=gladiatorial
 heterodyne|3=heterodynes|p=heterodyned|d=heterodyned|i=heterodyning
 hind|s=hinds
 imager|s=imagers
 lobotomy|s=lobotomies
 merlin|s=merlins
 micro-foundation|s=micro-foundations
-mineralogy|s=mineralogies
+mineralogy|s=mineralogies|j=mineralogical
 orbiter|s=orbiters
 panic|s=panics|3=panics|p=panicked|d=panicked|i=panicking
 power-game|s=power-games

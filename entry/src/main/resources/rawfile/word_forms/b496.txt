@@ -11,7 +11,7 @@ bugle-horn|s=bugle-horns
 carucate|s=carucates
 certiorari|s=certiorari
 character-witness|s=character-witnesses
-comet|s=comets
+comet|s=comets|j=cometary
 conceived|p=conceived|d=conceived
 crossbench|s=crossbenches
 dedicatee|s=dedicatees
@@ -22,8 +22,8 @@ excelsior|s=excelsiors
 excreta|s=excreta
 frae|s=frae
 gingerbread|s=gingerbreads
-heat|s=heats|3=heats|p=heated|d=heated|i=heating
-ident|s=idents
+heat|s=heats|3=heats|p=heated|d=heated|i=heating|n=heating,heater
+ident|s=idents|j=identical
 injected|p=injected|d=injected
 in-service|s=in-services
 manicured|p=manicured|d=manicured
@@ -40,9 +40,9 @@ peculation|s=peculations
 piri|s=piri
 psychogeriatric|s=psychogeriatrics
 rabble-rouser|s=rabble-rousers
-repress|s=represses|3=represses|p=repressed|d=repressed|i=repressing
+repress|s=represses|3=represses|p=repressed|d=repressed|i=repressing|n=repression,repressor
 rile|3=riles|p=riled|d=riled|i=riling
-rudder|s=rudders|3=rudders|i=ruddering
+rudder|s=rudders|3=rudders|i=ruddering|j=rudderless
 saloon|s=saloons
 scanned|p=scanned|d=scanned
 tap-dance|i=tap-dancing

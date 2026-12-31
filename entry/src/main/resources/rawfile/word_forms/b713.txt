@@ -1,7 +1,7 @@
 aelred|p=aelred
 asking|s=askings|i=asking
 baiji|s=baiji
-balkanize|3=balkanizes|p=balkanized|d=balkanized|i=balkanizing
+balkanize|3=balkanizes|p=balkanized|d=balkanized|i=balkanizing|n=balkanization
 bodine|s=bodines
 brilliantine|p=brilliantined|d=brilliantined
 calculation|s=calculations
@@ -12,7 +12,7 @@ counterstain|p=counterstained|d=counterstained
 diversification|s=diversifications
 douceur|s=douceurs
 face-mask|s=face-masks
-fancy|s=fancies|3=fancies|p=fancied|d=fancied|i=fancying|r=fancier
+fancy|s=fancies|3=fancies|p=fancied|d=fancied|i=fancying|r=fancier|n=fancier
 garret|s=garrets
 granter|s=granters
 hindlimb|s=hindlimbs
@@ -23,7 +23,7 @@ massacre|s=massacres|3=massacres|p=massacred|d=massacred|i=massacring
 mmi|s=mmi
 modified|p=modified|d=modified
 re-grant|p=re-granted|d=re-granted
-rise|s=rises|3=rises|p=rose|d=risen|i=rising
+rise|s=rises|3=rises|p=rose|d=risen|i=rising|n=rising,riser
 riser|s=risers
 saxophone|s=saxophones
 shop-fitting|s=shop-fittings

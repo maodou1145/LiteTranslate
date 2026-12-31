@@ -6,7 +6,7 @@ baptize|3=baptizes|p=baptized|d=baptized|i=baptizing
 bowel|s=bowels
 breakpoint|s=breakpoints
 bumbler|s=bumblers
-comrade|s=comrades
+comrade|s=comrades|j=comradely
 cricket|s=crickets
 easterner|s=easterners
 examination|s=examinations
@@ -14,6 +14,7 @@ forman|s=formen
 gaberdine|s=gaberdines
 glory|s=glories|3=glories|p=gloried|d=gloried|i=glorying
 herf|s=herfs
+hometown|s=hometowns
 interactant|s=interactants
 mystification|s=mystifications
 out-group|s=out-groups
@@ -25,8 +26,8 @@ relearn|s=relearns|3=relearns|p=relearned|d=relearned|i=relearning
 rhapsodize|3=rhapsodizes|p=rhapsodized|d=rhapsodized|i=rhapsodizing
 ricot|s=ricots
 rissole|s=rissoles
-sail|s=sails|3=sails|p=sailed|d=sailed|i=sailing
+sail|s=sails|3=sails|p=sailed|d=sailed|i=sailing|n=sailor,sailing
 silencer|s=silencers
-spirit|s=spirits|3=spirits|p=spirited|d=spirited|i=spiriting
+spirit|s=spirits|3=spirits|p=spirited|d=spirited|i=spiriting|j=spiritless
 t-section|s=t-sections
 willed|p=willed|d=willed

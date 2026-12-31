@@ -19,7 +19,7 @@ fruity|r=fruitier|t=fruitiest
 half-hitch|s=half-hitches
 icbm|s=icbms|3=icbms
 inoculation|s=inoculations
-janitor|s=janitors
+janitor|s=janitors|j=janitorial
 jansen|s=jansens
 lipari|s=lipari
 lobbied|p=lobbied
@@ -34,11 +34,11 @@ placement|s=placements
 pti|s=pti
 racy|r=racier|t=raciest
 sandstorm|s=sandstorms
-section|s=sections|3=sections|p=sectioned|d=sectioned|i=sectioning
+section|s=sections|3=sections|p=sectioned|d=sectioned|i=sectioning|j=sectional|n=sectional
 separator|s=separators
 signposting|i=signposting
 slenderize|3=slenderizes|p=slenderized|d=slenderized|i=slenderizing
-spider|s=spiders
+spider|s=spiders|j=spidery
 stewardess|s=stewardesses
 tirade|s=tirades
 veiny|r=veinier

@@ -7,17 +7,17 @@ chain-smoking|i=chain-smoking
 changeroom|s=changerooms
 chronograph|s=chronographs
 clerval|s=clervals
-dip|s=dips|3=dips|p=dipped|d=dipped|i=dipping
-do|3=does|p=did|d=done|i=doing
+dip|s=dips|3=dips|p=dipped|d=dipped|i=dipping|j=dippy|n=dipper
+do|3=does|p=did|d=done|i=doing|n=door,doing
 dog-rose|s=dog-roses
 domineer|3=domineers|p=domineered|d=domineered|i=domineering
-elate|3=elates|p=elated|d=elated|i=elating
+elate|3=elates|p=elated|d=elated|i=elating|n=elation
 equaliser|s=equalisers
-evangelise|p=evangelised|d=evangelised|i=evangelising
+evangelise|p=evangelised|d=evangelised|i=evangelising|n=evangelisation
 freebooter|s=freebooters
 gaffe|s=gaffes
 gripper|s=grippers
-incept|d=incepted
+incept|d=incepted|n=inception
 jargon|s=jargons|i=jargoning
 killer|s=killers
 knotted|p=knotted|d=knotted
@@ -25,7 +25,7 @@ layback|s=laybacks|p=laybacked|i=laybacking
 lineage|s=lineages|3=lineages
 masked|p=masked|d=masked
 masterplan|s=masterplans
-naturalize|3=naturalizes|p=naturalized|d=naturalized|i=naturalizing
+naturalize|3=naturalizes|p=naturalized|d=naturalized|i=naturalizing|n=naturalization
 noisette|s=noisettes
 passacaglia|s=passacaglias
 passaging|s=passagings|i=passaging
@@ -40,4 +40,4 @@ stool|s=stools|3=stools|p=stooled|d=stooled|i=stooling
 taki|s=taki
 time-signature|s=time-signatures
 valour|s=valours
-wield|3=wields|p=wielded|d=wielded|i=wielding
+wield|3=wields|p=wielded|d=wielded|i=wielding|n=wielder

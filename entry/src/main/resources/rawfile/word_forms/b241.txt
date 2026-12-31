@@ -1,10 +1,10 @@
 barracuda|s=barracudas
 clintonian|s=clintonians
-commercialise|p=commercialised|d=commercialised|i=commercialising
+commercialise|p=commercialised|d=commercialised|i=commercialising|n=commercialisation
 deadly|r=deadlier|t=deadliest
 demesne|s=demesnes
 determinism|s=determinisms
-disaggregate|3=disaggregates|p=disaggregated|d=disaggregated|i=disaggregating
+disaggregate|3=disaggregates|p=disaggregated|d=disaggregated|i=disaggregating|n=disaggregation
 double-fault|s=double-faults
 drawer|s=drawers
 ennoble|s=ennobles|3=ennobles|p=ennobled|d=ennobled|i=ennobling

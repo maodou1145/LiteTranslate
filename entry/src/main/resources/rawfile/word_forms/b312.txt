@@ -9,7 +9,7 @@ criminalise|3=criminalises|p=criminalised|d=criminalised|i=criminalising
 doc|s=docs
 event-tree|s=event-trees
 fettle|3=fettles|p=fettled|d=fettled|i=fettling
-fiend|s=fiends
+fiend|s=fiends|j=fiendish
 foreward|d=forewarded
 fse|s=fses
 hoven|d=hoven
@@ -29,10 +29,10 @@ redeployment|s=redeployments
 reimbursement|s=reimbursements
 rewire|s=rewires|3=rewires|p=rewired|d=rewired|i=rewiring
 semester|s=semesters
-shad|s=shads
+shad|s=shads|j=shady
 sook|s=sooks
 southland|s=southlands
 stabling|i=stabling
-tactic|s=tactics
+tactic|s=tactics|j=tactical
 t-bone|s=t-bones
-thrash|s=thrashes|3=thrashes|p=thrashed|d=thrashed|i=thrashing
+thrash|s=thrashes|3=thrashes|p=thrashed|d=thrashed|i=thrashing|n=thrashing

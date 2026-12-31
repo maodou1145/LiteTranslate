@@ -18,9 +18,9 @@ floating|i=floating
 haven|s=havens
 idealise|p=idealised|i=idealising
 interception|s=interceptions
-internationalize|3=internationalizes|p=internationalized|d=internationalized|i=internationalizing
+internationalize|3=internationalizes|p=internationalized|d=internationalized|i=internationalizing|n=internationalization
 iol|s=iols
-japan|3=japans|p=japanned|d=japanned|i=japanning
+japan|3=japans|p=japanned|d=japanned|i=japanning|j=japanese
 lameduck|p=lameducked|d=lameducked|i=lameducking
 luo|s=luos
 mixing|s=mixings|i=mixing
@@ -30,11 +30,11 @@ non-owner|s=non-owners
 offering|s=offerings|i=offering
 overman|p=overmanned|d=overmanned|i=overmanning
 panelist|s=panelists
-paramedic|s=paramedics
+paramedic|s=paramedics|j=paramedical
 pash|s=pashes
 periodical|s=periodicals
 plundering|s=plunderings|i=plundering
-polymerize|3=polymerizes|p=polymerized|d=polymerized|i=polymerizing
+polymerize|3=polymerizes|p=polymerized|d=polymerized|i=polymerizing|n=polymerization
 proselytizer|s=proselytizers
 quarrying|i=quarrying
 resolver|s=resolvers
@@ -46,7 +46,7 @@ shotgun|s=shotguns
 snowdrift|s=snowdrifts
 speckling|s=specklings|i=speckling
 spike|s=spikes|3=spikes|p=spiked|d=spiked|i=spiking
-subsidize|3=subsidizes|p=subsidized|d=subsidized|i=subsidizing
+subsidize|3=subsidizes|p=subsidized|d=subsidized|i=subsidizing|n=subsidization
 superscript|s=superscripts
 support-service|s=support-services
 tendon|s=tendons|p=tendoned

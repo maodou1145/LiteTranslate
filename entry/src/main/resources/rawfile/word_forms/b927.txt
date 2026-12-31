@@ -7,7 +7,7 @@ beadle|s=beadles
 cayman|s=caymans
 charoseth|3=charoseth
 coppice|s=coppices|i=coppicing
-core|s=cores|3=cores|p=cored|d=cored|i=coring
+core|s=cores|3=cores|p=cored|d=cored|i=coring|n=coral,cory
 crucifixion|s=crucifixions
 diffusing|i=diffusing
 elute|3=elutes|p=eluted|d=eluted|i=eluting
@@ -32,10 +32,10 @@ propagator|s=propagators
 pterodactyl|s=pterodactyls
 reactionary|s=reactionaries
 redpoint|s=redpoints|p=redpointed|d=redpointed
-reject|s=rejects|3=rejects|p=rejected|d=rejected|i=rejecting
+reject|s=rejects|3=rejects|p=rejected|d=rejected|i=rejecting|n=rejection,rejecter
 required|p=required|d=required
-smooch|3=smooches|p=smooched|d=smooched|i=smooching
-stalk|s=stalks|3=stalks|p=stalked|d=stalked|i=stalking
+smooch|3=smooches|p=smooched|d=smooched|i=smooching|j=smoochy
+stalk|s=stalks|3=stalks|p=stalked|d=stalked|i=stalking|n=stalker,stalking
 sunk|d=sunk
 thwarted|p=thwarted|d=thwarted
 treaty|s=treaties

@@ -5,10 +5,10 @@ basketball|s=basketballs
 blood-group|s=blood-groups
 centimorgan|s=centimorgans
 compressor|s=compressors
-crystallise|3=crystallises|p=crystallised|d=crystallised|i=crystallising
-deform|s=deforms|3=deforms|p=deformed|d=deformed|i=deforming
+crystallise|3=crystallises|p=crystallised|d=crystallised|i=crystallising|n=crystallisation
+deform|s=deforms|3=deforms|p=deformed|d=deformed|i=deforming|n=deformation
 dill|p=dilled
-disbar|3=disbars|p=disbarred|d=disbarred|i=disbarring
+disbar|3=disbars|p=disbarred|d=disbarred|i=disbarring|n=disbarment
 dormice|s=dormice
 edifying|i=edifying
 eigenvalue|s=eigenvalues
@@ -40,7 +40,7 @@ solvency|s=solvencies
 squeaker|s=squeakers
 sub-agent|s=sub-agents
 systemize|3=systemizes|p=systemized|d=systemized|i=systemizing
-tame|3=tames|p=tamed|d=tamed|i=taming|r=tamer
+tame|3=tames|p=tamed|d=tamed|i=taming|r=tamer|n=taming,tamer
 tangency|s=tangencies
 terrier|s=terriers
 trough|s=troughs|p=troughed|d=troughed|i=troughing

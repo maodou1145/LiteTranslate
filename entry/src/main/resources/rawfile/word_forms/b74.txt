@@ -1,7 +1,7 @@
 bullfighter|s=bullfighters
 cel|s=cels
 cfel|s=cfels
-chin|s=chins|3=chins|p=chinned|d=chinned|i=chinning
+chin|s=chins|3=chins|p=chinned|d=chinned|i=chinning|j=chinese,chinless
 clinker|s=clinkers|3=clinkers|p=clinkered|d=clinkered|i=clinkering
 conserving|i=conserving
 convener|s=conveners
@@ -9,13 +9,13 @@ deputising|i=deputising
 disavowed|p=disavowed
 dowding|s=dowdings
 drinking|i=drinking
-earth|s=earths|3=earths|p=earthed|d=earthed|i=earthing
+earth|s=earths|3=earths|p=earthed|d=earthed|i=earthing|j=earthly,earthy
 ejidatario|s=ejidatarios
 ethnomusicologist|s=ethnomusicologists
 executable|s=executables
 exploitation|s=exploitations
 fibreglass|i=fibreglassing
-forebode|3=forebodes|p=foreboded|d=foreboded|i=foreboding
+forebode|3=forebodes|p=foreboded|d=foreboded|i=foreboding|n=foreboding
 inch|s=inches|3=inches|p=inched|d=inched|i=inching
 intransigent|s=intransigents
 intussuscept|3=intussuscepts|p=intussuscepted|d=intussuscepted|i=intussuscepting
@@ -25,7 +25,7 @@ meatball|s=meatballs
 medicalise|d=medicalised
 milkmaid|s=milkmaids
 obtund|3=obtunds|p=obtunded|d=obtunded|i=obtunding
-orbit|s=orbits|3=orbits|p=orbited|d=orbited|i=orbiting
+orbit|s=orbits|3=orbits|p=orbited|d=orbited|i=orbiting|j=orbital|n=orbiter
 planted|p=planted|d=planted
 scrambling|s=scramblings|i=scrambling
 sewing-machine|s=sewing-machines
@@ -42,4 +42,4 @@ use-value|s=use-values
 vizor|s=vizors
 wager|s=wagers|3=wagers|p=wagered|d=wagered|i=wagering
 wheelchair|s=wheelchairs
-wrap|s=wraps|3=wraps|p=wrapped|d=wrapped|i=wrapping
+wrap|s=wraps|3=wraps|p=wrapped|d=wrapped|i=wrapping|n=wrapper,wrapping

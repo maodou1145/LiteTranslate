@@ -30,7 +30,7 @@ OUT_DIR = os.path.join(RAW, 'word_forms')
 DEFAULT_ZIP = r'H:\下载\ECDICT-master.zip'
 
 ALLOWED = set("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ '-./")
-FORM_KEYS = ['s', '3', 'p', 'd', 'i', 'r', 't']
+FORM_KEYS = ['s', '3', 'p', 'd', 'i', 'r', 't', 'j', 'n']
 LABEL = {'s': '复数', '3': '三单', 'p': '过去式', 'd': '过去分词', 'i': '现在分词', 'r': '比较级', 't': '最高级'}
 
 
@@ -256,6 +256,156 @@ def rule_forms_for_missing(rows, ecdict_rows):
     return added
 
 
+# ==================== 2026-12-31：派生联想（名词→形容词 / 动词→名词） ====================
+# 用 ECDICT 词性自动校验：对词形库里每个原形按后缀规则生成候选，候选必须在 ECDICT 里存在
+# 且具备目标词性（adj / noun）、词频排名 <= 50000；按词频取前 2 个，避免生僻错词。
+# 输出键：j=形容词、n=名词（candidates 用逗号分隔，最多 2 个）。
+DERIV_RANK_MAX = 50000
+
+
+def _word_rank(row):
+    if not row:
+        return 10 ** 9
+    frq = num(row.get('frq')) or 10 ** 9
+    bnc = num(row.get('bnc')) or 10 ** 9
+    return min(frq, bnc)
+
+
+def _pos_set(row):
+    t = str(row.get('translation') or '').replace('\\n', '\n')
+    p = set()
+    for line in t.split('\n'):
+        m = re.match(r'\s*([a-z]{1,5})\.\s*', line, re.I)
+        if not m:
+            continue
+        tag = m.group(1).lower()
+        if tag in ('n', 'pl'):
+            p.add('n')
+        elif tag in ('v', 'vt', 'vi'):
+            p.add('v')
+        elif tag in ('a', 'adj'):
+            p.add('a')
+    d = str(row.get('definition') or '')
+    for m in re.finditer(r'(?:^|\n)(n|v|a|s|r)\.\s', d):
+        q = m.group(1)
+        if q == 'n':
+            p.add('n')
+        elif q == 'v':
+            p.add('v')
+        elif q in ('a', 's'):
+            p.add('a')
+    return p
+
+
+def _adj_seq(w):
+    seq = []
+    def A(x):
+        if x not in seq:
+            seq.append(x)
+    if w.endswith('e'):
+        st = w[:-1]
+        for suf in ('al', 'ous', 'ive', 'ic', 'ary'):
+            A(st + suf)
+    if w.endswith('y') and len(w) > 2:
+        st = w[:-1]
+        for suf in ('ical', 'ic', 'ous', 'al'):
+            A(st + suf)
+    if w.endswith('ce'):
+        A(w[:-2] + 'tial'); A(w[:-2] + 'cial')
+    if w.endswith('cy'):
+        A(w[:-2] + 'tic'); A(w[:-2] + 'tical')
+    if w.endswith('sis'):
+        A(w[:-3] + 'tic')
+    if w.endswith('ion'):
+        A(w[:-3] + 'ional'); A(w[:-2] + 'al'); A(w + 'al'); A(w + 'ary')
+    if (len(w) >= 3 and w[-1] not in 'aeiouwxy' and w[-2] in 'aeiou' and w[-3] not in 'aeiou'
+            and len(re.findall(r'[aeiouy]+', w)) == 1):
+        A(w + w[-1] + 'y')
+    for suf in ('al', 'ial', 'ic', 'ical', 'ous', 'ive', 'ful', 'less', 'y', 'ish', 'ly', 'ary', 'en', 'an', 'ian', 'ese'):
+        if w.endswith('e') and suf[0] in 'aeiouy':
+            continue
+        A(w + suf)
+    return seq
+
+
+def _noun_seq(w):
+    seq = []
+    def A(x):
+        if x not in seq:
+            seq.append(x)
+    if w.endswith('e'):
+        st = w[:-1]
+        if w.endswith('de'):
+            A(w[:-2] + 'sion')
+        if w.endswith('te'):
+            A(st + 'ion'); A(st + 'ition')
+        for suf in ('ation', 'tion', 'sion', 'ion', 'ment', 'er', 'or', 'ance', 'ence', 'ure', 'al', 'y', 'ing'):
+            A(st + suf)
+    if w.endswith('y') and len(w) > 1:
+        st = w[:-1]
+        for suf in ('ication', 'ial', 'ier', 'iness'):
+            A(st + suf)
+    if (len(w) >= 3 and w[-1] not in 'aeiouwxy' and w[-2] in 'aeiou' and w[-3] not in 'aeiou'
+            and len(re.findall(r'[aeiouy]+', w)) == 1):
+        A(w + w[-1] + 'ing'); A(w + w[-1] + 'er')
+    for suf in ('ation', 'tion', 'sion', 'ion', 'ment', 'er', 'or', 'ance', 'ence', 'ure', 'al', 'th', 'y', 'ing', 'ness', 'dom'):
+        if w.endswith('e') and suf[0] in 'aeiouy':
+            continue
+        A(w + suf)
+    return seq
+
+
+def _pick_deriv(w, seq, valid, ecdict_rows, limit=2):
+    cands = []
+    seen = set([w])
+    for i, s in enumerate(seq):
+        if s in seen or s not in valid:
+            continue
+        if not re.fullmatch(r'[a-z]{2,40}', s):
+            continue
+        seen.add(s)
+        rk = _word_rank(ecdict_rows.get(s))
+        if rk > DERIV_RANK_MAX:
+            continue
+        cands.append((rk, i, s))
+    cands.sort()
+    return [c[2] for c in cands[:limit]]
+
+
+def add_derivations(rows, ecdict_rows):
+    pos_map = {}
+    for w, row in ecdict_rows.items():
+        if not re.fullmatch(r'[a-z]{2,40}', w):
+            continue
+        p = _pos_set(row)
+        if p:
+            pos_map[w] = p
+    adj_set = set(w for w, p in pos_map.items() if 'a' in p)
+    noun_set = set(w for w, p in pos_map.items() if 'n' in p)
+    added = 0
+    for nk in list(rows.keys()):
+        if not re.fullmatch(r'[a-z]{2,40}', nk):
+            continue
+        p = pos_map.get(nk)
+        if not p:
+            continue
+        score, w, forms = rows[nk]
+        changed = False
+        if 'n' in p:
+            cands = _pick_deriv(nk, _adj_seq(nk), adj_set, ecdict_rows, 2)
+            if cands:
+                forms['j'] = cands
+                changed = True
+        if 'v' in p:
+            cands = _pick_deriv(nk, _noun_seq(nk), noun_set, ecdict_rows, 2)
+            if cands:
+                forms['n'] = cands
+                changed = True
+        if changed:
+            added += 1
+    return added
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--zip', default=DEFAULT_ZIP)
@@ -271,8 +421,11 @@ def main():
             w = (row.get('word') or '').strip()
             ex = (row.get('exchange') or '').strip()
             nk0 = normalize_key(w)
-            if nk0 and nk0 not in ecdict_rows:
-                ecdict_rows[nk0] = row
+            # 优先保留精确单词行（避免 "care less" 这类短语行抢占 "careless" 的词性/词频）
+            if nk0:
+                prev0 = ecdict_rows.get(nk0)
+                if prev0 is None or (w.lower() == nk0 and str(prev0.get('word') or '').strip().lower() != nk0):
+                    ecdict_rows[nk0] = row
             if not ex or not word_ok(w) or ' ' in w:
                 continue
             nk = normalize_key(w)
@@ -289,6 +442,7 @@ def main():
                 rows[nk] = (score, w.lower(), forms)
 
     rule_added = rule_forms_for_missing(rows, ecdict_rows)
+    deriv_added = add_derivations(rows, ecdict_rows)
 
     # 组织每行：原形|s=..|3=..|p=..|d=..|i=..|r=..|t=..
     buckets = collections.defaultdict(list)
@@ -300,7 +454,7 @@ def main():
             if fl:
                 segs.append(k + '=' + ','.join(fl[:3]))
         line = '|'.join(segs)
-        if len(line.encode('utf-8')) > 260:
+        if len(line.encode('utf-8')) > 320:
             continue
         buckets[bucket_of(nk)].append((nk, line))
 
@@ -329,7 +483,7 @@ def main():
             fh.write('\n'.join(buf))
             if buf:
                 fh.write('\n')
-    print('word_forms 写入 %d 条（桶 %d 个，最大桶 %d B，超 4090B 跳过 %d 条；其中规则补全 %d 条）' % (total_lines, BUCKET_N, max_bucket, overflow, rule_added))
+    print('word_forms 写入 %d 条（桶 %d 个，最大桶 %d B，超 4090B 跳过 %d 条；其中规则补全 %d 条、派生联想 %d 条）' % (total_lines, BUCKET_N, max_bucket, overflow, rule_added, deriv_added))
 
 
 if __name__ == '__main__':

@@ -36,5 +36,5 @@ sweetshop|s=sweetshops
 templeton|s=templetons
 thermometer|s=thermometers
 truth-value|s=truth-values
-villainy|s=villainies
-vocalise|3=vocalises|p=vocalised|d=vocalised|i=vocalising
+villainy|s=villainies|j=villainous
+vocalise|3=vocalises|p=vocalised|d=vocalised|i=vocalising|n=vocalisation

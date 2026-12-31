@@ -1,4 +1,4 @@
-abduct|3=abducts|p=abducted|d=abducted|i=abducting
+abduct|3=abducts|p=abducted|d=abducted|i=abducting|n=abduction,abductor
 accompt|s=accompts
 aficionado|s=aficionados
 afterbirth|s=afterbirths
@@ -9,14 +9,14 @@ bumper|s=bumpers
 carthaginian|s=carthaginians
 cede|3=cedes|p=ceded|d=ceded|i=ceding
 cf|3=cfs
-challenge|s=challenges|3=challenges|p=challenged|d=challenged|i=challenging
+challenge|s=challenges|3=challenges|p=challenged|d=challenged|i=challenging|n=challenger
 coalman|s=coalmen
 companionway|s=companionways
 contextualize|p=contextualized|d=contextualized|i=contextualizing
 criminal|s=criminals
 damiani|s=damiani
 decimalize|3=decimalizes|p=decimalized|d=decimalized|i=decimalizing
-disintegrate|3=disintegrates|p=disintegrated|d=disintegrated|i=disintegrating
+disintegrate|3=disintegrates|p=disintegrated|d=disintegrated|i=disintegrating|n=disintegration
 dressing-table|s=dressing-tables
 formed|p=formed|d=formed
 gigaflop|s=gigaflops
@@ -35,7 +35,7 @@ ranched|p=ranched
 satisfy|3=satisfies|p=satisfied|d=satisfied|i=satisfying
 sensation-seeker|s=sensation-seekers
 smithii|s=smithii
-spine|s=spines
+spine|s=spines|j=spinal,spineless
 supercharger|s=superchargers
 tea-kettle|s=tea-kettles
 tinkering|s=tinkerings|i=tinkering

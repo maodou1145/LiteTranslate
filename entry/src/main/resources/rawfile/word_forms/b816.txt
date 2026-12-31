@@ -1,11 +1,11 @@
-abort|3=aborts|p=aborted|d=aborted|i=aborting
+abort|3=aborts|p=aborted|d=aborted|i=aborting|j=abortive|n=abortion
 antineutrino|s=antineutrinos
 autoregression|s=autoregressions
-beard|s=beards|3=beards|p=bearded|d=bearded|i=bearding
+beard|s=beards|3=beards|p=bearded|d=bearded|i=bearding|j=beardless
 beermat|s=beermats
 bien|s=biens
-bushwhack|3=bushwhacks|p=bushwhacked|d=bushwhacked|i=bushwhacking
-case|s=cases|3=cases|p=cased|d=cased|i=casing
+bushwhack|3=bushwhacks|p=bushwhacked|d=bushwhacked|i=bushwhacking|n=bushwhacker
+case|s=cases|3=cases|p=cased|d=cased|i=casing|n=casing,casement
 casualty|s=casualties
 classique|s=classiques
 coordinator|s=coordinators
@@ -32,7 +32,7 @@ overrated|p=overrated|d=overrated
 pay-packet|s=pay-packets
 prevention|s=preventions
 protistan|s=protistans
-province|s=provinces
+province|s=provinces|j=provincial
 recurrence|s=recurrences
 runner|s=runners
 snowboarder|s=snowboarders

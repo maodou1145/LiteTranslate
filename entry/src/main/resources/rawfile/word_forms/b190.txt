@@ -9,10 +9,10 @@ chalky|r=chalkier
 co-star|s=co-stars|3=co-stars|p=co-starred|d=co-starred|i=co-starring
 cytoskeleton|s=cytoskeletons
 earmuff|s=earmuffs
-fog|s=fogs|3=fogs|p=fogged|d=fogged|i=fogging
+fog|s=fogs|3=fogs|p=fogged|d=fogged|i=fogging|j=foggy|n=fogy
 hsi|s=hsi
 identity|s=identities
-idyll|s=idylls
+idyll|s=idylls|j=idyllic
 landmine|s=landmines
 legitimise|3=legitimises|p=legitimised|d=legitimised|i=legitimising
 licensing|i=licensing
@@ -22,7 +22,7 @@ menial|s=menials
 mincer|s=mincers
 non-local|s=non-locals
 print-run|s=print-runs
-propose|3=proposes|p=proposed|d=proposed|i=proposing
+propose|3=proposes|p=proposed|d=proposed|i=proposing|n=proposal,proposer
 recorder|s=recorders
 refortify|d=refortified
 rescript|s=rescripts|p=rescripted

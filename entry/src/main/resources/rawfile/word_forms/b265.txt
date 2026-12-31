@@ -2,7 +2,7 @@ a-go|i=a-going
 aria|s=arias
 bip|p=bipped
 blinker|p=blinkered|d=blinkered|i=blinkering
-bulb|s=bulbs
+bulb|s=bulbs|j=bulbous
 bulldozer|s=bulldozers|d=bulldozered
 chukchi|s=chukchis
 cold-frame|s=cold-frames
@@ -16,7 +16,7 @@ halling|i=halling
 hq|s=hqs
 jollity|s=jollities
 landscaped|d=landscaped
-leader|s=leaders
+leader|s=leaders|j=leaderless
 make-up|s=make-ups
 monumentalise|i=monumentalising
 newlywed|s=newlyweds
@@ -30,7 +30,7 @@ semiotician|s=semioticians
 sepal|s=sepals
 shoe-tree|s=shoe-trees
 sideslipping|i=sideslipping
-simplify|3=simplifies|p=simplified|d=simplified|i=simplifying
+simplify|3=simplifies|p=simplified|d=simplified|i=simplifying|n=simplification
 skulker|s=skulkers
 slackening|i=slackening
 snail|s=snails

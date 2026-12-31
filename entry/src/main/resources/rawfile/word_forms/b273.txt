@@ -2,14 +2,14 @@ abdominal|s=abdominals
 afear|d=afeared
 caressing|i=caressing
 deadwood|s=deadwoods
-duff|s=duffs|p=duffed|d=duffed
+duff|s=duffs|p=duffed|d=duffed|n=duffy,duffer
 encumbrance|s=encumbrances
-entreat|3=entreats|p=entreated|d=entreated|i=entreating
+entreat|3=entreats|p=entreated|d=entreated|i=entreating|n=entreaty
 extemporise|p=extemporised|d=extemporised|i=extemporising
 goodbye|s=goodbyes
 homogenising|i=homogenising
 hy|s=hys
-intrigue|s=intrigues|3=intrigues|p=intrigued|d=intrigued|i=intriguing
+intrigue|s=intrigues|3=intrigues|p=intrigued|d=intrigued|i=intriguing|n=intriguer
 mele|s=meles
 misspelling|s=misspellings
 miti|s=miti
@@ -29,7 +29,7 @@ recirculate|p=recirculated|d=recirculated|i=recirculating
 recollection|s=recollections
 secularist|s=secularists
 shown|3=showns
-ski|s=skis|3=skis|p=skied|d=ski'd|i=skiing
+ski|s=skis|3=skis|p=skied|d=ski'd|i=skiing|n=skiing,skier
 starvation|s=starvations
 stymie|3=stymies|p=stymied|d=stymied|i=stymieing
 sub-base|s=sub-bases

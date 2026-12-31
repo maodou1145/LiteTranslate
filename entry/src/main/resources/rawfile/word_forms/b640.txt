@@ -1,4 +1,4 @@
-abut|3=abuts|p=abutted|d=abutted|i=abutting
+abut|3=abuts|p=abutted|d=abutted|i=abutting|n=abutment
 antechamber|s=antechambers
 apriori|s=apriori
 asr|s=asrs
@@ -8,9 +8,9 @@ bio-filter|s=bio-filters
 bit-part|s=bit-parts
 bouillon|s=bouillons
 brownshirt|s=brownshirts
-bus|s=buses|3=busses|p=bussed|d=bussed|i=bussing
+bus|s=buses|3=busses|p=bussed|d=bussed|i=bussing|j=busy
 camo|s=camos
-cancer|s=cancers
+cancer|s=cancers|j=cancerous
 cha-cha|s=cha-chas
 coachman|s=coachmen
 convolve|3=convolves|p=convolved|d=convolved|i=convolving
@@ -25,7 +25,7 @@ globular|s=globulars
 gunboat|s=gunboats
 haler|s=halers
 lunulae|s=lunulae
-month|s=months
+month|s=months|j=monthly
 non-human|s=non-humans
 organophosphate|s=organophosphates
 overjoy|3=overjoys|p=overjoyed|d=overjoyed|i=overjoying
@@ -33,7 +33,7 @@ pavilion|s=pavilions
 pea-shooter|s=pea-shooters
 peppering|i=peppering
 post-house|s=post-houses
-refocuse|s=refocuses|3=refocuses|p=refocused|d=refocused|i=refocusing
+refocuse|s=refocuses|3=refocuses|p=refocused|d=refocused|i=refocusing|n=refocusing
 ring-tail|s=ring-tails
 sandpiper|s=sandpipers
 servian|s=servians

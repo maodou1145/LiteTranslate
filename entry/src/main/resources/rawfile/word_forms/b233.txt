@@ -1,4 +1,4 @@
-adjective|s=adjectives
+adjective|s=adjectives|j=adjectival
 afrikaner|s=afrikaners
 ammoniate|3=ammoniates|p=ammoniated|d=ammoniated|i=ammoniating
 arbiter|s=arbiters
@@ -9,7 +9,7 @@ bomb-site|s=bomb-sites
 bridgehead|s=bridgeheads
 buka|s=bukas
 co-evolve|d=co-evolved
-complain|3=complains|p=complained|d=complained|i=complaining
+complain|3=complains|p=complained|d=complained|i=complaining|n=complainer
 crossen|s=crossens
 damask|s=damasks
 decorticate|3=decorticates|p=decorticated|d=decorticated|i=decorticating
@@ -25,7 +25,7 @@ filippi|s=filippi
 fire-watching|i=fire-watching
 footfall|s=footfalls
 foss|s=fosses|3=fosses|p=fossed
-gaud|s=gauds
+gaud|s=gauds|j=gaudy
 gp|s=gps
 hamming|i=hamming
 heatwave|s=heatwaves
@@ -40,13 +40,13 @@ notelet|s=notelets
 outsource|3=outsources|p=outsourced|d=outsourced|i=outsourcing
 overcrowding|i=overcrowding
 pointy|r=pointier
-possessor|s=possessors
+possessor|s=possessors|j=possessory
 premultiplication|s=premultiplications
 ramrod|s=ramrods|p=ramrodded|d=ramrodded
 salt-cellar|s=salt-cellars
 seise|p=seised|d=seised
 shove|s=shoves|3=shoves|p=shoved|d=shoved|i=shoving
-storm|s=storms|3=storms|p=stormed|d=stormed|i=storming
+storm|s=storms|3=storms|p=stormed|d=stormed|i=storming|j=stormy|n=storming,stormer
 stylolite|s=stylolites
 time-gap|s=time-gaps
 wicket|s=wickets

@@ -1,6 +1,6 @@
 absent|3=absents|p=absented|d=absented|i=absenting
 airdrop|s=airdrops|3=airdrops
-auscultate|3=auscultates|p=auscultated|d=auscultated|i=auscultating
+auscultate|3=auscultates|p=auscultated|d=auscultated|i=auscultating|n=auscultation
 childishness|s=childishnesses
 complect|3=complects|p=complected|d=complected|i=complecting
 congregationalist|s=congregationalists
@@ -8,7 +8,7 @@ decrescendo|s=decrescendos
 destitute|s=destitutes
 deterrent|s=deterrents
 discombobulate|3=discombobulates|p=discombobulated|d=discombobulated|i=discombobulating
-dishwash|i=dishwashing
+dishwash|i=dishwashing|n=dishwasher,dishwashing
 doucette|s=doucettes
 droog|s=droogs
 estate-agent|s=estate-agents
@@ -32,15 +32,15 @@ mounding|i=mounding
 mugshot|s=mugshots
 named|p=named|d=named
 prise|s=prises|3=prises|p=prised|d=prised|i=prising
-procession|s=processions
-reassert|3=reasserts|p=reasserted|d=reasserted|i=reasserting
+procession|s=processions|j=processional
+reassert|3=reasserts|p=reasserted|d=reasserted|i=reasserting|n=reassertion
 refloating|i=refloating
-rent|s=rents|3=rents|p=rented|d=rented|i=renting
+rent|s=rents|3=rents|p=rented|d=rented|i=renting|j=rental|n=rental,renter
 repaper|d=repapered|i=repapering
 ringleader|s=ringleaders
 romanian|s=romanians
 slowcoach|s=slowcoaches
-splotch|s=splotches|3=splotches|p=splotched|d=splotched|i=splotching
+splotch|s=splotches|3=splotches|p=splotched|d=splotched|i=splotching|j=splotchy
 transpose|3=transposes|p=transposed|d=transposed|i=transposing
 wordsmith|s=wordsmiths
 yomp|i=yomping

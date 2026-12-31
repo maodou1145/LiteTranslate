@@ -11,12 +11,12 @@ deadlocked|p=deadlocked|d=deadlocked
 deafened|p=deafened|d=deafened
 dean|s=deans
 disafforestment|s=disafforestments
-disclaim|3=disclaims|p=disclaimed|d=disclaimed|i=disclaiming
+disclaim|3=disclaims|p=disclaimed|d=disclaimed|i=disclaiming|n=disclaimer
 dreamland|s=dreamlands
 entranced|p=entranced|d=entranced
 folder|s=folders
 folksy|r=folksier
-foot|s=feet|3=foots|p=footed|d=footed|i=footing
+foot|s=feet|3=foots|p=footed|d=footed|i=footing|n=footing,footer
 forget-me-not|s=forget-me-nots
 free-radical|s=free-radicals
 gnu|s=gnus

@@ -1,5 +1,5 @@
 acuity|s=acuities
-cabalist|s=cabalists
+cabalist|s=cabalists|j=cabalistic
 cityscape|s=cityscapes
 concert-goer|s=concert-goers
 court-case|s=court-cases
@@ -8,7 +8,7 @@ dingy|s=dingies|r=dingier|t=dingiest
 double-park|3=double-parks|p=double-parked|d=double-parked|i=double-parking
 dumpsite|s=dumpsites
 engross|3=engrosses|p=engrossed|d=engrossed|i=engrossing
-fern|s=ferns
+fern|s=ferns|j=ferny
 gallop|s=gallops|3=gallops|p=galloped|d=galloped|i=galloping
 hagan|s=hagans
 harpsichordist|s=harpsichordists
@@ -17,7 +17,7 @@ lactobacilli|s=lactobacilli
 large|r=larger|t=largest
 leger|s=legers|p=legered|i=legering
 liane|s=lianes
-meditate|s=meditates|3=meditates|p=meditated|d=meditated|i=meditating
+meditate|s=meditates|3=meditates|p=meditated|d=meditated|i=meditating|n=meditation,meditator
 mid-sized|d=mid-sized
 moral|s=morals
 name-board|s=name-boards
@@ -32,7 +32,7 @@ riveter|s=riveters
 routed|d=routed
 soothing|i=soothing
 sorbet|s=sorbets
-stable|s=stables|3=stables|p=stabled|d=stabled|i=stabling
+stable|s=stables|3=stables|p=stabled|d=stabled|i=stabling|n=stabling
 staid|r=staider
 tax-haven|s=tax-havens
 trafficker|s=traffickers

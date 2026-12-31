@@ -8,12 +8,12 @@ backslap|s=backslaps|3=backslappes|p=backslapped|d=backslapped|i=backslapping
 blackleg|s=blacklegs|3=blacklegs|p=blacklegged|d=blacklegged|i=blacklegging
 boardwalk|s=boardwalks
 bumiputra|s=bumiputras
-canon|s=canons
+canon|s=canons|j=canonical,canonic
 castellation|s=castellations
 circularity|s=circularities
 context|s=contexts
 deceived|p=deceived|d=deceived
-divine|s=divines|3=divines|p=divined|d=divined|i=divining|r=diviner
+divine|s=divines|3=divines|p=divined|d=divined|i=divining|r=diviner|n=divination,diviner
 eachother|s=eachothers
 ejectment|s=ejectments
 elude|3=eludes|p=eluded|d=eluded|i=eluding
@@ -27,7 +27,7 @@ greengrocer|s=greengrocers
 half-life|s=half-lives
 longitude|s=longitudes
 lurker|s=lurkers
-maid|s=maids
+maid|s=maids|j=maiden
 maigret|s=maigrets
 mediated|p=mediated
 molin|s=molins

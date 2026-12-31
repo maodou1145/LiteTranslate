@@ -5,12 +5,12 @@ bray|s=brays|3=brays|p=brayed|d=brayed|i=braying
 bridesmaid|s=bridesmaids
 canker|s=cankers|3=cankers|p=cankered|d=cankered|i=cankering
 clairvoyant|s=clairvoyants
-cohabit|3=cohabits|p=cohabited|d=cohabited|i=cohabiting
+cohabit|3=cohabits|p=cohabited|d=cohabited|i=cohabiting|n=cohabitation
 concert-master|s=concert-masters
 confetti|s=confetti
-dehumanize|3=dehumanizes|p=dehumanized|d=dehumanized|i=dehumanizing
-dim|3=dims|p=dimmed|d=dimmed|i=dimming|r=dimmer|t=dimmest
-download|s=downloads|3=downloads|p=downloaded|d=downloaded|i=downloading
+dehumanize|3=dehumanizes|p=dehumanized|d=dehumanized|i=dehumanizing|n=dehumanization
+dim|3=dims|p=dimmed|d=dimmed|i=dimming|r=dimmer|t=dimmest|n=dimness,dimmer
+download|s=downloads|3=downloads|p=downloaded|d=downloaded|i=downloading|n=downloading
 embracing|s=embracings|i=embracing
 evening|s=evenings
 ferrying|i=ferrying

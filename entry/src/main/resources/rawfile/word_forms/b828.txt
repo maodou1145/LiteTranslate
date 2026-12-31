@@ -9,7 +9,7 @@ evaluation|s=evaluations
 exhibitor|s=exhibitors
 fallacy|s=fallacies
 flat-top|s=flat-tops
-fleur|s=fleurs
+fleur|s=fleurs|j=fleury
 gaian|s=gaians
 handspring|s=handsprings
 hydrolysate|s=hydrolysates
@@ -26,7 +26,7 @@ piqued|d=piqued
 pre-pack|s=pre-packs|d=pre-packed
 protege|s=proteges
 quine|s=quines
-re-elect|p=re-elected|d=re-elected|i=re-electing
+re-elect|p=re-elected|d=re-elected|i=re-electing|n=reelection
 regicide|s=regicides
 renumber|p=renumbered|d=renumbered|i=renumbering
 rung|s=rungs
@@ -35,5 +35,5 @@ slave-owner|s=slave-owners
 synth|s=synths
 systematic|s=systematics
 throwing|i=throwing
-twinkle|s=twinkles|3=twinkles|p=twinkled|d=twinkled|i=twinkling
+twinkle|s=twinkles|3=twinkles|p=twinkled|d=twinkled|i=twinkling|n=twinkling
 unhook|3=unhooks|p=unhooked|d=unhooked|i=unhooking

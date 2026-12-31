@@ -9,13 +9,13 @@ commissioned|p=commissioned|d=commissioned
 creepy-crawly|s=creepy-crawlies
 damsel|s=damsels
 duopoly|s=duopolies
-electrolyte|s=electrolytes
+electrolyte|s=electrolytes|j=electrolytic
 energise|s=energises|3=energises|p=energised|d=energised|i=energising
 fishing-boat|s=fishing-boats
 fuse-box|s=fuse-boxes
 gad|3=gads|p=gadded|d=gadded|i=gadding
 higher-priced|r=higher-priced
-homicide|s=homicides
+homicide|s=homicides|j=homicidal
 hypercorrection|s=hypercorrections
 interbreeding|i=interbreeding
 kerb-crawler|s=kerb-crawlers

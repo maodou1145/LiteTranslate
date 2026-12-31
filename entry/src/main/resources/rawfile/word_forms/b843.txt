@@ -2,7 +2,7 @@ alloy|s=alloys|3=alloys|p=alloyed|d=alloyed|i=alloying
 arundell|s=arundells
 carryings-on|s=carryings-on
 cocksucker|s=cocksuckers
-command|s=commands|3=commands|p=commanded|d=commanded|i=commanding
+command|s=commands|3=commands|p=commanded|d=commanded|i=commanding|n=commander,commandment
 commissary|s=commissaries
 conjoined|p=conjoined
 coon|s=coons
@@ -12,8 +12,8 @@ dependency|s=dependencies
 deputy|s=deputies
 doily|s=doilies|3=doilies
 doll|s=dolls|p=dolled|d=dolled|i=dolling
-dominate|3=dominates|p=dominated|d=dominated|i=dominating
-dredge|s=dredges|3=dredges|p=dredged|d=dredged|i=dredging
+dominate|3=dominates|p=dominated|d=dominated|i=dominating|n=domination,dominator
+dredge|s=dredges|3=dredges|p=dredged|d=dredged|i=dredging|n=dredging,dredger
 dunghill|s=dunghills
 granulite|s=granulites
 gully|s=gullies|p=gullied|i=gullying
@@ -29,7 +29,7 @@ orientalise|i=orientalising
 penetration|s=penetrations
 perky|r=perkier
 pwr|s=pwrs
-reference|s=references|3=references|p=referenced|d=referenced|i=referencing
+reference|s=references|3=references|p=referenced|d=referenced|i=referencing|j=referential
 riffing|i=riffing
 sickly|d=sicklied|r=sicklier|t=sickliest
 soloist|s=soloists

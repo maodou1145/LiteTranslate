@@ -1,11 +1,11 @@
 ascribe|s=ascribes|3=ascribes|p=ascribed|d=ascribed|i=ascribing
-attune|3=attunes|p=attuned|d=attuned|i=attuning
+attune|3=attunes|p=attuned|d=attuned|i=attuning|n=attunement
 balustraded|p=balustraded
 bedight|3=bedights|p=bedighted|d=bedighted|i=bedighting
 besmirch|s=besmirches|3=besmirches|p=besmirched|d=besmirched|i=besmirching
 bloodstone|s=bloodstones
 bounder|s=bounders
-broaden|3=broadens|p=broadened|d=broadened|i=broadening
+broaden|3=broadens|p=broadened|d=broadened|i=broadening|n=broadening
 catholicize|3=catholicizes|p=catholicized|d=catholicized|i=catholicizing
 coachwork|s=coachworks
 cumbrian|s=cumbrians
@@ -21,7 +21,7 @@ issued|p=issued|d=issued
 javelin|s=javelins
 ligation|s=ligations
 micronutrient|s=micronutrients
-munch|3=munches|p=munched|d=munched|i=munching
+munch|3=munches|p=munched|d=munched|i=munching|n=muncher
 offended|p=offended|d=offended
 outface|3=outfaces|p=outfaced|d=outfaced|i=outfacing
 oxhide|s=oxhides
@@ -33,7 +33,7 @@ scolding|s=scoldings|i=scolding
 seaman|s=seamen
 simplification|s=simplifications
 slag-heap|s=slag-heaps
-slug|s=slugs|3=slugs|p=slugged|d=slugged|i=slugging
+slug|s=slugs|3=slugs|p=slugged|d=slugged|i=slugging|n=slugger,slugging
 snorer|s=snorers
 solid|s=solids
 steerable|s=steerables

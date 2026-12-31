@@ -6,9 +6,9 @@ caballero|s=caballeros
 caravanner|s=caravanners
 compare|3=compares|p=compared|d=compared|i=comparing
 concede|3=concedes|p=conceded|d=conceded|i=conceding
-craw|s=craws
+craw|s=craws|j=crawly
 disorientated|p=disorientated|d=disorientated
-dwindle|s=dwindles|3=dwindles|p=dwindled|d=dwindled|i=dwindling
+dwindle|s=dwindles|3=dwindles|p=dwindled|d=dwindled|i=dwindling|n=dwindling
 elderflower|s=elderflowers|3=elderflowers
 enchase|p=enchased|d=enchased
 escheat|s=escheats|p=escheated|d=escheated
@@ -18,7 +18,7 @@ gloating|s=gloatings|i=gloating
 handling|s=handlings|i=handling
 haveli|s=havelis
 helichrysum|s=helichrysums
-librate|s=librates|3=librates|p=librated|d=librated|i=librating
+librate|s=librates|3=librates|p=librated|d=librated|i=librating|n=libration
 lunette|s=lunettes
 merry-go-round|s=merry-go-rounds
 porsch|s=porsches
@@ -29,5 +29,5 @@ shelter|s=shelters|3=shelters|p=sheltered|d=sheltered|i=sheltering
 sputter|3=sputters|p=sputtered|d=sputtered|i=sputtering
 theory|s=theories
 tissue|s=tissues|3=tissues|p=tissued|d=tissued|i=tissuing
-typewrite|3=typewrites|p=typewrote|d=typewritten|i=typewriting
+typewrite|3=typewrites|p=typewrote|d=typewritten|i=typewriting|n=typewriter,typewriting
 walkout|s=walkouts

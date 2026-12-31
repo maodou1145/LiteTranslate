@@ -1,7 +1,7 @@
 anabaptist|s=anabaptists
 annulled|d=annulled
 auctioneering|i=auctioneering
-buzz|s=buzzes|3=buzzes|p=buzzed|d=buzzed|i=buzzing
+buzz|s=buzzes|3=buzzes|p=buzzed|d=buzzed|i=buzzing|n=buzzer,buzzy
 cape|s=capes|i=caping
 capsize|3=capsizes|p=capsized|d=capsized|i=capsizing
 carbocation|s=carbocations
@@ -19,12 +19,12 @@ ex-convict|s=ex-convicts
 fishing-net|s=fishing-nets
 foraging|i=foraging
 futurologist|s=futurologists
-gam|s=gams|p=gammed|i=gamming
+gam|s=gams|p=gammed|i=gamming|n=gaming,gamer
 generator|s=generators
 gite|s=gites
 hipbone|s=hipbones
 investment|s=investments
-membrane|s=membranes
+membrane|s=membranes|j=membranous
 messroom|s=messrooms
 monopolised|d=monopolised
 near-synonym|s=near-synonyms
@@ -34,7 +34,7 @@ out-of-door|s=out-of-doors|3=out-of-doors
 peatland|s=peatlands
 peronista|s=peronistas
 played|s=playeds|p=played|d=played
-procedure|s=procedures
+procedure|s=procedures|j=procedural
 sash-window|s=sash-windows
 scowled|p=scowled|d=scowled
 sense-perception|s=sense-perceptions
@@ -49,4 +49,4 @@ texturised|p=texturised
 whittled|p=whittled
 wide|r=wider|t=widest
 wille|s=willes
-youth|s=youths
+youth|s=youths|j=youthful

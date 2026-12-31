@@ -1,4 +1,4 @@
-allege|3=alleges|p=alleged|d=alleged|i=alleging
+allege|3=alleges|p=alleged|d=alleged|i=alleging|n=allegation
 antisepticize|3=antisepticizes|p=antisepticized|d=antisepticized|i=antisepticizing
 argive|s=argives
 assessment|s=assessments
@@ -6,7 +6,7 @@ backstair|s=backstairs
 berlusconi|s=berlusconi
 bezy|r=bezier
 biosensor|s=biosensors
-blaze|s=blazes|3=blazes|p=blazed|d=blazed|i=blazing
+blaze|s=blazes|3=blazes|p=blazed|d=blazed|i=blazing|n=blazer
 bursting|i=bursting
 chancellory|s=chancellories
 changer|s=changers
@@ -28,7 +28,7 @@ mighty|r=mightier|t=mightiest
 multimete|r=multimeter
 odontocete|s=odontocetes
 overstock|s=overstocks|3=overstocks|p=overstocked|d=overstocked|i=overstocking
-perpetrate|3=perpetrates|p=perpetrated|d=perpetrated|i=perpetrating
+perpetrate|3=perpetrates|p=perpetrated|d=perpetrated|i=perpetrating|n=perpetrator,perpetration
 pilfering|i=pilfering
 pinta|s=pintas
 precoat|p=precoated|d=precoated

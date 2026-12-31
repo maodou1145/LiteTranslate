@@ -4,8 +4,8 @@ antiquarian|s=antiquarians
 billboard|s=billboards
 body-shape|s=body-shapes
 brookman|s=brookmans
-cast|s=casts|3=casts|p=cast|d=cast|i=casting
-champ|s=champs|3=champs|p=champed|d=champed|i=champing
+cast|s=casts|3=casts|p=cast|d=cast|i=casting|n=casting,caster
+champ|s=champs|3=champs|p=champed|d=champed|i=champing|n=champion
 cholecystoscope|s=cholecystoscopes
 chrissake|s=chrissakes
 concerned|p=concerned|d=concerned
@@ -24,7 +24,7 @@ husbandman|s=husbandmen
 intercede|3=intercedes|p=interceded|d=interceded|i=interceding
 lob|s=lobs|3=lobs|p=lobbed|d=lobbed|i=lobbing
 lowland|s=lowlands
-lubricate|s=lubricates|3=lubricates|p=lubricated|d=lubricated|i=lubricating
+lubricate|s=lubricates|3=lubricates|p=lubricated|d=lubricated|i=lubricating|n=lubrication
 minimised|p=minimised|d=minimised
 minipump|s=minipumps
 mishandle|3=mishandles|p=mishandled|d=mishandled|i=mishandling
@@ -32,7 +32,7 @@ mithra|s=mithras
 motorcar|s=motorcars
 nebula|s=nebulae
 neutering|i=neutering
-object|s=objects|3=objects|p=objected|d=objected|i=objecting
+object|s=objects|3=objects|p=objected|d=objected|i=objecting|j=objective|n=objection,objector
 organ-pipe|s=organ-pipes
 popularising|i=popularising
 proliferator|s=proliferators
@@ -41,6 +41,6 @@ rubbing|s=rubbings|i=rubbing
 semi-structured|d=semi-structured
 senor|s=senors
 stiffness|s=stiffnesses
-touch|s=touches|3=touches|p=touched|d=touched|i=touching
+touch|s=touches|3=touches|p=touched|d=touched|i=touching|j=touchy
 underwritten|d=underwritten
 unifying|i=unifying

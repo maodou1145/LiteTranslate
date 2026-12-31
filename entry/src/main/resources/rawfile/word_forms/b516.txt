@@ -1,5 +1,5 @@
 all-nighter|s=all-nighters
-amazon|s=amazons
+amazon|s=amazons|j=amazonian
 arterial|s=arterials
 audience|s=audiences
 bacterium|s=bacteria
@@ -7,7 +7,7 @@ barbadian|s=barbadians
 blotted|p=blotted
 bute|s=butes
 chack|i=chacking
-corrode|3=corrodes|p=corroded|d=corroded|i=corroding
+corrode|3=corrodes|p=corroded|d=corroded|i=corroding|n=corrosion
 countryman|s=countrymen
 devourer|s=devourers
 digitiser|s=digitisers
@@ -17,14 +17,14 @@ elfin|s=elfins
 erythrocyte|s=erythrocytes
 euphemize|3=euphemizes|p=euphemized|d=euphemized|i=euphemizing
 federated|p=federated|d=federated
-flatten|3=flattens|p=flattened|d=flattened|i=flattening
-fray|s=frays|3=frays|p=frayed|d=frayed|i=fraying
-geek|s=geeks
+flatten|3=flattens|p=flattened|d=flattened|i=flattening|n=flattening
+fray|s=frays|3=frays|p=frayed|d=frayed|i=fraying|n=fraying
+geek|s=geeks|j=geeky
 guarded|d=guarded
 imbrue|3=imbrues|p=imbrued|d=imbrued|i=imbruing
 invigorated|p=invigorated
 joist-hanger|s=joist-hangers
-lawyer|s=lawyers
+lawyer|s=lawyers|j=lawyerly
 liquor|s=liquors
 magnetic|s=magnetics
 metalware|s=metalwares
@@ -33,7 +33,7 @@ muso|s=musos
 optimise|3=optimises|p=optimised|d=optimised|i=optimising
 outvie|3=outvies|p=outvied|d=outvied|i=outvying
 overeat|3=overeats|p=overate|d=overeaten|i=overeating
-panel|s=panels|3=panels|p=panelled|d=panelled|i=panelling
+panel|s=panels|3=panels|p=panelled|d=panelled|i=panelling|n=paneling
 pesci|s=pesci
 prostate|s=prostates
 pt|s=pts

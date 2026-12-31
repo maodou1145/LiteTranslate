@@ -7,10 +7,10 @@ conventionalist|s=conventionalists
 couch|s=couches|3=couches|p=couched|d=couched|i=couching
 counter-blow|s=counter-blows
 crystallization|s=crystallizations
-date|s=dates|3=dates|p=dated|d=dated|i=dating
+date|s=dates|3=dates|p=dated|d=dated|i=dating|j=dateless|n=dating
 de-beak|d=de-beaked|i=de-beaking
 deuced|p=deuced
-door|s=doors
+door|s=doors|j=doorless
 edm|s=edms
 enraged|p=enraged|d=enraged
 exporting|i=exporting
@@ -32,12 +32,12 @@ oddball|s=oddballs
 pathetic|s=pathetics
 perfumer|s=perfumers
 petrochemical|s=petrochemicals|3=petrochemicals
-prostrate|s=prostrates|3=prostrates|p=prostrated|d=prostrated|i=prostrating
+prostrate|s=prostrates|3=prostrates|p=prostrated|d=prostrated|i=prostrating|n=prostration
 protected|p=protected|d=protected
 raji|s=raji
 reconstitution|s=reconstitutions
 rougon|s=rougons
-sense|s=senses|3=senses|p=sensed|d=sensed|i=sensing
+sense|s=senses|3=senses|p=sensed|d=sensed|i=sensing|j=senseless|n=sensation,sensor
 shun|3=shuns|p=shunned|d=shunned|i=shunning
 stabilised|p=stabilised|d=stabilised
 telefoto|s=telefotos

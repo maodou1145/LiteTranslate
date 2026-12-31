@@ -1,9 +1,9 @@
-arraign|3=arraigns|p=arraigned|d=arraigned|i=arraigning
+arraign|3=arraigns|p=arraigned|d=arraigned|i=arraigning|n=arraignment
 bantering|s=banterings|i=bantering
 beer-house|s=beer-houses
 carmaker|s=carmakers
 cerebration|s=cerebrations
-constellate|3=constellates|p=constellated|d=constellated|i=constellating
+constellate|3=constellates|p=constellated|d=constellated|i=constellating|n=constellation
 cunning|t=cunningest
 doble|3=dobles|i=dobleing
 emulating|i=emulating
@@ -17,7 +17,7 @@ haemoglobinopathy|s=haemoglobinopathies
 hari|s=hari
 hypocrisy|s=hypocrisies
 lifeline|s=lifelines
-loan|s=loans|3=loans|p=loaned|d=loaned|i=loaning
+loan|s=loans|3=loans|p=loaned|d=loaned|i=loaning|n=loaner
 lobber|s=lobbers
 magnetite|s=magnetites
 materialised|p=materialised

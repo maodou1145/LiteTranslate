@@ -4,7 +4,7 @@ caliper|s=calipers|3=calipers|p=calipered|d=calipered|i=calipering
 clasper|s=claspers
 dilution|s=dilutions
 do-nothing|s=do-nothings
-dwarf|s=dwarfs|3=dwarfs|p=dwarfed|d=dwarfed|i=dwarfing
+dwarf|s=dwarfs|3=dwarfs|p=dwarfed|d=dwarfed|i=dwarfing|j=dwarfish
 excursion|s=excursions
 foxhunt|s=foxhunts|3=foxhunts|p=foxhunted|d=foxhunted|i=foxhunting
 gi|s=gis
@@ -27,12 +27,12 @@ ordinary|s=ordinaries
 peacenik|s=peaceniks
 pen-pal|s=pen-pals
 picture-house|s=picture-houses
-quest|s=quests|3=quests|p=quested|d=quested|i=questing
-reassign|3=reassigns|p=reassigned|d=reassigned|i=reassigning
+quest|s=quests|3=quests|p=quested|d=quested|i=questing|n=question,questor
+reassign|3=reassigns|p=reassigned|d=reassigned|i=reassigning|n=reassignment
 resupply|p=resupplied|d=resupplied|i=resupplying
 rollerskater|s=rollerskaters
-root|s=roots|3=roots|p=rooted|d=rooted|i=rooting
-speech|s=speeches
+root|s=roots|3=roots|p=rooted|d=rooted|i=rooting|j=rootless,rooty|n=rooting,rooter
+speech|s=speeches|j=speechless
 strainer|s=strainers
 thwarting|i=thwarting
 triple-tongue|3=triple-tongues|p=triple-tongued|d=triple-tongued|i=triple-tonguing

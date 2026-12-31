@@ -1,5 +1,5 @@
 agonizing|i=agonizing
-arrange|3=arranges|p=arranged|d=arranged|i=arranging
+arrange|3=arranges|p=arranged|d=arranged|i=arranging|n=arrangement,arranger
 bout|s=bouts
 chunky|s=chunkies|r=chunkier|t=chunkiest
 cleared|p=cleared|d=cleared
@@ -8,7 +8,7 @@ cufflink|s=cufflinks
 dandle|s=dandles|3=dandles|p=dandled|d=dandled|i=dandling
 daphne|s=daphnes
 dematerialize|3=dematerializes|p=dematerialized|d=dematerialized|i=dematerializing
-discern|3=discerns|p=discerned|d=discerned|i=discerning
+discern|3=discerns|p=discerned|d=discerned|i=discerning|n=discernment
 foil|s=foils|3=foils|p=foiled|d=foiled|i=foiling
 hutch|s=hutches|3=hutches|p=hutched
 journee|s=journees
@@ -20,11 +20,11 @@ persona|s=personas
 postmortem|s=postmortems
 problematic|s=problematics
 racehorse|s=racehorses
-recombine|s=recombines|3=recombines|p=recombined|d=recombined|i=recombining
+recombine|s=recombines|3=recombines|p=recombined|d=recombined|i=recombining|n=recombination
 rhodopsin|s=rhodopsins
 sage|s=sages|r=sager|t=sagest
 scrapper|s=scrappers
-sketch|s=sketches|3=sketches|p=sketched|d=sketched|i=sketching
+sketch|s=sketches|3=sketches|p=sketched|d=sketched|i=sketching|j=sketchy
 sprightly|r=sprightlier
 squash-court|s=squash-courts
 swing-door|s=swing-doors
@@ -34,4 +34,4 @@ truth-predicate|s=truth-predicates
 ultra|s=ultras
 underrated|d=underrated
 vice-gerent|s=vice-gerents
-zone|s=zones|3=zones|p=zoned|d=zoned|i=zoning
+zone|s=zones|3=zones|p=zoned|d=zoned|i=zoning|j=zonal|n=zoning

@@ -3,10 +3,10 @@ badmouth|3=badmouths|p=badmouthed|d=badmouthed|i=badmouthing
 bedded|d=bedded
 blithering|s=blitherings
 blouson|s=blousons
-bowl|s=bowls|3=bowls|p=bowled|d=bowled|i=bowling
+bowl|s=bowls|3=bowls|p=bowled|d=bowled|i=bowling|n=bowler,bowling
 cauldron|s=cauldrons
 coddling|i=coddling
-convect|3=convects|p=convected|d=convected|i=convecting
+convect|3=convects|p=convected|d=convected|i=convecting|n=convection,convector
 countermeasure|s=countermeasures
 cross-hatching|s=cross-hatchings
 deckle|p=deckled
@@ -14,11 +14,11 @@ discharged|d=discharged
 duracell|s=duracells
 educationist|s=educationists
 endowed|p=endowed|d=endowed
-enforce|3=enforces|p=enforced|d=enforced|i=enforcing
-enucleate|3=enucleates|p=enucleated|d=enucleated|i=enucleating
+enforce|3=enforces|p=enforced|d=enforced|i=enforcing|n=enforcement,enforcer
+enucleate|3=enucleates|p=enucleated|d=enucleated|i=enucleating|n=enucleation
 flea|s=fleas|i=fleaing
 grandbaby|s=grandbabies
-hair|s=hairs
+hair|s=hairs|j=hairy,hairless
 ing|s=ings|i=ing|t=ingest
 lawmaker|s=lawmakers
 lebrun|3=lebruns
@@ -29,10 +29,10 @@ overheard|s=overheards|p=overheard|d=overheard
 panty|s=panties
 parc|s=parcs
 politicized|p=politicized
-pomp|s=pomps
+pomp|s=pomps|j=pompous
 runabout|s=runabouts|3=runabouts
 rutted|p=rutted
-sap|s=saps|3=saps|p=sapped|d=sapped|i=sapping
+sap|s=saps|3=saps|p=sapped|d=sapped|i=sapping|j=sappy|n=sapper
 self-antigen|s=self-antigens
 shalloon|s=shalloons
 socioeconomic|s=socioeconomics
@@ -42,4 +42,4 @@ substituent|s=substituents
 teacher|s=teachers
 tea-cosy|s=tea-cosies
 violated|p=violated
-wit|s=wits
+wit|s=wits|j=witty,witless

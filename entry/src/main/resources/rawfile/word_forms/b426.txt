@@ -1,10 +1,10 @@
-bait|s=baits|3=baits|p=baited|d=baited|i=baiting
+bait|s=baits|3=baits|p=baited|d=baited|i=baiting|n=baiting,baiter
 billhook|s=billhooks
 binder|s=binders
 bindweed|s=bindweeds
 cardmember|s=cardmembers
 chloramine|s=chloramines|3=chloramines
-composition|s=compositions
+composition|s=compositions|j=compositional
 creamery|s=creameries
 earthstation|s=earthstations
 hidden|d=hidden
@@ -16,8 +16,8 @@ jare|p=jared
 krishna|s=krishnas
 line-drawing|s=line-drawings
 lipper|s=lippers
-lust|s=lusts|3=lusts|p=lusted|d=lusted|i=lusting
-magnetize|3=magnetizes|p=magnetized|d=magnetized|i=magnetizing
+lust|s=lusts|3=lusts|p=lusted|d=lusted|i=lusting|j=lusty,lustful|n=luster
+magnetize|3=magnetizes|p=magnetized|d=magnetized|i=magnetizing|n=magnetization
 monoprint|s=monoprints|i=monoprinting
 moulded|p=moulded|d=moulded
 mouth-organ|s=mouth-organs
@@ -30,7 +30,7 @@ predicative|s=predicatives
 pygmy|s=pygmies
 robin|s=robins
 run-on|s=run-ons
-sample|s=samples|3=samples|p=sampled|d=sampled|i=sampling
+sample|s=samples|3=samples|p=sampled|d=sampled|i=sampling|n=sampling,sampler
 sentimentalized|d=sentimentalized
 silliness|s=sillinesses
 strake|s=strakes|3=strakes|d=straked

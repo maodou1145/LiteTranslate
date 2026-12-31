@@ -1,13 +1,13 @@
 acquiring|i=acquiring
-bar|s=bars|3=bars|p=barred|d=barred|i=barring
+bar|s=bars|3=bars|p=barred|d=barred|i=barring|j=barry|n=barring,barth
 bluebird|s=bluebirds
 cloy|s=cloys|3=cloys|p=cloyed|d=cloyed|i=cloying
 cumbered|p=cumbered
 disinfest|3=disinfests|p=disinfested|d=disinfested|i=disinfesting
 enjambment|s=enjambments
 frieze|s=friezes
-gang|s=gangs|3=gangs|p=ganged|d=ganged|i=ganging
-grow|3=grows|p=grew|d=grown|i=growing
+gang|s=gangs|3=gangs|p=ganged|d=ganged|i=ganging|j=gangly
+grow|3=grows|p=grew|d=grown|i=growing|n=growth,growing
 high-spirit|s=high-spirits
 inversion|s=inversions
 iris|s=irises
@@ -15,7 +15,7 @@ loader|s=loaders
 methylate|3=methylates|p=methylated|d=methylated
 rubber-stamp|s=rubber-stamps|p=rubber-stamped
 sausage|s=sausages
-smelt|s=smelts|3=smelts|p=smelted|d=smelted|i=smelting
+smelt|s=smelts|3=smelts|p=smelted|d=smelted|i=smelting|n=smelter
 solver|s=solvers
 struction|s=structions
 succuss|3=succusses|p=succussed|d=succussed|i=succussing

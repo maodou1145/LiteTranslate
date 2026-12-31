@@ -1,12 +1,12 @@
 abortion|s=abortions
-academe|s=academes
+academe|s=academes|j=academic
 ascending|i=ascending
 ashanti|s=ashanti
 awac|s=awacs
 breadhead|s=breadheads
 cardiograph|d=cardiographed
 catamite|s=catamites
-chronology|s=chronologies
+chronology|s=chronologies|j=chronological
 commissioner|s=commissioners
 conservatoire|s=conservatoires
 contented|p=contented|d=contented
@@ -14,7 +14,7 @@ de-sensitise|d=de-sensitised|i=de-sensitising
 enter|3=enters|p=entered|d=entered|i=entering
 entryist|s=entryists
 fluoride|s=fluorides
-gar|s=gars|3=gars
+gar|s=gars|3=gars|j=garish
 geometer|s=geometers
 immunostain|s=immunostains|p=immunostained|d=immunostained|i=immunostaining
 interrelation|s=interrelations
@@ -33,8 +33,8 @@ surrogate|s=surrogates
 theosophist|s=theosophists
 tracksuit|s=tracksuits
 tripper|s=trippers
-unfit|3=unfits|p=unfitted|d=unfitted|i=unfitting
+unfit|3=unfits|p=unfitted|d=unfitted|i=unfitting|n=unfitness
 vicuna|s=vicunas
 wadding|s=waddings
 wo|s=wos
-wrangle|s=wrangles|3=wrangles|p=wrangled|d=wrangled|i=wrangling
+wrangle|s=wrangles|3=wrangles|p=wrangled|d=wrangled|i=wrangling|n=wrangler

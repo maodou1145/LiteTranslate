@@ -1,7 +1,7 @@
 absentee|s=absentees
 advantaged|p=advantaged|d=advantaged
 allay|3=allays|p=allayed|d=allayed|i=allaying
-atomist|s=atomists
+atomist|s=atomists|j=atomistic
 backboned|p=backboned
 batterer|s=batterers
 beefburger|s=beefburgers
@@ -14,7 +14,7 @@ consulter|s=consulters
 cotter|s=cotters
 deflated|p=deflated
 drdo|s=drdos
-entrepreneur|s=entrepreneurs
+entrepreneur|s=entrepreneurs|j=entrepreneurial
 eth|3=eth
 eyot|s=eyots
 fumarole|s=fumaroles
@@ -35,9 +35,9 @@ presupposing|i=presupposing
 ratline|s=ratlines
 reload|s=reloads|3=reloads|p=reloaded|d=reloaded|i=reloading
 reoccur|s=reoccurs|p=reoccurred|i=reoccurring
-slate|s=slates|3=slates|p=slated|d=slated|i=slating
+slate|s=slates|3=slates|p=slated|d=slated|i=slating|n=slater
 sonority|s=sonorities
 townsman|s=townsmen
 transmutationist|s=transmutationists
-ulcerate|3=ulcerates|p=ulcerated|d=ulcerated|i=ulcerating
-undervalue|s=undervalues|3=undervalues|p=undervalued|d=undervalued|i=undervaluing
+ulcerate|3=ulcerates|p=ulcerated|d=ulcerated|i=ulcerating|n=ulceration
+undervalue|s=undervalues|3=undervalues|p=undervalued|d=undervalued|i=undervaluing|n=undervaluation

@@ -23,7 +23,7 @@ iodide|s=iodides
 jati|s=jati
 knoll|s=knolls|d=knolled
 lane|s=lanes
-libel|s=libels|3=libels|p=libelled|d=libelled|i=libelling
+libel|s=libels|3=libels|p=libelled|d=libelled|i=libelling|j=libelous
 loss-leader|s=loss-leaders
 montana|s=montanas
 moorhen|s=moorhens
@@ -34,7 +34,7 @@ pimpernel|s=pimpernels
 pire|s=pires|3=pires
 preying|i=preying
 prolongation|s=prolongations
-proselytize|3=proselytizes|p=proselytized|d=proselytized|i=proselytizing
+proselytize|3=proselytizes|p=proselytized|d=proselytized|i=proselytizing|n=proselytizer
 resolve|3=resolves|p=resolved|d=resolved|i=resolving
 sacristy|s=sacristies
 skateboard|s=skateboards|3=skateboards|i=skateboarding

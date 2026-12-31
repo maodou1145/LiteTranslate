@@ -2,10 +2,10 @@ accomplishment|s=accomplishments
 advt|s=advts
 app|s=apps|3=apps
 breakdown|s=breakdowns
-cheque|s=cheques
+cheque|s=cheques|n=chequer
 classifier|s=classifiers
 codifier|s=codifiers
-cognize|3=cognizes|p=cognized|d=cognized|i=cognizing
+cognize|3=cognizes|p=cognized|d=cognized|i=cognizing|n=cognizance
 cura|s=curas
 despoiler|s=despoilers
 haematologist|s=haematologists
@@ -17,7 +17,7 @@ loki|s=loki
 manikin|s=manikins
 millennia|s=millennia
 oak-apple|s=oak-apples
-parliament|s=parliaments
+parliament|s=parliaments|j=parliamentary
 prohibitionist|s=prohibitionists
 provenance|s=provenances|d=provenanced|i=provenancing
 radian|s=radians
@@ -29,6 +29,6 @@ trypanosome|s=trypanosomes|3=trypanosomes
 tukul|s=tukuls|3=tukuls
 unwind|3=unwinds|p=unwound|d=unwound|i=unwinding
 unwinding|i=unwinding
-weaken|3=weakens|p=weakened|d=weakened|i=weakening
+weaken|3=weakens|p=weakened|d=weakened|i=weakening|n=weakening
 weakening|i=weakening
 weariness|s=wearinesses

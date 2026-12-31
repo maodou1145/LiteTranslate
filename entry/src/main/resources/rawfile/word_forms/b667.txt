@@ -1,4 +1,4 @@
-alleviate|3=alleviates|p=alleviated|d=alleviated|i=alleviating
+alleviate|3=alleviates|p=alleviated|d=alleviated|i=alleviating|n=alleviation
 atn|s=atns
 brent|s=brents
 campesino|s=campesinos
@@ -8,7 +8,7 @@ clerical|s=clericals
 concretise|p=concretised
 emcee|s=emcees|3=emcees|p=emceed|d=emceed|i=emceeing
 hardcase|s=hardcases
-hat|s=hats|3=hats|p=hatted|d=hatted|i=hatting
+hat|s=hats|3=hats|p=hatted|d=hatted|i=hatting|j=hatless|n=hater,hatter
 icu|s=icus
 intellectualise|d=intellectualised|i=intellectualising
 intens|r=intenser|t=intensest
@@ -29,7 +29,7 @@ riesling|s=rieslings
 salespeople|s=salespeople
 satirist|s=satirists
 scarecrow|s=scarecrows
-scorn|s=scorns|3=scorns|p=scorned|d=scorned|i=scorning
+scorn|s=scorns|3=scorns|p=scorned|d=scorned|i=scorning|j=scornful
 selected|p=selected|d=selected
 smokescreen|s=smokescreens
 streamlet|s=streamlets

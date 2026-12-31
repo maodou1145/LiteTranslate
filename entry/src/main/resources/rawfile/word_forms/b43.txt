@@ -8,10 +8,10 @@ behave|3=behaves|p=behaved|d=behaved|i=behaving
 caparisoned|p=caparisoned
 claimant|s=claimants
 codex|s=codices
-deflate|3=deflates|p=deflated|d=deflated|i=deflating
-depict|3=depicts|p=depicted|d=depicted|i=depicting
+deflate|3=deflates|p=deflated|d=deflated|i=deflating|n=deflation,deflator
+depict|3=depicts|p=depicted|d=depicted|i=depicting|n=depiction
 discontent|s=discontents|3=discontents|p=discontented|d=discontented|i=discontenting
-doss|3=dosses|p=dossed|d=dossed|i=dossing
+doss|3=dosses|p=dossed|d=dossed|i=dossing|j=dossy|n=dosser
 drawback|s=drawbacks
 escutcheon|s=escutcheons
 falke|3=falkes
@@ -38,4 +38,4 @@ tank-top|s=tank-tops
 tenure|s=tenures|p=tenured
 virtuoso|s=virtuosi
 well-establish|p=well-established|d=well-established
-wiggle|s=wiggles|3=wiggles|p=wiggled|d=wiggled|i=wiggling
+wiggle|s=wiggles|3=wiggles|p=wiggled|d=wiggled|i=wiggling|n=wiggler

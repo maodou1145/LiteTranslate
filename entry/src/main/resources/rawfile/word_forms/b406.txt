@@ -10,7 +10,7 @@ conceptualizer|s=conceptualizers
 conker|s=conkers|i=conkering
 convair|s=convairs
 crested|p=crested
-delphy|s=delphys
+delphy|s=delphys|j=delphic
 diverger|s=divergers
 divorce|s=divorces|3=divorces|p=divorced|d=divorced|i=divorcing
 duellist|s=duellists
@@ -29,15 +29,15 @@ presidium|s=presidiums
 protestation|s=protestations
 puppet-master|s=puppet-masters
 raptor|s=raptors
-read|3=reads|p=read|d=read|i=reading
+read|3=reads|p=read|d=read|i=reading|j=ready|n=ready,reader
 recognized|p=recognized|d=recognized
 re-emphasise|3=re-emphasises|p=re-emphasised|d=re-emphasised|i=re-emphasising
-render|3=renders|p=rendered|d=rendered|i=rendering
+render|3=renders|p=rendered|d=rendered|i=rendering|n=rendering
 roamer|s=roamers
 runny|r=runnier
 rupture-disc|s=rupture-discs
 servery|s=serveries
-sightsee|3=sightsees|p=sightsaw|d=sightseen|i=sightseeing
+sightsee|3=sightsees|p=sightsaw|d=sightseen|i=sightseeing|n=sightseer
 sovietize|3=sovietizes|p=sovietized|d=sovietized|i=sovietizing
 syring|i=syringing
 textbook|s=textbooks

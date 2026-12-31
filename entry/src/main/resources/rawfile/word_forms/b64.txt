@@ -4,10 +4,10 @@ buffer|s=buffers|3=buffers|p=buffered|d=buffered|i=buffering
 cephalochordate|s=cephalochordates
 cineaste|s=cineastes
 comcast|p=comcast
-cross|s=crosses|3=crosses|p=crossed|d=crossed|i=crossing
+cross|s=crosses|3=crosses|p=crossed|d=crossed|i=crossing|n=crossing
 cross-refer|3=cross-refers
 depressing|i=depressing
-detoxify|3=detoxifies|p=detoxified|d=detoxified|i=detoxifying
+detoxify|3=detoxifies|p=detoxified|d=detoxified|i=detoxifying|n=detoxification
 devenish|s=devenishes
 duckbill|s=duckbills
 enforcement|s=enforcements
@@ -16,7 +16,7 @@ fairy-story|s=fairy-stories
 flounced|p=flounced
 gabion|s=gabions
 golfing|i=golfing
-hatch|s=hatches|3=hatches|p=hatched|d=hatched|i=hatching
+hatch|s=hatches|3=hatches|p=hatched|d=hatched|i=hatching|n=hatching
 hog|s=hogs|3=hogs|p=hogged|d=hogged|i=hogging
 jeopardised|p=jeopardised
 lytle|s=lytles
@@ -30,7 +30,7 @@ seaway|s=seaways
 starting|s=startings|i=starting
 street-sign|s=street-signs
 thought-content|s=thought-contents
-transcend|3=transcends|p=transcended|d=transcended|i=transcending
+transcend|3=transcends|p=transcended|d=transcended|i=transcending|n=transcendence
 transitional|s=transitionals
 vertigo|s=vertigos
 volan|s=volans

@@ -11,14 +11,14 @@ deer-park|s=deer-parks
 dialogue|s=dialogues
 evi|s=evi
 excluder|s=excluders
-exercise|s=exercises|3=exercises|p=exercised|d=exercised|i=exercising
+exercise|s=exercises|3=exercises|p=exercised|d=exercised|i=exercising|n=exerciser
 exhaust-pipe|s=exhaust-pipes
 firebomb|s=firebombs|3=firebombs|p=firebombed|d=firebombed|i=firebombing
 five-year-old|s=five-year-olds
 ground-effect|s=ground-effects
 guest|s=guests|i=guesting
 hippy|s=hippies
-hybridize|3=hybridizes|p=hybridized|d=hybridized|i=hybridizing
+hybridize|3=hybridizes|p=hybridized|d=hybridized|i=hybridizing|n=hybridization
 irruption|s=irruptions
 lambing|s=lambings|i=lambing
 lamp|s=lamps
@@ -28,7 +28,7 @@ nuage|s=nuages
 og|s=ogs
 overcome|3=overcomes|p=overcame|d=overcome|i=overcoming
 precondition|s=preconditions|3=preconditions|p=preconditioned|d=preconditioned|i=preconditioning
-prevent|3=prevents|p=prevented|d=prevented|i=preventing
+prevent|3=prevents|p=prevented|d=prevented|i=preventing|n=prevention,preventer
 rech|p=reched
 reformatting|i=reformatting
 rizla|s=rizlas

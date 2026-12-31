@@ -20,7 +20,7 @@ hour-glass|s=hour-glasses
 inhabitant|s=inhabitants
 jiggle|3=jiggles|p=jiggled|d=jiggled|i=jiggling
 maritime|s=maritimes
-night|s=nights
+night|s=nights|j=nightly
 non-user|s=non-users
 overdraw|3=overdraws|p=overdrew|d=overdrawn|i=overdrawing
 palmist|s=palmists
@@ -29,7 +29,7 @@ pipped|p=pipped
 platen|3=platens
 pooh|s=poohs|d=poohed
 printmaking|i=printmaking
-rag|s=rags|3=rags|p=ragged|d=ragged|i=ragging
+rag|s=rags|3=rags|p=ragged|d=ragged|i=ragging|j=raggy
 raiding|i=raiding
 renovator|s=renovators
 replant|3=replants|p=replanted|d=replanted|i=replanting
@@ -46,5 +46,5 @@ subtitle|s=subtitles|3=subtitles|p=subtitled|d=subtitled|i=subtitling
 tei|s=tei
 transfect|p=transfected|d=transfected|i=transfecting
 volunteering|i=volunteering
-whack|s=whacks|3=whacks|p=whacked|d=whacked|i=whacking
+whack|s=whacks|3=whacks|p=whacked|d=whacked|i=whacking|j=whacky
 wynd|s=wynds

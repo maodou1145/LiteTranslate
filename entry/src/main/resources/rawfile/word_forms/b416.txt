@@ -14,7 +14,7 @@ cpm|s=cpms
 discounted|p=discounted|d=discounted
 dragger|s=draggers
 electorate|s=electorates
-equalize|3=equalizes|p=equalized|d=equalized|i=equalizing
+equalize|3=equalizes|p=equalized|d=equalized|i=equalizing|n=equalizer,equalization
 giantess|s=giantesses
 janssen|s=janssens
 lau|s=laus
@@ -23,7 +23,7 @@ neuralgia|s=neuralgias
 new|r=newer|t=newest
 noose|s=nooses|3=nooses|p=noosed|d=noosed|i=noosing
 nylon|s=nylons
-obfuscate|3=obfuscates|p=obfuscated|d=obfuscated|i=obfuscating
+obfuscate|3=obfuscates|p=obfuscated|d=obfuscated|i=obfuscating|n=obfuscation
 organizing|i=organizing
 overpaid|d=overpaid
 overstep|3=oversteps|p=overstepped|d=overstepped|i=overstepping
@@ -40,7 +40,7 @@ shoulder|s=shoulders|3=shoulders|p=shouldered|d=shouldered|i=shouldering
 step-over|s=step-overs
 strongyloid|s=strongyloids
 teleshop|i=teleshopping
-toot|s=toots|3=toots|p=tooted|d=tooted|i=tooting
+toot|s=toots|3=toots|p=tooted|d=tooted|i=tooting|n=tooting
 trombone|s=trombones
 underclass|s=underclasses
 unifier|s=unifiers

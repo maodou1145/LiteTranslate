@@ -1,8 +1,8 @@
 abominated|p=abominated
 ague|s=agues
 bookmark|s=bookmarks
-brown|s=browns|3=browns|p=browned|d=browned|i=browning|r=browner
-bump|s=bumps|3=bumps|p=bumped|d=bumped|i=bumping
+brown|s=browns|3=browns|p=browned|d=browned|i=browning|r=browner|j=browny,brownish|n=browning,brownness
+bump|s=bumps|3=bumps|p=bumped|d=bumped|i=bumping|j=bumpy|n=bumper
 chisel|s=chisels|3=chisels|p=chiselled|d=chiselled|i=chiselling
 cisc|s=ciscs
 claymore|s=claymores
@@ -24,11 +24,11 @@ hypertensive|s=hypertensives
 inductance|s=inductances
 inductivist|s=inductivists
 layman|s=laymen
-micropore|s=micropores
+micropore|s=micropores|j=microporous
 officer|s=officers|3=officers|p=officered|d=officered|i=officering
 offsite|s=offsites
 overdrive|3=overdrives|p=overdrove|d=overdriven|i=overdriving
-pede|3=pedes
+pede|3=pedes|j=pedal
 phrasing|s=phrasings|i=phrasing
 pili|s=pili
 pot-plant|s=pot-plants
@@ -36,8 +36,8 @@ pre-christian|s=pre-christians
 quantifier|s=quantifiers
 quoit|s=quoits|3=quoits
 sincerity|s=sincerities
-sugar|s=sugars|3=sugars|p=sugared|d=sugared|i=sugaring
+sugar|s=sugars|3=sugars|p=sugared|d=sugared|i=sugaring|j=sugary,sugarless
 thracian|s=thracians
 transference|s=transferences
-transliterate|3=transliterates|p=transliterated|d=transliterated|i=transliterating
+transliterate|3=transliterates|p=transliterated|d=transliterated|i=transliterating|n=transliteration
 trussed|p=trussed|d=trussed

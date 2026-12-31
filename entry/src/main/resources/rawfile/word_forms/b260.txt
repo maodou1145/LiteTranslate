@@ -12,7 +12,7 @@ fragmentize|3=fragmentizes|p=fragmentized|d=fragmentized|i=fragmentizing
 grillade|s=grillades
 h.p.|s=h.p.s
 hedge-cutter|s=hedge-cutters
-honk|s=honks|3=honks|p=honked|d=honked|i=honking
+honk|s=honks|3=honks|p=honked|d=honked|i=honking|n=honky,honker
 honoured|p=honoured|d=honoured
 kitchenette|s=kitchenettes
 korean|s=koreans
@@ -25,7 +25,7 @@ overboil|d=overboiled|i=overboiling
 palimpsest|s=palimpsests
 pedestrianised|d=pedestrianised
 performative|s=performatives
-pestilence|s=pestilences
+pestilence|s=pestilences|j=pestilential
 puffball|s=puffballs
 robotic|s=robotics
 sandbag|s=sandbags|3=sandbags|p=sandbagged|d=sandbagged|i=sandbagging
@@ -35,5 +35,5 @@ subtotal|s=subtotals
 superkey|s=superkeys
 surcharge|s=surcharges|3=surcharges|p=surcharged|d=surcharged|i=surcharging
 test-kit|s=test-kits
-wend|3=wends|p=wended|d=wended|i=wending
+wend|3=wends|p=wended|d=wended|i=wending|n=wendy
 yugo|s=yugos

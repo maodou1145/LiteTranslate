@@ -17,10 +17,10 @@ epistle|s=epistles
 falconi|s=falconi
 fashion|s=fashions|3=fashions|p=fashioned|d=fashioned|i=fashioning
 grumble|s=grumbles|3=grumbles|p=grumbled|d=grumbled|i=grumbling
-hurdle|s=hurdles|3=hurdles|p=hurdled|d=hurdled|i=hurdling
+hurdle|s=hurdles|3=hurdles|p=hurdled|d=hurdled|i=hurdling|n=hurdler
 inputting|i=inputting
-institution|s=institutions
-institutionalise|3=institutionalises|d=institutionalised|i=institutionalising
+institution|s=institutions|j=institutional
+institutionalise|3=institutionalises|d=institutionalised|i=institutionalising|n=institutionalisation
 jona|s=jonas
 locksmith|s=locksmiths
 maim|s=maims|3=maims|p=maimed|d=maimed|i=maiming
@@ -37,6 +37,6 @@ secretary|s=secretaries
 sexploit|s=sexploits
 sunnite|s=sunnites
 sunscreen|s=sunscreens|i=sunscreening
-synergist|s=synergists
+synergist|s=synergists|j=synergistic
 trigger|s=triggers|3=triggers|p=triggered|d=triggered|i=triggering
-weaponize|3=weaponizes|p=weaponized|d=weaponized|i=weaponizing
+weaponize|3=weaponizes|p=weaponized|d=weaponized|i=weaponizing|n=weaponization

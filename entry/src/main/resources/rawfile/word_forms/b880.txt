@@ -5,12 +5,12 @@ badland|s=badlands
 bevelling|i=bevelling
 buttoning|s=buttonings|i=buttoning
 cochon|s=cochons
-copt|s=copts
+copt|s=copts|j=coptic
 cystoscopy|s=cystoscopies|d=cystoscopied
 dare|3=dares|p=dared|d=dared|i=daring
 decantation|s=decantations
-dial|s=dials|3=dials|p=dialled|d=dialled|i=dialing
-discipline|s=disciplines|3=disciplines|p=disciplined|d=disciplined|i=disciplining
+dial|s=dials|3=dials|p=dialled|d=dialled|i=dialing|n=dialing
+discipline|s=disciplines|3=disciplines|p=disciplined|d=disciplined|i=disciplining|j=disciplinary
 doughty|t=doughtiest
 duall|d=dualled|i=dualling
 dwelling|s=dwellings|i=dwelling
@@ -19,10 +19,10 @@ enema|s=enemas
 engulfed|p=engulfed|d=engulfed
 entwined|p=entwined|d=entwined
 exigency|s=exigencies
-express|3=expresses|p=expressed|d=expressed|i=expressing
+express|3=expresses|p=expressed|d=expressed|i=expressing|j=expressive|n=expression
 fa-la|s=fa-las
 falter|3=falters|p=faltered|d=faltered|i=faltering
-fete|s=fetes|3=fetes|p=feted|d=feted|i=feting
+fete|s=fetes|3=fetes|p=feted|d=feted|i=feting|j=fetal
 flowchart|s=flowcharts|3=flowcharts|i=flowcharting
 handcrafted|p=handcrafted
 hider|s=hiders
@@ -37,7 +37,7 @@ oscar|s=oscars
 polished|p=polished|d=polished
 recalled|p=recalled|d=recalled
 re-channel|3=re-channels|d=re-channelled
-reunify|3=reunifies|p=reunified|d=reunified|i=reunifying
+reunify|3=reunifies|p=reunified|d=reunified|i=reunifying|n=reunification
 rule-breaker|s=rule-breakers
 salvia|s=salvias
 sawbill|s=sawbills

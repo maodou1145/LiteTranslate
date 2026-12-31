@@ -1,4 +1,4 @@
-bind|3=binds|p=bound|d=bound|i=binding
+bind|3=binds|p=bound|d=bound|i=binding|n=binding,binder
 broom|s=brooms
 cable|s=cables|3=cables|p=cabled|d=cabled|i=cabling
 chapbook|s=chapbooks
@@ -10,10 +10,10 @@ eia|s=eias
 failed|p=failed|d=failed
 fart|s=farts|3=farts|p=farted|d=farted|i=farting
 fayed|s=fayeds|p=fayed
-filth|s=filths
+filth|s=filths|j=filthy
 gyppo|s=gyppos
 hod|s=hods|3=hods
-humanist|s=humanists
+humanist|s=humanists|j=humanistic
 incoterm|s=incoterms
 indignity|s=indignities
 kernel|s=kernels|3=kernels
@@ -32,4 +32,4 @@ tasking|i=tasking
 teletex|s=teletexes
 vertebra|s=vertebrae
 whity|s=whities
-year|s=years
+year|s=years|j=yearly

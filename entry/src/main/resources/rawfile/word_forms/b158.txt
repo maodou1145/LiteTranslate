@@ -5,7 +5,7 @@ apostrophize|3=apostrophizes|p=apostrophized|d=apostrophized|i=apostrophizing
 backtracking|i=backtracking
 call-slip|s=call-slips
 carolan|s=carolans
-cathode|s=cathodes
+cathode|s=cathodes|j=cathodic
 chargecap|3=chargecaps|d=chargecapped
 cohesion|s=cohesions
 co-vary|3=co-varies
@@ -13,14 +13,14 @@ crooned|p=crooned
 decrease|s=decreases|3=decreases|p=decreased|d=decreased|i=decreasing
 discard|s=discards|3=discards|p=discarded|d=discarded|i=discarding
 divisor|s=divisors
-dowse|3=dowses|p=dowsed|d=dowsed|i=dowsing
+dowse|3=dowses|p=dowsed|d=dowsed|i=dowsing|n=dowser
 dubo|s=dubos
 evan|s=evans
 forming|s=formings|i=forming
 glissade|s=glissades|3=glissades|p=glissaded|d=glissaded|i=glissading
 huddled|p=huddled
 internalise|3=internalises|p=internalised|d=internalised|i=internalising
-list|s=lists|3=lists|p=listed|d=listed|i=listing
+list|s=lists|3=lists|p=listed|d=listed|i=listing|j=listless|n=listing,lister
 mangled|p=mangled
 marshland|s=marshlands
 mirrored|p=mirrored|d=mirrored
@@ -39,8 +39,8 @@ restoration|s=restorations
 smutch|3=smutches|p=smutched|d=smutched|i=smutching
 sourpuss|s=sourpusses
 spratling|s=spratlings
-standardise|3=standardises|p=standardised|d=standardised|i=standardising
+standardise|3=standardises|p=standardised|d=standardised|i=standardising|n=standardisation
 tailpiece|s=tailpieces
 tragi-comedy|s=tragi-comedies
-valuate|3=valuates|p=valuated|d=valuated|i=valuating
+valuate|3=valuates|p=valuated|d=valuated|i=valuating|n=valuation
 viva|s=vivas

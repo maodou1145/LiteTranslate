@@ -8,12 +8,12 @@ breached|d=breached
 carthusian|s=carthusians
 cleaved|p=cleaved
 colclough|s=colcloughs
-corroborate|s=corroborates|3=corroborates|p=corroborated|d=corroborated|i=corroborating
+corroborate|s=corroborates|3=corroborates|p=corroborated|d=corroborated|i=corroborating|n=corroboration
 dye-house|s=dye-houses
 favoured|p=favoured|d=favoured
-fertilize|3=fertilizes|p=fertilized|d=fertilized|i=fertilizing
+fertilize|3=fertilizes|p=fertilized|d=fertilized|i=fertilizing|n=fertilizer,fertilization
 garrotte|3=garrottes|p=garrotted|d=garrotted|i=garrotting
-ghostwrite|3=ghostwrites|p=ghostwrote|d=ghostwritten|i=ghostwriting
+ghostwrite|3=ghostwrites|p=ghostwrote|d=ghostwritten|i=ghostwriting|n=ghostwriter
 learnt|p=learnt
 lopper|s=loppers
 mimed|p=mimed|d=mimed
@@ -29,8 +29,8 @@ repackaging|s=repackagings|i=repackaging
 reseal|3=reseals|p=resealed|d=resealed|i=resealing
 retort|s=retorts|3=retorts|p=retorted|d=retorted|i=retorting
 rugger-bugger|s=rugger-buggers
-secret|s=secrets
-sequestrate|3=sequestrates|p=sequestrated|d=sequestrated|i=sequestrating
+secret|s=secrets|j=secretive
+sequestrate|3=sequestrates|p=sequestrated|d=sequestrated|i=sequestrating|n=sequestration
 snuffling|s=snufflings
 team-manager|s=team-managers
 top-up|s=top-ups

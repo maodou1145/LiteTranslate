@@ -1,11 +1,11 @@
-affiliate|s=affiliates|3=affiliates|p=affiliated|d=affiliated|i=affiliating
+affiliate|s=affiliates|3=affiliates|p=affiliated|d=affiliated|i=affiliating|n=affiliation
 bland|i=blanding|r=blander|t=blandest
 bungler|s=bunglers
-cheer|s=cheers|3=cheers|p=cheered|d=cheered|i=cheering
+cheer|s=cheers|3=cheers|p=cheered|d=cheered|i=cheering|j=cheerful,cheery|n=cheering
 cowhide|s=cowhides|3=cowhides|p=cowhided|d=cowhided|i=cowhiding
 dark-green|s=dark-greens
 egalitarian|s=egalitarians
-empty|s=empties|3=empties|p=emptied|d=emptied|i=emptying|r=emptier|t=emptiest
+empty|s=empties|3=empties|p=emptied|d=emptied|i=emptying|r=emptier|t=emptiest|n=emptiness,emptying
 fingerplate|s=fingerplates
 firelighter|s=firelighters
 hussite|s=hussites
@@ -26,7 +26,7 @@ psychotropic|s=psychotropics
 rabbit-warren|s=rabbit-warrens
 ramet|s=ramets
 romper|s=rompers
-squander|3=squanders|p=squandered|d=squandered|i=squandering
+squander|3=squanders|p=squandered|d=squandered|i=squandering|n=squandering
 stout|s=stouts|r=stouter|t=stoutest
 talky|s=talkies|3=talkies
 troubled|p=troubled|d=troubled
