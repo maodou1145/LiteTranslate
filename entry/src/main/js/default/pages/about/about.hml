@@ -1,13 +1,13 @@
-<stack style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;">
+<stack style="width: 100%; height: 100%; background-color: transparent;">
     <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
-    <div class="container loading-container" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;" if="{{ !isShow }}">
+    <div class="container loading-container" style="width: 100%; height: 100%;" if="{{ !isShow }}">
         <image class="wait" src="/common/wait.png"></image>
         <text class="wait-text">加载中，请稍候</text>
     </div>
-    <list class="list" ref="list" if="{{ isShow }}" on:swipe="handleSwipe" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
+    <list class="list" ref="list" if="{{ isShow }}" on:swipe="handleSwipe" style="width: 100%; height: 100%;">
+        <list-item style="width: 100%; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
 
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
+        <list-item style="width: 100%; height: 96px; justify-content: center; background-color: transparent;">
             <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
                 <text class="text-38px title-text ab-hdr-title">关于</text>
                 <div on:click="handleBack" class="roundBtn" style="left: {{uiSizes.uiWidth - 72}}px;">
@@ -16,7 +16,7 @@
             </stack>
         </list-item>
 
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: 208px; justify-content: center; background-color: transparent;">
+        <list-item style="width: 100%; height: 208px; justify-content: center; background-color: transparent;">
             <div class="ab-hero">
                 <image src="/common/icon.png" class="ab-icon"></image>
                 <text class="ab-name">腕上词典</text>
@@ -24,42 +24,42 @@
             </div>
         </list-item>
 
-        <list-item class="ab-row-wrap" style="width: {{uiSizes.screenWidth}}px; height: 110px;">
+        <list-item class="ab-row-wrap" style="width: 100%; height: 110px;">
             <div class="interactiveCard-base ab-row" style="width: {{uiSizes.uiWidth}}px;">
                 <text class="text-30px ab-row-label">版本号</text>
                 <text class="ab-val">v{{ versionName }}</text>
             </div>
         </list-item>
 
-        <list-item class="ab-big-wrap" style="width: {{uiSizes.screenWidth}}px; height: 134px;">
+        <list-item class="ab-big-wrap" style="width: 100%; height: 134px;">
             <div class="ab-card-big" style="width: {{uiSizes.uiWidth}}px; height: 124px;">
                 <text class="ab-card-title">参与开发的人员</text>
                 <text class="ab-card-body" style="height: 34px;">@铁头耄耋：开发</text>
             </div>
         </list-item>
 
-        <list-item class="ab-big-wrap" style="width: {{uiSizes.screenWidth}}px; height: 338px;">
+        <list-item class="ab-big-wrap" style="width: 100%; height: 338px;">
             <div class="ab-card-big" style="width: {{uiSizes.uiWidth}}px; height: 328px;">
                 <text class="ab-card-title">特别鸣谢</text>
                 <text class="ab-card-body" style="height: 238px;">devdemo、lookupDictV5：界面与词典引擎参考\n词典数据来源：ECDICT、open-learner-dict、KyleBing english-vocabulary、Tatoeba、Akiyama-sama</text>
             </div>
         </list-item>
 
-        <list-item class="ab-big-wrap" style="width: {{uiSizes.screenWidth}}px; height: 270px;">
+        <list-item class="ab-big-wrap" style="width: 100%; height: 270px;">
             <div class="ab-card-big" style="width: {{uiSizes.uiWidth}}px; height: 260px;">
                 <text class="ab-card-title">更新日志</text>
                 <text class="ab-card-body" style="height: 170px;">v3.0.0 高考版：支持中英互查、中文反查、常用词、扩展词库与词形联想</text>
             </div>
         </list-item>
 
-        <list-item class="ab-row-wrap" style="width: {{uiSizes.screenWidth}}px; height: 110px;" on:click="openSource">
+        <list-item class="ab-row-wrap" style="width: 100%; height: 110px;" on:click="openSource">
             <div class="interactiveCard-base ab-row" style="width: {{uiSizes.uiWidth}}px;">
                 <text class="text-30px ab-row-label">开源代码许可</text>
                 <image class="ab-arrow" src="/common/right.png"></image>
             </div>
         </list-item>
 
-        <list-item class="ab-row-wrap" style="width: {{uiSizes.screenWidth}}px; height: 110px;" on:click="openPrivacy">
+        <list-item class="ab-row-wrap" style="width: 100%; height: 110px;" on:click="openPrivacy">
             <div class="interactiveCard-base ab-row" style="width: {{uiSizes.uiWidth}}px;">
                 <text class="text-30px ab-row-label">隐私政策</text>
                 <image class="ab-arrow" src="/common/right.png"></image>
@@ -70,7 +70,7 @@
         <list-item style="width: 0px; height: 60px; background-color: transparent;"></list-item>
     </list>
 
-    <div class="dialog-root-container" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;" on:click="dialogClick" on:swipe="dialogSwipe" if="{{ showQrDialog }}">
+    <div class="dialog-root-container" style="width: 100%; height: 100%;" on:click="dialogClick" on:swipe="dialogSwipe" if="{{ showQrDialog }}">
         <div class="ab-dlg" if="{{ dialogHasQr }}" on:click="doNotPropagation" on:swipe="dialogSwipe">
             <text class="ab-dlg-title">{{ dialogTitle }}</text>
             <div class="qr-container">

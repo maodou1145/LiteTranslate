@@ -1,9 +1,9 @@
-<stack style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;">
+<stack style="width: 100%; height: 100%; background-color: transparent;">
     <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
-    <list class="list" ref="list" on:swipe="touchmove" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
+    <list class="list" ref="list" on:swipe="touchmove" style="width: 100%; height: 100%;">
+        <list-item style="width: 100%; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
 
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
+        <list-item style="width: 100%; height: 96px; justify-content: center; background-color: transparent;">
             <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
                 <text class="text-38px title-text hs-hdr-title">搜索历史</text>
                 <div on:click="goHome" class="roundBtn" style="left: {{uiSizes.uiWidth - 72}}px;">
@@ -12,7 +12,7 @@
             </stack>
         </list-item>
 
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: 40px; justify-content: center; background-color: transparent;">
+        <list-item style="width: 100%; height: 40px; justify-content: center; background-color: transparent;">
             <text class="text-30px text-gray hs-sub">共{{ totalCount }}条 · 最多{{ historyCount }}条</text>
         </list-item>
 
@@ -23,7 +23,7 @@
             </div>
         </list-item>
 
-        <list-item if="{{ content.length === 0 }}" style="width: {{uiSizes.screenWidth}}px; height: 240px; justify-content: center; background-color: transparent;">
+        <list-item if="{{ content.length === 0 }}" style="width: 100%; height: 240px; justify-content: center; background-color: transparent;">
             <div class="hs-empty">
                 <image src="/common/noresult.png" class="no_result"></image>
                 <text class="hs-empty-txt">暂无搜索记录</text>
@@ -33,7 +33,7 @@
         <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
     </list>
 
-    <div class="dialog-root-container" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;" on:click="dialogClick" on:swipe="dialogSwipe" if="{{ showDialog }}">
+    <div class="dialog-root-container" style="width: 100%; height: 100%;" on:click="dialogClick" on:swipe="dialogSwipe" if="{{ showDialog }}">
         <div class="dialog-container" on:click="doNotPropagation">
             <text class="dialog-title">提示</text>
             <text class="dialog-text">确认从历史记录删除该单词？</text>
@@ -48,7 +48,7 @@
         </div>
     </div>
 
-    <div class="hs-loading" if="{{ showLoading }}" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
+    <div class="hs-loading" if="{{ showLoading }}" style="width: 100%; height: 100%;">
         <image style="width : 108px; height : 100px;margin-bottom: 10px;" src="/common/wait.png"></image>
         <text>正在加载结果</text>
     </div>

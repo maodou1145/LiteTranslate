@@ -39,7 +39,7 @@ function compute(w, h) {
         uiWidth: uiW,
         uiHeight: uiH,
         topMargin: topMargin,
-        topPad: topMargin + 24 + (circular ? 30 : 0),
+        topPad: topMargin + 24,
         leftMargin: Math.round((W - uiW) / 2),
         navTop: navTop,
         listH: navTop
@@ -156,7 +156,6 @@ var devui = {
                         ctx._devShape = 'rect';
                     }
                     ctx.uiSizes = compute(size[0], size[1]);
-                    if (ctx._devShape === 'circle') { ctx.uiSizes.topPad = ctx.uiSizes.topMargin + 24 + 30; }
                     if (cb) { try { cb(ctx.uiSizes); } catch (e) {} }
                 },
                 fail: function () {
@@ -164,7 +163,6 @@ var devui = {
                     /* 拿不到 getInfo：方屏按 408×480，其余（含圆屏）按 466×466 兜底 */
                     var fs = ctx._devShape === 'rect' ? [408, 480] : [466, 466];
                     ctx.uiSizes = compute(fs[0], fs[1]);
-                    if (ctx._devShape !== 'rect') { ctx.uiSizes.topPad = ctx.uiSizes.topMargin + 24 + 30; }
                     if (cb) { try { cb(ctx.uiSizes); } catch (e) {} }
                 }
             });

@@ -1,10 +1,10 @@
-<stack style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; background-color: transparent;">
+<stack style="width: 100%; height: 100%; background-color: transparent;">
     <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
 
-    <list class="list" ref="formsList" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;">
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
+    <list class="list" ref="formsList" style="width: 100%; height: 100%;">
+        <list-item style="width: 100%; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
 
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: 96px; justify-content: center; background-color: transparent;">
+        <list-item style="width: 100%; height: 96px; justify-content: center; background-color: transparent;">
             <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
                 <text class="text-38px title-text">联想</text>
                 <div on:click="goBack" class="roundBtn" style="left: {{uiSizes.uiWidth - 72}}px;">
@@ -13,15 +13,15 @@
             </stack>
         </list-item>
 
-        <list-item style="width: {{uiSizes.screenWidth}}px; height: 60px; justify-content: center; background-color: transparent;">
+        <list-item style="width: 100%; height: 60px; justify-content: center; background-color: transparent;">
             <text class="text-30px forms-sub">{{word}}</text>
         </list-item>
 
-        <list-item if="{{showEmpty}}" style="width: {{uiSizes.screenWidth}}px; height: 220px; justify-content: center; background-color: transparent;">
+        <list-item if="{{showEmpty}}" style="width: 100%; height: 220px; justify-content: center; background-color: transparent;">
             <text class="text-30px forms-empty">暂无词形联想</text>
         </list-item>
 
-        <list-item for="{{forms}}" class="forms-item-wrap" style="width: {{uiSizes.screenWidth}}px;">
+        <list-item for="{{forms}}" class="forms-item-wrap" style="width: 100%;">
             <div class="forms-card" style="width: {{uiSizes.uiWidth}}px;">
                 <text class="text-30px forms-word">{{$item.w}}</text>
                 <text class="forms-label">{{$item.label}}</text>
