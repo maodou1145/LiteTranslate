@@ -39,9 +39,6 @@
           "pages/show_word/show_word",
           "pages/keyboard_circle/keyboard",
           "pages/keyboard_rect/keyboard",
-          "pages/exam_home/exam_home",
-          "pages/exam_list/exam_list",
-          "pages/exam_sentences/exam_sentences",
           "pages/forms/forms"
         ],
         "name": "default"

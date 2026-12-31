@@ -48,7 +48,7 @@
         <list-item class="ab-big-wrap" style="width: {{uiSizes.screenWidth}}px; height: 270px;">
             <div class="ab-card-big" style="width: {{uiSizes.uiWidth}}px; height: 260px;">
                 <text class="ab-card-title">更新日志</text>
-                <text class="ab-card-body" style="height: 170px;">v3.0.0 高考版：新增考纲词库（初高中、四六级、考研、雅思、托福、GRE）、常考例文、中文反查、扩展词库</text>
+                <text class="ab-card-body" style="height: 170px;">v3.0.0 高考版：支持中英互查、中文反查、扩展词库与词形联想</text>
             </div>
         </list-item>
 
