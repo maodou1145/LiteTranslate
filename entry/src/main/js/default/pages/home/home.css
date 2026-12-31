@@ -1,7 +1,6 @@
 /*
- * home.css —— NexusBox 风格主页（2026-12-25 重写）
- * 非 <list>：整组 div 靠 offsetY 平移（手指 1:1 跟手，松手后惯性滑行 + 越界橡皮筋回弹）；
- * 卡片固定 74px 高、间距 8px，灰色背景 + 极简色块图标。
+ * home.css —— 原生 <list> 主页（2026-12-31 重写）
+ * 菜单用系统 <list>/<list-item> 原生滚动 + 表冠焦点，去掉自定义手势引擎与页面过渡动画。
  */
 .container {
     width: 100%;
@@ -9,17 +8,28 @@
     background-color: #000000;
 }
 
-/* 全屏背景图，压在菜单与遮罩之下，圆屏黑底兜底不露边 */
+/* 全屏背景图，压在菜单列表之下，圆屏黑底兜底不露边 */
 .home-bg {
     left: 0;
     top: 0;
 }
 
-/* ★ 必须写死 height：lite 里未设宽高的 div 默认为 0，column 容器整区不渲染（真机整屏看不到菜单）
- *   7 张卡 44 + 7*(74+8) = 618，留余量取 640；滚动靠外层 offsetY 平移，高度不受屏高限制 */
-.menu-col {
-    flex-direction: column;
-    height: 640px;
+.menu-list {
+    background-color: transparent;
+}
+
+.menu-row {
+    width: 100%;
+    background-color: transparent;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-card-item {
+    width: 100%;
+    background-color: transparent;
+    justify-content: center;
+    align-items: center;
 }
 
 .menu-head {
@@ -47,7 +57,6 @@
 
 .menu-card {
     height: 74px;
-    margin-bottom: 8px;
     background-color: #3A3A3A;
     border-radius: 37px;
     flex-direction: row;
@@ -67,11 +76,4 @@
     color: #FFFFFF;
     margin-left: 16px;
     text-align: left;
-}
-
-.open-box {
-    left: 0;
-    top: 0;
-    justify-content: center;
-    align-items: center;
 }

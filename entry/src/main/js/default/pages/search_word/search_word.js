@@ -2,7 +2,7 @@
  * search_word —— 一体候选搜索页（2026-12-26 参照轻鸿浏览器 search 界面重做）
  *
  * 交互链路（按毛豆确认）：
- *   主页点「英文查词 / 中文反查」 -> router.push 直达本候选页（带 entry:'home'、wantType、openIdx）
+ *   主页点「英文查词 / 中文反查」 -> router.push 直达本候选页（带 entry:'home'、wantType）
  *   -> 本页初始显示空候选框提示，不自动弹键盘；
  *   -> 点上方胶囊搜索框（或空框点搜索钮）-> router.replace 跳螃蟹键盘（不压 pages_array）；
  *   -> 键盘 done 回填 kw + wantType -> 本页重建只把内容填进输入框，**不自动查词**，
@@ -21,7 +21,6 @@ import common from '../../common/common.js';
 import { KeepLight } from '../../common/Light.js';
 import dictv5 from '../../common/dictv5.js';
 import crown from '../../common/crown.js';
-import openanim from '../../common/openanim.js';
 import devui from '../../common/devui.js';
 
 var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
@@ -262,17 +261,11 @@ export default {
         cnHasPrev: false,
         cnHasNext: false,
 
-        /* 去程过渡遮罩（openanim.js） */
-        openIdx: -1,
-        openAni: 0,
-        openIconSrc: '',
-        openIconImgStyle: ''
     },
 
     onInit() {
         PAGE_GEN++;
         this._gen = PAGE_GEN;
-        openanim.attachEnter(this);
         loadChineseCount();
         this._isRect = true;
 
@@ -395,14 +388,12 @@ export default {
     },
 
     onShow() {
-        openanim.playEnter(this);
         this.armCrown();
     },
 
     onHide() {
         this.stopSpin();
         crown.off(this, 'candList');
-        openanim.stop(this);
     },
 
     onDestroy() {
@@ -411,11 +402,9 @@ export default {
         this.clearSearchTimers();
         KeepLight(false);
         crown.off(this, 'candList');
-        openanim.stop(this);
         devui.destroy(this);
     },
 
-    openMaskNoop() {},
 
     _alive() {
         return !this._destroyed && this._gen === PAGE_GEN;
@@ -480,7 +469,6 @@ export default {
             allowTypes: isEn ? '1,3' : '0,3',
             wantType: isEn ? 'english' : 'chinese',
             from: isEn ? 'en' : 'cn'
-            /* 不传 openIdx：键盘不播主页级过渡遮罩 */
         };
         KeepLight(false);
         /* 同步方向到全局槽（kbCfg + swState.dir）：键盘页重建 / 详情页返回时方向不丢 */
@@ -910,10 +898,10 @@ export default {
         this.stopSpin();
         var last = '';
         try { last = router.getLastUri() || ''; } catch (e) {}
-        if (last.indexOf('home') !== -1) {
+        if (last.indexOf('pages/index/index') !== -1 || last.indexOf('home') !== -1) {
             router.back();
         } else {
-            router.replace({ uri: 'pages/home/home' });
+            router.replace({ uri: 'pages/index/index' });
         }
     },
 

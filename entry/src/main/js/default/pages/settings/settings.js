@@ -3,7 +3,6 @@ import storage from '@system.storage';
 import file from '@system.file';
 import { KeepLight } from '../../common/Light.js';
 import crown from '../../common/crown.js';
-import openanim from '../../common/openanim.js';
 import devui from '../../common/devui.js';
 
 let toastTimeout = null;
@@ -27,10 +26,6 @@ function toString(value) {
 
 export default {
     data: {
-        openIdx: -1,
-        openAni: 0,
-        openIconSrc: '',
-        openIconImgStyle: '',
 
         isShow: {
             Main: true,
@@ -60,7 +55,6 @@ export default {
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
     },
     onInit() {
-        openanim.attachEnter(this);
         devui.attach(this);
         this.getBoolean("AutoSearch", "1");
         this.getBoolean("ExtDict", "1");
@@ -123,19 +117,15 @@ export default {
             value: type
         });
     },
-    openMaskNoop() {},
     onShow() {
         /* ★ 2026-11-15：原来会判断「是否从 search_keyboard 页回来」再直接进搜索设置。
          *   那个页面已经删除（config 里也没有、无人跳转），分支永远不成立，直接走列表。*/
         this.rotation(_ref.list, true);
-        openanim.playEnter(this);
     },
     onHide() {
-        openanim.stop(this);
         crown.offAll(this, ['list', 'settings', 'chineseCount', 'historyCount']);
     },
     onDestroy() {
-        openanim.stop(this);
         devui.destroy(this);
         crown.offAll(this, ['list', 'settings', 'chineseCount', 'historyCount']);
     },

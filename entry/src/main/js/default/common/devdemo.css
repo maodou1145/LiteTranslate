@@ -75,19 +75,4 @@
     margin-right: 24px;
 }
 
-/* 过渡遮罩背景：应用蓝色背景图（替代原来的纯黑 #000000），与 open-mask 同步淡出 */
-.open-mask-bg {
-    left: 0;
-    top: 0;
-}
 
-/* 过渡遮罩：只负责拦截触摸 + 居中图标，底色透明（背景图由同层 open-mask-bg 提供） */
-.open-mask {
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    background-color: transparent;
-    justify-content: center;
-    align-items: center;
-}

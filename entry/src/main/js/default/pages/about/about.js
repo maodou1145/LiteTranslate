@@ -2,15 +2,10 @@ import router from '../../common/router.js'
 import storage from '@system.storage';
 import app from '@system.app';
 import crown from '../../common/crown.js';
-import openanim from '../../common/openanim.js';
 import devui from '../../common/devui.js';
 
 export default {
     data: {
-        openIdx: -1,
-        openAni: 0,
-        openIconSrc: '',
-        openIconImgStyle: '',
 
         versionName: '',
         isShow: false,
@@ -23,7 +18,6 @@ export default {
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
     },
     onInit() {
-        openanim.attachEnter(this);
         devui.attach(this);
         this.versionName = app.getInfo().versionName;
     },
@@ -31,21 +25,17 @@ export default {
         crown.off(this, 'list');
         router.back();
     },
-    openMaskNoop() {},
     onShow() {
         var self = this;
         setTimeout(function () {
             self.isShow = true;
             self.rotation(true);
         }, 50);
-        openanim.playEnter(this);
     },
     onHide() {
-        openanim.stop(this);
         crown.off(this, 'list');
     },
     onDestroy() {
-        openanim.stop(this);
         devui.destroy(this);
         crown.off(this, 'list');
     },

@@ -1,9 +1,24 @@
-<stack class="container" on:swipe="onswipe">
-    <!-- ★ 2026-11-11：不再读屏算 left/top。方屏 408×480 上 Device.getInfo 返回的
-         screenWidth 是 466（圆屏设计宽），按 466 算出的 176 会偏右 28px。
-         改用 flex 居中，与屏宽无关。 -->
-    <div class="center-box">
-        <image src="/common/app_icon.png" class="icon"></image>
-    </div>
-    <div class="container animation"></div>
+<stack class="container" style="width: {{width}}px; height: {{height}}px;" on:swipe="onswipe">
+    <image class="home-bg" src="/common/background.png" style="width: {{width}}px; height: {{height}}px;"></image>
+
+    <!-- 原生 <list> 菜单：系统滚动 + 表冠焦点，无自定义手势/无过渡动画 -->
+    <list class="menu-list" ref="menuList" style="width: {{width}}px; height: {{height}}px;">
+        <list-item class="menu-row" style="width: {{width}}px; height: {{headTop}}px;"></list-item>
+
+        <list-item class="menu-row" style="width: {{width}}px; height: 44px;">
+            <div class="menu-head" style="width: {{barW}}px;">
+                <text class="menu-title" style="width: 128px;">腕上词典</text>
+                <image class="menu-title-icon" src="/common/icon.png"></image>
+            </div>
+        </list-item>
+
+        <list-item class="menu-card-item" for="{{menus}}" style="width: {{width}}px; height: 82px;">
+            <div class="menu-card" style="width: {{barW}}px;" grab:click="onMenu($idx)">
+                <image class="icon-img" src="{{$item.icon}}"></image>
+                <text class="card-label" style="width: {{labelW}}px;">{{$item.name}}</text>
+            </div>
+        </list-item>
+
+        <list-item class="menu-row" style="width: {{width}}px; height: {{tailH}}px;"></list-item>
+    </list>
 </stack>

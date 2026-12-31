@@ -13,7 +13,6 @@ import router from '../../common/router.js';
 import Device from '@system.device';
 import lookupDict from '../../common/keyboard/lookupDictV5';
 import crown from '../../common/crown';
-import openanim from '../../common/openanim';
 const key_en=[
     ["q","w","e","r","t","y","u","i","o","p"],
     ["a","s","d","f","g","h","j","k","l"],
@@ -89,7 +88,7 @@ export default {
          *   届时这两个字段就是空串 → done() 里 `router.replace({uri:''})` 什么都不发生，
          *   表现为「输入完点确定没反应」。填上默认值即可兜底。*/
         targetPage:'/pages/search_word/search_word',    // 必填：输入完成后跳转的目标页面
-        backPage:'/pages/home/home',      // 可选：输入为空时返回的页面
+        backPage:'/pages/index/index',      // 可选：输入为空时返回的页面
         targetKey:'kw',                // 必填：目标页面接收输入内容的变量名
         prompt:'输入单词', // 可选：输入框为空时显示的提示文字
         maxLen:30,        // 可选：最大输入长度；0 表示不限制
@@ -99,10 +98,6 @@ export default {
         keyType:1,        // 可选：默认键盘类型：0 中文，1 小写，2 大写，3 符号
         allowTypes:'',      // 允许切换的键盘面板（逗号分隔，如 '1,3'；空 = 全部 0,1,2,3）
         wantType:'',        // 锁定查词方向：'english' 或 'chinese'（空 = search_word 按内容判方向）
-        openIdx:-1,
-        openAni:0,
-        openIconSrc: '',
-        openIconImgStyle: '',
 
         //页面数据，勿动
         font:'HarmonyOSHans-Medium',
@@ -187,7 +182,6 @@ export default {
         ALLOW_TYPES = parseAllowTypes(this.allowTypes);
         if (ALLOW_TYPES.indexOf(this.keyType) === -1) { this.keyType = ALLOW_TYPES[0]; }
         this.aniType = this.keyType;
-        openanim.attachEnter(this);
         console.log('[LT] 键盘:初始化 模式=' + this.keyType + ' 换行=' + this.allowNewline +
             ' 目标页=' + this.targetPage + ' 回填字段=' + this.targetKey);
         Device.getInfo({
@@ -213,14 +207,11 @@ export default {
     onShow(){
         /* ★ 2026-12-20：表冠焦点会被 data 写入/重渲染冲掉 ⇒ 统一多段补焦 */
         crown.on(this, 'text');
-        openanim.playEnter(this);
     },
     onHide(){
         crown.off(this, 'text');
-        openanim.stop(this);
     },
     onDestroy(){
-        openanim.stop(this);
         clearInterval(timer_cursor);
         clearInterval(timer_operate);
         clearInterval(timer_ani);
@@ -1174,7 +1165,6 @@ export default {
         this.msg.timer=null
     },
     grabClick(){},
-    openMaskNoop(){}
 };
 // 字符宽度表（真机实测，0x00-0x7F + 0xB7）
 var W=[

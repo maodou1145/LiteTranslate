@@ -3,7 +3,6 @@ import fs from '../../common/fs.js';
 import common from '../../common/common.js';
 import storage from '@system.storage';
 import crown from '../../common/crown.js';
-import openanim from '../../common/openanim.js';
 import devui from '../../common/devui.js';
 
 let working_uri = "internal://app/wordbook";
@@ -188,10 +187,6 @@ var deleteItem = -1;
 
 export default {
     data: {
-        openIdx: -1,
-        openAni: 0,
-        openIconSrc: '',
-        openIconImgStyle: '',
 
         showWord: false,        // false=词性列表，true=某词性下的单词列表
         groups: groups,
@@ -203,22 +198,20 @@ export default {
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
     },
     onInit() {
-        openanim.attachEnter(this);
         devui.attach(this);
         common.clean();
     },
     listRef() {
         return this.showWord ? 'listWord' : 'listPos';
     },
-    openMaskNoop() {},
     goHome() {
         this.rotation('listPos', false);
         var last = '';
         try { last = router.getLastUri() || ''; } catch (e) {}
-        if (last.indexOf('home') !== -1) {
+        if (last.indexOf('pages/index/index') !== -1 || last.indexOf('home') !== -1) {
             router.back();
         } else {
-            router.replace({ uri: 'pages/home/home' });
+            router.replace({ uri: 'pages/index/index' });
         }
     },
     onShow() {
@@ -230,14 +223,11 @@ export default {
                 });
             }
         }
-            openanim.playEnter(this);
     },
     onHide() {
-        openanim.stop(this);
         this.rotation(this.listRef(), false);
     },
     onDestroy() {
-        openanim.stop(this);
         devui.destroy(this);
         wordbook = null;
         all_notes = null;

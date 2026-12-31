@@ -3,7 +3,6 @@ import fs from '../../common/fs';
 import storage from '@system.storage';
 import common from '../../common/common.js';
 import crown from '../../common/crown.js';
-import openanim from '../../common/openanim.js';
 import devui from '../../common/devui.js';
 
 let working_uri = "internal://app/history";
@@ -65,10 +64,6 @@ var deleteItem = -1;
 
 export default {
     data: {
-        openIdx: -1,
-        openAni: 0,
-        openIconSrc: '',
-        openIconImgStyle: '',
 
         content: render_temp,
         showDialog: false,
@@ -79,7 +74,6 @@ export default {
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
     },
     onInit() {
-        openanim.attachEnter(this);
         devui.attach(this);
         common.clean();
         storage.get({
@@ -90,7 +84,6 @@ export default {
             }
         });
     },
-    openMaskNoop() {},
     onShow() {
         this.rotation("list", true);
         if (this.moveY !== -1) {
@@ -100,14 +93,11 @@ export default {
                 });
             }
         }
-            openanim.playEnter(this);
     },
     onHide() {
-        openanim.stop(this);
         this.rotation("list", false);
     },
     onDestroy() {
-        openanim.stop(this);
         devui.destroy(this);
         history = null;
     },
@@ -115,10 +105,10 @@ export default {
         this.rotation("list", false);
         var last = '';
         try { last = router.getLastUri() || ''; } catch (e) {}
-        if (last.indexOf('home') !== -1) {
+        if (last.indexOf('pages/index/index') !== -1 || last.indexOf('home') !== -1) {
             router.back();
         } else {
-            router.replace({ uri: 'pages/home/home' });
+            router.replace({ uri: 'pages/index/index' });
         }
     },
     showdetails(index, event) {

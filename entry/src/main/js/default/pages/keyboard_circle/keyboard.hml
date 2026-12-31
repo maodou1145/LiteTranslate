@@ -79,9 +79,4 @@
     </div>
     <text class="msg" if="{{!!msg.content}}" grab:click="closeMsg">{{ msg.content }}</text>
 
-    <image class="open-mask-bg" show="{{openIdx>=0&&openAni<1}}" src="/common/background.png" style="width: 466px; height: 466px; opacity: {{1-openAni}};"></image>
-    <div show="{{openIdx>=0&&openAni<1}}" class="open-mask" style="opacity: {{1-openAni}};"
-         grab:click="openMaskNoop" grab:touchstart="openMaskNoop" grab:touchmove="openMaskNoop" grab:touchend="openMaskNoop">
-        <image src="{{openIconSrc}}" style="{{openIconImgStyle}}"></image>
-    </div>
 </stack>

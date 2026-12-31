@@ -200,18 +200,5 @@
     font-size: 30px;
 }
 
-.open-mask-bg {
-    left: 0;
-    top: 0;
-}
 
-.open-mask {
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    background-color: transparent;
-    justify-content: center;
-    align-items: center;
-}
 

@@ -1,6 +1,5 @@
 import router from '../../common/router.js';
 import crown from '../../common/crown.js';
-import openanim from '../../common/openanim.js';
 import devui from '../../common/devui.js';
 
 /* 8 类考纲词表配置（词数与 tools/gen_exam_vocab.py 生成的 tools/exam_lists_meta.json 一致） */
@@ -21,20 +20,13 @@ export default {
         exams: EXAMS,
         sentenceCountText: '1664 条',
 
-        /* 去程过渡遮罩（与主页 openIdx=2 衔接） */
-        openIdx: -1,
-        openAni: 0,
-        openIconSrc: '',
-        openIconImgStyle: ''
     },
 
     onInit() {
-        openanim.attachEnter(this);
         devui.attach(this);
     },
 
     onShow() {
-        openanim.playEnter(this);
         this.armCrown();
         var self = this;
         if (this._armTimer) { clearTimeout(this._armTimer); }
@@ -44,13 +36,11 @@ export default {
     onHide() {
         if (this._armTimer) { clearTimeout(this._armTimer); this._armTimer = null; }
         crown.off(this, 'examList');
-        openanim.stop(this);
     },
 
     onDestroy() {
         if (this._armTimer) { clearTimeout(this._armTimer); this._armTimer = null; }
         crown.off(this, 'examList');
-        openanim.stop(this);
         devui.destroy(this);
     },
 
@@ -58,7 +48,6 @@ export default {
         crown.on(this, 'examList');
     },
 
-    openMaskNoop() {},
 
     openSentences() {
         crown.off(this, 'examList');
@@ -86,10 +75,10 @@ export default {
         crown.off(this, 'examList');
         var last = '';
         try { last = router.getLastUri() || ''; } catch (e) {}
-        if (last.indexOf('home') !== -1) {
+        if (last.indexOf('pages/index/index') !== -1 || last.indexOf('home') !== -1) {
             router.back();
         } else {
-            router.replace({ uri: 'pages/home/home' });
+            router.replace({ uri: 'pages/index/index' });
         }
     },
 

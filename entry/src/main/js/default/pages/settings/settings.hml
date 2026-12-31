@@ -130,9 +130,4 @@
         <text>{{ toast.text }}</text>
     </div>
 
-    <image class="open-mask-bg" show="{{openIdx>=0&&openAni<1}}" src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px; opacity: {{1-openAni}};"></image>
-    <div show="{{openIdx>=0&&openAni<1}}" class="open-mask" style="opacity: {{1-openAni}};"
-         on:click="openMaskNoop" on:touchstart="openMaskNoop" on:touchmove="openMaskNoop" on:touchend="openMaskNoop">
-        <image src="{{openIconSrc}}" style="{{openIconImgStyle}}"></image>
-    </div>
 </stack>

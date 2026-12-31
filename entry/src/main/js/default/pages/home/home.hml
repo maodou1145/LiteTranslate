@@ -1,55 +1,24 @@
-<stack class="container" style="width: {{width}}px; height: {{height}}px;" on:touchstart="touchStart" on:touchmove="touchMove" on:touchend="touchEnd" on:swipe="onswipe">
+<stack class="container" style="width: {{width}}px; height: {{height}}px;" on:swipe="onswipe">
     <image class="home-bg" src="/common/background.png" style="width: {{width}}px; height: {{height}}px;"></image>
 
-    <div class="menu-col" style="top: {{menuTop}};left: {{menuLeft}};width: {{barW}};opacity: {{listOpacity}};">
-        <div class="menu-head" style="width: {{barW}}px;">
-            <text class="menu-title" style="width: 128px;">腕上词典</text>
-            <image class="menu-title-icon" src="/common/icon.png"></image>
-        </div>
+    <!-- 原生 <list> 菜单：系统滚动 + 表冠焦点，无自定义手势/无过渡动画 -->
+    <list class="menu-list" ref="menuList" style="width: {{width}}px; height: {{height}}px;">
+        <list-item class="menu-row" style="width: {{width}}px; height: {{headTop}}px;"></list-item>
 
-        <div class="menu-card" style="width: {{barW}};" on:click="tap0">
-            <image class="icon-img" src="/common/menu/search.png"></image>
-            <text class="card-label" style="width: {{labelW}};">英文查词</text>
-        </div>
+        <list-item class="menu-row" style="width: {{width}}px; height: 44px;">
+            <div class="menu-head" style="width: {{barW}}px;">
+                <text class="menu-title" style="width: 128px;">腕上词典</text>
+                <image class="menu-title-icon" src="/common/icon.png"></image>
+            </div>
+        </list-item>
 
-        <div class="menu-card" style="width: {{barW}};" on:click="tap1">
-            <image class="icon-img" src="/common/menu/search.png"></image>
-            <text class="card-label" style="width: {{labelW}};">中文反查</text>
-        </div>
+        <list-item class="menu-card-item" for="{{menus}}" style="width: {{width}}px; height: 82px;">
+            <div class="menu-card" style="width: {{barW}}px;" grab:click="onMenu($idx)">
+                <image class="icon-img" src="{{$item.icon}}"></image>
+                <text class="card-label" style="width: {{labelW}}px;">{{$item.name}}</text>
+            </div>
+        </list-item>
 
-        <div class="menu-card" style="width: {{barW}};" on:click="tap2">
-            <image class="icon-img" src="/common/menu/exam.png"></image>
-            <text class="card-label" style="width: {{labelW}};">考纲词库</text>
-        </div>
-
-        <div class="menu-card" style="width: {{barW}};" on:click="tap3">
-            <image class="icon-img" src="/common/menu/wordbook.png"></image>
-            <text class="card-label" style="width: {{labelW}};">单词笔记</text>
-        </div>
-
-        <div class="menu-card" style="width: {{barW}};" on:click="tap4">
-            <image class="icon-img" src="/common/menu/history.png"></image>
-            <text class="card-label" style="width: {{labelW}};">搜索历史</text>
-        </div>
-
-        <div class="menu-card" style="width: {{barW}};" on:click="tap5">
-            <image class="icon-img" src="/common/menu/settings.png"></image>
-            <text class="card-label" style="width: {{labelW}};">词典设置</text>
-        </div>
-
-        <div class="menu-card" style="width: {{barW}};" on:click="tap6">
-            <image class="icon-img" src="/common/menu/about.png"></image>
-            <text class="card-label" style="width: {{labelW}};">关于词典</text>
-        </div>
-    </div>
-
-    <slider ref="crownSlider" style="width: 20px;height: 20px;top: 0;left: 0;opacity: 0.01;"
-            max="100" min="0" value="{{focusValue}}" on:change="listenCrown"></slider>
-
-    <!-- 过渡方块：底色透明（透出底层蓝色背景图，不再铺纯黑），图标随 openAni 放大 -->
-    <div show="{{openIdx>=0&&openAni>0}}" class="open-box"
-         style="width: {{44+364*openAni}}px; height: {{44+436*openAni}}px; border-radius: {{12-12*openAni}}px; left: {{iconLeft*(1-openAni)}}px; top: {{(111+82*openIdx+offsetY)*(1-openAni)}}px; background-color: rgba(0,0,0,0);"
-         grab:click="noop">
-        <image src="{{openIconSrc}}" style="width: {{44+76*openAni}}px; height: {{44+76*openAni}}px;"></image>
-    </div>
+        <list-item class="menu-row" style="width: {{width}}px; height: {{tailH}}px;"></list-item>
+    </list>
 </stack>
