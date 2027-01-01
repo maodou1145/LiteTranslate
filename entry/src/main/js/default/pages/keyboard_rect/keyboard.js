@@ -2,10 +2,13 @@
  * 项目名称：CrabKeyboard
  * 项目作者：crabKun
  * 文件用途：LiteWearable 中文输入键盘及候选词处理
- * 当前版本：1.0.0
+ * 当前版本：2.0.0
  * 开源协议：MIT License
  * 创建日期：2026.8.29
  */
+
+// 本工程只带 flash 轻量词库（单字+双字，1.14 MB）；全量词库目录已从 rawfile 移除。
+const dictPath='internal://app/rawfile/pinyinDictV5_flash1001';
 
 import Vibrator from '@system.vibrator';
 import File from '@system.file';
@@ -43,7 +46,8 @@ let timer_operate;
 let timer_ani;
 let timer_alert;
 let timer_focus;
-let moveKey=true;//移动对象为键盘还是文本框
+let timer_popup;
+let moveType=-1;//0：文本框，1：键盘，2：滑动输入
 let oriX=0;
 let oriY=0;
 let disArr=[];
@@ -83,10 +87,8 @@ function parseAllowTypes(str) {
 export default {
     data: {
         // 跳转键盘时传入的配置参数
-        /* ★ 已填本工程的默认值（与上游的唯一差异之一，另有 pyShadow 宽度）：
-         *   `Router.replace` 的 **params 注入在部分设备/仿真器上会失效**，
-         *   届时这两个字段就是空串 → done() 里 `router.replace({uri:''})` 什么都不发生，
-         *   表现为「输入完点确定没反应」。填上默认值即可兜底。*/
+        /* ★ 已填本工程的默认值（params 注入在部分设备/仿真器上会失效，届时这些字段就是空串 →
+         *   done() 里回复到空地址，表现为「输入完点确定没反应」；填上默认值兜底）*/
         targetPage:'/pages/search_word/search_word',    // 必填：输入完成后跳转的目标页面
         backPage:'/pages/index/index',      // 可选：输入为空时返回的页面
         targetKey:'kw',                // 必填：目标页面接收输入内容的变量名
@@ -115,6 +117,13 @@ export default {
         linePos:0,//当前行所在位置
         constN:'\n',
         showCursor:false,
+        cursorSteady:false,
+        popup:{
+            text:'',
+            left:0,
+            top:0,
+            lowerLimit:0
+        },
 
         pinyin:'',
         pyList:[],
@@ -210,6 +219,16 @@ export default {
     },
     onHide(){
         crown.off(this, 'text');
+        this.stopOperate();
+        if (this.$refs.text.rotation) {
+            this.$refs.text.rotation({focus:false})
+        };
+        if (this.$refs.shear.rotation) {
+            this.$refs.shear.rotation({focus:false})
+        };
+        if (this.$refs.py.rotation) {
+            this.$refs.py.rotation({focus:false})
+        };
     },
     onDestroy(){
         clearInterval(timer_cursor);
@@ -217,6 +236,7 @@ export default {
         clearInterval(timer_ani);
         clearTimeout(timer_alert);
         clearTimeout(timer_focus);
+        clearTimeout(timer_popup);
         if(prefsDirty)this.savePrefs();
         if (this.shearList.length) {
             File.writeText({
@@ -246,7 +266,7 @@ export default {
         /* ★ 2026-11-15：拼音还没上屏就点搜索 ⇒ 先把首选候选上屏。
          *   不处理的话有两种表现，都很难查：
          *     ① this.text 为空 ⇒ 直接弹「请先输入文本」，用户以为键盘坏了；
-         *     ② 把 "nihao" 这种纯字母交出去 ⇒ 联网翻译判成英文方向（中译英失效）、
+         *     ② 把 "nihao" 这种纯字母交出去 ⇒ 判成英文方向（中译英失效）、
          *        本地查词拿拼音去查英文库（必然无结果）。
          *   和主流输入法一致：有候选就上屏首选，没候选就把原字母上屏（至少看得见）。*/
         if (this.pinyin) {
@@ -308,54 +328,72 @@ export default {
             params:obj
         });
     },
+    showPopup(w,row,line,time=200){
+        clearTimeout(timer_popup);
+        this.popup.left=row*57+29*line+this.keyPos-16;
+        this.popup.top=line*60+145;
+        this.popup.lowerLimit=0;
+        this.popup.text=w;
+        timer_popup=setTimeout(()=>{
+            this.popup.text='';
+        },time)
+    },
     click(e){
         const line=Math.floor((e.globalY-230)/60);
         if (line<0||line>2||e.globalX-this.keyPos-29*line<0)return;
         const row=Math.floor((e.globalX-this.keyPos-29*line)/57);
         if (row<0||row>(this.keyType==3?12:9)-line)return;
+        let word='';
         switch (this.keyType){
             case 3:
-                this.input(key_symbol[line][row]);
+                word=key_symbol[line][row];
                 break
             case 2:
-                this.input(key_en[line][row].toUpperCase());
+                word=key_en[line][row].toUpperCase();
                 break
             case 1:
-                this.input(key_en[line][row])
+                word=key_en[line][row];
                 break
             case 0:
                 if (line==2&&row==7) {
                     if (this.pinyin) {
                         this.clearCandidates()
                     };
-                    this.input('，');
+                    word='，';
+                }else {
+                    word=key_en[line][row];
+                    this.pinyin+=word;
+                    this.showPopup(word,row,line);
+                    this.updateCandidates();
                     return
-                };
-                this.pinyin+=key_en[line][row];
-                this.updateCandidates()
+                }
+        };
+        this.input(word);
+        this.showPopup(word,row,line);
+    },
+    getShiftText(line,row){
+        switch (this.keyType){
+            case 3:
+                return key_syShift[line][row]
                 break
-
-        }
+            case 0:
+                if (this.pinyin) {
+                    this.clearCandidates()
+                };
+                return key_cnShift[line][row]
+                break
+            default:
+                return key_enShift[line][row]
+        };
     },
     press(e){
         const line=Math.floor((e.globalY-230)/60);
         if (line<0||line>2||e.globalX-this.keyPos-29*line<0)return;
         const row=Math.floor((e.globalX-this.keyPos-29*line)/57);
         if (row<0||row>(this.keyType==3?12:9)-line)return;
-        switch (this.keyType){
-            case 3:
-                this.input(key_syShift[line][row]);
-                break
-            case 0:
-                if (this.pinyin) {
-                    this.clearCandidates()
-
-                };
-                this.input(key_cnShift[line][row]);
-                break
-            default:
-                this.input(key_enShift[line][row]);
-        };
+        let word=this.getShiftText(line,row);
+        this.input(word);
+        this.showPopup(word,row,line,300);
         Vibrator.vibrate({mode:'short'});
     },
     //选中候选词：写入文本、消费拼音、刷新MTF偏好与候选
@@ -414,29 +452,33 @@ export default {
     },
     pressDelete(){
         clearInterval(timer_operate);
+        this.cursorSteady=true;
         Vibrator.vibrate({
             mode: 'short',
         });
         this.delete();
-        timer_operate=setInterval(this.delete,80)
+        timer_operate=setInterval(this.delete,40)
     },
     stopOperate(){
+        this.cursorSteady=false;
         clearInterval(timer_operate);
     },
     pressFn(e){
-        clearInterval(timer_operate);
+        this.stopOperate();
         let idx=Math.floor((e.globalX-10)/75);
         switch (idx){
             case 0://向左移动光标
                 this.cursorLeft();
-                timer_operate=setInterval(this.cursorLeft,80);
+                timer_operate=setInterval(this.cursorLeft,40);
+                this.cursorSteady=true;
                 Vibrator.vibrate({
                     mode: 'short',
                 });
                 break
             case 3://向右移动光标
                 this.cursorRight();
-                timer_operate=setInterval(this.cursorRight,80);
+                timer_operate=setInterval(this.cursorRight,40);
+                this.cursorSteady=true;
                 Vibrator.vibrate({
                     mode: 'short',
                 });
@@ -444,7 +486,7 @@ export default {
         }
     },
     clickFn(e){
-        clearInterval(timer_operate);
+        this.stopOperate();
         let idx=Math.floor((e.globalX-10)/75);
         switch (idx){
             case 0://向左移动光标
@@ -457,6 +499,9 @@ export default {
                 this.showPy=false;
                 this.alertIf=true;
                 this.alertShow=true;
+                if (this.$refs.shear.rotation) {
+                    this.$refs.shear.rotation()
+                };
                 break //剪切板弹窗
             case 3://向右移动光标
                 this.cursorRight();
@@ -700,11 +745,17 @@ export default {
         this.showPy=true;
         this.alertShow=true;
         this.alertIf=true;
+        if (this.$refs.py.rotation) {
+            this.$refs.py.rotation()
+        };
     },
     closeAlert(e={type:'click'}){
         if(e.type=='click'||(e.direction=='right'&&e.distance>=200)){
             clearTimeout(timer_alert);
             this.alertShow=false;
+            if (this.$refs.text.rotation) {
+                this.$refs.text.rotation()
+            };
         }
     },
     //表冠引擎
@@ -715,11 +766,11 @@ export default {
         if (this.linePos>0) {
             let gap=this.linePos;
             this.linePos=Math.min(100,this.linePos+(this.focusValue-value)*30*(1-gap/100));
-            timer_focus=setTimeout(()=>{moveKey=false;this.back(0)},50)
+            timer_focus=setTimeout(()=>{moveType=0;this.back(0)},50)
         }else if(this.linePos<lineHeight){
             let gap=lineHeight-this.linePos;
             this.linePos=Math.max(lineHeight-100,this.linePos+(this.focusValue-value)*30*(1-gap/100));
-            timer_focus=setTimeout(()=>{moveKey=false;this.back(lineHeight)},50)
+            timer_focus=setTimeout(()=>{moveType=0;this.back(lineHeight)},50)
         }else {
             this.linePos+=(this.focusValue-value)*30;
         };
@@ -729,7 +780,7 @@ export default {
         }
     },
     //键盘移动逻辑
-    touchStart(target,e){
+    touchStart(kbd,e){
         clearInterval(timer_ani);
         //如果切换动画被中断，立即完成切换
         if(this.aniPos){
@@ -744,27 +795,46 @@ export default {
             this.aniPos=0;
             this.aniOpacity=0;
         };
-        moveKey=target;
+        if (kbd&&e.direction=='up') {
+            moveType=2;
+            const line=Math.floor((e.globalY-230)/60);
+            if (line<0||line>2||e.globalX-this.keyPos-29*line<0)return;
+            const row=Math.floor((e.globalX-this.keyPos-29*line)/57);
+            if (row<0||row>(this.keyType==3?12:9)-line)return;
+            clearTimeout(timer_popup);
+            this.popup.left=row*57+29*line+this.keyPos-16;
+            this.popup.top=line*60+125;
+            this.popup.lowerLimit=line*60+125;
+            this.popup.text=this.getShiftText(line,row);
+        }else {
+            moveType=kbd?1:0;
+            timeArr.unshift(e.timestamp);
+        };
         oriX=e.globalX;
         oriY=e.globalY;
-        timeArr.unshift(e.timestamp);
     },
     touchMove(e){
-        if (moveKey) {
+        if (moveType<0)return;
+        if (moveType==2){
+            this.popup.top+=e.globalY-oriY;
+        }else if (moveType==1) {
             let maxLimit=this.keyType==3?-333:-162;
             let distance=0;
             distance=e.globalX-oriX;
             if (this.keyPos>=0&&distance>0) {
                 let gap=this.keyPos;
-                this.keyPos=Math.min(80,this.keyPos+distance*(1-gap/85))
+                this.keyPos=Math.min(120,this.keyPos+distance*0.6*Math.max(0,1-gap/125))
             }else if (this.keyPos<=maxLimit&&distance<0) {
                 let gap=maxLimit-this.keyPos;
-                this.keyPos=Math.max(maxLimit-80,this.keyPos+distance*(1-gap/85))
+                this.keyPos=Math.max(maxLimit-120,this.keyPos+distance*0.6*Math.max(0,1-gap/125))
             }else {
                 this.keyPos+=distance;
             };
             disArr.unshift(distance);
-        }else {
+            timeArr.unshift(e.timestamp);
+            if(timeArr.length>4)timeArr.length=4;
+            if(disArr.length>3)disArr.length=3;
+        }else if (moveType==0){
             let distance=0;
             distance=e.globalY-oriY;
             if (this.linePos>=0&&distance>0) {
@@ -777,25 +847,29 @@ export default {
                 this.linePos+=distance;
             };
             disArr.unshift(distance);
-        }
-        timeArr.unshift(e.timestamp);
-        if(timeArr.length>4)timeArr.length=4;
-        if(disArr.length>3)disArr.length=3;
+            timeArr.unshift(e.timestamp);
+            if(timeArr.length>4)timeArr.length=4;
+            if(disArr.length>3)disArr.length=3;
+        };
         oriX=e.globalX;
         oriY=e.globalY;
     },
     touchEnd(){
+        if (moveType<0)return;
         let maxLimit=this.keyType==3?-333:-162;
         //结束时的处理
-        if (moveKey){
+        if (moveType==2){
+            this.input(this.popup.text);
+            this.popup.text='';
+        }else if (moveType==1){
             if (this.keyPos>0) {
-                if(this.keyPos>60)this.decKeyboard();
+                if(this.keyPos>80)this.decKeyboard();
                 else this.back(0);
             }else if (this.keyPos<maxLimit){
-                if(this.keyPos<maxLimit-60 )this.incKeyboard();
+                if(this.keyPos<maxLimit-80 )this.incKeyboard();
                 else this.back(maxLimit)
             }else this.inertia()
-        }else {
+        }else if (moveType==0){
             if (this.linePos>0) {
                 this.back(0);
             }else if (this.linePos<lineHeight){
@@ -804,6 +878,7 @@ export default {
         };
         disArr.length=0;
         timeArr.length=0;
+        moveType=-1;
     },
     //惯性动画
     inertia(){
@@ -824,7 +899,7 @@ export default {
             let vel = v * 22; // px/ms → px/帧
             const that=this;
             let oneFrame;
-            if (moveKey) {
+            if (moveType==1) {
                 let maxLimit=this.keyType==3?-333:-162;
                 oneFrame=()=>{
                     if (that.keyPos>=0) {
@@ -855,7 +930,7 @@ export default {
                         }else clearInterval(timer_ani);
                     };
                 };
-            }else{
+            }else if (moveType==0){
                 oneFrame=()=>{
                     if (that.linePos>=0) {
                         let gap=that.linePos;
@@ -903,7 +978,7 @@ export default {
             return step;
         };
         let fn;
-        if (moveKey){
+        if (moveType==1){
             fn=() => {
                 const diff = end - that.keyPos;
                 if (Math.abs(diff) < 0.1) {
@@ -912,7 +987,7 @@ export default {
                 } else {
                     that.keyPos += diff * getStep();
                 }}
-        }else {
+        }else if (moveType==0) {
             fn=() => {
                 const diff = end - that.linePos;
                 if (Math.abs(diff) < 0.1) {
@@ -943,7 +1018,7 @@ export default {
             lineHeight+=Math.ceil(w/numOfLists);
         });
         lineHeight*=-38;
-        moveKey=false;
+        moveType=0;
         this.back(this.lineWArr.length*-38);
     },
     nextAllowedType(cur, step) {
@@ -1045,7 +1120,7 @@ export default {
             return;
         };
         lookupDict.lookupDict(
-            "internal://app/rawfile/pinyinDictV5_20260416",
+            dictPath,
             key,
             (actualKey, actualValue) => {
                 if (thisUpdateCount !== updateCount) return;
@@ -1154,7 +1229,7 @@ export default {
         this.msg.content='';
         this.msg.timer=null
     },
-    grabClick(){},
+    grabClick(){}
 };
 // 字符宽度表（真机实测，0x00-0x7F + 0xB7）
 var W=[
@@ -1180,7 +1255,7 @@ W[0xFF01]=1;W[0xFF08]=1;W[0xFF09]=1;W[0xFF0C]=1;
 W[0xFF1A]=1;W[0xFF1B]=1;W[0xFF1F]=1;W[0xFFE5]=1;
 function getFontWidth(w){
     const cw=W[w.charCodeAt(0)];
-    return cw!==undefined?Math.ceil(cw*30-1e-6)/30:1;//对齐text组件换行算法：比例×30向上取整（-1e-6消除浮点误差）
+    return cw!==undefined?cw:1;
 };
 function getByteLen(code) {
     if (code <= 0x7F) return 1;                 // ASCII
