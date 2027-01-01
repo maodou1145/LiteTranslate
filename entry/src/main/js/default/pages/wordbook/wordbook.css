@@ -15,6 +15,32 @@
     text-align: center;
 }
 
+/* 一级：新建收藏夹按钮卡 */
+.wb-new-item {
+    width: 100%;
+    height: 84px;
+    background-color: transparent;
+    justify-content: center;
+    align-items: center;
+}
+
+.wb-new-card {
+    height: 68px;
+    border-radius: 34px;
+    background-color: #22ffffff;
+    justify-content: center;
+    align-items: center;
+}
+
+.wb-new-txt {
+    width: 260px;
+    height: 38px;
+    line-height: 38px;
+    font-size: 28px;
+    color: #5ea1ff;
+    text-align: center;
+}
+
 .wb-item {
     width: 100%;
     height: 88px;
@@ -42,7 +68,7 @@
 }
 
 .wb-word {
-    width: 150px;
+    width: 170px;
     height: 38px;
     line-height: 38px;
     font-size: 30px;
@@ -102,74 +128,154 @@
     text-align: center;
 }
 
-.dialog-root-container {
+/* ==================== NexusBox 弹窗（alert）与确定框（confirm） ==================== */
+
+.nx-mask {
+    left: 0;
+    top: 0;
     width: 100%;
     height: 100%;
-    background-color: #80000000;
-    justify-content: center;
-    align-items: flex-end;
+    background-color: #26000000;
 }
 
-.dialog-container {
-    width: 100%;
-    height: 250px;
-    border-radius: 50px;
-    background-color: #1c1c1e;
-    justify-content: center;
-    align-items: center;
+.nx-alert {
+    border-radius: 40px;
+    background-color: #212121;
     flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    animation-duration: 280ms;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
 }
 
-.dialog-title {
-    width: 260px;
-    height: 40px;
-    line-height: 40px;
-    color: #ffffff;
-    font-size: 30px;
-    text-align: center;
-    margin-top: 10px;
-}
-
-.dialog-text {
-    width: 300px;
-    height: 64px;
-    line-height: 32px;
-    color: #b3ffffff;
-    font-size: 24px;
-    text-align: center;
-    margin-top: 10px;
-}
-
-.dialog-button-container {
-    width: 296px;
-    height: 64px;
+.nx-alert-bar {
+    width: 100%;
+    height: 60px;
+    margin-top: 20px;
+    margin-bottom: 10px;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    margin-top: 16px;
 }
 
-.wb-dlg-btn {
-    width: 140px;
-    height: 64px;
-    border-radius: 32px;
+.nx-alert-title {
+    height: 100%;
+    line-height: 60px;
+    font-size: 34px;
+    color: #d9d9d9;
+    margin-left: 24px;
+    text-align: left;
+    text-overflow: ellipsis;
+}
+
+.nx-alert-close {
+    width: 60px;
+    height: 60px;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+}
+
+.nx-alert-close-img {
+    width: 44px;
+    height: 44px;
+}
+
+.nx-alert-list {
+    background-color: transparent;
+}
+
+.nx-alert-item {
+    width: 100%;
+    height: 74px;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+}
+
+.nx-alert-row {
+    width: 100%;
+    height: 74px;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+}
+
+.nx-alert-txt {
+    width: 300px;
+    height: 44px;
+    line-height: 44px;
+    font-size: 30px;
+    text-align: center;
+    text-overflow: ellipsis;
+}
+
+.nx-confirm {
+    width: 340px;
+    height: 150px;
+    background-color: #2A2A2A;
+    border-radius: 25px;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    animation-duration: 280ms;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+.nx-confirm-msg {
+    width: 90%;
+    height: 38px;
+    line-height: 38px;
+    color: #d9d9d9;
+    margin-top: 20px;
+    font-size: 28px;
+    text-align: center;
+    text-overflow: ellipsis;
+}
+
+.nx-confirm-row {
+    height: 42px;
+    width: 100%;
+    margin-top: 25px;
+    flex-direction: row;
     justify-content: center;
     align-items: center;
 }
 
-.wb-dlg-cancel {
-    background-color: #22ffffff;
+.nx-confirm-btn {
+    width: 140px;
+    height: 100%;
+    background-color: transparent;
+    color: #d9d9d9;
+    font-size: 28px;
 }
 
-.wb-dlg-ok {
-    background-color: #4a1f1f;
+.nx-confirm-line {
+    width: 1px;
+    height: 30px;
+    background-color: #505050;
 }
 
-.wb-dlg-txt {
-    width: 120px;
-    height: 34px;
-    line-height: 34px;
-    font-size: 26px;
-    color: #ffffff;
-    text-align: center;
+@keyframes nxAlertUp {
+    from { transform: translateY(420px); }
+    to { transform: translateY(0px); }
+}
+
+@keyframes nxAlertDown {
+    from { transform: translateY(-420px); }
+    to { transform: translateY(0px); }
+}
+
+@keyframes confirmUp {
+    from { transform: translateY(330px); }
+    to { transform: translateY(0px); }
+}
+
+@keyframes confirmDown {
+    from { transform: translateY(-330px); }
+    to { transform: translateY(0px); }
 }

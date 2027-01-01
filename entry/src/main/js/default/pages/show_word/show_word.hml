@@ -102,4 +102,33 @@
     <div class="toast-container" show="{{ toast.show }}" style="width: {{ toast.width }} px; left: {{ toast.left }} px;">
         <text>{{ toast.text }}</text>
     </div>
+
+    <!-- NexusBox 弹窗：收藏夹选择 -->
+    <stack class="nx-mask" show="{{ folderPopShow }}" on:click="onFolderPopMask"></stack>
+    <div class="nx-alert" show="{{ folderPopIf }}" style="width: 380px; height: {{ folderPopH }}px; left: {{ folderPopLeft }}px; top: {{ folderPopTop + (folderPopShow ? 0 : 420) }}px; animation-name: {{ folderPopShow ? 'nxAlertUp' : 'nxAlertDown' }};">
+        <stack class="nx-alert-bar">
+            <text class="nx-alert-title">添加到收藏夹</text>
+            <div class="nx-alert-close" on:click="onFolderPopClose">
+                <image class="nx-alert-close-img" src="/common/keyboard/common/close.png"></image>
+            </div>
+        </stack>
+        <list class="nx-alert-list" style="width: 100%; height: {{ folderPopListH }}px;">
+            <list-item class="nx-alert-item" for="{{ folderChoices }}" on:click="onFolderPick($idx)">
+                <div class="nx-alert-row">
+                    <text class="nx-alert-txt" style="color: {{ $item.color }};">{{ $item.label }}</text>
+                </div>
+            </list-item>
+        </list>
+    </div>
+
+    <!-- NexusBox 确定框 -->
+    <stack class="nx-mask" show="{{ confirmShow }}" on:click="confirmCancel"></stack>
+    <div class="nx-confirm" show="{{ confirmIf }}" style="left: {{ confirmLeft }}px; top: {{ confirmTop + (confirmShow ? 0 : 330) }}px; animation-name: {{ confirmShow ? 'confirmUp' : 'confirmDown' }};">
+        <text class="nx-confirm-msg">{{ confirmMsg }}</text>
+        <div class="nx-confirm-row">
+            <input class="nx-confirm-btn" if="{{ confirmCancelLabel }}" value="{{ confirmCancelLabel }}" on:click="confirmCancel"></input>
+            <div class="nx-confirm-line" if="{{ confirmCancelLabel }}"></div>
+            <input class="nx-confirm-btn" style="color: #3895FF;" value="{{ confirmOkLabel }}" on:click="confirmOk"></input>
+        </div>
+    </div>
 </stack>

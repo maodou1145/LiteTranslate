@@ -1,6 +1,7 @@
 <stack style="width: 100%; height: 100%; background-color: transparent;">
     <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
-    <!-- 一级：词性分组列表 -->
+
+    <!-- 一级：收藏夹列表 -->
     <list class="list" ref="listPos" if="{{ !showWord }}" on:swipe="touchmove" style="width: 100%; height: 100%;">
         <list-item style="width: 100%; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
 
@@ -14,13 +15,19 @@
         </list-item>
 
         <list-item style="width: 100%; height: 40px; justify-content: center; background-color: transparent;">
-            <text class="text-30px text-gray wb-sub">共{{ totalCount }}条</text>
+            <text class="text-30px text-gray wb-sub">共{{ folderCount }}个收藏夹</text>
         </list-item>
 
-        <list-item class="wb-item" for="{{ groups }}" on:click="enterPos($idx)">
+        <list-item class="wb-new-item" style="width: 100%;" on:click="onNewFolder">
+            <div class="wb-new-card" style="width: {{uiSizes.uiWidth}}px;">
+                <text class="wb-new-txt">＋ 新建收藏夹</text>
+            </div>
+        </list-item>
+
+        <list-item class="wb-item" for="{{ folderItems }}" on:click="enterFolder($idx)" on:longpress="handleLongPressFolder($idx)">
             <div class="wb-card" style="width: {{uiSizes.uiWidth}}px;">
                 <div class="wb-row">
-                    <text class="wb-word">{{ $item.header }}</text>
+                    <text class="wb-word">{{ $item.name }}</text>
                     <div class="wb-right">
                         <text class="wb-count">{{ $item.count }} 词</text>
                         <image class="wb-arrow" src="/common/chevron_right-30px-translucent.png"></image>
@@ -29,23 +36,23 @@
             </div>
         </list-item>
 
-        <list-item if="{{ totalCount === 0 }}" style="width: 100%; height: 240px; justify-content: center; background-color: transparent;">
+        <list-item if="{{ folderCount === 0 }}" style="width: 100%; height: 220px; justify-content: center; background-color: transparent;">
             <div class="wb-empty">
                 <image src="/common/noresult.png" class="no_result"></image>
-                <text class="wb-empty-txt">还未收藏单词噢</text>
+                <text class="wb-empty-txt">还没有收藏夹，点上方新建</text>
             </div>
         </list-item>
 
         <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
     </list>
 
-    <!-- 二级：当前词性下的单词列表 -->
+    <!-- 二级：收藏夹内单词列表 -->
     <list class="list" ref="listWord" if="{{ showWord }}" on:swipe="touchmove" style="width: 100%; height: 100%;">
         <list-item style="width: 100%; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
 
         <list-item style="width: 100%; height: 96px; justify-content: center; background-color: transparent;">
             <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
-                <text class="text-38px title-text wb-hdr-title">{{ currentPos }}</text>
+                <text class="text-38px title-text wb-hdr-title">{{ currentFolder }}</text>
                 <div on:click="backToPos" class="roundBtn" style="left: {{uiSizes.uiWidth - 72}}px;">
                     <image style="width: 44px; height: 44px;" src="/common/chevron_left-44px.png"></image>
                 </div>
@@ -53,10 +60,10 @@
         </list-item>
 
         <list-item style="width: 100%; height: 40px; justify-content: center; background-color: transparent;">
-            <text class="text-30px text-gray wb-sub">共{{ groupWords.length }}条</text>
+            <text class="text-30px text-gray wb-sub">共{{ wordCount }}条</text>
         </list-item>
 
-        <list-item class="wb-item" for="{{ groupWords }}" on:click="showdetails($idx)" on:longpress="handleDelete($idx)">
+        <list-item class="wb-item" for="{{ wordItems }}" on:click="showdetails($idx)" on:longpress="handleDeleteWord($idx)">
             <div class="wb-card" style="width: {{uiSizes.uiWidth}}px;">
                 <div class="wb-row">
                     <text class="wb-word">{{ $item.words }}</text>
@@ -68,28 +75,41 @@
             </div>
         </list-item>
 
-        <list-item if="{{ groupWords.length === 0 }}" style="width: 100%; height: 200px; justify-content: center; background-color: transparent;">
+        <list-item if="{{ wordCount === 0 }}" style="width: 100%; height: 200px; justify-content: center; background-color: transparent;">
             <div class="wb-empty">
-                <text class="wb-empty-txt">该词性暂无单词</text>
+                <text class="wb-empty-txt">该收藏夹暂无单词</text>
             </div>
         </list-item>
 
         <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
     </list>
 
-    <!-- 删除确认对话框 -->
-    <div class="dialog-root-container" style="width: 100%; height: 100%;" on:click="dialogClick" on:swipe="dialogSwipe" if="{{ showDialog }}">
-        <div class="dialog-container" on:click="doNotPropagation">
-            <text class="dialog-title">提示</text>
-            <text class="dialog-text">确认从单词笔记删除该单词？</text>
-            <div class="dialog-button-container">
-                <div class="wb-dlg-btn wb-dlg-cancel" on:click="exitDialog">
-                    <text class="wb-dlg-txt">取消</text>
-                </div>
-                <div class="wb-dlg-btn wb-dlg-ok" on:click="confirmDelete">
-                    <text class="wb-dlg-txt">确认</text>
-                </div>
+    <!-- NexusBox 弹窗：蒙层 + 动作/选择列表 -->
+    <stack class="nx-mask" show="{{ popShow }}" on:click="onPopMask"></stack>
+    <div class="nx-alert" show="{{ popIf }}" style="width: 380px; height: {{ popH }}px; left: {{ popLeft }}px; top: {{ popTop + (popShow ? 0 : 420) }}px; animation-name: {{ popShow ? 'nxAlertUp' : 'nxAlertDown' }};">
+        <stack class="nx-alert-bar">
+            <text class="nx-alert-title">{{ popTitle }}</text>
+            <div class="nx-alert-close" on:click="onPopClose">
+                <image class="nx-alert-close-img" src="/common/keyboard/common/close.png"></image>
             </div>
+        </stack>
+        <list class="nx-alert-list" style="width: 100%; height: {{ popListH }}px;">
+            <list-item class="nx-alert-item" for="{{ popItems }}" on:click="onPopPick($idx)">
+                <div class="nx-alert-row">
+                    <text class="nx-alert-txt" style="color: {{ $item.color }};">{{ $item.label }}</text>
+                </div>
+            </list-item>
+        </list>
+    </div>
+
+    <!-- NexusBox 确定框：蒙层 + 小弹窗 -->
+    <stack class="nx-mask" show="{{ confirmShow }}" on:click="confirmCancel"></stack>
+    <div class="nx-confirm" show="{{ confirmIf }}" style="left: {{ confirmLeft }}px; top: {{ confirmTop + (confirmShow ? 0 : 330) }}px; animation-name: {{ confirmShow ? 'confirmUp' : 'confirmDown' }};">
+        <text class="nx-confirm-msg">{{ confirmMsg }}</text>
+        <div class="nx-confirm-row">
+            <input class="nx-confirm-btn" if="{{ confirmCancelLabel }}" value="{{ confirmCancelLabel }}" on:click="confirmCancel"></input>
+            <div class="nx-confirm-line" if="{{ confirmCancelLabel }}"></div>
+            <input class="nx-confirm-btn" style="color: #3895FF;" value="{{ confirmOkLabel }}" on:click="confirmOk"></input>
         </div>
     </div>
 

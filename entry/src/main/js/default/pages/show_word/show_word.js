@@ -6,6 +6,7 @@ import common from '../../common/common.js';
 import dictv5 from '../../common/dictv5.js';
 import Device from '@system.device';
 import crown from '../../common/crown.js';
+import wbstore from '../../common/wbstore.js';
 
 var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
 var DICT_EN_B_URI = 'internal://app/rawfile/dictv5/en_b';
@@ -22,9 +23,23 @@ function kbPage() {
     return IS_RECT ? 'pages/keyboard_rect/keyboard' : 'pages/keyboard_circle/keyboard';
 }
 let wordBookUri = 'internal://app/wordbook'
-let wordBook = [];
-let wordBookIndex = 0
+let WB_FOLDERS = [];
+let SAVED_IN = [];
 let dictChineseIndex = 0
+
+function trimText(s) {
+    var str = String(s || '');
+    var a = 0, b = str.length - 1;
+    while (a <= b) {
+        var c = str.charCodeAt(a);
+        if (c === 32 || c === 9 || c === 10 || c === 13 || c === 12288) { a++; } else { break; }
+    }
+    while (b >= a) {
+        var c2 = str.charCodeAt(b);
+        if (c2 === 32 || c2 === 9 || c2 === 10 || c2 === 13 || c2 === 12288) { b--; } else { break; }
+    }
+    return a <= b ? str.substring(a, b + 1) : '';
+}
 
 /* 与 search_word.js 里的 safeName 保持一致（写/读中文候选缓存文件用）*/
 function safeName(s) {
@@ -93,6 +108,25 @@ export default {
         wantType: "",
         chineseWord: "",
         moveY: -1,
+        folderName: '',
+
+        /* 收藏夹选择弹窗（NexusBox alert 风格） */
+        folderChoices: [],
+        folderPopIf: false,
+        folderPopShow: false,
+        folderPopH: 300,
+        folderPopListH: 176,
+        folderPopLeft: 14,
+        folderPopTop: 90,
+
+        /* NexusBox 确定框 */
+        confirmIf: false,
+        confirmShow: false,
+        confirmMsg: '',
+        confirmOkLabel: '确定',
+        confirmCancelLabel: '取消',
+        confirmLeft: 34,
+        confirmTop: 160,
         RounderBackground: true,
         RounderBackgroundValue: {
             background: "transparent",
@@ -114,12 +148,38 @@ export default {
                 if (rect && (w > 450 || w < 360)) { w = 408; }
                 that.width = w;
                 that.height = h;
+                that.confirmLeft = Math.round((w - 340) / 2);
+                that.confirmTop = Math.round((h - 150) / 2) - 10;
+                that.folderPopLeft = Math.round((w - 380) / 2);
             },
             fail: function () {}
         });
         this.getBackgroundSettings();
         this.getThemeType();
         common.getParams(this, () => {
+            /* 键盘「新建收藏夹命名」返回时 params 会被整体替换：靠 $app 全局槽 wbWordPending
+             * 兜底还原词条，并在名称非空时把该词加入新建的收藏夹 */
+            var savedData = {};
+            try { $app.getData(function (d) { savedData = d || {}; }); } catch (e) {}
+            var pend = savedData.wbWordPending || null;
+            if (this.result == null && pend && pend.result) {
+                this.result = pend.result;
+                if (!this.searchType) { this.searchType = pend.type || 'a'; }
+                if (!this.wantType) { this.wantType = pend.wantType || ''; }
+                if (!this.chineseWord) { this.chineseWord = pend.chineseWord || ''; }
+                if (this.moveY === -1 && pend.moveY !== undefined) { this.moveY = pend.moveY; }
+            }
+            var newName = trimText(this.folderName || '');
+            this.folderName = '';
+            if (pend) {
+                try {
+                    delete savedData.wbWordPending;
+                    $app.saveData(savedData);
+                } catch (e) {}
+                if (newName && pend.result) {
+                    this.createFolderForPendingWord(newName, pend);
+                }
+            }
             console.log('[LT] 结果页:参数 结果=' + (this.result ? (this.result.preview != undefined ? ('候选 数量=' + (this.result.data ? this.result.data.length : 0)) : ('词=' + this.result.words)) : 'null') +
                 ' searchType=' + this.searchType + ' chineseWord=' + this.chineseWord);
             if (this.result == null) { console.log('[LT] 结果页:结果为空'); return; }
@@ -400,67 +460,235 @@ export default {
         }
     },
     getWordBookData(isCheck = true) {
-        file.readText({
-            /* 不传 length：真机对 length > 文件大小 直接 fail */
-            uri: wordBookUri + "/list.json",
-            success: (data) => {
-                try { wordBook = JSON.parse(data.text); } catch (e) { wordBook = []; }
-                if (isCheck) this.checkWordBook();
-            }
+        var that = this;
+        wbstore.readFolders(function (list) {
+            WB_FOLDERS = list || [];
+            if (isCheck) { that.checkWordBook(); }
         });
     },
     checkWordBook() {
-        for (let i = 0, obj = wordBook, len = obj.length;i < len; i++) {
-            if (obj[i][0] == this.dict.words && obj[i][1] == this.searchType) {
-                this.inner.isSaved = true
-                wordBookIndex = i
-                break;
-            }
-        }
-    },
-    deleteWordBookWord(index) {
-        file.delete({
-            uri: wordBookUri + "/" + wordBook[index][1] + "/" + wordBook[index][0]
-        });
-    },
-    writeWordBookWord(obj) {
-        file.writeText({
-            uri: wordBookUri + "/" + this.searchType + "/" + obj.words,
-            text: JSON.stringify(obj)
-        });
-    },
-    saveToWordBook() {
-        if (this.inner.isSaved) {
-            this.deleteWordBookWord(wordBookIndex);
-            wordBook.splice(wordBookIndex, 1);
-            this.showToast("单词删除成功", "auto", 1500);
-        } else if (!this.inner.isSaved) {
-            let result = this.result;
-            if (this.inner.isMulti) {
-                result = {
-                    words: this.dict.words,
-                    part: this.dict.part,
-                    mean: this.dict.mean,
-                    type: this.searchType
-                };
-                if (this.searchType === "a") {
-                    result.phonetic = this.dict.phonetic || "";
-                    result.frequency = this.dict.frequency || "";
-                    result.ex = this.dict.ex || "";
-                    result.tran = this.dict.tran || "";
-                    result.extra = this.dict.extra || "";
+        SAVED_IN = [];
+        var word = this.dict && this.dict.words;
+        var type = this.searchType || 'a';
+        if (!word) { this.inner.isSaved = false; return; }
+        for (var i = 0; i < WB_FOLDERS.length; i++) {
+            var ws = WB_FOLDERS[i].words || [];
+            for (var j = 0; j < ws.length; j++) {
+                if (ws[j][0] === word && ws[j][1] === type) {
+                    SAVED_IN.push(WB_FOLDERS[i].name);
+                    break;
                 }
             }
-            this.writeWordBookWord(result);
-            wordBook.unshift([result.words, this.searchType]);
-            wordBookIndex = 0;
-            this.showToast("单词保存成功", "auto", 1500);
         }
-        file.writeText({
-            uri: wordBookUri + "/list.json",
-            text: JSON.stringify(wordBook)
+        this.inner.isSaved = SAVED_IN.length > 0;
+    },
+    currentNoteObj() {
+        if (!this.inner.isMulti) { return this.result; }
+        let result = {
+            words: this.dict.words,
+            part: this.dict.part,
+            mean: this.dict.mean,
+            type: this.searchType
+        };
+        if (this.searchType === "a") {
+            result.phonetic = this.dict.phonetic || "";
+            result.frequency = this.dict.frequency || "";
+            result.ex = this.dict.ex || "";
+            result.tran = this.dict.tran || "";
+            result.extra = this.dict.extra || "";
+        }
+        return result;
+    },
+    /* 点「添加到单词笔记」：未收藏 → 弹 NexusBox 风格收藏夹选择弹窗；已收藏 → 确定框确认移除 */
+    saveToWordBook() {
+        if (this.inner.isSaved) {
+            this.showConfirm('从单词笔记移除该单词？', '确定', '取消', () => {
+                this.doRemoveWordAll();
+            });
+            return;
+        }
+        var that = this;
+        wbstore.readFolders(function (list) {
+            WB_FOLDERS = list || [];
+            var items = [];
+            for (var i = 0; i < WB_FOLDERS.length; i++) {
+                var cnt = (WB_FOLDERS[i].words || []).length;
+                items.push({
+                    label: WB_FOLDERS[i].name + '  ·  ' + cnt + ' 词',
+                    color: '#d9d9d9', action: 'folder', name: WB_FOLDERS[i].name
+                });
+            }
+            items.push({ label: '＋ 新建收藏夹', color: '#3895FF', action: 'new', name: '' });
+            that.openFolderPopup(items);
         });
-        this.inner.isSaved = !this.inner.isSaved
+    },
+    onFolderPick(idx) {
+        var it = this.folderChoices[idx];
+        if (!it) { return; }
+        this.closeFolderPopup();
+        if (it.action === 'new') {
+            this.newFolderForWord();
+        } else if (it.action === 'folder') {
+            this.addWordToFolder(it.name);
+        }
+    },
+    addWordToFolder(name) {
+        var that = this;
+        var note = this.currentNoteObj();
+        var type = this.searchType || 'a';
+        if (!note || !note.words) { return; }
+        wbstore.readFolders(function (list) {
+            WB_FOLDERS = list || [];
+            var idx = wbstore.findFolderIndex(WB_FOLDERS, name);
+            if (idx === -1) {
+                WB_FOLDERS.push({ name: name, words: [] });
+                idx = WB_FOLDERS.length - 1;
+            }
+            var ws = WB_FOLDERS[idx].words || [];
+            var exists = false;
+            for (var j = 0; j < ws.length; j++) {
+                if (ws[j][0] === note.words && ws[j][1] === type) { exists = true; break; }
+            }
+            if (!exists) { ws.push([note.words, type]); }
+            WB_FOLDERS[idx].words = ws;
+            wbstore.writeWordNote(note, type);
+            wbstore.writeFolders(WB_FOLDERS, function () {
+                that.inner.isSaved = true;
+                that.showToast('已添加到「' + name + '」', 'auto', 1500);
+            });
+        });
+    },
+    newFolderForWord() {
+        var note = this.currentNoteObj();
+        if (!note || !note.words) { return; }
+        var type = this.searchType || 'a';
+        var d = {};
+        try { $app.getData(function (x) { d = x || {}; }); } catch (e) {}
+        d.wbWordPending = {
+            word: note.words, type: type, result: note,
+            wantType: this.wantType || '', chineseWord: this.chineseWord || '', moveY: this.moveY
+        };
+        try { $app.saveData(d); } catch (e) {}
+        this.rotation('main', false);
+        router.replace({
+            uri: kbPage(),
+            params: {
+                targetPage: '/pages/show_word/show_word',
+                backPage: '/pages/show_word/show_word',
+                targetKey: 'folderName',
+                prompt: '收藏夹名称',
+                maxLen: 16,
+                forbidden: '"*+,:;<=>?[]\\/|',
+                allowNewline: false,
+                keyType: 0,
+                allowTypes: '0,1,2,3',
+                wantType: '',
+                from: 'wb'
+            }
+        });
+    },
+    /* 键盘命名回填后：新建收藏夹并把待收藏单词放进去 */
+    createFolderForPendingWord(name, pend) {
+        var that = this;
+        var type = pend.type || 'a';
+        wbstore.readFolders(function (list) {
+            WB_FOLDERS = list || [];
+            var idx = wbstore.findFolderIndex(WB_FOLDERS, name);
+            if (idx === -1) {
+                WB_FOLDERS.push({ name: name, words: [] });
+                idx = WB_FOLDERS.length - 1;
+            }
+            var ws = WB_FOLDERS[idx].words || [];
+            var exists = false;
+            for (var j = 0; j < ws.length; j++) {
+                if (ws[j][0] === pend.word && ws[j][1] === type) { exists = true; break; }
+            }
+            if (!exists) { ws.push([pend.word, type]); }
+            WB_FOLDERS[idx].words = ws;
+            wbstore.writeWordNote(pend.result, type);
+            wbstore.writeFolders(WB_FOLDERS, function () {
+                that.inner.isSaved = true;
+                that.showToast('已添加到「' + name + '」', 'auto', 1500);
+            });
+        });
+    },
+    doRemoveWordAll() {
+        var that = this;
+        var word = this.dict && this.dict.words;
+        var type = this.searchType || 'a';
+        if (!word) { return; }
+        wbstore.readFolders(function (list) {
+            WB_FOLDERS = list || [];
+            for (var i = 0; i < WB_FOLDERS.length; i++) {
+                var ws = WB_FOLDERS[i].words || [];
+                for (var j = ws.length - 1; j >= 0; j--) {
+                    if (ws[j][0] === word && ws[j][1] === type) { ws.splice(j, 1); }
+                }
+            }
+            if (!wbstore.hasWord(WB_FOLDERS, word, type)) {
+                wbstore.deleteWordNote(word, type);
+            }
+            wbstore.writeFolders(WB_FOLDERS, function () {
+                that.inner.isSaved = false;
+                SAVED_IN = [];
+                that.showToast('已从单词笔记移除', 'auto', 1500);
+            });
+        });
+    },
+
+    /* ---------------- NexusBox 弹窗（收藏夹选择） ---------------- */
+    openFolderPopup(items) {
+        this.folderChoices = items || [];
+        var listH = this.folderChoices.length * 74;
+        this.folderPopListH = listH;
+        this.folderPopH = 112 + listH;
+        this.folderPopTop = Math.max(16, Math.round((this.height - this.folderPopH) / 2));
+        this.folderPopIf = true;
+        this.folderPopShow = true;
+        this.rotation('main', false);
+    },
+    closeFolderPopup() {
+        this.folderPopShow = false;
+        var that = this;
+        setTimeout(function () {
+            if (!that.folderPopShow) { that.folderPopIf = false; }
+        }, 300);
+        if (!this.confirmShow) { this.rotation('main', true); }
+    },
+    onFolderPopMask() {
+        this.closeFolderPopup();
+    },
+    onFolderPopClose() {
+        this.closeFolderPopup();
+    },
+
+    /* ---------------- NexusBox 确定框 ---------------- */
+    showConfirm(msg, okLabel, cancelLabel, cb) {
+        this.confirmMsg = msg;
+        this.confirmOkLabel = okLabel || '确定';
+        this.confirmCancelLabel = (cancelLabel === undefined) ? '取消' : cancelLabel;
+        this._confirmCb = cb || null;
+        this.confirmIf = true;
+        this.confirmShow = true;
+        this.rotation('main', false);
+    },
+    hideConfirm() {
+        this.confirmShow = false;
+        var that = this;
+        setTimeout(function () {
+            if (!that.confirmShow) { that.confirmIf = false; }
+        }, 300);
+        if (!this.folderPopShow) { this.rotation('main', true); }
+    },
+    confirmOk() {
+        var cb = this._confirmCb;
+        this._confirmCb = null;
+        this.hideConfirm();
+        if (cb) { cb(); }
+    },
+    confirmCancel() {
+        this._confirmCb = null;
+        this.hideConfirm();
     },
     multiReplace(index) {
         dictChineseIndex = index

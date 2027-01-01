@@ -293,25 +293,27 @@ export default {
         console.log('[LT] 键盘:完成 文本=[' + obj[this.targetKey] + '] -> 目标页 ' + this.targetPage);
         /* ★ 兜底：lite 的 router params 偶发丢注入 —— 把回填文本写入全局内存槽 swState，
          *   search_word 在拿不到 kw 参数时从槽里读回填（只填输入框，不自动搜）。*/
-        try {
-            var sd = {};
-            $app.getData(function (d) { sd = d || {}; });
-            var kdir = this.wantType;
-            if (kdir !== 'chinese' && kdir !== 'english') {
-                kdir = (sd.swState && (sd.swState.dir === 'chinese' || sd.swState.dir === 'english'))
-                    ? sd.swState.dir
-                    : ((sd.kbCfg && sd.kbCfg.wantType === 'chinese') ? 'chinese' : 'english');
-            }
-            sd.swState = {
-                dir: kdir,
-                query: String(obj[this.targetKey] || ''),
-                items: [],
-                state: 'idle',
-                full: null,
-                pendingKw: String(obj[this.targetKey] || '')
-            };
-            $app.saveData(sd);
-        } catch (e) {}
+        if (this.targetPage && this.targetPage.indexOf('search_word') !== -1) {
+            try {
+                var sd = {};
+                $app.getData(function (d) { sd = d || {}; });
+                var kdir = this.wantType;
+                if (kdir !== 'chinese' && kdir !== 'english') {
+                    kdir = (sd.swState && (sd.swState.dir === 'chinese' || sd.swState.dir === 'english'))
+                        ? sd.swState.dir
+                        : ((sd.kbCfg && sd.kbCfg.wantType === 'chinese') ? 'chinese' : 'english');
+                }
+                sd.swState = {
+                    dir: kdir,
+                    query: String(obj[this.targetKey] || ''),
+                    items: [],
+                    state: 'idle',
+                    full: null,
+                    pendingKw: String(obj[this.targetKey] || '')
+                };
+                $app.saveData(sd);
+            } catch (e) {}
+        }
         try { $app.addAllParams(obj); } catch (e) {}
         router.replace({
             uri:this.targetPage,
