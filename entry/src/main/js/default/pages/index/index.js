@@ -39,6 +39,7 @@ export default {
         menus: MENUS,
         /* 2.0.0 开屏动画：默认首次显示，返回主页不重播（$app.saveData splashPlayed） */
         showSplash: true,
+        splashOut: false,
         splashLeft: 147,
         splashTop: 183
     },
@@ -102,7 +103,13 @@ export default {
         crown.on(this, 'menuList');
         if (this.showSplash) {
             var that = this;
-            if (this._splashTimer) { clearTimeout(this._splashTimer); }
+            this.clearSplashTimers();
+            /* 时间轴：0~350ms 图标上移 + 黑幕淡出 → 450ms 开始整层淡出(300ms) → 800ms 移除露出菜单。
+             * 留 100ms 停留 + 首帧延迟余量，保证 350ms 动画能被完整播完（之前 360ms 直接移除会被截断）。*/
+            this._splashOutTimer = setTimeout(function () {
+                that._splashOutTimer = null;
+                that.splashOut = true;
+            }, 450);
             this._splashTimer = setTimeout(function () {
                 that._splashTimer = null;
                 that.showSplash = false;
@@ -113,16 +120,20 @@ export default {
                         $app.saveData(o);
                     });
                 } catch (e) {}
-            }, 360);
+            }, 800);
         }
+    },
+    clearSplashTimers() {
+        if (this._splashOutTimer) { clearTimeout(this._splashOutTimer); this._splashOutTimer = null; }
+        if (this._splashTimer) { clearTimeout(this._splashTimer); this._splashTimer = null; }
     },
     onHide() {
         crown.off(this, 'menuList');
-        if (this._splashTimer) { clearTimeout(this._splashTimer); this._splashTimer = null; }
+        this.clearSplashTimers();
     },
     onDestroy() {
         crown.off(this, 'menuList');
-        if (this._splashTimer) { clearTimeout(this._splashTimer); this._splashTimer = null; }
+        this.clearSplashTimers();
     },
     onMenu(idx) {
         if (!(idx >= 0 && idx < URIS.length)) { return; }

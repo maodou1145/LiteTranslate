@@ -22,8 +22,8 @@
         <list-item class="menu-row" style="width: 100%; height: {{tailH}}px;"></list-item>
     </list>
 
-    <!-- 2.0.0 开屏动画：黑底 + 图标自下向上滑入（350ms）+ 黑幕淡出，仅冷启动播一次 -->
-    <stack class="splash" if="{{ showSplash }}" style="left: 0; top: 0; width: {{width}}px; height: {{height}}px;">
+    <!-- 2.0.0 开屏动画：黑底 + 图标自下向上滑入（350ms）+ 黑幕淡出 → 整层淡出进菜单，仅冷启动播一次 -->
+    <stack class="splash" if="{{ showSplash }}" style="left: 0; top: 0; width: {{width}}px; height: {{height}}px; animation-name: {{ splashOut ? 'splashOut' : 'splashHold' }};">
         <image class="splash-icon" src="/common/app_icon.png" style="left: {{splashLeft}}px; top: {{splashTop}}px;"></image>
         <div class="splash-fade" style="width: {{width}}px; height: {{height}}px;"></div>
     </stack>
