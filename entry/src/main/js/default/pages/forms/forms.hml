@@ -21,7 +21,7 @@
             <text class="text-30px forms-empty">暂无词形联想</text>
         </list-item>
 
-        <list-item for="{{forms}}" class="forms-item-wrap" style="width: 100%;">
+        <list-item for="{{forms}}" class="forms-item-wrap" style="width: 100%;" on:click="openForm($idx)">
             <div class="forms-card" style="width: {{uiSizes.uiWidth}}px;">
                 <text class="text-30px forms-word">{{$item.w}}</text>
                 <text class="forms-label">{{$item.label}}</text>
@@ -30,4 +30,8 @@
 
         <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
     </list>
+
+    <div class="forms-toast" show="{{ toastShow }}" style="width: {{toastW}}px; left: {{toastLeft}}px; top: {{toastTop}}px;">
+        <text>{{toastText}}</text>
+    </div>
 </stack>

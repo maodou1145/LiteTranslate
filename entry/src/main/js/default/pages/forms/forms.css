@@ -54,3 +54,11 @@
     color: #b3ffffff;
     text-align: right;
 }
+
+.forms-toast {
+    height: 80px;
+    background-color: #fc404040;
+    border-radius: 48px;
+    justify-content: center;
+    align-items: center;
+}
