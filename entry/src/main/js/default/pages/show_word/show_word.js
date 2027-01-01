@@ -3,7 +3,7 @@ import file from '@system.file';
 import storage from '@system.storage';
 import textlayout from '../../common/textlayout.js';
 import common from '../../common/common.js';
-import dictv5 from '../../common/dictv5.js';
+import { lookup, parseEntry } from '../../common/dictv5_core.js';
 import Device from '@system.device';
 import crown from '../../common/crown.js';
 import wbstore from '../../common/wbstore.js';
@@ -131,7 +131,7 @@ export default {
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
     },
     onInit() {
-        console.log('[LT] 结果页:初始化');
+
         var that = this;
         devui.attach(this);
         Device.getInfo({
@@ -172,9 +172,8 @@ export default {
                     this.createFolderForPendingWord(newName, pend);
                 }
             }
-            console.log('[LT] 结果页:参数 结果=' + (this.result ? (this.result.preview != undefined ? ('候选 数量=' + (this.result.data ? this.result.data.length : 0)) : ('词=' + this.result.words)) : 'null') +
-                ' searchType=' + this.searchType + ' chineseWord=' + this.chineseWord);
-            if (this.result == null) { console.log('[LT] 结果页:结果为空'); return; }
+
+            if (this.result == null) {  return; }
             if (this.result.preview != undefined) {
                 this.getMultiData();
                 this.getWordBookData(false);
@@ -183,14 +182,14 @@ export default {
         });
     },
     onShow() {
-        console.log('[LT] 结果页:显示');
+
         if (this.result == null) {
             this.showEmptyUI();
         } else if (this.result.preview != undefined) {
-            console.log('[LT] 结果页:显示候选列表');
+
             this.showMultiUI();
         } else if (this.result.preview == undefined) {
-            console.log('[LT] 结果页:取词典数据 词=' + this.result.words);
+
             this.getDictData();
             this.getWordBookData();
             this.showMainUI();
@@ -401,13 +400,13 @@ export default {
             });
         };
         try {
-            dictv5.lookup(DICT_EN_URI, word, function (matched, key, value) {
+            lookup(DICT_EN_URI, word, function (matched, key, value) {
                 /* 只认精确命中（否则 "apple tree" 会回退成 "apple"）*/
-                var obj = (matched && value) ? dictv5.parseEntry(value) : null;
+                var obj = (matched && value) ? parseEntry(value) : null;
                 if (obj) { done(obj); return; }
                 /* A 库没有 ⇒ 查扩展库 B（5 万常用词）*/
-                dictv5.lookup(DICT_EN_B_URI, word, function (m2, k2, v2) {
-                    var obj2 = (m2 && v2) ? dictv5.parseEntry(v2) : null;
+                lookup(DICT_EN_B_URI, word, function (m2, k2, v2) {
+                    var obj2 = (m2 && v2) ? parseEntry(v2) : null;
                     if (obj2) { done(obj2); } else { fallback(); }
                 });
             });

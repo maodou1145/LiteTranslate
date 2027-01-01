@@ -60,6 +60,58 @@
 }
 
 /* 上限值页：父 stack 只做堆叠，用 wrap 居中排版（left/top 由 uiSizes 对齐） */
+.st-pick-wrap {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+}
+
+.st-pick-title {
+    width: 300px;
+    height: 44px;
+    line-height: 44px;
+    font-size: 34px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.st-pick-tips {
+    width: 300px;
+    height: 30px;
+    line-height: 30px;
+    font-size: 24px;
+    color: #80ffffff;
+    text-align: center;
+}
+
+.select-view {
+    width: 300px;
+    height: 240px;
+    selected-font-size: 38px;
+    font-size: 30px;
+    selected-color: #5EA1FF;
+    margin-top: 4px;
+}
+
+.st-ok-btn {
+    width: 288px;
+    height: 80px;
+    border-radius: 40px;
+    background-color: #22ffffff;
+    justify-content: center;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.st-ok-txt {
+    width: 240px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 34px;
+    color: #ffffff;
+    text-align: center;
+}
 
 .toast-container {
     height: 80px;
