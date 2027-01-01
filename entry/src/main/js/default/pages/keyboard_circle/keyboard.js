@@ -278,18 +278,6 @@ export default {
         let obj=new Object();
         obj[this.targetKey]=text||(this.prevLines.split('\r').join('') + this.text + this.nextText + this.nextLines).slice(0,-1);
         if (this.wantType) { obj.wantType = this.wantType; }
-        /* ★ 兜底：把回填内容同时写进文件。
-         *   原因：`Router.replace` 的 params 注入在**部分设备/仿真器上会失效**，
-         *   主页 onShow 里拿不到 trInput 就不会翻译（表现为「输入完点确定，回到主菜单什么都没发生」）。
-         *   主页会在这个文件里兜底取回填内容。写入失败也不影响原本的 params 通道。*/
-        try {
-            File.writeText({
-                uri:'internal://app/nx_tr_input.txt',
-                text:obj[this.targetKey],
-                success:function(){},
-                fail:function(){}
-            });
-        } catch(e) {};
         console.log('[LT] 键盘:完成 文本=[' + obj[this.targetKey] + '] -> 目标页 ' + this.targetPage);
         /* ★ 兜底：lite 的 router params 偶发丢注入 —— 把回填文本写入全局内存槽 swState，
          *   search_word 在拿不到 kw 参数时从槽里读回填（只填输入框，不自动搜）。*/

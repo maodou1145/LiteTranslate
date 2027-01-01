@@ -13,11 +13,6 @@
     left: 19px;
     line-height:38px;
 }
-.text_current{
-    width: 370px;
-    left: 39px;
-    height: 38px;
-}
 .text_cursor{
     width: 3px;
     height: 34px;
@@ -51,10 +46,6 @@
     left: 50px;
     flex-direction: row;
     background-color: transparent;
-}
-.bar_py{
-    background-color: #404040;
-    border-radius: 15px;
 }
 .bar_pyItem{
     height: 100%;
