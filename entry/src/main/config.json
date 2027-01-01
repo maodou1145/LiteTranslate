@@ -3,8 +3,8 @@
     "vendor": "maodou",
     "bundleName": "com.maodou.neuxs.dict",
     "version": {
-      "code": 3000,
-      "name": "3.0.0"
+      "code": 3001,
+      "name": "3.0.1"
     }
   },
   "deviceConfig": {},
