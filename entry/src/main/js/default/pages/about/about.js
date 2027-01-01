@@ -1,5 +1,4 @@
 import router from '../../common/router.js'
-import storage from '@system.storage';
 import app from '@system.app';
 import crown from '../../common/crown.js';
 import devui from '../../common/devui.js';
@@ -8,7 +7,6 @@ export default {
     data: {
 
         versionName: '',
-        isShow: false,
         showQrDialog: false,
         dialogTitle: '',
         dialogQr: '',
@@ -26,11 +24,7 @@ export default {
         router.back();
     },
     onShow() {
-        var self = this;
-        setTimeout(function () {
-            self.isShow = true;
-            self.rotation(true);
-        }, 50);
+        this.rotation(true);
     },
     onHide() {
         crown.off(this, 'list');
@@ -41,7 +35,7 @@ export default {
     },
     openSource() {
         this.dialogTitle = '开源代码许可';
-        this.dialogQr = 'https://github.com/kqakqakqa/hmlitewareable_devdemo';
+        this.dialogQr = 'https://github.com/maodou1145/LiteTranslate';
         this.dialogText = '';
         this.dialogHasQr = true;
         this.dialogHasText = false;
@@ -56,9 +50,6 @@ export default {
         this.dialogHasText = true;
         this.rotation(false);
         this.showQrDialog = true;
-    },
-    closeQrDialog() {
-        this.exitQrDialog();
     },
     exitQrDialog() {
         this.showQrDialog = false;
@@ -83,7 +74,7 @@ export default {
         }
     },
     handleSwipe(e) {
-        if (e.direction == 'right' && e.distance >= 150) {
+        if (e.direction == 'right' && (!e.distance || e.distance >= 80)) {
             this.rotation(false);
             router.back();
         }

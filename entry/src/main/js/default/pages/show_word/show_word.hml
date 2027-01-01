@@ -28,7 +28,7 @@
                     <text class="part-mean" style="margin-bottom: 20px;color: #ffffff;">{{ dict.part }}{{ dict.mean }}</text>
                     <div style="width: 100%;height: 0px;" ref="bottomBox"></div>
                     <input type="button" class="button bottom"
-                           value="{{ inner.isSaved ? '从单词笔记删除单词' : '添加到单词笔记' }}"
+                           value="添加到单词笔记"
                            grab:click="saveToWordBook">
                     </input>
                     <input type="button" class="button" value="继续查词"
@@ -42,7 +42,7 @@
                            if="{{ inner.isMulti }}">
                     </input>
                     <input type="button" class="button bottom"
-                           value="{{ inner.isSaved ? '从单词笔记删除单词' : '添加到单词笔记' }}"
+                           value="添加到单词笔记"
                            grab:click="saveToWordBook">
                     </input>
                     <input type="button" class="button" value="继续查词"
@@ -105,13 +105,13 @@
 
     <!-- NexusBox 弹窗：收藏夹选择 -->
     <stack class="nx-mask" show="{{ folderPopShow }}" on:click="onFolderPopMask"></stack>
-    <div class="nx-alert" show="{{ folderPopIf }}" style="width: 380px; height: {{ folderPopH }}px; left: {{ folderPopLeft }}px; top: {{ folderPopTop + (folderPopShow ? 0 : 420) }}px; animation-name: {{ folderPopShow ? 'nxAlertUp' : 'nxAlertDown' }};">
-        <stack class="nx-alert-bar">
+    <div class="nx-alert" show="{{ folderPopIf }}" style="width: 400px; height: {{ folderPopH }}px; left: {{ folderPopLeft }}px; top: {{ folderPopTop + (folderPopShow ? 0 : 420) }}px; animation-name: {{ folderPopShow ? 'nxAlertUp' : 'nxAlertDown' }};">
+        <div class="nx-alert-bar">
             <text class="nx-alert-title">添加到收藏夹</text>
             <div class="nx-alert-close" on:click="onFolderPopClose">
                 <image class="nx-alert-close-img" src="/common/keyboard/common/close.png"></image>
             </div>
-        </stack>
+        </div>
         <list class="nx-alert-list" style="width: 100%; height: {{ folderPopListH }}px;">
             <list-item class="nx-alert-item" for="{{ folderChoices }}" on:click="onFolderPick($idx)">
                 <div class="nx-alert-row">
@@ -124,10 +124,10 @@
     <!-- NexusBox 确定框 -->
     <stack class="nx-mask" show="{{ confirmShow }}" on:click="confirmCancel"></stack>
     <div class="nx-confirm" show="{{ confirmIf }}" style="left: {{ confirmLeft }}px; top: {{ confirmTop + (confirmShow ? 0 : 330) }}px; animation-name: {{ confirmShow ? 'confirmUp' : 'confirmDown' }};">
-        <text class="nx-confirm-msg">{{ confirmMsg }}</text>
+        <marquee class="nx-confirm-msg" scrollamount="2">{{ confirmMsg }}</marquee>
         <div class="nx-confirm-row">
-            <input class="nx-confirm-btn" if="{{ confirmCancelLabel }}" value="{{ confirmCancelLabel }}" on:click="confirmCancel"></input>
-            <div class="nx-confirm-line" if="{{ confirmCancelLabel }}"></div>
+            <input class="nx-confirm-btn" value="{{ confirmCancelLabel }}" on:click="confirmCancel"></input>
+            <div class="nx-confirm-line"></div>
             <input class="nx-confirm-btn" style="color: #3895FF;" value="{{ confirmOkLabel }}" on:click="confirmOk"></input>
         </div>
     </div>

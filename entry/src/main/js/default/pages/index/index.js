@@ -36,9 +36,16 @@ export default {
         labelW: 312,
         headTop: 42,
         tailH: 30,
-        menus: MENUS
+        menus: MENUS,
+        /* 2.0.0 开屏动画：默认首次显示，返回主页不重播（$app.saveData splashPlayed） */
+        showSplash: true,
+        splashLeft: 147,
+        splashTop: 183
     },
     onInit() {
+        /* 首页固定为 index：显式同步当前页，避免启动/恢复后 router 当前页快照为空或旧页，
+         * 导致从本页 push 出去的页面 back() 压到空 uri 无法返回 */
+        try { $app.onPageChange('pages/index/index'); } catch (e) {}
         common.clean();
         storage.get({
             key: 'ScreenOffAlive',
@@ -71,8 +78,13 @@ export default {
                 that.labelW = that.barW - 96;
                 that.headTop = rect ? 42 : 56;
                 that.tailH = rect ? 30 : 40;
+                that.splashLeft = Math.floor((w - 114) / 2);
+                that.splashTop = Math.floor((h - 114) / 2);
             },
             fail: function () {}
+        });
+        $app.getData(function (d) {
+            if (d && d.splashPlayed) { that.showSplash = false; }
         });
     },
     checkDir(uri) {
@@ -88,12 +100,29 @@ export default {
     },
     onShow() {
         crown.on(this, 'menuList');
+        if (this.showSplash) {
+            var that = this;
+            if (this._splashTimer) { clearTimeout(this._splashTimer); }
+            this._splashTimer = setTimeout(function () {
+                that._splashTimer = null;
+                that.showSplash = false;
+                try {
+                    $app.getData(function (d) {
+                        var o = d || {};
+                        o.splashPlayed = true;
+                        $app.saveData(o);
+                    });
+                } catch (e) {}
+            }, 360);
+        }
     },
     onHide() {
         crown.off(this, 'menuList');
+        if (this._splashTimer) { clearTimeout(this._splashTimer); this._splashTimer = null; }
     },
     onDestroy() {
         crown.off(this, 'menuList');
+        if (this._splashTimer) { clearTimeout(this._splashTimer); this._splashTimer = null; }
     },
     onMenu(idx) {
         if (!(idx >= 0 && idx < URIS.length)) { return; }

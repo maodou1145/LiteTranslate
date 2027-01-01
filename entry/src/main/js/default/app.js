@@ -11,7 +11,6 @@ function restoreObject(obj) {
     return obj === EMPTY_STRING ? {} : obj;
 }
 
-var isRestoredData = false;
 var replaceParams = {};
 var pagesArray = [];
 var currentUri = "pages/index/index";
@@ -44,7 +43,6 @@ export default {
         if (e.errorCode !== 0) {
             return;
         }
-        isRestoredData = true;
         replaceParams = restoreObject(e.data.params);
         pagesArray = e.data.pages;
         saveDataObj = restoreObject(e.data.saveData);
@@ -52,7 +50,6 @@ export default {
     },
     onPageChange(uri) {
         console.log("app trigger custom Lifecycle: onPageChange, change uri: " + uri);
-        isRestoredData = false;
         currentUri = uri;
     },
     keepScreenOn() {

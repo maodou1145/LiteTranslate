@@ -22,10 +22,8 @@ Device.getInfo({
 function kbPage() {
     return IS_RECT ? 'pages/keyboard_rect/keyboard' : 'pages/keyboard_circle/keyboard';
 }
-let wordBookUri = 'internal://app/wordbook'
 let WB_FOLDERS = [];
 let SAVED_IN = [];
-let dictChineseIndex = 0
 
 function trimText(s) {
     var str = String(s || '');
@@ -95,7 +93,6 @@ export default {
             multiHasNext: false,
             sections: [],
             index: 0,
-            isLoading: false
         },
         toast: {
             show: false,
@@ -127,13 +124,6 @@ export default {
         confirmCancelLabel: '取消',
         confirmLeft: 34,
         confirmTop: 160,
-        RounderBackground: true,
-        RounderBackgroundValue: {
-            background: "transparent",
-            radius: 0
-        },
-        colorList: [{name:"纸色",value:"#ffe2cbad",checked:true,textColor:"#000000"},{name:"黑色",value:"#000000",checked:false,textColor:"#F1F3F5"},{name:"白色",value:"#F1F3F5",checked:false,textColor:"#000000"}],
-        themeIndex: 0,
         width: 408,
         height: 480
     },
@@ -150,12 +140,10 @@ export default {
                 that.height = h;
                 that.confirmLeft = Math.round((w - 340) / 2);
                 that.confirmTop = Math.round((h - 150) / 2) - 10;
-                that.folderPopLeft = Math.round((w - 380) / 2);
+                that.folderPopLeft = Math.round((w - 400) / 2);
             },
             fail: function () {}
         });
-        this.getBackgroundSettings();
-        this.getThemeType();
         common.getParams(this, () => {
             /* 键盘「新建收藏夹命名」返回时 params 会被整体替换：靠 $app 全局槽 wbWordPending
              * 兜底还原词条，并在名称非空时把该词加入新建的收藏夹 */
@@ -187,9 +175,6 @@ export default {
                 this.getMultiData();
                 this.getWordBookData(false);
                 this.inner.isMulti = true;
-                this.cleanKeyboard();
-            } else if (this.result.preview == undefined) {
-                this.cleanKeyboard();
             }
         });
     },
@@ -207,39 +192,6 @@ export default {
             this.showMainUI();
         }
     },
-    getThemeType() {
-        storage.get({
-            key: "themeIndex",
-            default: "0",
-            success: (data) => {
-                this.themeIndex = Number(data);
-            }
-        });
-    },
-    cleanKeyboard() {
-        storage.get({
-            key: "CleanKeyboardAfterSearch",
-            default: '0',
-            success: (data) => {
-                if (data == "1") storage.delete({
-                    key: this.inner.isMulti ? 'chinese' : 'english',
-                    value: ""
-                });
-            }
-        });
-    },
-    getBackgroundSettings() {
-        storage.get({
-            key: 'RounderBackground',
-            default: '0',
-            success: (data) => {
-                if (data == '1') {
-                    this.RounderBackgroundValue.background = "rgb(36,36,36)";
-                    this.RounderBackgroundValue.radius = 75;
-                }
-            }
-        });
-    },
     onHide() {
         this.rotation("main", false, false);
         this.rotation("multi", false, false);
@@ -247,7 +199,6 @@ export default {
     onDestroy() {
         clearTimeout(toastTimeout);
         this.toast.show = false;
-        wordBook = null;
     },
     getDictData() {
         if (this.searchType == "a") {
@@ -499,24 +450,25 @@ export default {
         }
         return result;
     },
-    /* 点「添加到单词笔记」：未收藏 → 弹 NexusBox 风格收藏夹选择弹窗；已收藏 → 确定框确认移除 */
+    /* 点「添加到单词笔记」：始终弹 NexusBox 收藏夹选择弹窗；
+     * 已收藏的词也能再选其他收藏夹加入（已收藏项标 ✓），弹窗底部提供「从单词笔记移除」 */
     saveToWordBook() {
-        if (this.inner.isSaved) {
-            this.showConfirm('从单词笔记移除该单词？', '确定', '取消', () => {
-                this.doRemoveWordAll();
-            });
-            return;
-        }
         var that = this;
         wbstore.readFolders(function (list) {
             WB_FOLDERS = list || [];
+            that.checkWordBook();
             var items = [];
             for (var i = 0; i < WB_FOLDERS.length; i++) {
+                var nm = WB_FOLDERS[i].name;
                 var cnt = (WB_FOLDERS[i].words || []).length;
+                var has = SAVED_IN.indexOf(nm) !== -1;
                 items.push({
-                    label: WB_FOLDERS[i].name + '  ·  ' + cnt + ' 词',
-                    color: '#d9d9d9', action: 'folder', name: WB_FOLDERS[i].name
+                    label: nm + '  ·  ' + cnt + ' 词' + (has ? '  ✓' : ''),
+                    color: has ? '#5ea1ff' : '#d9d9d9', action: 'folder', name: nm
                 });
+            }
+            if (SAVED_IN.length > 0) {
+                items.push({ label: '从单词笔记移除', color: '#e84026', action: 'remove', name: '' });
             }
             items.push({ label: '＋ 新建收藏夹', color: '#3895FF', action: 'new', name: '' });
             that.openFolderPopup(items);
@@ -528,6 +480,11 @@ export default {
         this.closeFolderPopup();
         if (it.action === 'new') {
             this.newFolderForWord();
+        } else if (it.action === 'remove') {
+            var that = this;
+            this.showConfirm('从单词笔记移除该单词？', '确定', '取消', function () {
+                that.doRemoveWordAll();
+            });
         } else if (it.action === 'folder') {
             this.addWordToFolder(it.name);
         }
@@ -549,7 +506,12 @@ export default {
             for (var j = 0; j < ws.length; j++) {
                 if (ws[j][0] === note.words && ws[j][1] === type) { exists = true; break; }
             }
-            if (!exists) { ws.push([note.words, type]); }
+            if (exists) {
+                that.inner.isSaved = true;
+                that.showToast('已在「' + name + '」中', 'auto', 1500);
+                return;
+            }
+            ws.push([note.words, type]);
             WB_FOLDERS[idx].words = ws;
             wbstore.writeWordNote(note, type);
             wbstore.writeFolders(WB_FOLDERS, function () {
@@ -639,10 +601,13 @@ export default {
     /* ---------------- NexusBox 弹窗（收藏夹选择） ---------------- */
     openFolderPopup(items) {
         this.folderChoices = items || [];
-        var listH = this.folderChoices.length * 74;
-        this.folderPopListH = listH;
-        this.folderPopH = 112 + listH;
-        this.folderPopTop = Math.max(16, Math.round((this.height - this.folderPopH) / 2));
+        /* 列表最多显示 4 项，超出改为弹窗内部滚动，避免弹窗随条目无限膨胀超出屏幕 */
+        var screenH = Number(this.height) || 480;
+        var cap = Math.min(4 * 74, screenH - 190);
+        var listH = Math.min(this.folderChoices.length * 74, cap);
+        this.folderPopListH = Math.max(74, listH);
+        this.folderPopH = 100 + this.folderPopListH;
+        this.folderPopTop = Math.max(12, Math.round((screenH - this.folderPopH) / 2));
         this.folderPopIf = true;
         this.folderPopShow = true;
         this.rotation('main', false);
@@ -666,7 +631,7 @@ export default {
     showConfirm(msg, okLabel, cancelLabel, cb) {
         this.confirmMsg = msg;
         this.confirmOkLabel = okLabel || '确定';
-        this.confirmCancelLabel = (cancelLabel === undefined) ? '取消' : cancelLabel;
+        this.confirmCancelLabel = cancelLabel || '取消';
         this._confirmCb = cb || null;
         this.confirmIf = true;
         this.confirmShow = true;
@@ -691,7 +656,6 @@ export default {
         this.hideConfirm();
     },
     multiReplace(index) {
-        dictChineseIndex = index
         this.rotation("main", false);
         let word = this.inner.multiContent[index].words;
         this.loadFullWordData(word, (obj) => {
@@ -797,7 +761,7 @@ export default {
         this.showMultiUI();
     },
     mainSwipe(e) {
-        if (e.direction == 'right' && e.distance >= 150) {
+        if (e.direction == 'right' && (!e.distance || e.distance >= 80)) {
             if (this.inner.isMulti) {
                 this.replaceMulti();
             } else {
@@ -813,7 +777,7 @@ export default {
         }
     },
     emptySwipe(e) {
-        if (e.direction == 'right' && e.distance >= 150) {
+        if (e.direction == 'right' && (!e.distance || e.distance >= 80)) {
             common.clean();
             router.back({
                 params: {
@@ -824,7 +788,7 @@ export default {
         }
     },
     multiSwipe(e) {
-        if (e.direction == 'right' && e.distance >= 150) {
+        if (e.direction == 'right' && (!e.distance || e.distance >= 80)) {
             this.rotation("multi", false, false);
             common.clean();
             router.back({

@@ -63,6 +63,6 @@ export default {
         else { crown.off(this, ref); }
     },
     onSwipe(e) {
-        if (e.direction == 'right' && e.distance >= 150) { this.goBack(); }
+        if (e.direction == 'right' && (!e.distance || e.distance >= 80)) { this.goBack(); }
     },
 }

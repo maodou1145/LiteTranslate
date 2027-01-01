@@ -1,10 +1,6 @@
 <stack style="width: 100%; height: 100%; background-color: transparent;">
     <image src="/common/background.png" style="width: {{uiSizes.screenWidth}}px; height: {{uiSizes.screenHeight}}px;"></image>
-    <div class="container loading-container" style="width: 100%; height: 100%;" if="{{ !isShow }}">
-        <image class="wait" src="/common/wait.png"></image>
-        <text class="wait-text">加载中，请稍候</text>
-    </div>
-    <list class="list" ref="list" if="{{ isShow }}" on:swipe="handleSwipe" style="width: 100%; height: 100%;">
+    <list class="list" ref="list" on:swipe="handleSwipe" style="width: 100%; height: 100%;">
         <list-item style="width: 100%; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
 
         <list-item style="width: 100%; height: 96px; justify-content: center; background-color: transparent;">
@@ -76,7 +72,7 @@
             <div class="qr-container">
                 <qrcode class="qrcode" value="{{ dialogQr }}"></qrcode>
             </div>
-            <text class="ab-dlg-cap">hmlitewareable-devdemo</text>
+            <text class="ab-dlg-cap">github.com/maodou1145/LiteTranslate</text>
         </div>
         <div class="ab-dlg ab-dlg-text" if="{{ dialogHasText }}" on:click="doNotPropagation" on:swipe="dialogSwipe">
             <text class="ab-dlg-title">{{ dialogTitle }}</text>

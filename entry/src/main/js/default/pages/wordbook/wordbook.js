@@ -80,7 +80,7 @@ export default {
         devui.attach(this, function (sz) {
             that.confirmLeft = Math.round((sz.screenWidth - 340) / 2);
             that.confirmTop = Math.round((sz.screenHeight - 150) / 2) - 10;
-            that.popLeft = Math.round((sz.screenWidth - 380) / 2);
+            that.popLeft = Math.round((sz.screenWidth - 400) / 2);
         });
         this._isRect = true;
         try {
@@ -397,7 +397,7 @@ export default {
         }
     },
     touchmove(e) {
-        if (e.direction == 'right' && e.distance >= 150) {
+        if (e.direction == 'right' && (!e.distance || e.distance >= 80)) {
             if (this.confirmShow || this.popShow) { return; }
             if (this.showWord) {
                 this.backToPos();
@@ -411,7 +411,7 @@ export default {
     showConfirm(msg, okLabel, cancelLabel, cb) {
         this.confirmMsg = msg;
         this.confirmOkLabel = okLabel || '确定';
-        this.confirmCancelLabel = (cancelLabel === undefined) ? '取消' : cancelLabel;
+        this.confirmCancelLabel = cancelLabel || '取消';
         this._confirmCb = cb || null;
         this.confirmIf = true;
         this.confirmShow = true;
@@ -436,17 +436,20 @@ export default {
         this.hideConfirm();
     },
     showMessage(text) {
-        this.showConfirm(text, '确定', '', null);
+        this.showConfirm(text, '确定', '取消', null);
     },
 
     /* ---------------- NexusBox 弹窗（操作列表） ---------------- */
     openPopup(title, items) {
         this.popTitle = title || '';
         this.popItems = items || [];
-        var listH = this.popItems.length * 74;
-        this.popListH = listH;
-        this.popH = 112 + listH;
-        this.popTop = Math.max(20, Math.round((this.uiSizes.screenHeight - this.popH) / 2));
+        /* 列表最多显示 4 项，超出改为弹窗内部滚动，避免弹窗随条目无限膨胀超出屏幕 */
+        var screenH = Number(this.uiSizes && this.uiSizes.screenHeight) || 480;
+        var cap = Math.min(4 * 74, screenH - 190);
+        var listH = Math.min(this.popItems.length * 74, cap);
+        this.popListH = Math.max(74, listH);
+        this.popH = 100 + this.popListH;
+        this.popTop = Math.max(12, Math.round((screenH - this.popH) / 2));
         this.popIf = true;
         this.popShow = true;
         this.rotation(this.listRef(), false);

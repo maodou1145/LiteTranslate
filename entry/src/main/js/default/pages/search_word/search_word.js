@@ -39,9 +39,6 @@ storage.get({
 var historyCount = 30;
 var chineseCount = 4;
 var CN_PAGE_SIZE = 6;
-var chineseCurrentCount = 0;
-var chinesePendingWriteCount = 0;
-var chineseWaitingForWrites = false;
 var chineseResult = { words: '', preview: '', type: '', data: [] };
 
 storage.get({
@@ -79,7 +76,6 @@ var LAST_STATE = 'idle';
 var LAST_FULL_OBJ = null;
 var PAGE_GEN = 0;
 var SAVE_KEY = 'swState';
-var LAST_PENDING_KW = '';
 
 function readSavedState() {
     var st = null;
@@ -225,12 +221,9 @@ export default {
         searchType: 'a',
         wantType: '',
         entry: '',
-        moveY: -1,
-
         /* devdemo 风格界面参数（devui.attach 写入） */
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
         inputW: 232,
-        stateH: 200,
         cardW: 392,
         listH: 317,
         topGapPct: 8,
@@ -247,14 +240,12 @@ export default {
         showLoading: false,
         showList: false,
         showEmpty: false,
-        isLoading: false,
         items: [],
         swayLeft: 10,
 
         /* 中文候选分页：每页最多 6 条，上限控制总条数（2~10） */
         cnAllItems: [],
         cnPage: 0,
-        cnPageSize: 6,
         cnTotalPages: 1,
         cnPageText: '1/1',
         cnShowPager: false,
@@ -426,7 +417,6 @@ export default {
         this.showLoading = (state === 'loading');
         this.showList = (state === 'results');
         this.showEmpty = (state === 'empty');
-        this.isLoading = (state === 'loading');
         LAST_STATE = state;
         saveSearchState(this);
         var that = this;
@@ -806,12 +796,10 @@ export default {
     searchChineseAddResult(obj) {
         var that = this;
         var analyzeUri = 'internal://app/history/' + this.searchType + '/' + safeName(this.searchWord);
-        chinesePendingWriteCount++;
         var settled = false;
         var onceDone = function () {
             if (settled) { return; }
             settled = true;
-            that.finishChineseResultWrite();
         };
         try {
             file.writeText({
@@ -822,16 +810,7 @@ export default {
             });
         } catch (e) { onceDone(); }
         setTimeout(onceDone, 2000);
-        chineseCurrentCount++;
         chineseResult.data.push(obj.words);
-    },
-
-    finishChineseResultWrite() {
-        chinesePendingWriteCount--;
-        if (chinesePendingWriteCount < 0) { chinesePendingWriteCount = 0; }
-        if (chineseWaitingForWrites && chinesePendingWriteCount === 0) {
-            chineseWaitingForWrites = false;
-        }
     },
 
     searchChineseResultNullFunc() {
@@ -840,9 +819,6 @@ export default {
     },
 
     resetChineseSearchState() {
-        chineseCurrentCount = 0;
-        chinesePendingWriteCount = 0;
-        chineseWaitingForWrites = false;
         chineseResult = { words: '', preview: '', type: '', data: [] };
         this._cnDoneFlag = false;
     },
@@ -906,7 +882,7 @@ export default {
     },
 
     onSwipe(e) {
-        if (e.direction == 'right' && e.distance >= 150) {
+        if (e.direction == 'right' && (!e.distance || e.distance >= 80)) {
             this.goHome();
         }
     },

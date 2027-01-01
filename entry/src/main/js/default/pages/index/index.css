@@ -77,3 +77,41 @@
     margin-left: 16px;
     text-align: left;
 }
+
+/* ==================== 2.0.0 开屏动画 ==================== */
+.splash {
+    background-color: #000000;
+    justify-content: center;
+    align-items: center;
+}
+
+.splash-icon {
+    left: 147px;
+    top: 183px;
+    width: 114px;
+    height: 114px;
+    animation-name: splashMove;
+    animation-duration: 350ms;
+    animation-fill-mode: forwards;
+    animation-timing-function: ease-out;
+}
+
+.splash-fade {
+    left: 0;
+    top: 0;
+    background-color: #000000;
+    animation-name: splashFade;
+    animation-duration: 350ms;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+}
+
+@keyframes splashMove {
+    from { transform: translateY(290px); }
+    to { transform: translateY(0px); }
+}
+
+@keyframes splashFade {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}

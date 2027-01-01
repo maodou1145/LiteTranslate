@@ -66,7 +66,10 @@ export default {
     data: {
 
         content: render_temp,
-        showDialog: false,
+        confirmIf: false,
+        confirmShow: false,
+        confirmLeft: 34,
+        confirmTop: 160,
         showLoading: false,
         historyCount: 30,
         totalCount: history.length,
@@ -74,7 +77,11 @@ export default {
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
     },
     onInit() {
-        devui.attach(this);
+        var that = this;
+        devui.attach(this, function (sz) {
+            that.confirmLeft = Math.round((sz.screenWidth - 340) / 2);
+            that.confirmTop = Math.round((sz.screenHeight - 150) / 2) - 10;
+        });
         common.clean();
         storage.get({
             key: 'historyCount',
@@ -139,7 +146,7 @@ export default {
         });
     },
     touchmove(e) {
-        if (e.direction == 'right' && e.distance >= 150) {
+        if (e.direction == 'right' && (!e.distance || e.distance >= 80)) {
             router.back();
         }
     },
@@ -152,37 +159,28 @@ export default {
         if (value) { crown.on(this, ref); }
         else { crown.off(this, ref); }
     },
-    doNotPropagation(event) {
-        event[event.StopPropagation ? "StopPropagation" : "stopPropagation"]();
-    },
-    dialogClick(event) {
-        this.exitDialog();
-        this.doNotPropagation(event);
-    },
     handleDelete(index) {
         deleteItem = index;
         this.rotation("list", false);
-        this.showDialog = true;
+        this.confirmIf = true;
+        this.confirmShow = true;
     },
     exitDialog() {
         deleteItem = -1;
-        this.showDialog = false;
+        this.confirmShow = false;
+        var that = this;
+        setTimeout(function () { if (!that.confirmShow) { that.confirmIf = false; } }, 300);
         this.rotation("list", true);
     },
-    dialogSwipe(e) {
-        if (e.direction == "down" && (e.distance ? e.distance >= 80 : true)) {
-            this.exitDialog();
-        }
-    },
     confirmDelete() {
+        var that = this;
         let then = () => {
             history.splice(deleteItem, 1);
             fs.rawApi.writeText({
                 uri: working_uri + "/list.json",
                 text: JSON.stringify(history)
             });
-            deleteItem = -1;
-            setTimeout(this.exitDialog, 60);
+            that.exitDialog();
         }
         this.content.splice(deleteItem, 1);
         if (history[deleteItem][1][1] != undefined) {

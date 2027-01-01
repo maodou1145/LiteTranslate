@@ -86,13 +86,13 @@
 
     <!-- NexusBox 弹窗：蒙层 + 动作/选择列表 -->
     <stack class="nx-mask" show="{{ popShow }}" on:click="onPopMask"></stack>
-    <div class="nx-alert" show="{{ popIf }}" style="width: 380px; height: {{ popH }}px; left: {{ popLeft }}px; top: {{ popTop + (popShow ? 0 : 420) }}px; animation-name: {{ popShow ? 'nxAlertUp' : 'nxAlertDown' }};">
-        <stack class="nx-alert-bar">
+    <div class="nx-alert" show="{{ popIf }}" style="width: 400px; height: {{ popH }}px; left: {{ popLeft }}px; top: {{ popTop + (popShow ? 0 : 420) }}px; animation-name: {{ popShow ? 'nxAlertUp' : 'nxAlertDown' }};">
+        <div class="nx-alert-bar">
             <text class="nx-alert-title">{{ popTitle }}</text>
             <div class="nx-alert-close" on:click="onPopClose">
                 <image class="nx-alert-close-img" src="/common/keyboard/common/close.png"></image>
             </div>
-        </stack>
+        </div>
         <list class="nx-alert-list" style="width: 100%; height: {{ popListH }}px;">
             <list-item class="nx-alert-item" for="{{ popItems }}" on:click="onPopPick($idx)">
                 <div class="nx-alert-row">
@@ -105,10 +105,10 @@
     <!-- NexusBox 确定框：蒙层 + 小弹窗 -->
     <stack class="nx-mask" show="{{ confirmShow }}" on:click="confirmCancel"></stack>
     <div class="nx-confirm" show="{{ confirmIf }}" style="left: {{ confirmLeft }}px; top: {{ confirmTop + (confirmShow ? 0 : 330) }}px; animation-name: {{ confirmShow ? 'confirmUp' : 'confirmDown' }};">
-        <text class="nx-confirm-msg">{{ confirmMsg }}</text>
+        <marquee class="nx-confirm-msg" scrollamount="2">{{ confirmMsg }}</marquee>
         <div class="nx-confirm-row">
-            <input class="nx-confirm-btn" if="{{ confirmCancelLabel }}" value="{{ confirmCancelLabel }}" on:click="confirmCancel"></input>
-            <div class="nx-confirm-line" if="{{ confirmCancelLabel }}"></div>
+            <input class="nx-confirm-btn" value="{{ confirmCancelLabel }}" on:click="confirmCancel"></input>
+            <div class="nx-confirm-line"></div>
             <input class="nx-confirm-btn" style="color: #3895FF;" value="{{ confirmOkLabel }}" on:click="confirmOk"></input>
         </div>
     </div>

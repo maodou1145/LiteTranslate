@@ -33,18 +33,14 @@
         <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
     </list>
 
-    <div class="dialog-root-container" style="width: 100%; height: 100%;" on:click="dialogClick" on:swipe="dialogSwipe" if="{{ showDialog }}">
-        <div class="dialog-container" on:click="doNotPropagation">
-            <text class="dialog-title">提示</text>
-            <text class="dialog-text">确认从历史记录删除该单词？</text>
-            <div class="dialog-button-container">
-                <div class="hs-dlg-btn hs-dlg-cancel" on:click="exitDialog">
-                    <text class="hs-dlg-txt">取消</text>
-                </div>
-                <div class="hs-dlg-btn hs-dlg-ok" on:click="confirmDelete">
-                    <text class="hs-dlg-txt">确认</text>
-                </div>
-            </div>
+    <!-- NexusBox 确定框：删除历史确认 -->
+    <stack class="nx-mask" show="{{ confirmShow }}" on:click="exitDialog"></stack>
+    <div class="nx-confirm" show="{{ confirmIf }}" style="left: {{ confirmLeft }}px; top: {{ confirmTop + (confirmShow ? 0 : 330) }}px; animation-name: {{ confirmShow ? 'confirmUp' : 'confirmDown' }};">
+        <marquee class="nx-confirm-msg" scrollamount="2">从历史记录删除该单词？</marquee>
+        <div class="nx-confirm-row">
+            <input class="nx-confirm-btn" value="取消" on:click="exitDialog"></input>
+            <div class="nx-confirm-line"></div>
+            <input class="nx-confirm-btn" style="color: #3895FF;" value="确定" on:click="confirmDelete"></input>
         </div>
     </div>
 

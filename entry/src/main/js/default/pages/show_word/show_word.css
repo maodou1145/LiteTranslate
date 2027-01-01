@@ -19,7 +19,6 @@
    align-items: center;
 }
 
-
 .ani-container {
    width: 100%;
    height: 100%;
@@ -95,44 +94,10 @@
    font-size: 38px;
 }
 
-.symbols {
-   font-size: 30px;
-}
-
 .part-mean {
    margin-top: 10px;
    width: 350px;
    line-height: 38px;
-}
-
-.meta {
-   margin-top: 8px;
-   width: 350px;
-   line-height: 34px;
-}
-
-.ex {
-   margin-top: 10px;
-   width: 350px;
-   line-height: 38px;
-}
-
-.tran {
-   margin-top: 10px;
-   width: 350px;
-   line-height: 38px;
-}
-
-.extra {
-   margin-top: 10px;
-   width: 350px;
-   margin-bottom: 20px;
-   line-height: 38px;
-}
-
-.loading {
-   width: 114px;
-   height: 113px;
 }
 
 .bottom {
@@ -204,14 +169,6 @@
    background-color: transparent;
 }
 
-@keyframes animation {
-   from {
-      opacity: 0;
-   } to {
-      opacity: 1;
-   }
-}
-
 .toast-container {
    height: 80px;
    top: 188px;
@@ -219,11 +176,6 @@
    border-radius: 48px;
    justify-content: center;
    align-items: center;
-}
-
-.toast-ani {
-   animation-duration: 200ms;
-   animation-timing-function: ease-in;
 }
 
 @keyframes appearIn {
@@ -284,7 +236,6 @@
     text-align: center;
 }
 
-
 /* ==================== NexusBox 弹窗（alert）与确定框（confirm） ==================== */
 
 .nx-mask {
@@ -318,6 +269,7 @@
 }
 
 .nx-alert-title {
+    width: 292px;
     height: 100%;
     line-height: 60px;
     font-size: 34px;
@@ -383,6 +335,7 @@
     animation-fill-mode: forwards;
 }
 
+/* NexusBox 原版 confirm 用 marquee 滚动显示全文，避免长句被省略号截断 */
 .nx-confirm-msg {
     width: 90%;
     height: 38px;
@@ -391,7 +344,6 @@
     margin-top: 20px;
     font-size: 28px;
     text-align: center;
-    text-overflow: ellipsis;
 }
 
 .nx-confirm-row {
@@ -418,12 +370,12 @@
 }
 
 @keyframes nxAlertUp {
-    from { transform: translateY(420px); }
+    from { transform: translateY(450px); }
     to { transform: translateY(0px); }
 }
 
 @keyframes nxAlertDown {
-    from { transform: translateY(-420px); }
+    from { transform: translateY(-450px); }
     to { transform: translateY(0px); }
 }
 

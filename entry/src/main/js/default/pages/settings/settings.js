@@ -29,9 +29,7 @@ export default {
 
         isShow: {
             Main: true,
-            SearchSettings: false,
-            chineseCount: false,
-            historyCount: false
+            SearchSettings: false
         },
         AutoSearch: true,
         AlwaysOn: true,
@@ -50,12 +48,31 @@ export default {
         historyRange: [10,20,30,40,50,60,70,80],
         /* 中文反查上限：默认 4、最少 2、最多 10（用户 2026-12-31 指定：上限改回 10）；值即所见 */
         chineseRange: [2, 4, 6, 8, 10],
-        defaultIndex: 0,
-        selectProcessName: "",
+        /* NexusBox 弹窗：上限选择 */
+        pickIf: false,
+        pickShow: false,
+        pickKind: '',
+        pickTitle: '',
+        pickItems: [],
+        pickH: 260,
+        pickListH: 160,
+        pickLeft: 14,
+        pickTop: 80,
+        /* NexusBox 确定框：清除历史确认 */
+        confirmIf: false,
+        confirmShow: false,
+        confirmMsg: '',
+        confirmLeft: 34,
+        confirmTop: 160,
         uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
     },
     onInit() {
-        devui.attach(this);
+        var that = this;
+        devui.attach(this, function (sz) {
+            that.confirmLeft = Math.round((sz.screenWidth - 340) / 2);
+            that.confirmTop = Math.round((sz.screenHeight - 150) / 2) - 10;
+            that.pickLeft = Math.round((sz.screenWidth - 400) / 2);
+        });
         this.getBoolean("AutoSearch", "1");
         this.getBoolean("ExtDict", "1");
         this.getBoolean("AlwaysOn", "1");
@@ -123,13 +140,17 @@ export default {
         this.rotation(_ref.list, true);
     },
     onHide() {
-        crown.offAll(this, ['list', 'settings', 'chineseCount', 'historyCount']);
+        crown.offAll(this, ['list', 'settings']);
     },
     onDestroy() {
         devui.destroy(this);
-        crown.offAll(this, ['list', 'settings', 'chineseCount', 'historyCount']);
+        crown.offAll(this, ['list', 'settings']);
     },
     handleBack() {
+        /* 双绑（on:click + grab:click）会冒泡两次，80ms 去重 */
+        var now = (new Date()).getTime();
+        if (this._lastBack && now - this._lastBack < 80) { return; }
+        this._lastBack = now;
         this.rotation(_ref.list, false);
         router.back();
     },
@@ -154,6 +175,27 @@ export default {
         this.writeDictType(type);
     },
     handleCleanHistory() {
+        this.confirmMsg = '清除全部历史记录？';
+        this.confirmIf = true;
+        this.confirmShow = true;
+        this.rotation(_ref.list, false);
+    },
+    hideConfirm() {
+        this.confirmShow = false;
+        var that = this;
+        setTimeout(function () {
+            if (!that.confirmShow) { that.confirmIf = false; }
+        }, 300);
+        this.rotation(_ref.list, true);
+    },
+    confirmCancel() {
+        this.hideConfirm();
+    },
+    confirmOk() {
+        this.hideConfirm();
+        this.doCleanHistory();
+    },
+    doCleanHistory() {
         let that = this;
         file.rmdir({
             uri: 'internal://app/history',
@@ -186,69 +228,73 @@ export default {
             this.rotation(_ref.settings, true);
         }, 50);
     },
-    switchCount(value) {
+    openPick(kind) {
+        var range = (kind === 'chineseCount') ? this.chineseRange : this.historyRange;
+        var cur = (kind === 'chineseCount') ? this.chineseCount : this.historyCount;
+        var items = [];
+        for (var i = 0; i < range.length; i++) {
+            var on = (range[i] === cur);
+            items.push({ label: range[i] + ' 条', value: range[i], color: on ? '#3895FF' : '#d9d9d9' });
+        }
+        this.pickKind = kind;
+        this.pickTitle = (kind === 'chineseCount') ? '中文搜索上限' : '历史记录上限';
+        this.pickItems = items;
+        var screenH = Number(this.uiSizes.screenHeight) || 480;
+        var cap = Math.min(4 * 74, screenH - 190);
+        this.pickListH = Math.max(74, Math.min(items.length * 74, cap));
+        this.pickH = 100 + this.pickListH;
+        this.pickTop = Math.max(12, Math.round((screenH - this.pickH) / 2));
+        this.pickIf = true;
+        this.pickShow = true;
         this.rotation(_ref.list, false);
-        this.isShow.Main = false;
-        /* ★ 原来 `range` 是没声明的隐式全局，现在挂实例上，避免确认时取到旧值 */
-        if (value === "historyCount") {
-            this._range = this.historyRange;
-        } else if (value === "chineseCount") {
-            this._range = this.chineseRange;
-        } else {
-            this._range = this.historyRange;
-        }
-        var idx = this._range.indexOf(this[value]);
-        if (idx < 0) { idx = 0; }
-        this.defaultIndex = idx;
-        this.selectProcessName = value;
-        setTimeout(() => {
-            this.isShow[value] = true;
-            this.rotation(value, true);
-        }, 50);
     },
-    selectChange(data) {
-        this.defaultIndex = data.newSelected;
+    closePick() {
+        this.pickShow = false;
+        var that = this;
+        setTimeout(function () {
+            if (!that.pickShow) { that.pickIf = false; }
+        }, 300);
+        this.rotation(_ref.list, true);
     },
-    confirmSelect() {
-        /* div 与 text 双绑同一 handler ⇒ 冒泡会触发两次，80ms 去重 */
+    onPickItem(idx) {
+        var it = this.pickItems[idx];
+        if (!it) { return; }
+        /* 冒泡去重 80ms */
         var now = (new Date()).getTime();
-        if (this._lastConfirm && now - this._lastConfirm < 80) { return; }
-        this._lastConfirm = now;
-        if (!this._range) { this._range = this.historyRange; }
-        var idx = this.defaultIndex;
-        if (!(idx >= 0) || idx >= this._range.length) { idx = 0; }
-        this[this.selectProcessName] = this._range[idx];
+        if (this._lastPick && now - this._lastPick < 80) { return; }
+        this._lastPick = now;
+        var kind = this.pickKind;
+        this[kind] = it.value;
         storage.set({
-            key: this.selectProcessName,
-            value: String(this[this.selectProcessName])
+            key: kind,
+            value: String(it.value)
         });
-        this.rotation(this.selectProcessName, false);
-        if (this.selectProcessName == "historyCount") {
-            file.readText({
-                /* 不传 length：真机对 length > 文件大小 直接 fail */
-                uri: "internal://app/history/list.json",
-                success: (data) => {
-                    let history = JSON.parse(data.text);
-                    if (history.length > this.historyCount) {
-                        for (let i = this.historyCount, len = history.length; i < len; i++) {
-                            if (history[i][1][1] == undefined) this.deleteFile(`internal://app/history/${history[i][1]}/${history[i][0]}`);
-                            else this.deleteDir(`internal://app/history/${history[i][1][0]}/${history[i][0]}`);
-                            delete history[i];
-                        }
-                        history = history.filter(item => item !== null);
-                        file.writeText({
-                            uri: "internal://app/history/list.json",
-                            text: JSON.stringify(history)
-                        });
-                    }
-                }
-            });
+        this.closePick();
+        if (kind === 'historyCount') {
+            this.trimHistory();
         }
-        this.isShow[this.selectProcessName] = false;
-        setTimeout(() => {
-            this.isShow.Main = true
-            this.rotation(_ref.list, true);
-        }, 50);
+    },
+    /* 历史上限调小后把多出来的历史记录删掉 */
+    trimHistory() {
+        file.readText({
+            /* 不传 length：真机对 length > 文件大小 直接 fail */
+            uri: "internal://app/history/list.json",
+            success: (data) => {
+                let history = JSON.parse(data.text);
+                if (history.length > this.historyCount) {
+                    for (let i = this.historyCount, len = history.length; i < len; i++) {
+                        if (history[i][1][1] == undefined) this.deleteFile(`internal://app/history/${history[i][1]}/${history[i][0]}`);
+                        else this.deleteDir(`internal://app/history/${history[i][1][0]}/${history[i][0]}`);
+                        delete history[i];
+                    }
+                    history = history.filter(item => item !== null);
+                    file.writeText({
+                        uri: "internal://app/history/list.json",
+                        text: JSON.stringify(history)
+                    });
+                }
+            }
+        });
     },
     deleteFile(uri) {
         file.delete({
@@ -262,23 +308,13 @@ export default {
         });
     },
     handleSwipe(e) {
-        if (e.direction == 'right' && e.distance >= 150) {
+        if (e.direction == 'right' && (!e.distance || e.distance >= 80)) {
             this.rotation(_ref.list, false);
             router.back();
         }
     },
-    countSwipe(e) {
-        if (e.direction == 'right' && e.distance >= 150) {
-            this.rotation(this.selectProcessName, false);
-            this.isShow[this.selectProcessName] = false;
-            setTimeout(() => {
-                this.isShow.Main = true;
-                this.rotation(_ref.list, true);
-            }, 50);
-        }
-    },
     handleSettingsSwipe(e) {
-        if (e.direction == 'right' && e.distance >= 150) {
+        if (e.direction == 'right' && (!e.distance || e.distance >= 80)) {
             /* 同上：search_keyboard 页已删，只保留「回设置列表」这一条路径 */
             this.rotation(_ref.settings, false);
             this.isShow.SearchSettings = false;
