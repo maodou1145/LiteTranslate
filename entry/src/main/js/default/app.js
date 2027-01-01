@@ -11,11 +11,10 @@ function restoreObject(obj) {
     return obj === EMPTY_STRING ? {} : obj;
 }
 
-var isSavingData = false;
 var isRestoredData = false;
 var replaceParams = {};
 var pagesArray = [];
-var currentUri = "";
+var currentUri = "pages/index/index";
 var saveDataObj = {};
 
 export default {
@@ -31,29 +30,13 @@ export default {
     },
     onSaveData(e) {
         console.log("app onSaveData");
-        storage.get({
-            key: 'isNeedSaveData',
-            default: "1",
-            success: (data) => {
-                let isNeedSaveData = data === "1";
-                isSavingData = isNeedSaveData;
-                if (isNeedSaveData) {
-                    let saveData = {
-                        params: checkEmptyData(replaceParams),
-                        pages: pagesArray,
-                        saveData: checkEmptyData(saveDataObj),
-                        currentUri: currentUri
-                    }
-                    e.data = saveData;
-                    return;
-                }
-                let longString = "this is a long string, this is a long string, this is a long string, this is a long string, this is a long string,";
-                for (let i = 0; i < 5; i++) {
-                    longString += longString;
-                }
-                e.data = longString; //利用超长字符串使得后台功能无法正常运行
-            }
-        });
+        let saveData = {
+            params: checkEmptyData(replaceParams),
+            pages: pagesArray,
+            saveData: checkEmptyData(saveDataObj),
+            currentUri: currentUri
+        };
+        e.data = saveData;
     },
     onRestoreData(e) {
         console.log("app onRestoreData, restore state: " + JSON.stringify(e));
@@ -69,7 +52,6 @@ export default {
     },
     onPageChange(uri) {
         console.log("app trigger custom Lifecycle: onPageChange, change uri: " + uri);
-        isSavingData = false;
         isRestoredData = false;
         currentUri = uri;
     },
@@ -85,12 +67,6 @@ export default {
                 }
             }
         });
-    },
-    getIsSavingData(callback) {
-        callback(isSavingData);
-    },
-    getIsRestoredData(callback) {
-        callback(isRestoredData);
     },
     cleanAllParams() {
         replaceParams = {};
@@ -115,8 +91,5 @@ export default {
     },
     getData(callback) {
         callback(saveDataObj);
-    },
-    cleanData() {
-        saveDataObj = {};
     }
 }

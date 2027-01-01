@@ -1,5 +1,3 @@
-import file from '@system.file';
-
 export default class common {
 
     /**

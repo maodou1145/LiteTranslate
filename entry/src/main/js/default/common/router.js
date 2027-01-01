@@ -22,6 +22,18 @@ export default class router {
     * 若需跳转至下一级页面，请使用router.push。
     * @param obj router传入参数，就和系统的router一样的参数
     */
+   /* 实时取当前页：每个页面 bundle 各有一份 router 模块快照，
+    * 启动时首页尚未触发 onPageChange 时快照可能是空串，push 会把空串压栈导致 back 失效 */
+   static _cur() {
+      let cur = current_uri;
+      try {
+         if (globalApp && globalApp.getCurrentUri) {
+            globalApp.getCurrentUri(function (u) { if (u) { cur = u; } });
+         }
+      } catch (e) {}
+      return cur || 'pages/index/index';
+   }
+
    static replace(obj) {
       if (globalApp && globalApp.addAllParams && obj && obj.params && Object.keys(obj.params).length > 0) {
          globalApp.addAllParams(obj.params);
@@ -36,7 +48,7 @@ export default class router {
     * @param obj router传入参数，就和系统的router一样的参数
     */
    static push(obj) {
-      pages_array.push(current_uri);
+      pages_array.push(this._cur());
       globalApp.writeRouterUriList(pages_array);
       if (globalApp && globalApp.addAllParams && obj && obj.params && Object.keys(obj.params).length > 0) {
          globalApp.addAllParams(obj.params);
@@ -56,6 +68,8 @@ export default class router {
    static back(obj) {
       let uri = pages_array.pop();
       globalApp.writeRouterUriList(pages_array);
+      /* 栈为空或脏数据（空串）时统一回首页 index，否则 replace({uri:''}) 会原地卡住 */
+      if (!uri) { uri = 'pages/index/index'; }
       if (globalApp && globalApp.addAllParams && obj && obj.params && Object.keys(obj.params).length > 0) {
          globalApp.addAllParams(obj.params);
       }
@@ -79,13 +93,5 @@ export default class router {
     */
    static getLastUri() {
       return pages_array[pages_array.length-1]
-   }
-
-   /**
-    * 获取当前页面URI。
-    * @return string 当前页面的URI。
-    */
-   static getCurrentUri() {
-      return current_uri
    }
 }
