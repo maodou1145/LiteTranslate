@@ -34,7 +34,6 @@
           "pages/about/about",
           "pages/history/history",
           "pages/wordbook/wordbook",
-          "pages/home/home",
           "pages/search_word/search_word",
           "pages/show_word/show_word",
           "pages/keyboard_circle/keyboard",
