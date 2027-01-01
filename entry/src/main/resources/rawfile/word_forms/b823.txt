@@ -1,45 +1,30 @@
-breadwinner|s=breadwinners
-bulimic|s=bulimics
-bullfrog|s=bullfrogs
+breadwinner|s=bread-winners
+carelessly
 carpeting|s=carpetings|i=carpeting
-cliffside|s=cliffsides
-conserved|p=conserved
+commensurate|r=more commensurate|t=most commensurate
+courageous|r=more courageous|t=most courageous
 dependence|s=dependences
-depth-charge|s=depth-charges
 depute|s=deputes|3=deputes|p=deputed|d=deputed|i=deputing|n=deputy,deputation
+eaton|s=eatons
 ensuing|i=ensuing
 espy|3=espies|p=espied|d=espied|i=espying
 ethicist|s=ethicists
-evaporite|s=evaporites
-gemmologist|s=gemmologists
-halide|s=halides|3=halides
-headwater|s=headwaters
+jessie|s=jessies
 journal|s=journals
-kanban|s=kanbans
-liana|s=lianas
+listless|r=more listless|t=most listless
+loth|r=lother|t=lothest
+lubricious|r=more lubricious|t=most lubricious
 magnate|s=magnates
-maharani|s=maharani
 memorandum|s=memoranda
-mollifier|s=mollifiers
 mortuary|s=mortuaries
-non-expert|s=non-experts
-order-book|s=order-books
-outmatch|3=outmatches|p=outmatched|d=outmatched|i=outmatching
+neatly
 pretender|s=pretenders
-re-tube|d=re-tubed
 ricochet|s=ricochets|3=ricochets|p=ricocheted|d=ricocheted|i=ricochetting
-rockstar|s=rockstars
 scrambled|p=scrambled|d=scrambled
-scripting|i=scripting
-shanti|s=shanti
 sickle|s=sickles|i=sickling
 skewer|s=skewers|3=skews|p=skewered|d=skewered|i=skewering
-soundboard|s=soundboards
-sovietologist|s=sovietologists
-swob|3=swobs|p=swobbed|d=swobbed|i=swobbing
-team-member|s=team-members
-tie-rod|s=tie-rods
-timed|p=timed|d=timed
+softly
+symmetric|r=more symmetric|t=most symmetric
 tinge|s=tinges|3=tinges|p=tinged|d=tinged|i=tingeing
 toxic|s=toxics
-tricolour|s=tricolours|d=tricoloured
+unspecified|r=more unspecified|t=most unspecified

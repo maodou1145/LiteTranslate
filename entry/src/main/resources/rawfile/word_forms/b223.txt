@@ -1,34 +1,31 @@
-buffered|p=buffered
+affectionate|r=more affectionate|t=most affectionate
+campus
 cobbled|d=cobbled
 continental|s=continentals
-cross-compiler|s=cross-compilers
 crossed|p=crossed|d=crossed
+cyril|s=cyrils
+eighteen
 ewer|s=ewers
-expropriated|p=expropriated|d=expropriated
-externalist|s=externalists
 furbish|3=furbishes|p=furbished|d=furbished|i=furbishing
-garrisoning|i=garrisoning
-hatched|p=hatched|d=hatched
+gnomic|r=more gnomic|t=most gnomic
 heiress|s=heiresses
 home|s=homes|3=homes|p=homed|d=homed|i=homing|j=homeless,homely
-hyperlipidaemia|s=hyperlipidaemias
 idealize|3=idealizes|p=idealized|d=idealized|i=idealizing|n=idealization
 incapacity|s=incapacities
-maximiser|s=maximisers
-nakamichi|s=nakamichi
+irreparable|r=more irreparable|t=most irreparable
+jacob|s=jacobs
+minutes
+pcr
 peak|s=peaks|3=peaks|p=peaked|d=peaked|i=peaking|j=peaky
-prosecuting|i=prosecuting
-reaffirmation|s=reaffirmations
 rick|s=ricks|3=ricks|p=ricked|d=ricked|i=ricking|n=ricky
 scud|s=scuds|3=scuds|p=scudded|d=scudded|i=scudding
 sethe|i=seething
+sibyl|s=sibyls
 sinister|s=sinisters
 solo|s=solos|3=solos|p=soloed|d=soloed|i=soloing
 spire|s=spires|i=spiring|j=spiral|n=spiral
+stratford|s=stratfords
+sybil|s=sybils
 tangle|s=tangles|3=tangles|p=tangled|d=tangled|i=tangling
-teeny|s=teenies|t=teeniest
-transcended|p=transcended
-trop|s=trops
-vicomte|s=vicomtes
+unionized|r=more unionized|t=most unionized
 visage|s=visages|3=visages
-wasabi|s=wasabi

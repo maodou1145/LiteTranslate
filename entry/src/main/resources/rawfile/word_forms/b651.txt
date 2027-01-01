@@ -1,40 +1,32 @@
 balding|i=balding
-copyread|3=copyreads|p=copyread|d=copyread|i=copyreading
-derided|p=derided
-diode|s=diodes
+believable|r=more believable|t=most believable
+bullish|r=more bullish|t=most bullish
 disarray|3=disarrays|p=disarrayed|d=disarrayed|i=disarraying
 doff|3=doffs|p=doffed|d=doffed|i=doffing
-elicited|p=elicited
 embrace|s=embraces|3=embraces|p=embraced|d=embraced|i=embracing
 enjoy|3=enjoys|p=enjoyed|d=enjoyed|i=enjoying|n=enjoyment
+eradication|s=eradications
 fowler|s=fowlers
+graphics
 grotto|s=grottos
-had|s=hads
+halibut|s=halibuts
+haste|s=hastes
 heft|3=hefts|p=hefted|d=hefted|i=hefting|j=hefty
 ice|s=ices|3=ices|p=iced|d=iced|i=icing|n=icing
+kasparov|s=kasparovs
 know|3=knows|p=knew|d=known|i=knowing|n=knowing,knower
-millhand|s=millhands|3=millhands
-mitre|s=mitres|i=mitreing|j=mitral
+logistical|r=more logistical|t=most logistical
 name|s=names|3=names|p=named|d=named|i=naming|j=nameless|n=naming
-non-identity|s=non-identities
-ook|i=ooking
-perfumery|s=perfumeries
+nippers
+oman
+protean|r=more protean|t=most protean
 punt|s=punts|3=punts|p=punted|d=punted|i=punting|n=punter,punting
-reconsidered|p=reconsidered
-redrawing|i=redrawing
-reshaping|i=reshaping
-retouched|p=retouched
+quietness
+rebecca|s=rebeccas
 roster|s=rosters|d=rostered|i=rostering
 run|s=runs|3=runs|p=ran|d=run|i=running|j=runny,runic|n=running,runner
-sandwich-board|s=sandwich-boards
-scrapyard|s=scrapyards
-sea-nymph|s=sea-nymphs
 spender|s=spenders
-tail-end|s=tail-ends
-t-group|s=t-groups
-third-rater|s=third-raters
-throw-in|s=throw-ins
-titillation|s=titillations
-translating|i=translating
-waistbelt|s=waistbelts
-woodchuck|s=woodchucks
+straightforward
+sudden
+talented|r=more talented|t=most talented
+vividly

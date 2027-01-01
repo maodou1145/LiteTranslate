@@ -1,49 +1,36 @@
-acetyl|s=acetyls
 advertising|i=advertising
-aerator|s=aerators
-aminoacyl-trna|s=aminoacyl-trnas
-antacid|s=antacids
-apposed|d=apposed
+alluring|r=more alluring|t=most alluring
 autobiography|s=autobiographies|j=autobiographical
 bullock|s=bullocks|p=bullocked|i=bullocking
 cadge|3=cadges|p=cadged|d=cadged|i=cadging
 captain|s=captains|3=captains|p=captained|d=captained|i=captaining
 circumvent|3=circumvents|p=circumvented|d=circumvented|i=circumventing|n=circumvention
-citator|s=citators
 competing|i=competing
+crewe|s=crewes
 detergent|s=detergents
+doggo
 doorknob|s=doorknobs
-down-payment|s=down-payments
-drug-taking|i=drug-taking
-eluate|s=eluates|3=eluates
-erne|t=ernest
 fair|s=fairs|3=fairs|p=faired|d=faired|i=fairing|r=fairer|t=fairest|j=fairy,fairish|n=fairy,fairness
+fickle|r=fickler|t=ficklest
 flooding|s=floodings|i=flooding
-frustule|s=frustules
-gaoler|s=gaolers
+forestry|s=forestries
 gent|s=gents
 hysterectomy|s=hysterectomies
-ice-pack|s=ice-packs
 imposture|s=impostures
+inconvenient|r=more inconvenient|t=most inconvenient
 ingestion|s=ingestions
-kinglet|s=kinglets
-liberian|s=liberians
 lost|p=lost|d=lost
-macro-language|s=macro-languages
-mainland|s=mainlands
-mummery|s=mummerys
-mythmaker|s=mythmakers
-netsman|s=netsmen
-oviduct|s=oviducts
+mainland
+merseyside|s=merseysides
 parchment|s=parchments
-pondy|s=pondies
+penelope|s=penelopes
+phlegmatic|r=more phlegmatic|t=most phlegmatic
 prairie|s=prairies
 predicament|s=predicaments
 quarrel|s=quarrels|3=quarrels|p=quarrelled|d=quarrelled|i=quarrelling
-redworm|s=redworms
-reseed|3=reseeds|p=reseeded|d=reseeded|i=reseeding
-spicer|s=spicers
-stepp|s=stepps
-tower-block|s=tower-blocks
-unbelt|3=unbelts|p=unbelted|d=unbelted|i=unbelting
-understanding|s=understandings|i=understanding
+retroactive|r=more retroactive|t=most retroactive
+savior|s=saviors
+scuba|s=scubas
+serrated|r=more serrated|t=most serrated
+singapore|s=singapores
+understanding|3=understandings|p=understandinged|d=understandinged|i=understandinging

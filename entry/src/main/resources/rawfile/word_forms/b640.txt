@@ -1,49 +1,22 @@
 abut|3=abuts|p=abutted|d=abutted|i=abutting|n=abutment
-antechamber|s=antechambers
-apriori|s=apriori
-asr|s=asrs
+alice
 avouch|3=avouches|p=avouched|d=avouched|i=avouching
+awash|r=more awash|t=most awash
 beleaguer|3=beleaguers|p=beleaguered|d=beleaguered|i=beleaguering
-bio-filter|s=bio-filters
-bit-part|s=bit-parts
-bouillon|s=bouillons
-brownshirt|s=brownshirts
+bosnia|s=bosnias
 bus|s=buses|3=busses|p=bussed|d=bussed|i=bussing|j=busy
-camo|s=camos
 cancer|s=cancers|j=cancerous
-cha-cha|s=cha-chas
-coachman|s=coachmen
-convolve|3=convolves|p=convolved|d=convolved|i=convolving
-curbing|i=curbing
-cwt|s=cwts
-dum-dum|s=dum-dums
-dura|s=duras
-enlarger|s=enlargers
-ermine|s=ermines
-faulting|i=faulting
+cosmological|r=more cosmological|t=most cosmological
+fetal|r=more fetal|t=most fetal
 globular|s=globulars
-gunboat|s=gunboats
-haler|s=halers
-lunulae|s=lunulae
+gusto|s=gustoes
+impregnable|r=more impregnable|t=most impregnable
+mediaeval|r=more mediaeval|t=most mediaeval
 month|s=months|j=monthly
-non-human|s=non-humans
-organophosphate|s=organophosphates
-overjoy|3=overjoys|p=overjoyed|d=overjoyed|i=overjoying
+mrs.
+nonhuman|s=non-humans
 pavilion|s=pavilions
-pea-shooter|s=pea-shooters
-peppering|i=peppering
-post-house|s=post-houses
-refocuse|s=refocuses|3=refocuses|p=refocused|d=refocused|i=refocusing|n=refocusing
-ring-tail|s=ring-tails
-sandpiper|s=sandpipers
-servian|s=servians
-shift-worker|s=shift-workers
-sinker|s=sinkers
-sit-down|s=sit-downs
-slap-bang|s=slap-bangs
-steel-band|s=steel-bands
-tarmacked|p=tarmacked|d=tarmacked
-towplane|s=towplanes
-tuba|s=tubas
-vilayet|s=vilayets
+ruc
+tt
 weakened|p=weakened|d=weakened
+witney

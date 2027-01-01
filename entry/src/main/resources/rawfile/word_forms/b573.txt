@@ -1,29 +1,27 @@
 absence|s=absences
-a-cup|s=a-cups
-advertorial|s=advertorials
 ample|r=ampler
 arresting|i=arresting
-babushka|s=babushkas
-bodger|s=bodgers
-calculi|s=calculi
-cashpoint|s=cashpoints
+articles
+contentious|r=more contentious|t=most contentious
 cruiser|s=cruisers
-de-restrict|d=de-restricted
-exited|p=exited
+deterrence|s=deterrences
+ernie|s=ernies
 gator|s=gators
 glum|s=glums|r=glummer|t=glummest
-hoofed|p=hoofed
-hypnotised|p=hypnotised|d=hypnotised
-interfuse|p=interfused|d=interfused
+illegitimacy|s=illegitimacies
+inaudible
+inhumane|r=more inhumane|t=most inhumane
 keeping|i=keeping
+mathematic
 omission|s=omissions
-order-taker|s=order-takers
 pelt|s=pelts|3=pelts|p=pelted|d=pelted|i=pelting
-pentimenti|s=pentimenti
 pointer|s=pointers
-prose-writing|s=prose-writings
+ravenous|r=more ravenous|t=most ravenous
 ro|s=ros|j=roan
 salon|s=salons
-shortcoming|s=shortcomings
+shortcoming|s=short-comings
+stella
 vase|s=vases
+versemonger|s=versemongers
+wastewater
 yummy|t=yummiest

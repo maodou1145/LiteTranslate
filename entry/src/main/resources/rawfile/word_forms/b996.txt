@@ -1,25 +1,28 @@
 assailant|s=assailants
-astarte|s=astartes
-bacilli|s=bacilli
+astute|r=more astute|t=most astute
 beige|s=beiges
 betrayal|s=betrayals
-drooling|i=drooling
+biliary|r=more biliary|t=most biliary
+breathtaking|r=more breathtaking|t=most breathtaking
+chowder|s=chowders
+compton|s=comptons
+desuetude|s=desuetudes
 duress|s=duresses
+engineers
+fictive|r=more fictive|t=most fictive
 harper|s=harpers
-infractor|s=infractors
-methionine|s=methionines
-moussaka|s=moussakas
+media
+merited|r=more merited|t=most merited
 obsessed|p=obsessed|d=obsessed
 pare|s=pares|3=pares|p=pared|d=pared|i=paring|n=paring
 petty|s=pettys|r=pettier|t=pettiest
 recruiting|i=recruiting
-redress|3=redresses|p=redressed|d=redressed|i=redressing
+redress|p=re-dressed|i=re-dressing
 rust|s=rusts|3=rusts|p=rusted|d=rusted|i=rusting|j=rusty,rustic|n=rusting
+samurai|s=samurais
+savagely
+singularly
 statue|s=statues|j=statuary
-supergroup|s=supergroups
-swerved|p=swerved
 telegraph|s=telegraphs|3=telegraphs|p=telegraphed|d=telegraphed|i=telegraphing|j=telegraphic|n=telegraphy,telegrapher
-tingling|i=tingling
-trachea|s=tracheas
-tump|s=tumps
-uprise|3=uprises|p=uprose|d=uprisen|i=uprising|n=uprising
+underdeveloped
+woodworking|s=woodworkings

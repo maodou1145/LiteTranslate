@@ -1,52 +1,28 @@
-afro|s=afros
-ahi|s=ahi
-antipode|s=antipodes
+according|r=more according|t=most according
 apex|s=apices
 apricot|s=apricots
 atmosphere|s=atmospheres|j=atmospheric
-autoradiograph|s=autoradiographs|p=autoradiographed|d=autoradiographed
-becalm|3=becalms|p=becalmed|d=becalmed|i=becalming
-cached|p=cached
-cigarette-card|s=cigarette-cards
-co-debtor|s=co-debtors
-collimated|p=collimated
-colorcast|3=colorcasts|p=colorcast|d=colorcast|i=colorcasting
-confirming|i=confirming
-copy-editor|s=copy-editors
-crystallographer|s=crystallographers
-denominated|p=denominated|d=denominated
-dissention|s=dissentions
+coherent|r=more coherent|t=most coherent
+devonian|r=more devonian|t=most devonian
 divergent|s=divergents
-dressy|r=dressier
-flaunting|i=flaunting
-footswitch|s=footswitches|i=footswitching
-frn|s=frns
 genoa|s=genoas
-integument|s=integuments
-lacewing|s=lacewings|i=lacewing
+hopelessly
+hundredth|r=more hundredth|t=most hundredth
+hungary|s=hungaries
+linton
 madonna|s=madonnas
-marginalised|d=marginalised
-mid-teen|s=mid-teens
-misdo|3=misdoes|p=misdid|d=misdone|i=misdoing
+muscles
 non-starter|s=non-starters
 orthopaedic|s=orthopaedics
 pew|s=pews
-phrase-book|s=phrase-books
-ploughed|p=ploughed|d=ploughed
-price-taker|s=price-takers
+philosophic|r=more philosophic|t=most philosophic
 prototype|s=prototypes
-ravi|s=ravi
-relativise|p=relativised|i=relativising
 rhetoric|s=rhetorics|j=rhetorical
-saguaro|s=saguaros
-scheming|s=schemings|i=scheming
-shergold|s=shergolds
 shipload|s=shiploads
 slalom|s=slaloms|3=slaloms|p=slalomed|d=slalomed|i=slaloming
+solely
 specialise|3=specialises|p=specialised|d=specialised|i=specialising|n=specialisation
-speed-up|s=speed-ups
-stultifying|i=stultifying
+starchy|r=starchier|t=starchiest
 tape|s=tapes|3=tapes|p=taped|d=taped|i=taping|n=taper,taping
-trackside|s=tracksides
 utter|3=utters|p=uttered|d=uttered|i=uttering|n=utterance
-vervet|s=vervets
+vitality|s=vitalities

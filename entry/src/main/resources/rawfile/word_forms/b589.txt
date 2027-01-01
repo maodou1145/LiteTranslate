@@ -1,34 +1,26 @@
+acerbic|r=more acerbic|t=most acerbic
 audition|s=auditions|3=auditions|p=auditioned|d=auditioned|i=auditioning
-avoiding|i=avoiding
 baguette|s=baguettes
 barometer|s=barometers
-bldg|s=bldgs
-burdened|d=burdened
-chambermaid|s=chambermaids|i=chambermaiding
-clae|s=claes
+brotherly|r=more brotherly|t=most brotherly
 clear|3=clears|p=cleared|d=cleared|i=clearing|r=clearer|t=clearest|n=clearance,clearing
-cockle|s=cockles|3=cockles|p=cockled|d=cockled|i=cockling
-corry|s=corries
-devaluing|s=devaluings|i=devaluing
-drift-netter|s=drift-netters
-encyclical|s=encyclicals
 endeavour|s=endeavours|3=endeavours|p=endeavoured|d=endeavoured|i=endeavouring
+fallible|r=more fallible|t=most fallible
 fauna|s=faunas
-fishpond|s=fishponds
-freestyler|s=freestylers
-googly|s=googlies
+fearful|r=more fearful|t=most fearful
 imposition|s=impositions
+journalistic|r=more journalistic|t=most journalistic
 keg|s=kegs|3=kegs|i=kegging
-labialize|3=labializes|p=labialized|d=labialized|i=labializing
-midinette|s=midinettes
-mothers-in-law|s=mothers-in-law
+knitwear|s=knitwears
+laing|s=laings
+leone
 pol|s=pols
-punched|p=punched|d=punched
-roller-skating|i=roller-skating
-sepulchre|s=sepulchres|j=sepulchral
+santa|s=santas
 sketchy|r=sketchier|t=sketchiest
-sprog|s=sprogs
-straining|i=straining
+sobriety|s=sobrieties
+star-crossed
 totalitarianism|s=totalitarianisms
 tuesday|s=tuesdays
+unconditional|r=more unconditional|t=most unconditional
 waiting|s=waitings|i=waiting
+wiltshire|s=wiltshires

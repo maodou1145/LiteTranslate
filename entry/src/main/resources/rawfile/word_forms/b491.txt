@@ -1,46 +1,32 @@
-blab|3=blabs|p=blabbed|d=blabbed|i=blabbing
-bombinate|3=bombinates|p=bombinated|d=bombinated|i=bombinating
-busk|p=busked|d=busked|i=busking|n=busker
-bylaw|s=bylaws
-centreboard|s=centreboards
+britain|s=britains
+cervical|r=more cervical|t=most cervical
 cider|s=ciders
-comeback|s=comebacks
-corot|s=corots
-crowing|s=crowings|i=crowing
+common|r=more common|t=most common
+dialectical|r=more dialectical|t=most dialectical
+ethically
 forger|s=forgers
-galantine|s=galantines
-gobshite|s=gobshites
-gyle|s=gyles
+goddard
 immersion|s=immersions
+incalculable|r=more incalculable|t=most incalculable
 incensed|p=incensed|d=incensed
+ingrid
 irrigate|3=irrigates|p=irrigated|d=irrigated|i=irrigating|n=irrigation,irrigator
-jumbled|d=jumbled
 land|s=lands|3=lands|p=landed|d=landed|i=landing|j=landless|n=landing,lander
 latino|s=latinos
 ldc|s=ldcs
 madrigal|s=madrigals
 matchstick|s=matchsticks
-multilevel|d=multilevelled
-multinational|s=multinationals
-necessitating|i=necessitating
-over-extension|s=over-extensions
-overweighted|p=overweighted|d=overweighted
+multinational|s=multi-nationals
 oz|s=ozs
-paedophile|s=paedophiles
-perfusate|s=perfusates
-polybutadiene|s=polybutadienes
-polydiene|s=polydienes
-postgraduate|s=postgraduates
-pot-house|s=pot-houses
+postgraduate|s=post-graduates
 protrude|3=protrudes|p=protruded|d=protruded|i=protruding|n=protrusion
-radley|s=radleys
 ringlet|s=ringlets|p=ringletted
-rpi|s=rpis
 ruck|s=rucks|3=rucks|p=rucked|d=rucked|i=rucking
 sally|s=sallies|3=sallies|p=sallied
 sedition|s=seditions
-slated|p=slated|d=slated
-sound-man|s=sound-men
+similar|r=more similar|t=most similar
 thatched|d=thatched
-trenchcoat|s=trenchcoats
-undervalued|p=undervalued|d=undervalued
+tivoli|s=tivolis
+various|r=more various|t=most various
+walden|s=waldens
+wayward|r=more wayward|t=most wayward

@@ -1,44 +1,35 @@
+afloat|r=more afloat|t=most afloat
+alida|s=alidas
 alleviate|3=alleviates|p=alleviated|d=alleviated|i=alleviating|n=alleviation
-atn|s=atns
+anyplace
 brent|s=brents
-campesino|s=campesinos
-carbon-date|d=carbon-dated
-chibol|s=chibols
 clerical|s=clericals
-concretise|p=concretised
-emcee|s=emcees|3=emcees|p=emceed|d=emceed|i=emceeing
-hardcase|s=hardcases
+euthanasia|s=euthanasias
+flatulence|s=flatulences
+genuine|r=more genuine|t=most genuine
+greenish|r=more greenish|t=most greenish
 hat|s=hats|3=hats|p=hatted|d=hatted|i=hatting|j=hatless|n=hater,hatter
 icu|s=icus
-intellectualise|d=intellectualised|i=intellectualising
-intens|r=intenser|t=intensest
-keyboarding|i=keyboarding
-lacedaemonian|s=lacedaemonians
-lix|3=lixs
+inaccessible|r=more inaccessible|t=most inaccessible
+involuntary|r=more involuntary|t=most involuntary
+ives
+malawi|s=malawis|j=malawian
 measuring|i=measuring
 missed|p=missed|d=missed
 mole|s=moles|3=moles
 moratorium|s=moratoriums
 mutant|s=mutants
 password|s=passwords
-polemicist|s=polemicists
-presentee|s=presentees
+periodic|r=more periodic|t=most periodic
 pronounced|p=pronounced|d=pronounced
 psychedelic|s=psychedelics
-riesling|s=rieslings
+quartz|s=quartzes
 salespeople|s=salespeople
 satirist|s=satirists
 scarecrow|s=scarecrows
 scorn|s=scorns|3=scorns|p=scorned|d=scorned|i=scorning|j=scornful
 selected|p=selected|d=selected
-smokescreen|s=smokescreens
-streamlet|s=streamlets
-stromatolite|s=stromatolites
 surprised|p=surprised|d=surprised
 sync|3=syncs|p=synced|d=synced|i=syncing
-tending|i=tending
-trousered|p=trousered
 up|s=ups|3=up|p=upped|d=upped|i=upping
-urbanised|p=urbanised|d=urbanised
-woodlark|s=woodlarks
-worde|s=wordes
+violence

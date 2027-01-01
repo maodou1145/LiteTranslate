@@ -1,39 +1,28 @@
-addled|d=addled
-apennine|s=apennines
-arbalest|s=arbalests
-aristophane|s=aristophanes
 blare|s=blares|3=blares|p=blared|d=blared|i=blaring
-body-search|s=body-searches
 bow|s=bows|3=bows|p=bowed|d=bowed|i=bowing|n=bower,bowing
-camerounian|s=camerounians
 carling|i=carling
 censor|s=censors|3=censors|p=censored|d=censored|i=censoring|n=censoring
-cockram|s=cockrams
+coca|s=cocas
 commercialize|3=commercializes|p=commercialized|d=commercialized|i=commercializing|n=commercialization
-conventicle|s=conventicles
-cyclodextrin|s=cyclodextrins
-decretal|s=decretals
+eighty
 emblazon|s=emblazons|3=emblazons|p=emblazoned|d=emblazoned|i=emblazoning
-excluded|p=excluded|d=excluded
-expeditor|s=expeditors
+expository|r=more expository|t=most expository
+flavo(u)r
 fluid|s=fluids
 fritter|s=fritters|3=fritters|p=frittered|d=frittered|i=frittering
-hollyday|s=hollydays
+jewelry
 lamb|s=lambs|3=lambs|p=lambed|d=lambed|i=lambing
-lca|s=lcas
+luxuriant|r=more luxuriant|t=most luxuriant
+ngc
+orleans
 plain|s=plains|3=plains|p=plained|d=plained|i=plaining|r=plainer|t=plainest
 plateau|s=plateaus
 raspberry|s=raspberries|i=raspberrying
 ravioli|s=ravioli
-reschedule|3=reschedules|p=rescheduled|d=rescheduled|i=rescheduling
+reschedule|p=re-scheduled|d=re-scheduled|i=re-scheduling
 salary|s=salaries
-salesian|s=salesians
-striping|i=striping
-succour|s=succours|3=succours|p=succoured|d=succoured|i=succouring
-superheated|p=superheated
 tidy|s=tidies|3=tidies|p=tidied|d=tidied|i=tidying|r=tidier|t=tidiest|j=tidal|n=tidiness
-torre|s=torres
-trackball|s=trackballs
-untrustworthy|s=untrustworthies
-vice-chairman|s=vice-chairmen
+unexplored|r=more unexplored|t=most unexplored
+vegas
 wall|s=walls|3=walls|p=walled|d=walled|i=walling|j=wally|n=wally,waller
+youthful|r=more youthful|t=most youthful

@@ -1,45 +1,34 @@
+adorable|r=more adorable|t=most adorable
 amaze|s=amazes|3=amazes|p=amazed|d=amazed|i=amazing|n=amazement
-amour|s=amours
-badging|i=badging
-brainstormer|s=brainstormers
 breakage|s=breakages
 brewing|i=brewing
 burgh|s=burghs
-discomposed|d=discomposed
 downsizing|i=downsizing
 drug|s=drugs|3=drugs|p=drugged|d=drugged|i=drugging|j=druggy
-energizing|i=energizing
+ductile|r=more ductile|t=most ductile
 entrant|s=entrants
-fire-bucket|s=fire-buckets
-flashpoint|s=flashpoints
-forsyte|s=forsytes
-frisian|s=frisians
-fuel-tank|s=fuel-tanks
+francisco|s=franciscoes
+ftse
 grandma|s=grandmas
-helped|p=helped|d=helped
-isopod|s=isopods
-ladies-in-waiting|s=ladies-in-waiting
+incessant|r=more incessant|t=most incessant
 launcher|s=launchers
-lunging|i=lunging
 nourish|3=nourishes|p=nourished|d=nourished|i=nourishing|n=nourishment
 obstruction|s=obstructions
-oppo|s=oppos
-outsell|s=outsells|3=outsells|p=outsold|d=outsold|i=outselling
 pallet|s=pallets
-pardoning|i=pardoning
+participants
 peasant|s=peasants
-pen-pusher|s=pen-pushers
-perfumed|d=perfumed
+perfunctorily
 persian|s=persians
-phenothiazine|s=phenothiazines
+playfulness
 plotter|s=plotters
-pull-up|s=pull-ups
 reincarnate|s=reincarnates|3=reincarnates|p=reincarnated|d=reincarnated|i=reincarnating|n=reincarnation
-rocking-horse|s=rocking-horses
 rooster|s=roosters
+sachs
+scotland|s=scotlands
 sidewalk|s=sidewalks
 stall|s=stalls|3=stalls|p=stalled|d=stalled|i=stalling|n=stallion,stalling
-stick-in-the-mud|s=stick-in-the-muds
-stylize|3=stylizes|p=stylized|d=stylized|i=stylizing|n=stylization
-weepy|s=weepies
+tam|s=tams
+useless|r=more useless|t=most useless
+vengeful|r=more vengeful|t=most vengeful
+widely
 yoghurt|s=yoghurts

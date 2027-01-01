@@ -1,33 +1,23 @@
 anachronism|s=anachronisms
 annoy|3=annoys|p=annoyed|d=annoyed|i=annoying|n=annoyance
-baye|s=bayes|3=bayes|r=bayer
+arduous|r=more arduous|t=most arduous
+bootless|r=more bootless|t=most bootless
 caller|s=callers
 cartridge|s=cartridges
-claver|s=clavers|3=clavers|p=clavered|d=clavered|i=clavering
-clutton|s=cluttons
-crime-fighter|s=crime-fighters
-dah|s=dahs
 distort|3=distorts|p=distorted|d=distorted|i=distorting|n=distortion
-explaining|i=explaining
-expostulation|s=expostulations
-filoplume|s=filoplumes
-gloop|i=glooping
-gloxinia|s=gloxinias
-grater|s=graters
-harping|i=harping
-heaped|p=heaped
-law-book|s=law-books
-newland|s=newlands
-overwrite|3=overwrites|p=overwrote|d=overwritten|i=overwriting
-pachytene|s=pachytenes
-papist|s=papists
-paraboloid|s=paraboloids
-phraseology|s=phraseologies
+environmentally
+festal|r=more festal|t=most festal
+impenitent|r=more impenitent|t=most impenitent
+jeffrey|s=jeffreys
+johnston|s=johnstons
+legalization|s=legalizations
+littoral|r=more littoral|t=most littoral
+mayhem|s=mayhems
+ollie
+omniscient|r=more omniscient|t=most omniscient
 progressive|s=progressives
 regeneration|s=regenerations
-sackbut|s=sackbuts
 satin|s=satins|j=satiny
 soap|s=soaps|3=soaps|p=soaped|d=soaped|i=soaping|j=soapy
 stroller|s=strollers
-timbering|i=timbering
-varnishing|i=varnishing
+sullen|r=more sullen|t=most sullen

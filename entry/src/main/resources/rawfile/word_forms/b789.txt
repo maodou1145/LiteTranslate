@@ -1,44 +1,29 @@
 activator|s=activators
 adhesion|s=adhesions
 affect|s=affects|3=affects|p=affected|d=affected|i=affecting|j=affective,affectless|n=affection,affectation
-anionic|s=anionics
-annualize|p=annualized
+authentically
 boast|s=boasts|3=boasts|p=boasted|d=boasted|i=boasting|j=boastful
-brainbox|s=brainboxes
-businessperson|s=businesspersons
-chequerboard|s=chequerboards
+collaborative|r=more collaborative|t=most collaborative
 commitment|s=commitments
 contaminated|p=contaminated|d=contaminated
-crunching|i=crunching
-emulator|s=emulators
-euphorbiaceae|s=euphorbiaceae
+cyclosporin
+desegregation|s=desegregations
+excitable|r=more excitable|t=most excitable
 explosion|s=explosions
-fap|s=faps
-feudatory|s=feudatories
-foxhound|s=foxhounds|3=foxhounds
+flammable|r=more flammable|t=most flammable
+flawless|r=more flawless|t=most flawless
 gene|s=genes
-goan|s=goans
-growbag|s=growbags
-heat-seeker|s=heat-seekers
+heartburn|s=heartburns
 her|i=hering
-jabberwocky|3=jabberwockies
-lemmata|s=lemmata
-lightheaded|p=lightheaded|d=lightheaded
+homespun|r=more homespun|t=most homespun
 lose|3=loses|p=lost|d=lost|i=losing|n=loser,losing
-lungworm|s=lungworms|3=lungworms
 mow|3=mows|p=mowed|d=mowed|i=mowing|n=mower,mowing
-multiplexer|s=multiplexers
-osy|r=osier
-parget|3=pargets|p=pargeted|d=pargeted|i=pargeting|n=pargeter
-pipe-dream|s=pipe-dreams
-rapier|s=rapiers|p=rapiered
-seafarer|s=seafarers
-shush|s=shushes|3=shushes|p=shushed|d=shushed|i=shushing
+piscatorial|r=more piscatorial|t=most piscatorial
+sejm|s=sejms
 spate|s=spates
-succussion|s=succussions
+spoor|s=spoors
 sunrise|s=sunrises
-tensed|d=tensed
-tunneler|s=tunnelers
-undine|s=undines
-wheelchair-user|s=wheelchair-users
+tights
+unencumbered|r=more unencumbered|t=most unencumbered
+wi-fi
 yolk|s=yolks|3=yolks|d=yolked

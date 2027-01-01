@@ -1,41 +1,19 @@
-anteater|s=anteaters
-bedroll|s=bedrolls
-blipped|p=blipped
-bluethroat|s=bluethroats
-bricole|s=bricoles
-caravaggio|s=caravaggios
-cime|s=cimes
+agog|r=more agog|t=most agog
+bea
 craving|s=cravings|i=craving
-demythologize|3=demythologizes|p=demythologized|d=demythologized|i=demythologizing
-dic|s=dics
-divan|s=divans
+difficult|r=more difficult|t=most difficult
 downpour|s=downpours
-dramatisation|s=dramatisations
-fingerprinting|i=fingerprinting
-firebug|s=firebugs
-fme|s=fmes
-gralloch|s=grallochs
+effectiveness
+hans
 helix|s=helixes
-hydrophone|s=hydrophones
-indult|s=indults
-ish|p=ished
 knowledge|s=knowledges
-machine-pistol|s=machine-pistols
-menai|s=menai
-misjudgement|s=misjudgements
+lifeblood|s=lifebloods
+negativity|s=negativities
 passer|s=passers
 physiologist|s=physiologists
-pirin|s=pirins
 precision|s=precisions
 rejected|p=rejected|d=rejected
-replicant|s=replicants
-rocketeer|s=rocketeers
-sheep-farmer|s=sheep-farmers
-sizing|i=sizing
-stalked|p=stalked
-streamflood|s=streamfloods
-stringer|s=stringers
-synfuel|s=synfuels|3=synfuels
-thundering|s=thunderings|i=thundering
+seniority|s=seniorities
+tuscan|r=more tuscan|t=most tuscan
 undoing|i=undoing
-wheely|s=wheelies
+vivid|r=more vivid|t=most vivid

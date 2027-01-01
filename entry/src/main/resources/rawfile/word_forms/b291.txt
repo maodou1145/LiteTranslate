@@ -1,44 +1,39 @@
 asperity|s=asperities
 attachment|s=attachments
 brighten|3=brightens|p=brightened|d=brightened|i=brightening
+british|r=more british|t=most british
 calming|i=calming
-chargehand|s=chargehands|3=chargehands
-clawing|s=clawings|i=clawing
+carnivorous|r=more carnivorous|t=most carnivorous
+childbirth
+connecticut|s=connecticuts
+corporeal|r=more corporeal|t=most corporeal
 dentist|s=dentists
 disaffect|3=disaffects|p=disaffected|d=disaffected|i=disaffecting|n=disaffection
-dismantled|p=dismantled|d=dismantled
-donee|s=donees
-drumroll|s=drumrolls
-earnshaw|s=earnshaws
+dissonant|r=more dissonant|t=most dissonant
 egotist|s=egotists|j=egotistical,egotistic
 engaged|p=engaged|d=engaged
-examined|p=examined
 false|r=falser|t=falsest
 filmed|p=filmed|d=filmed
-flambard|s=flambards
 fro|s=fros|i=froing
-funfair|s=funfairs
 fused|p=fused|d=fused
-hegemonize|d=hegemonized
+gemma|s=gemmas
 hook|s=hooks|3=hooks|p=hooked|d=hooked|i=hooking|n=hooker
-hydrogen-bond|s=hydrogen-bonds
-il|s=ils|3=ils
 implement|s=implements|3=implements|p=implemented|d=implemented|i=implementing|n=implementation,implementer
-interweaving|s=interweavings|i=interweaving
-jezebel|s=jezebels
-lymphoedema|s=lymphoedemas
-nav|s=navs
-orthogneiss|s=orthogneisses
-outsole|s=outsoles
+incorrigibility|s=incorrigibilities
+lightly
+melrose
+neolithic|r=more neolithic|t=most neolithic
 poltroon|s=poltroons
 pompeii|s=pompeii
-precious-metal|s=precious-metals
+preston|s=prestons
 prussian|s=prussians
+residents
+rifkind|s=rifkinds
 ritual|s=rituals
 sash|s=sashes
-snoozing|i=snoozing
-squark|s=squarks|3=squarks|i=squarking
+statistics
 straighten|3=straightens|p=straightened|d=straightened|i=straightening
-unarm|3=unarms|p=unarmed|d=unarmed|i=unarming
-undergrounding|i=undergrounding
+turbulent|r=more turbulent|t=most turbulent
 united|p=united|d=united
+unrecognisable|r=more unrecognisable|t=most unrecognisable
+upwind

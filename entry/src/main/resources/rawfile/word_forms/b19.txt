@@ -1,28 +1,25 @@
-acquiring|i=acquiring
 bar|s=bars|3=bars|p=barred|d=barred|i=barring|j=barry|n=barring,barth
-bluebird|s=bluebirds
 cloy|s=cloys|3=cloys|p=cloyed|d=cloyed|i=cloying
-cumbered|p=cumbered
-disinfest|3=disinfests|p=disinfested|d=disinfested|i=disinfesting
-enjambment|s=enjambments
+det
+detrimental|r=more detrimental|t=most detrimental
 frieze|s=friezes
 gang|s=gangs|3=gangs|p=ganged|d=ganged|i=ganging|j=gangly
+glaxo
 grow|3=grows|p=grew|d=grown|i=growing|n=growth,growing
-high-spirit|s=high-spirits
+hateful|r=more hateful|t=most hateful
 inversion|s=inversions
 iris|s=irises
+irremediable|r=more irremediable|t=most irremediable
+larkin
 loader|s=loaders
-methylate|3=methylates|p=methylated|d=methylated
-rubber-stamp|s=rubber-stamps|p=rubber-stamped
+northamptonshire
+periodically
+phonetics
+rab|s=rabs
+rentable|r=more rentable|t=most rentable
 sausage|s=sausages
-smelt|s=smelts|3=smelts|p=smelted|d=smelted|i=smelting|n=smelter
-solver|s=solvers
-struction|s=structions
-succuss|3=succusses|p=succussed|d=succussed|i=succussing
+smyth
 ted|s=teds
-towne|s=townes
-trower|3=trowers
-vetting|i=vetting
-warlock|s=warlocks
-wino|s=winos
+voracity|s=voracities
+whitaker|s=whitakers
 yellowed|p=yellowed|d=yellowed

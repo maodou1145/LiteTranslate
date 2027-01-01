@@ -1,34 +1,21 @@
-aggro|s=aggros
-amide|s=amides
-aperient|s=aperients
 auditor|s=auditors|j=auditory
-barnabite|s=barnabites
-coathanger|s=coathangers
-coiner|s=coiners
 contributory|s=contributories
-copy-number|s=copy-numbers
-destabilization|s=destabilizations
-drippy|t=drippiest
-fattening|s=fattenings|i=fattening
-gemm|s=gemms
+feral|r=more feral|t=most feral
+folklore|s=folklores|j=folkloric
 grazing|s=grazings|i=grazing
-hook-up|s=hook-ups
-jessy|s=jessies
+grimm|s=grimms
+hookup|s=hook-ups
 liner|s=liners
-martineau|s=martineaus
-micronesian|s=micronesians
-mook|s=mooks
-noli|s=noli
-purseful|s=pursefuls
+miles
+ovarian|r=more ovarian|t=most ovarian
 roomy|r=roomier|t=roomiest
 rye|s=ryes
 scout|s=scouts|3=scouts|p=scouted|d=scouted|i=scouting|n=scouting
-secateur|s=secateurs
-skin-fold|s=skin-folds
+shiftiness
 skinner|s=skinners
 soviet|s=soviets
 spasm|s=spasms|p=spasmed|i=spasming
+spurious|r=more spurious|t=most spurious
 stage|s=stages|3=stages|p=staged|d=staged|i=staging|n=staging,stager
 swing|s=swings|3=swings|p=swung|d=swung|i=swinging|n=swinger
-tabulated|d=tabulated
-unction|s=unctions
+xv|s=xvs

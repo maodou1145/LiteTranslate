@@ -1,43 +1,27 @@
-abye|3=abys|p=abought|d=abought|i=abying
+apocryphal|r=more apocryphal|t=most apocryphal
 assassinate|3=assassinates|p=assassinated|d=assassinated|i=assassinating|n=assassination
+ayrshire|s=ayrshires
 bugle|s=bugles|3=bugles|p=bugled|d=bugled|i=bugling|n=bugler
-clanking|s=clankings|i=clanking
-curer|s=curers
-deject|3=dejects|p=dejected|d=dejected|i=dejecting|n=dejection
-dron|i=droning
-escallop|s=escallops|3=escallops|p=escalloped|d=escalloped|i=escalloping
+dostoevsky
 essayist|s=essayists|j=essayistic
 euro|s=euros
-first-year|s=first-years
+forefront|s=forefronts
 gazetteer|s=gazetteers
-grecian|s=grecians
-hedger|s=hedgers
+guatemala|s=guatemalas
 lambaste|3=lambasts|p=lambasted|d=lambasted|i=lambasting
+lieu|s=lieus
+marvellously
 menace|s=menaces|3=menaces|p=menaced|d=menaced|i=menacing
-miaow|s=miaows|3=miaows|p=miaowed|d=miaowed|i=miaowing
-mismatched|p=mismatched
-missi|s=missi
 mony|s=monies
-muttering|s=mutterings|i=muttering
-negociate|p=negociated
 outlook|s=outlooks
-parrish|s=parrishes
-post-acquisition|s=post-acquisitions
-potentiometer|s=potentiometers
-predecease|s=predeceases|3=predeceases|p=predeceased|d=predeceased|i=predeceasing
-provisioning|i=provisioning
+posthumous|r=more posthumous|t=most posthumous
 punishing|i=punishing
 rippling|s=ripplings|i=rippling
-round-neck|s=round-necks
-scooper|s=scoopers
+rspca
+satanic|r=more satanic|t=most satanic
 sincere|r=sincerer|t=sincerest
 slink|s=slinks|3=slinks|p=slinked|d=slunk|i=slinking|j=slinky
-stockholding|s=stockholdings
-subdivision|s=subdivisions
-sub-human|s=sub-humans
-subject-matter|s=subject-matters
-syllabize|3=syllabizes|p=syllabized|d=syllabized|i=syllabizing
+subdivision|s=sub-divisions
 tangerine|s=tangerines
+unholy|r=more unholy|t=most unholy
 unsold|r=unsolder
-video-game|s=video-games
-wetted|p=wetted

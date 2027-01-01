@@ -1,54 +1,30 @@
-abri|s=abri
-aphorize|3=aphorizes|p=aphorized|d=aphorized|i=aphorizing
-bad-debt|s=bad-debts
+answerable|r=more answerable|t=most answerable
+antiquated|r=more antiquated|t=most antiquated
 benediction|s=benedictions
-blench|3=blenches|p=blenched|d=blenched|i=blenching
-bronzer|s=bronzers
-civilianise|p=civilianised|d=civilianised|i=civilianising
+comb-like
 consistency|s=consistencies
-corrody|s=corrodies
-coursing|i=coursing
+cooperatively
 coveted|p=coveted|d=coveted
-coving|s=covings
-directivity|s=directivities
-dosser|s=dossers
+derry|s=derries
+digital|r=more digital|t=most digital
+dorothea|s=dorotheas
 embarrassment|s=embarrassments
-extinguishing|i=extinguishing
-four-seater|s=four-seaters
-half-truth|s=half-truths
+fragmentary|r=more fragmentary|t=most fragmentary
+goldberg|s=goldbergs
 hardwood|s=hardwoods
-harlot|s=harlots
-herbe|s=herbes|j=herbal
-hinny|s=hinnies
-interbreed|3=interbreeds|p=interbred|d=interbred|i=interbreeding
-kart|s=karts|i=karting
+indelible|r=more indelible|t=most indelible
 librarian|s=librarians
-life-history|s=life-histories
-love-letter|s=love-letters
-maquette|s=maquettes
+london|s=londons
 mocking|s=mockings|i=mocking
-mortician|s=morticians
 mrna|s=mrnas
-nain|s=nains
 permitted|p=permitted|d=permitted
 playboy|s=playboys
 provocation|s=provocations
-qi|s=qi
 retiring|i=retiring
-ritornello|s=ritornellos
-rudy|s=rudies
 salutation|s=salutations
+sanctimonious|r=more sanctimonious|t=most sanctimonious
 scary|r=scarier|t=scariest
-skyraider|3=skyraiders
-sligo|s=sligos
-sourcing|i=sourcing
 squeak|s=squeaks|3=squeaks|p=squeaked|d=squeaked|i=squeaking|j=squeaky|n=squeaker,squeaking
-sub-function|s=sub-functions
-swaggering|i=swaggering
-tatar|s=tatars
-trick-cyclist|s=trick-cyclists
-truckle|s=truckles|3=truckles|p=truckled|d=truckled|i=truckling
-tubby|s=tubbies|r=tubbier
 vesture|3=vestures|p=vestured|d=vestured|i=vesturing
 woodland|s=woodlands
 young|r=younger|t=youngest|j=youngish

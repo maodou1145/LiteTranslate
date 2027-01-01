@@ -1,40 +1,25 @@
-acrobatic|s=acrobatics
-adventuress|s=adventuresses
-alesi|s=alesi
-augustan|s=augustans
+advocacy|s=advocacies
 ballerina|s=ballerinas
-bianchi|s=bianchi
-brevet|s=brevets|3=brevets|p=brevetted|d=brevetted|i=brevetting
 by-election|s=by-elections
-cancelling|i=cancelling
-chuff|s=chuffs|3=chuffs|p=chuffed|d=chuffed|i=chuffing
 compatibility|s=compatibilities
-demagnetise|d=demagnetised
-deplume|3=deplumes|p=deplumed|d=deplumed|i=depluming
-engrail|p=engrailed
+enough
 fabrication|s=fabrications
+farmers
 filler|s=fillers
 floppy|s=floppies|r=floppier
-horlick|s=horlicks|3=horlicks
-incipit|s=incipits
-mbe|s=mbes
+insipid|r=more insipid|t=most insipid
+leathery|r=more leathery|t=most leathery
+ludicrous|r=more ludicrous|t=most ludicrous
 milestone|s=milestones
-minkowski|s=minkowski
-move-on|s=move-ons
-nacelle|s=nacelles
 patriarch|s=patriarchs|j=patriarchal
-philosophising|i=philosophising
 pine|s=pines|3=pines|p=pined|d=pined|i=pining|n=pinion
-privateer|s=privateers|3=privateers|i=privateering
-pus-cell|s=pus-cells
-rhyton|s=rhytons
+porcine|r=more porcine|t=most porcine
 scarfpin|s=scarfpins
+sheff
+slavish|r=more slavish|t=most slavish
+sophie|s=sophies
 structuring|s=structurings|i=structuring
-sub-case|s=sub-cases
 substance|s=substances|j=substantial
-swan-neck|s=swan-necks
-wallowing|s=wallowings|i=wallowing
-warbling|s=warblings
-weightlifter|s=weightlifters
-whitey|s=whiteys
-yack|3=yacks|p=yacked|d=yacked|i=yacking
+tremulous|r=more tremulous|t=most tremulous
+uncomplicated|r=more uncomplicated|t=most uncomplicated
+vatican|s=vaticans

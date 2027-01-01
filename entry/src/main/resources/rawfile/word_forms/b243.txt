@@ -1,48 +1,24 @@
-aberrance|s=aberrances
 activate|3=activates|p=activated|d=activated|i=activating|n=activation,activator
-auto-suggestion|s=auto-suggestions
-back-pedal|s=back-pedals
-balance-of-payment|s=balance-of-payments
-bason|s=basons
-bedew|3=bedews|p=bedewed|d=bedewed|i=bedewing
-better-looking|r=better-looking
-blanked|d=blanked
-cerement|s=cerements
+asparagus
+brittany|s=brittanies
 clientele|s=clienteles
 combustion|s=combustions
-concealing|i=concealing
 converse|s=converses|3=converses|p=conversed|d=conversed|i=conversing|n=conversation,conversion
+cumulative|r=more cumulative|t=most cumulative
+durham|s=durhams
 emulate|3=emulates|p=emulated|d=emulated|i=emulating|n=emulation,emulator
-fainted|p=fainted
-feedlot|s=feedlots
-flarepath|s=flarepaths
-goalscorer|s=goalscorers
-hardliner|s=hardliners
-harl|i=harling
+fetus
+fungal|r=more fungal|t=most fungal
+hardliner|s=hard-liners
 hearty|s=hearties|r=heartier|t=heartiest
-heregulin|s=heregulins
-homy|s=homies
-inkjet|s=inkjets
-iwa|s=iwas
-levator|s=levators
-magnetostatic|s=magnetostatics
-mini-mill|s=mini-mills
+intercollegiate|r=more intercollegiate|t=most intercollegiate
+invaluable|r=more invaluable|t=most invaluable
 mourning|s=mournings|i=mourning
-over-dramatize|3=over-dramatizes|i=over-dramatizing
 pearly|t=pearliest
+philippa|s=philippas
 recession|s=recessions|j=recessionary,recessional
-respecter|s=respecters
-rhi|s=rhi
-serviette|s=serviettes
-sharwood|s=sharwoods
-shopfront|s=shopfronts
 solace|3=solaces|p=solaced|d=solaced|i=solacing
-subsegment|s=subsegments
 subvention|s=subventions
-tea-towel|s=tea-towels
-tiding|s=tidings
 undertaker|s=undertakers
-vaquero|s=vaqueros
-victimise|p=victimised|d=victimised|i=victimising|n=victimisation
+untimely|r=more untimely|t=most untimely
 villain|s=villains|j=villainous
-word-book|s=word-books

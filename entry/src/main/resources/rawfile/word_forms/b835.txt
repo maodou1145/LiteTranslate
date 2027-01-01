@@ -1,52 +1,29 @@
-airwave|s=airwaves
 amputee|s=amputees
-ansi|s=ansi
 authority|s=authorities
 avocado|s=avocados
 berth|s=berths|3=berths|p=berthed|d=berthed|i=berthing
-bolero|s=boleros
-burgled|d=burgled
 catalyze|s=catalyzes|3=catalyzes|p=catalyzed|d=catalyzed|i=catalyzing
 communion|s=communions
 consequence|s=consequences|j=consequential
 contraption|s=contraptions
-decision-problem|s=decision-problems
+dissemination|s=disseminations
+dreadful|r=more dreadful|t=most dreadful
 epitaph|s=epitaphs
+excessive|r=more excessive|t=most excessive
 federation|s=federations
-five-years-old|s=five-years-olds
-fizz|3=fizzes|p=fizzed|d=fizzed|i=fizzing|j=fizzy
-fluoroquinolone|s=fluoroquinolones
+forthwith
 freight|s=freights|3=freights|p=freighted|d=freighted|i=freighting|n=freighter
-griot|s=griots
+generational|r=more generational|t=most generational
 hasten|3=hastens|p=hastened|d=hastened|i=hastening
-in-between|s=in-betweens
-jazzman|s=jazzmen
-keyboardist|s=keyboardists
 known|p=known|d=known
-lightening|s=lightenings|i=lightening
 magnification|s=magnifications
-maledict|3=maledicts|p=maledicted|d=maledicted|i=maledicting
-merrymaker|s=merrymakers
-misdeal|3=misdeals|p=misdealt|d=misdealt|i=misdealing
-oilseed|s=oilseeds|3=oilseeds
-ojai|s=ojai
-over-hand|i=over-handing
+movies
 pagan|s=pagans
-peak-hour|s=peak-hours
 pharmaceutical|s=pharmaceuticals
-popping|i=popping
-reacquire|p=reacquired|d=reacquired
+programmable|r=more programmable|t=most programmable
+sartre
+sepulchral|r=more sepulchral|t=most sepulchral
 server|s=servers
-skedaddle|3=skedaddles|p=skedaddled|d=skedaddled|i=skedaddling
 snowboard|s=snowboards|3=snowboards|p=snowboarded|d=snowboarded|i=snowboarding
-sorrel|s=sorrels
-spiking|i=spiking
-spillway|s=spillways
-stail|3=stails
 sterilize|3=sterilizes|p=sterilized|d=sterilized|i=sterilizing|n=sterilization,sterilizer
-stinging-cell|s=stinging-cells
-subgenre|s=subgenres
-subsidizing|i=subsidizing
-summarized|p=summarized|d=summarized
 surfer|s=surfers
-throated|p=throated

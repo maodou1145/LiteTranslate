@@ -1,43 +1,32 @@
-affiance|3=affiances|p=affianced|d=affianced|i=affiancing
-barrique|s=barriques
-black-marketeer|s=black-marketeers
-bonapartist|s=bonapartists
-bonker|s=bonkers
-book-jacket|s=book-jackets
-cellulosic|s=cellulosics
-co-author|s=co-authors|3=co-authors|p=co-authored|d=co-authored|i=co-authoring
-cornstalk|s=cornstalks
-crocket|s=crockets
+avocational
+blue-collar
+congestive|r=more congestive|t=most congestive
 defection|s=defections
-disconcerted|p=disconcerted|d=disconcerted
-executant|s=executants
+disproportionately
+dutiful|r=more dutiful|t=most dutiful
+elements
 explain|3=explains|p=explained|d=explained|i=explaining|n=explainer
-fenestrate|3=fenestrates|p=fenestrated|d=fenestrated
-fightback|s=fightbacks
 fly-drive|s=fly-drives
-frugivore|s=frugivores
+frivolous|r=more frivolous|t=most frivolous
 genome|s=genomes
-glycoside|s=glycosides
 harp|s=harps|3=harps|p=harped|d=harped|i=harping|n=harper,harpy
-instar|s=instars
 intrusive|s=intrusives
 lifting|s=liftings|i=lifting
-lunchtime|s=lunchtimes
-nested|p=nested|d=nested
-paper-towel|s=paper-towels
-pen-friend|s=pen-friends
-pickpocket|s=pickpockets
+lunchtime|s=lunch-times
+philippe
+pickpocket|s=pick-pockets
 proletarian|s=proletarians
-quizmaster|s=quizmasters
 rationale|s=rationales
-rejuvenator|s=rejuvenators
-self-revelation|s=self-revelations
-side-road|s=side-roads
+reliant|r=more reliant|t=most reliant
+rules
 snowman|s=snowmen
+stubborn|r=more stubborn|t=most stubborn
 timber|s=timbers|p=timbered|d=timbered
-treetop|s=treetops
-trichome|s=trichomes
+treetop|s=tree-tops
 trusted|p=trusted|d=trusted
-unenterprising|i=unenterprising
+unprofitable|r=more unprofitable|t=most unprofitable
+unreasonable|r=more unreasonable|t=most unreasonable
+uranium|s=uraniums
 varnish|s=varnishes|3=varnishes|p=varnished|d=varnished|i=varnishing
-zeppelin|s=zeppelins
+vigor|s=vigors|j=vigorous
+vitalism

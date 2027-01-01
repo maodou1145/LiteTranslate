@@ -1,34 +1,21 @@
 affiliate|s=affiliates|3=affiliates|p=affiliated|d=affiliated|i=affiliating|n=affiliation
+blackwell|s=blackwells
 bland|i=blanding|r=blander|t=blandest
-bungler|s=bunglers
+brunei|s=bruneis
 cheer|s=cheers|3=cheers|p=cheered|d=cheered|i=cheering|j=cheerful,cheery|n=cheering
-cowhide|s=cowhides|3=cowhides|p=cowhided|d=cowhided|i=cowhiding
-dark-green|s=dark-greens
+drunken|r=more drunken|t=most drunken
 egalitarian|s=egalitarians
 empty|s=empties|3=empties|p=emptied|d=emptied|i=emptying|r=emptier|t=emptiest|n=emptiness,emptying
-fingerplate|s=fingerplates
-firelighter|s=firelighters
-hussite|s=hussites
-insectoverdin|s=insectoverdins
-instantiation|s=instantiations
+hide-and-seek|s=hide-and-seeks
+jurisprudence|s=jurisprudences|j=jurisprudential
 kayak|s=kayaks
-lacerated|d=lacerated
-lillywhite|s=lillywhites
-maa|s=maas
-octan|s=octans
-oec|s=oecs
+millar|s=millars
+momentous|r=more momentous|t=most momentous
+multiparty|r=more multiparty|t=most multiparty
 overdraft|s=overdrafts
-paraglider|s=paragliders
-pedal-bin|s=pedal-bins
-penning|s=pennings
 poster|s=posters
-psychotropic|s=psychotropics
-rabbit-warren|s=rabbit-warrens
-ramet|s=ramets
-romper|s=rompers
+provisionally
+questions
 squander|3=squanders|p=squandered|d=squandered|i=squandering|n=squandering
 stout|s=stouts|r=stouter|t=stoutest
-talky|s=talkies|3=talkies
 troubled|p=troubled|d=troubled
-wazzock|s=wazzocks
-well-wishing|s=well-wishings

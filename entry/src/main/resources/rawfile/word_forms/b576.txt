@@ -1,32 +1,20 @@
-add-on|s=add-ons
-catabolize|3=catabolizes|p=catabolized|d=catabolized|i=catabolizing
-clarifying|i=clarifying
-co-creator|s=co-creators
-cur|s=curs|j=curly
+aghast|r=more aghast|t=most aghast
+consequently
 defense|s=defenses|j=defensive,defenseless
-depo|s=depos
+distrait|r=more distrait|t=most distrait
+e-commerce|s=e-commerces
 emancipation|s=emancipations
-fetlock|s=fetlocks
 gazette|s=gazettes|3=gazettes|p=gazetted|d=gazetted|i=gazetting
-haversack|s=haversacks
-heptonstall|s=heptonstalls
-inpatient|s=inpatients
-kook|s=kooks|j=kooky
-localisation|s=localisations
-mastering|i=mastering
-mutilating|i=mutilating
-oppositionist|s=oppositionists
-pawpaw|s=pawpaws
-planking|i=planking
-pop-eye|s=pop-eyes
-redecorate|3=redecorates|p=redecorated|d=redecorated|i=redecorating|n=redecoration
-romanticizing|i=romanticizing
+inpatient|s=in-patients
+matilda|s=matildas
+perkins
+personal|r=more personal|t=most personal
+questionable|r=more questionable|t=most questionable
+redecorate|p=re-decorated|d=re-decorated|i=re-decorating|n=redecoration
+reginald|s=reginalds
+ruskin|s=ruskins
 scoop|s=scoops|3=scoops|p=scooped|d=scooped|i=scooping|n=scooper
-self-restraint|s=self-restraints
 shit|s=shits|3=shits|p=shitted|d=shitted|i=shitting|j=shitless|n=shitter
-softener|s=softeners
+stirling|s=stirlings
 sub|s=subs|3=subs|p=subbed|d=subbed|i=subbing
-suing|i=suing
 supervise|3=supervises|p=supervised|d=supervised|i=supervising|n=supervisor,supervision
-tearing|s=tearings|i=tearing
-wheel-clamp|i=wheel-clamping

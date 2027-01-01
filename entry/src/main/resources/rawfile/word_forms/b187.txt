@@ -1,35 +1,30 @@
-anion|s=anions
+anticipatory|r=more anticipatory|t=most anticipatory
 asteroid|s=asteroids|j=asteroidal
-broadsword|s=broadswords
-charterparty|s=charterparties
+beatty|s=beatties
+bedraggled|r=more bedraggled|t=most bedraggled
+cia
 clamp|s=clamps|3=clamps|p=clamped|d=clamped|i=clamping
-cofactor|s=cofactors
-daker|s=dakers
-degass|p=degassed|i=degassing
+congressional|r=more congressional|t=most congressional
+cotswold|s=cotswolds
+earnestly
 fa|s=fas
-farrier|s=farriers
 ford|s=fords|3=fords|p=forded|d=forded|i=fording
 freezer|s=freezers
-gast|d=gasted
-greengage|s=greengages|3=greengages
-grue|p=grued
-hofman|s=hofmans
-hotting|i=hotting
+hardest
+harshly
+indeterminate|r=more indeterminate|t=most indeterminate
+kendal|s=kendals
 library|s=libraries
+likewise
 listening|s=listenings|i=listening
-mezzanine|s=mezzanines
-ministration|s=ministrations
 molar|s=molars
-pauperize|3=pauperizes|p=pauperized|d=pauperized|i=pauperizing|n=pauperization
+monet|s=monets|j=monetary
 present|s=presents|3=presents|p=presented|d=presented|i=presenting|n=presentation,presenter
-rediscovered|p=rediscovered
-relinquished|d=relinquished
 retreating|i=retreating
 rewind|s=rewinds|3=rewinds|i=rewinding
 rhinestone|s=rhinestones
-roding|i=roding
-scheduler|s=schedulers
-snarl-up|s=snarl-ups
-tarsi|s=tarsi
-top-to-bottom|s=top-to-bottoms
-updated|p=updated|d=updated
+rsvp
+undue|r=more undue|t=most undue
+updated|d=up-dated
+webber|s=webbers
+whichever

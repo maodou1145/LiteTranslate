@@ -1,29 +1,15 @@
 atp|s=atps
 authentic|s=authentics
-bell-push|s=bell-pushes
-bottlenecking|i=bottlenecking
-bounded|d=bounded
-colugo|s=colugos
-cross-bencher|s=cross-benchers
+cheerfully
 curdle|3=curdles|p=curdled|d=curdled|i=curdling
-enameller|s=enamellers
-foreign-affair|s=foreign-affairs
-gabe|s=gabes
-gendarme|s=gendarmes
-grebe|s=grebes|3=grebes
+federal|r=more federal|t=most federal
 heater|s=heaters
-lanier|s=laniers
-maypole|s=maypoles
+homesick|r=more homesick|t=most homesick
+liz|s=lizes
+musically
 paperwork|s=paperworks
-phenocryst|s=phenocrysts
-plumpy|s=plumpies
-recharged|p=recharged
+relevant|r=more relevant|t=most relevant
 roasting|i=roasting
-saucy|r=saucier|t=sauciest
-soppy|r=soppier
-stele|s=steles
 synod|s=synods|j=synodic
-timescale|s=timescales
-ur|i=uring|j=ural,uric
-windlass|s=windlasses|d=windlassed
-workout|s=workouts
+timescale|s=time-scales
+vainly

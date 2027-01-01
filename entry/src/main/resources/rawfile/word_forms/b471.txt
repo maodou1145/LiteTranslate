@@ -1,33 +1,31 @@
-advowson|s=advowsons
-bellowing|s=bellowings|i=bellowing
-blind-spot|s=blind-spots
+and
+blatantly
 bourbon|s=bourbons
-colby|s=colbys
+deforestation|s=deforestations
 dietitian|s=dietitians
 educationalist|s=educationalists
+eire|s=eires
+eligible|r=more eligible|t=most eligible
+enamored|r=more enamored|t=most enamored
 excretion|s=excretions
-fangled|p=fangled
-fertilise|3=fertilises|p=fertilised|d=fertilised|i=fertilising|n=fertilisation
-fingerstall|s=fingerstalls
 generic|s=generics
-gobbet|s=gobbets
-gravedigger|s=gravediggers
 guess|s=guesses|3=guesses|p=guessed|d=guessed|i=guessing|n=guesser
-hitched|p=hitched
-inoculant|s=inoculants
+indebted|r=more indebted|t=most indebted
 lieutenant|s=lieutenants
 machination|s=machinations
+multivariate
 nightgown|s=nightgowns
-orientated|d=orientated
-papier|s=papiers
+non-commercial
+of
+outwardly
 porosity|s=porosities
-re-instatement|s=re-instatements
-rillette|s=rillettes
+reinstatement|s=re-instatements
 rot|s=rots|3=rots|p=rotted|d=rotted|i=rotting|j=rotary|n=rotation,rotor
 scold|s=scolds|3=scolds|p=scolded|d=scolded|i=scolding|n=scolding
 slave|s=slaves|3=slaves|p=slaved|d=slaved|i=slaving|j=slavic|n=slaver
 softwood|s=softwoods
+southeastern|r=more southeastern|t=most southeastern
 thriving|i=thriving
-trashed|p=trashed
-unveiling|s=unveilings
-wellingtonia|s=wellingtonias
+triangular|r=more triangular|t=most triangular
+wanderlust|s=wanderlusts
+zucchini|s=zucchinis

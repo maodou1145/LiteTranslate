@@ -1,48 +1,35 @@
 amnesia|s=amnesias
-attending|i=attending
+amok
 awe-inspiring|i=awe-inspiring
 bide|3=bides|p=bided|d=bided|i=biding
 bracelet|s=bracelets
-buyout|s=buyouts
+buyout|s=buy-outs
 coeval|s=coevals
-collegian|s=collegians
 committal|s=committals
-commoditize|p=commoditized|d=commoditized|n=commoditization
-communicant|s=communicants
 conditioner|s=conditioners
+cryptic|r=more cryptic|t=most cryptic
 daughter|s=daughters
-de-emphasise|3=de-emphasises|d=de-emphasised|i=de-emphasising
-duplicating|i=duplicating
 encampment|s=encampments
 expanding|i=expanding
-fac|s=facs|j=facial
-fly-cruise|s=fly-cruises
-guillemot|s=guillemots|3=guillemots
+faithfully
 hazel|s=hazels
-hee|s=hees
-helpmeet|s=helpmeets
 immerse|3=immerses|p=immersed|d=immersed|i=immersing|n=immersion
+inexplicable|r=more inexplicable|t=most inexplicable
+innumerable|r=more innumerable|t=most innumerable
+introductory|r=more introductory|t=most introductory
+jerusalem|s=jerusalems
 jig|s=jigs|3=jigs|p=jigged|d=jigged|i=jigging|n=jigger,jigging
-juda|s=judas|j=judaic
 knapsack|s=knapsacks
-latecomer|s=latecomers
-mandocello|s=mandocellos
+math|s=maths
 mini-break|s=mini-breaks
-misdirection|s=misdirections
-mphil|s=mphils
-oozing|s=oozings|i=oozing
-over-report|p=over-reported|i=over-reporting
-phone-booth|s=phone-booths
+molding|s=moldings
 pittance|s=pittances
 poison|s=poisons|3=poisons|p=poisoned|d=poisoned|i=poisoning|j=poisonous|n=poisoning,poisoner
-potful|s=potfuls
 prickle|s=prickles|3=prickles|p=prickled|d=prickled|i=prickling|n=prickling
-re-let|d=re-let|i=re-letting
-self-indulgence|s=self-indulgences
-skivvy|s=skivvies|i=skivvying
+resonant|r=more resonant|t=most resonant
 smile|s=smiles|3=smiles|p=smiled|d=smiled|i=smiling|n=smiler
 specimen|s=specimens
-tetramer|s=tetramers
-underproduce|3=underproduces|p=underproduced|d=underproduced|i=underproducing
+theoretical|r=more theoretical|t=most theoretical
 urbanite|s=urbanites
 venetian|s=venetians
+ya

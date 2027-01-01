@@ -1,38 +1,25 @@
+adaptive|r=more adaptive|t=most adaptive
 arty|t=artiest
 ash|s=ashes|j=ashen,ashy
-back-projection|s=back-projections
-basophil|s=basophils
+bureaucratic|r=more bureaucratic|t=most bureaucratic
 calligraphy|s=calligraphies|j=calligraphic
-came|s=cames|3=cames
-coal-heaver|s=coal-heavers
-courts-martial|s=courts-martial
+carboniferous
 crossfire|s=crossfires
 dated|p=dated|d=dated
-deadman|s=deadmen
 despairing|i=despairing
 diversified|p=diversified|d=diversified
-dorrit|s=dorrits
-dyk|p=dyked|i=dyking
-electromagnet|s=electromagnets|j=electromagnetic
 epilogue|s=epilogues
-filer|s=filers
+excruciating|r=more excruciating|t=most excruciating
 gemstone|s=gemstones
-gleneagle|s=gleneagles
-ibo|s=ibos
 ingrain|3=ingrains|p=ingrained|d=ingrained|i=ingraining
 knob|s=knobs|p=knobbed|i=knobbing|j=knobby
-martii|s=martii
-offtake|s=offtakes
-pigeonhole|s=pigeonholes|3=pigeonholes|p=pigeonholed|d=pigeonholed|i=pigeonholing
+nets
+potent|r=more potent|t=most potent
 precinct|s=precincts|d=precincted
-quinta|s=quintas
-recollected|p=recollected
-restauratrice|3=restauratrices
-self-interest|s=self-interests
+programmatic|r=more programmatic|t=most programmatic
 skateboarding|i=skateboarding
-stepparent|s=stepparents
 stipulation|s=stipulations
-storm-trooper|s=storm-troopers
+surreptitious|r=more surreptitious|t=most surreptitious
 totalitarian|s=totalitarians
-trifid|s=trifids
-tweaking|i=tweaking
+trends
+unanswered|r=more unanswered|t=most unanswered

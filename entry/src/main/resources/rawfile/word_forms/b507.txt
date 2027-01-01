@@ -1,41 +1,21 @@
-amino-acid|s=amino-acids
 balloonist|s=balloonists
-bridged|d=bridged
-consoler|s=consolers
 consolidated|p=consolidated|d=consolidated
 constitution|s=constitutions|j=constitutional
-contemporize|3=contemporizes|p=contemporized|d=contemporized|i=contemporizing
 crumb|s=crumbs|3=crumbs|p=crumbed|d=crumbed|i=crumbing|j=crumbly
 desiccate|3=desiccates|p=desiccated|d=desiccated|i=desiccating|n=desiccation
-disproportionality|s=disproportionalities
 drenched|d=drenched
+edie|s=edies
 episode|s=episodes|j=episodic
-eyry|s=eyries
 forecast|s=forecasts|3=forecasts|p=forecast|d=forecast|i=forecasting|n=forecaster
-fower|s=fowers|3=fowers
-frap|3=fraps|p=frapped|d=frapped|i=frapping
-fyn|d=fyned|t=fynest
+frome|s=fromes
 gather|3=gathers|p=gathered|d=gathered|i=gathering|n=gathering,gatherer
-gaussian|s=gaussians
-gondolier|s=gondoliers
-ground-line|s=ground-lines
-lapilli|s=lapilli
-linesman|s=linesmen
-loggia|s=loggias
-malachi|s=malachi
-menhir|s=menhirs
-mould-board|s=mould-boards
+gwent
+hazardous|r=more hazardous|t=most hazardous
+peerless|r=more peerless|t=most peerless
 perpetuity|s=perpetuities
-pithead|s=pitheads
 predestine|3=predestines|p=predestined|d=predestined|i=predestining|n=predestination
-proposing|i=proposing
-pushbike|s=pushbikes
-re-isolation|s=re-isolations
-relativize|3=relativizes|p=relativized|d=relativized|i=relativizing
-sapper|s=sappers
-set-net|s=set-nets
-sheriffdom|s=sheriffdoms
-sider|s=siders
-six-pack|s=six-packs
+preeminent|r=more preeminent|t=most preeminent
 specialize|3=specializes|p=specialized|d=specialized|i=specializing|n=specialization
-uprate|p=uprated|d=uprated|i=uprating
+suitably
+unchanged|r=more unchanged|t=most unchanged
+wandsworth

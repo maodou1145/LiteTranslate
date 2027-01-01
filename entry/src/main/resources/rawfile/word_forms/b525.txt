@@ -1,34 +1,22 @@
 battery|s=batteries
-bestir|3=bestirs|p=bestirred|d=bestirred|i=bestirring
-compensated|d=compensated
+beverly|s=beverlies
+bravely
 conservationist|s=conservationists
-cookery-book|s=cookery-books
-cook-pot|s=cook-pots
 corrupt|s=corrupts|3=corrupts|p=corrupted|d=corrupted|i=corrupting|r=corrupter|n=corruption
+delicate|r=more delicate|t=most delicate
 gardenia|s=gardenias
-haute|3=hautes
 highway|s=highways
-lieutenant-governor|s=lieutenant-governors
 little-known|s=little-knowns
 male|s=males
 mater|s=maters|j=material
-oki|s=oki
-oriel|s=oriels
-overextended|p=overextended
-oxidised|p=oxidised|d=oxidised
-peeper|s=peepers
-riddiford|s=riddifords
-scantling|s=scantlings
-scoresheet|s=scoresheets
-shuttlecock|s=shuttlecocks|3=shuttlecocks|p=shuttlecocked|d=shuttlecocked|i=shuttlecocking
+obsequious|r=more obsequious|t=most obsequious
+othello|s=othelloes
+seasick|r=more seasick|t=most seasick
 slanted|p=slanted|d=slanted
 socialite|s=socialites
 spring|s=springs|3=springs|p=sprang|d=sprung|i=springing|j=springy|n=springer,springing
-stifled|p=stifled|d=stifled
-stop-watch|s=stop-watches
-taste-maker|s=taste-makers
-terpene|s=terpenes
+stopwatch|s=stop-watches
 toilet|s=toilets|n=toileting
-tun|s=tuns|n=tuning,tuner
-watchdog|s=watchdogs
-xhosa|s=xhosas
+uproarious|r=more uproarious|t=most uproarious
+watchdog|s=watch-dogs
+whomever

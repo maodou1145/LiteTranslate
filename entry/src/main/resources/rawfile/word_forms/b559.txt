@@ -1,36 +1,25 @@
+accordingly
 apostrophe|s=apostrophes
-biomaterial|s=biomaterials
-bondholder|s=bondholders
+bones
 cheating|i=cheating
-chiton|s=chitons
-drunkard|s=drunkards
-fireguard|s=fireguards
-gangplank|s=gangplanks
-gimmer|s=gimmers
+concessions
 gramme|s=grammes
 grandad|s=grandads
-hunky|r=hunkier|t=hunkiest
-initiator|s=initiators|j=initiatory
-injunct|d=injuncted|n=injunction
-knackwurst|s=knackwursts
 league|s=leagues|3=leagues|p=leagued|d=leagued|i=leaguing|n=leaguer
-loosened|d=loosened
 manifest|3=manifests|p=manifested|d=manifested|i=manifesting|n=manifestation
-mohawk|s=mohawks
+mischievous|r=more mischievous|t=most mischievous
+nicholas
+ontological|r=more ontological|t=most ontological
 opposing|i=opposing
-paunch|s=paunches|j=paunchy
+pelf|s=pelves
+personable|r=more personable|t=most personable
+petersburg|s=petersburgs
 pointed|p=pointed|d=pointed
 probable|s=probables
-pteridophyte|s=pteridophytes
 ra|s=ras
-refile|p=refiled
-roquefort|s=roqueforts
-salinate|3=salinates|d=salinated
 saracen|s=saracens
 scrub|s=scrubs|3=scrubs|p=scrubbed|d=scrubbed|i=scrubbing|j=scrubby|n=scrubber
-shrew|s=shrews|j=shrewish
-soled|p=soled
-spluttering|s=splutterings
+simone|s=simones
 system|s=systems|j=systemic
 tribute|s=tributes|j=tributary
-zomby|s=zombies
+utterly

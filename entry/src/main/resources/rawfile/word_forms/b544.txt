@@ -1,45 +1,26 @@
-accoutre|3=accoutres|p=accoutred|d=accoutred|i=accoutring|n=accoutrement
-all-in-one|s=all-in-ones
-atrophied|p=atrophied
 bandit|s=bandits|3=bandits
-bianco|s=biancos
-boned|p=boned
-borderline|s=borderlines
+barefoot|r=more barefoot|t=most barefoot
+borderline|s=border-lines
 consort|s=consorts|3=consorts|p=consorted|d=consorted|i=consorting
 craft|s=crafts|3=crafts|p=crafted|d=crafted|i=crafting|j=crafty|n=crafter,crafting
-crosshead|s=crossheads
 docker|s=dockers
-emissivity|s=emissivities
 enthral|3=enthrals|p=enthralled|d=enthralled|i=enthralling
-exchanging|i=exchanging
-facia|s=facias
 fanatic|s=fanatics|j=fanatical
-flytrap|s=flytraps
-glowworm|s=glowworms
-go-between|s=go-betweens
-grousing|i=grousing
+fossill
 hepatic|s=hepatics
 hexagon|s=hexagons|j=hexagonal
+illustrative|r=more illustrative|t=most illustrative
 jaw|s=jaws|3=jaws|p=jawed|d=jawed|i=jawing
 ley|s=leys|j=leal
 litigation|s=litigations
 maximum|s=maxima
-mucin|s=mucins
-nucleation|s=nucleations
-patro|s=patros
-peephole|s=peepholes
+overt|r=more overt|t=most overt
 personnel|s=personnel
-pinny|s=pinnies
-plasterer|s=plasterers
-prizegiving|s=prizegivings
-radiographer|s=radiographers
-scumbag|s=scumbags
-sedimentologist|s=sedimentologists
+phenomenally
+pluralistic|r=more pluralistic|t=most pluralistic
+sacrificial|r=more sacrificial|t=most sacrificial
 snarl|s=snarls|3=snarls|p=snarled|d=snarled|i=snarling|j=snarly
 sparse|r=sparser|t=sparsest
-spinney|s=spinneys
-squabbling|s=squabblings|i=squabbling
-stabile|s=stabiles
-strap|s=straps|3=straps|p=strapped|d=strapped|i=strapping|j=strapless,strappy|n=strapping
+strap|s=s-traps|j=strapless,strappy|n=strapping
+unpopular|r=more unpopular|t=most unpopular
 voluntary|s=voluntaries
-zag|s=zags|3=zags|p=zagged|i=zagging

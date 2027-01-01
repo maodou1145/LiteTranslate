@@ -1,43 +1,21 @@
-americanisation|s=americanisations
-argonaut|s=argonauts
+autocratic|r=more autocratic|t=most autocratic
 beck|s=becks
-benefiting|i=benefiting
 bison|s=bisons
 bootle|i=bootling
-cartouch|s=cartouches
 dodgy|r=dodgier|t=dodgiest
-enhancing|i=enhancing
-ephesian|s=ephesians
 expatriate|s=expatriates|3=expatriates|p=expatriated|d=expatriated|i=expatriating|n=expatriation
-eyeglass|s=eyeglasses
-fetishize|3=fetishizes|p=fetishized|d=fetishized|i=fetishizing
-friesian|s=friesians
-gatepost|s=gateposts|3=gateposts
-grady|s=gradys
-humoured|p=humoured
+eyeglass|s=eye-glasses
+handiwork|s=handiworks
 kindness|s=kindnesses
-leavening|i=leavening
-leprechaun|s=leprechauns|3=leprechauns
-luxembourgeoise|s=luxembourgeoises
-non-believer|s=non-believers
-octahedron|s=octahedrons
-over-exaggerate|p=over-exaggerated|i=over-exaggerating
+manpower
+marginalization
+mindful|r=more mindful|t=most mindful
 perplexed|d=perplexed
-photo-typesetter|s=photo-typesetters
-poked|p=poked
-pulsed|p=pulsed|d=pulsed
-pushchair|s=pushchairs
-quarried|p=quarried
-relicensing|i=relicensing
-rhodian|s=rhodians
+prestel|s=prestels
+pushchair|s=push-chairs
 say|3=says|p=said|d=said|i=saying|n=saying,sayer
-scatterer|s=scatterers
-scrying|i=scrying
 submersible|s=submersibles
-superheat|p=superheated|d=superheated
-tiling|i=tiling
-tinkle|s=tinkles|3=tinkles|p=tinkled|d=tinkled|i=tinkling|n=tinkling
-trade-union|s=trade-unions
+symbolism
 transfer|s=transfers|3=transfers|p=transferred|d=transferred|i=transferring|n=transference,transferor
-wishbone|s=wishbones
-wooing|i=wooing
+unsteady|r=more unsteady|t=most unsteady|n=unsteadiness
+workable|r=more workable|t=most workable

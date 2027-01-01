@@ -1,37 +1,17 @@
-all-american|s=all-americans
-antecede|3=antecedes|p=anteceded|d=anteceded|i=anteceding
-anticonvulsant|s=anticonvulsants
-birl|3=birls|p=birled|d=birled|i=birling
+anhydrous|r=more anhydrous|t=most anhydrous
 boardroom|s=boardrooms
-broadcast|s=broadcasts|3=broadcasts|p=broadcast|d=broadcast|i=broadcasting|n=broadcasting,broadcaster
-bulmer|s=bulmers
-cig|s=cigs|3=cigs
-cineloop|s=cineloops
-cirrhotic|s=cirrhotics
-cracksman|s=cracksmen
+broadcast|d=broad-cast|i=broad-casting|n=broadcasting,broadcaster
+could
 deception|s=deceptions
-deep-fry|3=deep-fries|p=deep-fried|d=deep-fried|i=deep-frying
 dominion|s=dominions
 downed|p=downed
-exercise-book|s=exercise-books
+emi
 fantasize|3=fantasizes|p=fantasized|d=fantasized|i=fantasizing
-fruitwood|s=fruitwoods
-girandole|s=girandoles
-hiero|s=hieros
-hypersurface|s=hypersurfaces
-inner-city|s=inner-cities
-madder|s=madders
+fertile|r=more fertile|t=most fertile
+infrared|r=more infrared|t=most infrared
+mademoiselle
 manufacture|s=manufactures|3=manufactures|p=manufactured|d=manufactured|i=manufacturing|n=manufacturer,manufacturing
-melchite|s=melchites
-micropower|s=micropowers
-monospaced|d=monospaced
-penstemon|s=penstemons
-piman|s=pimen
-populi|s=populi
 porthole|s=portholes
-postern|s=posterns
-rase|s=rases|3=rases|p=rased|d=rased|i=rasing
-regrind|i=regrinding
-shikari|s=shikari
-tempering|i=tempering
+seditious|r=more seditious|t=most seditious
 transmute|s=transmutes|3=transmutes|p=transmuted|d=transmuted|i=transmuting|n=transmutation
+unreserved|r=more unreserved|t=most unreserved

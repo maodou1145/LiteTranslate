@@ -1,45 +1,33 @@
-bailed|d=bailed
+against
+ahead
 bon|s=bons|p=boned|d=boned|i=boning
-boudin|s=boudins
-branched|p=branched|d=branched
 camping|i=camping
-coachbuilder|s=coachbuilders
-co-manager|s=co-managers
-comore|s=comores
 conundrum|s=conundrums
-day-trip|s=day-trips
+correctness
 dell|s=dells
 equestrian|s=equestrians
 fanfare|s=fanfares
-gasfield|s=gasfields
-gente|s=gentes
-gunport|s=gunports
-hotline|s=hotlines
-intensifying|i=intensifying
-lapdog|s=lapdogs
+hotline|s=hot-lines
 laughing|i=laughing
-lbw|s=lbws
+lebanese|r=more lebanese|t=most lebanese
 libyan|s=libyans
 liqueur|s=liqueurs
-logroll|3=logrolls|p=logrolled|d=logrolled|i=logrolling
 luminosity|s=luminosities
-memorised|d=memorised
+magnanimous|r=more magnanimous|t=most magnanimous
+measurable|r=more measurable|t=most measurable
 meridian|s=meridians
+minton|s=mintons
+mujaheddin
 multiplier|s=multipliers
+no
 novelty|s=novelties
-optimising|i=optimising
 period|s=periods|j=periodic,periodical
-perversity|s=perversities
-prelist|d=prelisted|i=prelisting
-reefer|s=reefers
-re-engineered|d=re-engineered
-rehash|s=rehashes|3=rehashes|p=rehashed|d=rehashed|i=rehashing
-scaring|i=scaring
-screenprint|s=screenprints|p=screenprinted
-seton|s=setons
-spoil-heap|s=spoil-heaps
+semimolten
+solar|r=more solar|t=most solar
+sometime
 steppe|s=steppes
-sunblock|s=sunblocks
-trestle|s=trestles
-ukelele|s=ukeleles
+sutton|s=suttons
+tawdry|r=tawdrier|t=tawdriest
+unprincipled|r=more unprincipled|t=most unprincipled
+unscented|r=more unscented|t=most unscented
 wisdom|s=wisdoms

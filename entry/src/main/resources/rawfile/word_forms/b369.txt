@@ -1,36 +1,30 @@
 acquit|s=acquits|3=acquits|p=acquitted|d=acquitted|i=acquitting
 approbation|s=approbations
-bioclast|s=bioclasts
-channelize|3=channelizes|p=channelized|d=channelized|i=channelizing|n=channelization
-chuter|s=chuters
-clanging|i=clanging
-clavichord|s=clavichords
 convergence|s=convergences
+cynicism
 defect|s=defects|3=defects|p=defected|d=defected|i=defecting|j=defective
-digester|s=digesters
 dreary|r=drearier|t=dreariest
 edible|s=edibles
-folky|s=folkies
+felipe|s=felipes
 gallows|s=gallows
-gekko|s=gekkos
 gridlock|d=gridlocked
 habituate|s=habituates|3=habituates|p=habituated|d=habituated|i=habituating|n=habituation
-impulse-buy|3=impulse-buys|p=impulse-bought|d=impulse-bought|i=impulse-buying
-instep|s=insteps
-kosmo|s=kosmos
+huskily
+implausible|r=more implausible|t=most implausible
+impractical|r=more impractical|t=most impractical
+levity|s=levities
+likeable|r=more likeable|t=most likeable
 morass|s=morasses
 muscle|s=muscles|3=muscles|p=muscled|d=muscled|i=muscling
 navigate|3=navigates|p=navigated|d=navigated|i=navigating|n=navigation,navigator
-nucleoside|s=nucleosides
+possible|r=more possible|t=most possible
 rebuttal|s=rebuttals
-rollmop|s=rollmops
 romantic|s=romantics
-tonge|s=tonges|d=tonged
-turntable|s=turntables
-underprice|s=underprices|3=underprices|p=underpriced|d=underpriced|i=underpricing
+roth|s=roths
+stor(e)y
+turntable|s=turn-tables
 urn|s=urns
 utterance|s=utterances
 value|s=values|3=values|p=valued|d=valued|i=valuing|j=valueless|n=valuation,valuer
-windshield|s=windshields
+windshield|s=wind-shields
 windy|s=windies|r=windier|t=windiest
-yzr|3=yzrs

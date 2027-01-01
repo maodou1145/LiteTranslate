@@ -1,38 +1,29 @@
-allotrope|s=allotropes
 aside|s=asides
 blackbird|s=blackbirds
-boiler-room|s=boiler-rooms
-chancellery|s=chancelleries
-club-moss|s=club-mosses
 commander|s=commanders
-criminalise|3=criminalises|p=criminalised|d=criminalised|i=criminalising
+disagreeable|r=more disagreeable|t=most disagreeable
 doc|s=docs
-event-tree|s=event-trees
-fettle|3=fettles|p=fettled|d=fettled|i=fettling
+eager
 fiend|s=fiends|j=fiendish
-foreward|d=forewarded
-fse|s=fses
-hoven|d=hoven
+gainsborough|s=gainsboroughs
+hats
 imbalance|s=imbalances|p=imbalanced|d=imbalanced|i=imbalancing
-impregnated|p=impregnated|d=impregnated
-interactionist|s=interactionists
 kilogram|s=kilograms
 lesson|s=lessons
 loner|s=loners
 lousy|r=lousier
+maculated
+maleficent|r=more maleficent|t=most maleficent
+multidimensional|r=more multidimensional|t=most multidimensional
 observance|s=observances
 petrified|p=petrified|d=petrified
 pincers|s=pincers
 rallying|i=rallying
-readymade|s=readymades
-redeployment|s=redeployments
 reimbursement|s=reimbursements
-rewire|s=rewires|3=rewires|p=rewired|d=rewired|i=rewiring
 semester|s=semesters
 shad|s=shads|j=shady
-sook|s=sooks
-southland|s=southlands
-stabling|i=stabling
+sulky|r=sulkier|t=sulkiest
 tactic|s=tactics|j=tactical
-t-bone|s=t-bones
 thrash|s=thrashes|3=thrashes|p=thrashed|d=thrashed|i=thrashing|n=thrashing
+unattainable|r=more unattainable|t=most unattainable
+uncritical|r=more uncritical|t=most uncritical

@@ -1,34 +1,18 @@
-accessorize|d=accessorized
 appliance|s=appliances
-blusher|s=blushers
-brazier|s=braziers
-capuchin|s=capuchins
-certificated|p=certificated
+categorically
 crunch|s=crunches|3=crunches|p=crunched|d=crunched|i=crunching|j=crunchy
-deprave|s=depraves|3=depraves|p=depraved|d=depraved|i=depraving
-finger-bone|s=finger-bones
-horsetail|s=horsetails|3=horsetails
-institutione|s=institutiones
+fees
+fractional|r=more fractional|t=most fractional
 interconnected|p=interconnected|d=interconnected|n=interconnectedness
-jumbly|s=jumblies
 kaiser|s=kaisers
-lie-in|s=lie-ins
 magic|s=magics|j=magical
-marshalled|p=marshalled
-millirem|s=millirems
-minimax|d=minimaxed
-nfe|s=nfes
+matthews
 orchestra|s=orchestras
-overeaten|d=overeaten
-persulphate|s=persulphates
-pikestaff|s=pikestaffs
-potsherd|s=potsherds
-rni|s=rni
-spue|3=spues|p=spued|d=spued|i=spuing
-sub-consciousness|s=sub-consciousnesses
+pungent|r=more pungent|t=most pungent
+robson|s=robsons
+run-down
+spasmodic|r=more spasmodic|t=most spasmodic
 tonic|s=tonics
-touchpaper|s=touchpapers
+trent|s=trents
 unkind|t=unkindest
-wage-earner|s=wage-earners
-well-equipped|p=well-equipped
 wrong|s=wrongs|3=wrongs|p=wronged|d=wronged|i=wronging|j=wrongful

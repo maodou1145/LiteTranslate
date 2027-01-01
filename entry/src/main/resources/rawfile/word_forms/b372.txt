@@ -1,42 +1,35 @@
-anthologist|s=anthologists
-appress|p=appressed|d=appressed
-attemper|3=attempers|p=attempered|d=attempered|i=attempering
-audiocassette|s=audiocassettes
+averse|r=more averse|t=most averse
 bodice|s=bodices|p=bodiced
 breed|s=breeds|3=breeds|p=bred|d=bred|i=breeding|n=breeding,breeder
 brim|s=brims|3=brims|p=brimmed|d=brimmed|i=brimming|j=brimful|n=brimmer
-chilblain|s=chilblains|3=chilblains
 coherence|s=coherences
 columnist|s=columnists
 divergence|s=divergences
 duvet|s=duvets
 eddy|s=eddies|3=eddies|p=eddied|d=eddied|i=eddying
+effectively
 ejaculate|s=ejaculates|3=ejaculates|p=ejaculated|d=ejaculated|i=ejaculating|n=ejaculation
-fuch|s=fuchs|3=fuchs
+evanescent|r=more evanescent|t=most evanescent
+factual|r=more factual|t=most factual
+glamor|s=glamors|j=glamorous
 habit|s=habits|3=habits|p=habited|d=habited|i=habiting|n=habitation
-hautboy|s=hautboys
-humbug|s=humbugs|3=humbugs|p=humbugged|d=humbugged|i=humbugging
+improper
 inspection|s=inspections
 juicy|r=juicier|t=juiciest
-let-off|s=let-offs
-marisco|s=mariscos
+livid|r=more livid|t=most livid
 melee|s=melees
-nonprofessional|s=nonprofessionals
-nutter|s=nutters
-pen-up|s=pen-ups
-porcini|s=porcini
+nonprofessional|s=non-professionals
 predation|s=predations
-radio-wave|s=radio-waves
 refinery|s=refineries
 rendition|s=renditions
 sagging|i=sagging
 saucepan|s=saucepans
-scamp|s=scamps|3=scamps|p=scamped|d=scamped|i=scamping|n=scamper
 secondary|s=secondaries
 seduction|s=seductions
-sodomite|s=sodomites
+self-defense|s=self-defenses
+suzie|s=suzies
 temperature|s=temperatures
-tong|s=tongs|i=tonging
-usurped|p=usurped
-waistline|s=waistlines
-xenobiotic|s=xenobiotics
+thompson|s=thompsons
+traditionally
+tyler|s=tylers
+waistline|s=waist-lines

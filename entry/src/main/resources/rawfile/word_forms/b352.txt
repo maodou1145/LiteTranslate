@@ -1,38 +1,28 @@
-anglo-canadian|s=anglo-canadians
-aquarian|s=aquarians
-attracted|p=attracted|d=attracted
-bulbul|s=bulbuls
+auricular|s=auriculars
+barones
 carousel|s=carousels
-choked|p=choked|d=choked
-circumstantiate|3=circumstantiates|p=circumstantiated|d=circumstantiated|i=circumstantiating
-counterbalance|s=counterbalances|3=counterbalances|p=counterbalanced|d=counterbalanced|i=counterbalancing|n=counterbalancing
+counterbalance|3=counter-balances|d=counter-balanced|i=counter-balancing|n=counterbalancing
 decade|s=decades|j=decadal
 dislocate|3=dislocates|p=dislocated|d=dislocated|i=dislocating|n=dislocation
-dispensary|s=dispensaries
 disposable|s=disposables|3=disposables
+downward(s)
 drooping|i=drooping
-duiker|s=duikers
 epitomize|3=epitomizes|p=epitomized|d=epitomized|i=epitomizing
+erm
 eroding|i=eroding
 footnote|s=footnotes|3=footnotes|p=footnoted|d=footnoted|i=footnoting
-gasifier|s=gasifiers
-gathering-place|s=gathering-places
-headhunter|s=headhunters
+headhunter|s=head-hunters
 juice|s=juices|n=juicer
+marvellous|r=more marvellous|t=most marvellous
 mat|s=mats|3=mats|p=matted|d=matted|i=matting|n=matter,mating
 metaphor|s=metaphors|j=metaphorical
-microcontroller|s=microcontrollers
-ministere|s=ministeres
-muscari|s=muscari
-overlooker|s=overlookers
+oncoming|r=more oncoming|t=most oncoming
+paycheck
 peep|s=peeps|3=peeps|p=peeped|d=peeped|i=peeping|n=peeper,peeping
-posthole|s=postholes
-rasbora|s=rasboras
 reflector|s=reflectors
 refrigerator|s=refrigerators
-shimmered|p=shimmered
-shoeshine|s=shoeshines|i=shoeshining
-spreader|s=spreaders
-stonefall|s=stonefalls
+strategic|r=more strategic|t=most strategic
 tare|s=tares|3=tares|p=tared|d=tared|i=taring
-unthought|p=unthought|d=unthought
+unobstructed|r=more unobstructed|t=most unobstructed
+unseemly|r=more unseemly|t=most unseemly
+wastebasket

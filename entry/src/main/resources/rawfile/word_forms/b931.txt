@@ -1,45 +1,28 @@
-arthropod|s=arthropods|3=arthropods
+austere|r=more austere|t=most austere
+automatically|r=more automatically|t=most automatically
 badge|s=badges|p=badged|d=badged|i=badging
 berate|3=berates|p=berated|d=berated|i=berating
 boost|s=boosts|3=boosts|p=boosted|d=boosted|i=boosting|n=booster
 centurion|s=centurions
-cori|s=cori
-diomede|3=diomedes
 disappear|3=disappears|p=disappeared|d=disappeared|i=disappearing|n=disappearance
-disbarment|s=disbarments
+disruptive|r=more disruptive|t=most disruptive
 downsize|p=downsized|d=downsized|i=downsizing
-dreamscape|s=dreamscapes
 energize|3=energizes|p=energized|d=energized|i=energizing|n=energizer,energizing
-exempting|i=exempting
-exploded|p=exploded|d=exploded
-fatwa|s=fatwas
-frogmouth|s=frogmouths
-gnostic|s=gnostics
+forsyth|s=forsyths
+global|r=more global|t=most global
 goldsmith|s=goldsmiths
-hanker|s=hankers|3=hankers|p=hankered|d=hankered|i=hankering|n=hankering
-immunogen|s=immunogens
-inding|s=indings|i=inding
+instantaneously
 instill|3=instills|p=instilled|d=instilled|i=instilling|n=instillation
-jacking|i=jacking
-lipocyte|s=lipocytes
 lunge|s=lunges|3=lunges|p=lunged|d=lunged|i=lungeing
-mass-movement|s=mass-movements
-metastasise|d=metastasised|i=metastasising
 mollusc|s=molluscs|j=molluscan
-multi-billionaire|s=multi-billionaires
-nine-pin|s=nine-pins
-opsonize|3=opsonizes|p=opsonized|d=opsonized|i=opsonizing
-paladin|s=paladins
-polygamist|s=polygamists
+overzealous|r=more overzealous|t=most overzealous
+quantifiable|r=more quantifiable|t=most quantifiable
 rebate|s=rebates|3=rebates|p=rebated|d=rebated|i=rebating
-roadholding|i=roadholding
 scrawny|r=scrawnier
 stored|p=stored|d=stored
-suno|s=sunos
+summarily
+switzerland|s=switzerlands
 tap|s=taps|3=taps|p=tapped|d=tapped|i=tapping|n=taper,taping
 treasurer|s=treasurers
-upwarp|s=upwarps|d=upwarped
-ver|s=vers|3=vers
-waveguide|s=waveguides
-yaup|3=yaups|p=yauped|d=yauped|i=yauping
+wordless|r=more wordless|t=most wordless
 yawning|i=yawning

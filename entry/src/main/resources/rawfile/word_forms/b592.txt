@@ -1,36 +1,19 @@
-alkyne|s=alkynes
-calligrapher|s=calligraphers
-conjuration|s=conjurations
-dauphine|s=dauphines
-derriere|s=derrieres
-disassociate|3=disassociates|p=disassociated|d=disassociated|i=disassociating|n=disassociation
+alias
+disturbingly
 feigned|p=feigned
-flavoured|p=flavoured|d=flavoured
 fragment|s=fragments|3=fragments|p=fragmented|d=fragmented|i=fragmenting|j=fragmentary
-gannetry|s=gannetries
-graf|s=grafs
-hatti|s=hatti
-interrupter|s=interrupters
-jci|s=jci
+incisive|r=more incisive|t=most incisive
+interminable|r=more interminable|t=most interminable
 mil|s=mils
-minding|i=minding
 mistress|s=mistresses
-modeller|s=modellers
-neo-classicist|s=neo-classicists
-poo|s=poos|i=pooing
+natwest
 pretext|s=pretexts
-ptolemy|s=ptolemies
+privately
 reality|s=realities
-red-bed|s=red-beds
-roadrunner|s=roadrunners
-rugger|s=ruggers|p=ruggered
-sabkha|s=sabkhas
+saxony|s=saxonies
 setting|s=settings|i=setting
-snook|p=snook
-synchronicity|s=synchronicities
-teaser|s=teasers
+spectacularly
+stuttgart|s=stuttgarts
 technique|s=techniques
-tin-opener|s=tin-openers
-universalise|3=universalises|d=universalised|i=universalising
-waterbird|s=waterbirds
+vigilant|r=more vigilant|t=most vigilant
 wold|s=wolds

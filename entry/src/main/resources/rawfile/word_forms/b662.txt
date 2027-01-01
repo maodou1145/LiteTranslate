@@ -1,47 +1,31 @@
-abseil|s=abseils|3=abseils|p=abseiled|d=abseiled|i=abseiling
-anti-pope|s=anti-popes
-ati|s=ati
-audiovisual|s=audiovisuals
-bevvy|s=bevvies
 ceramic|s=ceramics
 coast|s=coasts|3=coasts|p=coasted|d=coasted|i=coasting|j=coastal|n=coaster,coasting
 colouring|s=colourings|i=colouring
 comforting|i=comforting
-cork-stopper|s=cork-stoppers
+contemptuous|r=more contemptuous|t=most contemptuous
+continuum|s=continuums
+contraband|s=contrabands
+coolly
 covered|p=covered|d=covered
-delicatessen|s=delicatessens
-demutualisation|s=demutualisations
 detractor|s=detractors
-dive-bomb|s=dive-bombs|3=dive-bombs|p=dive-bombed|d=dive-bombed|i=dive-bombing
 epiphany|s=epiphanies|j=epiphanic
-fleahopper|s=fleahoppers
-frivol|3=frivols|p=frivolled|d=frivolled|i=frivolling
 gestation|s=gestations|j=gestational
-grownup|s=grownups|3=grownups
-hippopotami|s=hippopotami
-icp|s=icps
-ignimbrite|s=ignimbrites
-immunodeficiency|s=immunodeficiencies
-inferencing|i=inferencing
-keytop|s=keytops
+grown-up|s=grown-ups
+hebrides
 last|3=lasts|p=lasted|d=lasted|i=lasting|n=lasting
 lizard|s=lizards
-lolly|s=lollies
-lugger|s=luggers
-metaphase|s=metaphases
+lucie|s=lucies
+macho
+magniloquent|r=more magniloquent|t=most magniloquent
 motivation|s=motivations|j=motivational
-oddfellow|s=oddfellows
-oil-painting|s=oil-paintings
-peacemaker|s=peacemakers
-phanerogam|s=phanerogams
-photonic|s=photonics
+oceania|s=oceanias
+oppressive|r=more oppressive|t=most oppressive
+peacemaker|s=peace-makers
 retinue|s=retinues
 sensitive|s=sensitives
 session|s=sessions|j=sessional
-street-gang|s=street-gangs
-suffragette|s=suffragettes
 sunset|s=sunsets
-suretyship|s=suretyships
 tech|s=techs|j=techy
-treve|s=treves|3=treves
-unroll|s=unrolls|3=unrolls|p=unrolled|d=unrolled|i=unrolling
+uk|s=uks
+useful|r=more useful|t=most useful
+vernal|r=more vernal|t=most vernal

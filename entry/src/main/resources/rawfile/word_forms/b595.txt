@@ -1,44 +1,30 @@
-air-hostess|s=air-hostesses
-all-seater|s=all-seaters
-axolotl|s=axolotls
-barged|p=barged
-bedbug|s=bedbugs
-blackcock|s=blackcocks
-chena|s=chenas
-chive|s=chives|3=chives
-chump|s=chumps
-churchman|s=churchmen
-classroom|s=classrooms
+acquainted|r=more acquainted|t=most acquainted
+churchman|s=church-men
+classroom|s=class-rooms
 conquer|3=conquers|p=conquered|d=conquered|i=conquering|n=conqueror
 debug|3=debugs|p=debugged|d=debugged|i=debugging
-deprofessionalise|d=deprofessionalised|i=deprofessionalising
-disorganized|p=disorganized
 disorient|s=disorients|3=disorients|p=disoriented|d=disoriented|i=disorienting|n=disorientation
-fenced|p=fenced
-gerenuk|s=gerenuks
+foucault|s=foucaults
+indoor|r=more indoor|t=most indoor
 interventionist|s=interventionists
 invertebrate|s=invertebrates
 irregular|s=irregulars
 kingship|s=kingships
 knuckle|s=knuckles|3=knuckles|p=knuckled|d=knuckled|i=knuckling
-leaf-bud|s=leaf-buds
 lengthy|r=lengthier|t=lengthiest
-light-year|s=light-years
-nanocomposite|s=nanocomposites
-neaten|3=neatens|p=neatened|d=neatened|i=neatening
 neurotic|s=neurotics
-phalangist|s=phalangists
+online
+percy|s=percies
 pinion|s=pinions|3=pinions|p=pinioned|d=pinioned|i=pinioning
-plating|i=plating
-radio-phone|s=radio-phones
+pretrial|r=more pretrial|t=most pretrial
+prominently
 remnant|s=remnants
-revolted|p=revolted|d=revolted
 rewarding|i=rewarding
-rumper|s=rumpers
-selectorate|s=selectorates
 sf|s=sfs
 soften|3=softens|p=softened|d=softened|i=softening|n=softening,softener
-sounding-board|s=sounding-boards
 stipulate|3=stipulates|p=stipulated|d=stipulated|i=stipulating|n=stipulation
-tail-feather|s=tail-feathers
-wormhole|s=wormholes
+thankful|r=more thankful|t=most thankful
+tiredness
+undocumented|r=more undocumented|t=most undocumented
+urbane|r=more urbane|t=most urbane
+wormhole|s=worm-holes

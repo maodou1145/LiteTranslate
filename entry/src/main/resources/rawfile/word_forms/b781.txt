@@ -1,55 +1,37 @@
 allotted|d=allotted
 amendment|s=amendments
+broccoli|s=broccolis
 calorie|s=calories
 candle|s=candles|3=candles|p=candled|d=candled|i=candling
-colly|s=collies|3=collies|p=collied|d=collied|i=collying|r=collyer|n=collier
-compartmentalized|p=compartmentalized
-computed|p=computed|d=computed
+cara|s=caras
+contumacy|s=contumacies
 decorate|3=decorates|p=decorated|d=decorated|i=decorating|n=decoration,decorator
-dickhead|s=dickheads
 disillusionment|s=disillusionments
-enunciation|s=enunciations
-epaulette|s=epaulettes
-gastropod|s=gastropods
-gazan|s=gazans
+fluvial|r=more fluvial|t=most fluvial
 girdle|s=girdles|3=girdles|p=girdled|d=girdled|i=girdling
-graver|s=gravers
-gujerati|s=gujeratis
-hunchback|s=hunchbacks|p=hunchbacked|d=hunchbacked
+gratitude
+inchoate|r=more inchoate|t=most inchoate
 infantryman|s=infantrymen
-kingmaker|s=kingmakers
+kansas
 knotty|r=knottier|t=knottiest
-lector|s=lectors
 ligand|s=ligands|3=ligands
+loquacious|r=more loquacious|t=most loquacious
+lucrative|r=more lucrative|t=most lucrative
 luxury|s=luxuries
 mantelpiece|s=mantelpieces
 misconduct|s=misconducts|3=misconducts|p=misconducted|d=misconducted|i=misconducting
-moo|s=moos|3=moos|p=mooed|d=mooed|i=mooing
-non-adult|s=non-adults
 normalize|3=normalizes|p=normalized|d=normalized|i=normalizing|n=normalization
 numeric|s=numerics|j=numerical
-oddment|s=oddments
-oppugn|3=oppugns|p=oppugned|d=oppugned|i=oppugning
+oldham|s=oldhams
+optic|r=more optic|t=most optic|j=optical
+peremptory|r=more peremptory|t=most peremptory
 phantom|s=phantoms
-placoderm|s=placoderms
-polarisation|s=polarisations
 pollster|s=pollsters
-pressure-cook|3=pressure-cooks|p=pressure-cooked|d=pressure-cooked|i=pressure-cooking
-pur|i=purring
 quilt|s=quilts|3=quilts|p=quilted|d=quilted|i=quilting|n=quilter,quilting
+ramsay
 salve|s=salves|3=salves|p=salved|d=salved|i=salving|n=salvation,salver
-santorini|s=santorini
-seducer|s=seducers
-shooting-stick|s=shooting-sticks
 silver|s=silvers|3=silvers|p=silvered|d=silvered|i=silvering|j=silvery
-slovenian|s=slovenians
-stabber|s=stabbers
-starting-time|s=starting-times
+springfield|s=springfields
 suit|s=suits|3=suits|p=suited|d=suited|i=suiting|n=suitor,suiter
-thoroughbred|s=thoroughbreds
-tubule|s=tubules
-venting|i=venting
+unfertilized|r=more unfertilized|t=most unfertilized
 wavy|r=wavier
-wyvern|s=wyverns|3=wyverns
-yf|s=yfs
-yuill|s=yuills

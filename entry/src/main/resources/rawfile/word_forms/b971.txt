@@ -1,47 +1,36 @@
 aquarium|s=aquaria
 artifice|s=artifices|j=artificial
-backheel|s=backheels
-bartoli|s=bartoli
-cai|s=cai
-canner|s=canners
-catch-crop|s=catch-crops
-chara|s=charas
-chelonian|s=chelonians
+attlee
 client|s=clients
-coal-shed|s=coal-sheds
-countship|s=countships
 crowning|s=crownings|i=crowning
-curled|p=curled|d=curled
 delude|3=deludes|p=deluded|d=deluded|i=deluding|n=delusion
-earflap|s=earflaps
+demotic|r=more demotic|t=most demotic
+elegantly
+enoch|s=enoches
 external|s=externals
-eye-blink|s=eye-blinks
+fiscally
+flexible|r=more flexible|t=most flexible
 functionality|s=functionalities
-gasping|s=gaspings|i=gasping
 ghetto|s=ghettos
 guarantor|s=guarantors
 headland|s=headlands
-historicist|s=historicists
+industrialization|s=industrializations
 lyricist|s=lyricists
-marple|3=marples
 meat|s=meats|j=meaty,meatless
-milkshake|s=milkshakes|3=milkshakes
 mould|s=moulds|3=moulds|p=moulded|d=moulded|i=moulding|j=mouldy|n=moulding,moulder
 orchard|s=orchards
-overshoot|s=overshoots|3=overshoots|p=overshot|d=overshot|i=overshooting
-pan-pipe|s=pan-pipes
-playgroup|s=playgroups
+pessimistic|r=more pessimistic|t=most pessimistic
+playgroup|s=play-groups
 polluter|s=polluters
-ratifying|i=ratifying
-remeasure|p=remeasured|d=remeasured|i=remeasuring
+preternatural|r=more preternatural|t=most preternatural
 restoring|i=restoring
-ribbing|i=ribbing
 sanatorium|s=sanatoriums
+saturn|s=saturns|j=saturnian
 savor|3=savors|p=savored|d=savored|i=savoring|j=savory|n=savory
-side-glance|s=side-glances
 stimulant|s=stimulants
-teleservice|s=teleservices
-uruguayan|s=uruguayans
+sure-fire
+tackiness
+undistinguished|r=more undistinguished|t=most undistinguished
 user|s=users
-widdle|s=widdles|i=widdleing
 wile|s=wiles|p=wiled|i=wiling
+wittgenstein|j=wittgensteinian

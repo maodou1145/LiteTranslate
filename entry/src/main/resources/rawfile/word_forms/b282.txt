@@ -1,52 +1,29 @@
-backfiring|i=backfiring
+aha
 beaker|s=beakers
-biochemical|s=biochemicals
-butterwort|s=butterworts
-dicker|s=dickers|3=dickers|p=dickered|d=dickered|i=dickering
-duergar|s=duergars
-engrossed|p=engrossed|d=engrossed
-ethnomethodologist|s=ethnomethodologists
+beattie|s=beatties
+berserk|r=more berserk|t=most berserk
+biochemical|s=bio-chemicals
+contrite|r=more contrite|t=most contrite
+deepest
 even|3=evens|p=evened|d=evened|i=evening|n=evening,evenness
 excited|p=excited|d=excited
+exploitative|r=more exploitative|t=most exploitative
 ferry|s=ferries|3=ferries|p=ferried|d=ferried|i=ferrying|j=ferrous,ferric
-fibrillae|s=fibrillae
-floc|s=flocs
-franchising|i=franchising
-frowsy|t=frowsiest
-gord|s=gords|j=gordian
-gorgonian|s=gorgonians
-half-frame|s=half-frames
-handsaw|s=handsaws
-hast|p=hasted|i=hasting
-hat-pin|s=hat-pins
-ic|s=ics
-kazakh|s=kazakhs
+jinny|s=jinnies
+kerr
 laceration|s=lacerations
-legered|p=legered
-manhole|s=manholes
-meat-eater|s=meat-eaters
-merchanting|i=merchanting
-millefiori|s=millefiori
-mitr|i=mitring
 mollify|3=mollifies|p=mollified|d=mollified|i=mollifying
-negligee|s=negligees
+nam
+neil|s=neils
 neophyte|s=neophytes
-nightspot|s=nightspots
-overspent|p=overspent|d=overspent
-patinated|p=patinated
-pech|3=peches
-positionality|s=positionalities
-quarrelling|i=quarrelling
-racetrack|s=racetracks
+prefabricated|r=more prefabricated|t=most prefabricated
+racetrack|s=race-tracks
 reciprocal|s=reciprocals
 rigmarole|s=rigmaroles
-routinise|3=routinises|d=routinised|i=routinising
-sacristan|s=sacristans
-sleeve-note|s=sleeve-notes
-sluice-gate|s=sluice-gates
+sentimental|r=more sentimental|t=most sentimental
+shrift|s=shrifts
 superfluity|s=superfluities
+timely|r=more timely|t=most timely
 touchy|r=touchier
-viburnum|s=viburnums
-waterspout|s=waterspouts
-wayfaring|i=wayfaring
-z-car|s=z-cars
+townsend|s=townsends
+tuberculosis

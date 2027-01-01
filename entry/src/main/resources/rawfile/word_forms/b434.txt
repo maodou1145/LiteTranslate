@@ -1,39 +1,26 @@
-abercromby|s=abercrombies
-adjustor|s=adjustors
 banter|3=banters|p=bantered|d=bantered|i=bantering
-brakesman|s=brakesmen
-butchered|p=butchered
-clodhopper|s=clodhoppers
+chub|s=chubs|j=chubby
+clockwise|r=more clockwise|t=most clockwise
 cringe|3=cringes|p=cringed|d=cringed|i=cringing|n=cringing
-crusading|i=crusading
-disfigured|p=disfigured|d=disfigured
+dicey|r=diceyer|t=diceyest
 dishevel|3=dishevels|p=dishevelled|d=dishevelled|i=dishevelling|n=dishevelment
-drei|s=drei
-ego-trip|s=ego-trips
-fabbri|s=fabbri
-fleshpots|s=fleshpots
-fruit-tree|s=fruit-trees
-gas-guzzler|s=gas-guzzlers
+dixon|s=dixons
+excursive|r=more excursive|t=most excursive
 genealogist|s=genealogists
-gieve|s=gieves
-grunting|s=gruntings|i=grunting
-innervate|3=innervates|p=innervated|d=innervated|i=innervating|n=innervation
-kilobase|s=kilobases|3=kilobases
+hirst
+jamie|s=jamies
 koala|s=koalas
-metaller|s=metallers
+lowest
+mucous|r=more mucous|t=most mucous
 national|s=nationals
-obed|p=obed
-outcross|d=outcrossed|i=outcrossing
-oxygenated|p=oxygenated|d=oxygenated
-pipi|s=pipi
-puller|s=pullers
-quadruplicate|3=quadruplicates|p=quadruplicated|d=quadruplicated|i=quadruplicating
-railroad|s=railroads|3=railroads|p=railroaded|d=railroaded|i=railroading
+paradoxical|r=more paradoxical|t=most paradoxical
+profitably
+prosthesis|j=prosthetic
+railroad|s=rail-roads
+reasonably
 relent|s=relents|3=relents|p=relented|d=relented|i=relenting
-roped|p=roped|d=roped
-scribbler|s=scribblers
-signalman|s=signalmen
+selfish|r=more selfish|t=most selfish
 simple|r=simpler|t=simplest
 smog|s=smogs|3=smogs|j=smoggy
-spo|s=spos
+teresa|s=teresas
 tributary|s=tributaries

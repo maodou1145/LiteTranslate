@@ -1,38 +1,26 @@
-bestrew|3=bestrews|p=bestrewed|d=bestrewn|i=bestrewing
-bing|s=bings|3=bings|i=binging
+actuarial|r=more actuarial|t=most actuarial
+beckenham|s=beckenhams
 buffer|s=buffers|3=buffers|p=buffered|d=buffered|i=buffering
-cephalochordate|s=cephalochordates
 cineaste|s=cineastes
-comcast|p=comcast
 cross|s=crosses|3=crosses|p=crossed|d=crossed|i=crossing|n=crossing
-cross-refer|3=cross-refers
 depressing|i=depressing
-detoxify|3=detoxifies|p=detoxified|d=detoxified|i=detoxifying|n=detoxification
-devenish|s=devenishes
-duckbill|s=duckbills
 enforcement|s=enforcements
 eulogize|3=eulogizes|p=eulogized|d=eulogized|i=eulogizing
-fairy-story|s=fairy-stories
-flounced|p=flounced
-gabion|s=gabions
+freddy|s=freddies
 golfing|i=golfing
+gullible|r=more gullible|t=most gullible
+hallowed|r=more hallowed|t=most hallowed
 hatch|s=hatches|3=hatches|p=hatched|d=hatched|i=hatching|n=hatching
 hog|s=hogs|3=hogs|p=hogged|d=hogged|i=hogging
-jeopardised|p=jeopardised
-lytle|s=lytles
+kleenex|s=kleenexes
+lactic|r=more lactic|t=most lactic
+leicester
 mahogany|s=mahoganies
 overwhelmed|p=overwhelmed|d=overwhelmed
-platinize|3=platinizes|p=platinized|d=platinized|i=platinizing
-pussyfooting|i=pussyfooting
-pye-dog|s=pye-dogs
-satisfier|s=satisfiers
-seaway|s=seaways
+seville|s=sevilles
 starting|s=startings|i=starting
-street-sign|s=street-signs
-thought-content|s=thought-contents
 transcend|3=transcends|p=transcended|d=transcended|i=transcending|n=transcendence
 transitional|s=transitionals
+unnamed|r=more unnamed|t=most unnamed
 vertigo|s=vertigos
-volan|s=volans
-warming-pan|s=warming-pans
-yahoo|s=yahoos
+wormwood

@@ -1,42 +1,27 @@
-accordian|s=accordians
-anaemic|s=anaemics
-asymptote|s=asymptotes|j=asymptotic
-ballista|s=ballistas
-barbel|s=barbels|i=barbelling
-barbell|s=barbells
+amanda|s=amandas
+auntie|s=aunties
 benny|s=bennies
 betoken|3=betokens|p=betokened|d=betokened|i=betokening
 caulk|3=caulks|p=caulked|d=caulked|i=caulking|n=caulking
-chairpersonship|s=chairpersonships
-clubhead|s=clubheads
+classmates
 country|s=countries
-crowned|p=crowned|d=crowned
 curator|s=curators|j=curatorial
-destruct|3=destructs|p=destructed|d=destructed|i=destructing|j=destructive|n=destruction,destructor
-doodling|s=doodlings|i=doodling
 forage|s=forages|3=forages|p=foraged|d=foraged|i=foraging|n=forager,foraging
-godson|s=godsons
-hibernator|s=hibernators
-microorganism|s=microorganisms
-misconstrue|s=misconstrues|3=misconstrues|p=misconstrued|d=misconstrued|i=misconstruing
+inscrutable|r=more inscrutable|t=most inscrutable
+insolence|s=insolences
+instantaneous|r=more instantaneous|t=most instantaneous
+marketable|r=more marketable|t=most marketable
+medicaid|s=medicaids
+microorganism|s=micro-organisms
 moth|s=moths
 novice|s=novices
 nuance|s=nuances|d=nuanced|i=nuancing
 outlay|s=outlays|d=outlaid
-parasitize|p=parasitized|d=parasitized|i=parasitizing
-passivize|d=passivized
-petri|s=petri
-pitfall|s=pitfalls
-pozzuoli|s=pozzuoli
-rasping|i=rasping
+pitfall|s=pit-falls
+poignant|r=more poignant|t=most poignant
 restored|p=restored|d=restored
 ribbed|d=ribbed
-sex-change|s=sex-changes
-singlehanded|p=singlehanded
+rolls
 sledge|s=sledges|3=sleds|p=sledged|d=sledged|i=sledging
-supercomputer|s=supercomputers
-tac|s=tacs
-thrum|s=thrums|3=thrums|p=thrummed|d=thrummed|i=thrumming
-vee|s=vees|i=veeing
-weathervane|s=weathervanes
-wisecrack|s=wisecracks|3=wisecracks|p=wisecracked|d=wisecracked|i=wisecracking
+supercomputer|s=super-computers
+unwonted|r=more unwonted|t=most unwonted

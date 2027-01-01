@@ -1,40 +1,24 @@
-ascarid|s=ascarids
-boyar|s=boyars
-cacique|s=caciques
-calve|3=calve|p=calved|d=calved|i=calving|n=calving
-carburettor|s=carburettors
-catarrh|s=catarrhs|p=catarrhed
-chairing|i=chairing
-crop-yield|s=crop-yields
-fishing-rod|s=fishing-rods
-forwarding|i=forwarding
-friz|p=frizzed|d=frizzed|i=frizzing|j=frizzy
+augustine
+departmental|r=more departmental|t=most departmental
+farms
+farnham|s=farnhams
 funding|s=fundings|i=funding
-golf-course|s=golf-courses
-gridded|p=gridded
-hari-kari|s=hari-kari
-headsquare|3=headsquares
-kadet|s=kadets
-miler|s=milers
-minute-book|s=minute-books
-mislabel|p=mislabelled|d=mislabelled|i=mislabelling
-over-achieve|i=over-achieving
+hannibal|s=hannibals
+hilary|s=hilaries
+impoverished|r=more impoverished|t=most impoverished
+maureen|s=maureens
 permeate|s=permeates|3=permeates|p=permeated|d=permeated|i=permeating|n=permeation
-proselyte|s=proselytes
+political|r=more political|t=most political
 pub|s=pubs|j=pubic
-re-decorating|i=re-decorating
+rapturous|r=more rapturous|t=most rapturous
 remand|s=remands|3=remands|p=remanded|d=remanded|i=remanding
-reopen|3=reopens|p=reopened|d=reopened|i=reopening
-salut|s=saluts
+reopen|3=re-opens|p=re-opened|d=re-opened|i=re-opening
+respondents
+ritz|s=ritzes|j=ritzy
 severity|s=severities
 show|s=shows|3=shows|p=showed|d=shown|i=showing|j=showy|n=shower,showing
 snooker|s=snookers|3=snookers|p=snookered|d=snookered|i=snookering
-subrange|s=subranges
 substitution|s=substitutions|j=substitutionary
 suburbia|s=suburbias
-supervising|i=supervising
-swilling|i=swilling
-transcriptase|s=transcriptases
-unfastened|d=unfastened
 virus|s=viruses
-wintering|i=wintering
+yourselves

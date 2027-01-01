@@ -1,44 +1,23 @@
-airburst|s=airbursts
 ape|s=apes|3=apes|p=aped|d=aped|i=apeing
 autumn|s=autumns|j=autumnal
-battlement|s=battlements|p=battlemented
-billetee|s=billetees
-bowsprit|s=bowsprits
-consummated|d=consummated
 countess|s=countesses
-delegitimate|i=delegitimating|n=delegitimation
 drifter|s=drifters
-dryland|s=drylands
 encode|s=encodes|3=encodes|p=encoded|d=encoded|i=encoding|n=encoder,encoding
-encrimson|3=encrimsons|p=encrimsoned|d=encrimsoned|i=encrimsoning
 enmesh|3=enmeshes|p=enmeshed|d=enmeshed|i=enmeshing|n=enmeshment
-framboise|s=framboises
-full-timer|s=full-timers
-half-dome|s=half-domes
-hypernym|s=hypernyms
-idealisation|s=idealisations
-jackpot|s=jackpots
+enthralling|r=more enthralling|t=most enthralling
+francesca|s=francescas
+jackpot|s=jack-pots
 jam|s=jams|3=jams|p=jammed|d=jammed|i=jamming|j=jammy|n=jamming,jammer
-janissary|s=janissaries
+karr|s=karrs
 leo|s=leos
-lutenist|s=lutenists
-marketeer|s=marketeers
-miscast|3=miscasts|p=miscast|d=miscast|i=miscasting
-moisturise|3=moisturises|p=moisturised|d=moisturised|i=moisturising|n=moisturiser
 nail|s=nails|3=nails|p=nailed|d=nailed|i=nailing|n=nailer
-pentacle|s=pentacles
 perplexing|i=perplexing
-poking|s=pokings|i=poking
-polymerization|s=polymerizations
-pulsing|s=pulsings|i=pulsing
-purple-blue|s=purple-blues
-resourced|p=resourced
+putative|r=more putative|t=most putative
 scone|s=scones
-serialist|s=serialists
-shipwreck|s=shipwrecks|3=shipwrecks|p=shipwrecked|d=shipwrecked|i=shipwrecking
-solute|s=solutes
-spherule|s=spherules
-taxa|s=taxa
-test-tube|s=test-tubes
+shipwreck|s=ship-wrecks
+skeptical|r=more skeptical|t=most skeptical
+strictly
 tragedy|s=tragedies
-trenching|i=trenching
+transcendental|r=more transcendental|t=most transcendental
+unsound|r=more unsound|t=most unsound
+upper-class

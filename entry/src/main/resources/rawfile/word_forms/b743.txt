@@ -1,42 +1,34 @@
 animator|s=animators
-band-aid|s=band-aids
-chalking|s=chalkings|i=chalking
 citation|s=citations
 clumsy|r=clumsier|t=clumsiest
 consolation|s=consolations
-cut-in|s=cut-ins
-cyclamate|s=cyclamates
-dentelle|s=dentelles
+convex|r=more convex|t=most convex
+desperate|r=more desperate|t=most desperate
 despised|p=despised|d=despised
-dirham|s=dirhams
 disembodied|p=disembodied
-egg-cell|s=egg-cells
 ember|s=embers
-graphologist|s=graphologists
-gule|s=gules|3=gules
-junked|p=junked
-loitering|i=loitering
+fecund|r=more fecund|t=most fecund
+harwell|s=harwells
+incipient|r=more incipient|t=most incipient
+indigenous|r=more indigenous|t=most indigenous
+jealous|r=more jealous|t=most jealous
 myrtle|s=myrtles|3=myrtles
 mystic|s=mystics|j=mystical
-npi|s=npi
 occasion|s=occasions|3=occasions|p=occasioned|d=occasioned|i=occasioning|j=occasional
 opposite|s=opposites
-ostracoderm|s=ostracoderms
-overgrow|3=overgrows|p=overgrew|d=overgrown|i=overgrowing|n=overgrowth
-overvalued|p=overvalued|d=overvalued
-patched|p=patched|d=patched
-pincher|s=pinchers
+overgrow|d=over-grown|i=over-growing|n=overgrowth
+painful|r=more painful|t=most painful
 poem|s=poems
-reconditioned|p=reconditioned|d=reconditioned
-reiterate|3=reiterates|p=reiterated|d=reiterated|i=reiterating|n=reiteration
+reiterate|3=re-iterates|p=re-iterated|d=re-iterated|i=re-iterating|n=reiteration
+rembrandt
 scullery|s=sculleries
-self-portrait|s=self-portraits
-sewery|s=seweries
-sheri|s=sheri
-shotter|s=shotters
-sline|s=slines
+sixty|j=sixtyish
+splendid|r=more splendid|t=most splendid
 squared|s=squareds|p=squared|d=squared
-tilleul|s=tilleuls
-unclassifiable|s=unclassifiables
+tickets
+uncontrolled|r=more uncontrolled|t=most uncontrolled
+unwell|r=more unwell|t=most unwell
 wheat|s=wheats|j=wheaten
+whitlock|s=whitlocks
 willy|s=willies
+yes

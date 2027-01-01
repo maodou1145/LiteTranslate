@@ -1,45 +1,28 @@
-afghani|s=afghanis
+amsterdam|s=amsterdams
 arch|s=arches|3=arches|p=arched|d=arched|i=arching|n=archer
-axon|s=axons|j=axonal
-backdrop|s=backdrops|p=backdropped
+backdrop|s=back-drops|3=back-drops
 baking|s=bakings|i=baking
-bootheel|s=bootheels
-buckeye|s=buckeyes
-carrousel|s=carrousels
-columbine|s=columbines
-combinatoric|s=combinatorics
+bishops
 constrained|p=constrained|d=constrained
-desulphurize|3=desulphurizes|p=desulphurized|d=desulphurized|i=desulphurizing
+courage
 dysfunction|s=dysfunctions|j=dysfunctional
+empathetic|r=more empathetic|t=most empathetic
+flaccid|r=more flaccid|t=most flaccid
 flooring|s=floorings|i=flooring
-foodstuff|s=foodstuffs
-fribble|i=fribbling
-fucked|p=fucked|d=fucked
-furrowed|p=furrowed|d=furrowed
-groping|s=gropings|i=groping
-hidalgo|s=hidalgos
-kamba|s=kambas
-kauri|s=kauri
-manured|p=manured
-masterclass|s=masterclasses
-monocotyledon|s=monocotyledons
-naturopath|s=naturopaths
-old-maid|s=old-maids
+foodstuff|s=food-stuffs
+irksome|r=more irksome|t=most irksome
+jobs
+minh|s=minhs
 parenthesis|s=parentheses
-piaster|s=piasters
-poleaxe|3=poleaxe|p=poleaxeed|d=poleaxeed|i=poleaxeing
+prognostic|r=more prognostic|t=most prognostic
 publican|s=publicans
-reclaimer|s=reclaimers
-reformed|p=reformed|d=reformed
-reverberation|s=reverberations
+reformed|d=re-formed
 salt|s=salts|3=salts|p=salted|d=salted|i=salting|j=salty|n=salter
 sponsorship|s=sponsorships
-squillion|s=squillions
-suppuration|s=suppurations
+surrey|s=surreys|j=surreal
 synagogue|s=synagogues
 tambourine|s=tambourines
-telecaster|s=telecasters
 tennant|s=tennants
-tgi|s=tgi
+torrid|r=more torrid|t=most torrid
+unusually
 variegated|p=variegated|d=variegated
-winkle-picker|s=winkle-pickers

@@ -1,41 +1,22 @@
 advocate|s=advocates|3=advocates|p=advocated|d=advocated|i=advocating
-barbeque|s=barbeques
 bluff|s=bluffs|3=bluffs|p=bluffed|d=bluffed|i=bluffing|r=bluffer
-breastfeed|s=breastfeeds|3=breastfeeds|p=breastfed|d=breastfed|i=breastfeeding
-bullrush|s=bullrushes
-cabin-trunk|s=cabin-trunks
 casual|s=casuals
 caution|s=cautions|3=cautions|p=cautioned|d=cautioned|i=cautioning|j=cautionary
-chauncy|s=chauncys
-chiffonnier|s=chiffonniers
 coloured|s=coloureds|p=coloured|d=coloured
-cross-subsidy|s=cross-subsidies
-deer-skin|s=deer-skins
-deferral|s=deferrals
+cornmeal
 dissident|s=dissidents
-drug-user|s=drug-users
-expansionist|s=expansionists
-fenman|s=fenmen
-gneiss|s=gneisses
-highrise|s=highrises
-homogenate|s=homogenates|3=homogenates
-ilya|s=ilyas
+ferocious|r=more ferocious|t=most ferocious
+hanley|s=hanleys
+hegemonic|r=more hegemonic|t=most hegemonic
+high-rise|s=high-rises
 infidelity|s=infidelities
-jamming|i=jamming
-kibitz|3=kibitzes|p=kibitzed|d=kibitzed|i=kibitzing
+lisbon|s=lisbons
 local|s=locals
-marmite|s=marmites
 miscarriage|s=miscarriages
-monounsaturate|s=monounsaturates|p=monounsaturated|d=monounsaturated
-nameplate|s=nameplates
-popularization|s=popularizations
-psalmist|s=psalmists
-rogation|s=rogations
+papua|s=papuas
+permissible|r=more permissible|t=most permissible
 simile|s=similes
-stripmine|i=stripmining
-sundress|s=sundresses
 tradesman|s=tradesmen
+trains
+troublesome|r=more troublesome|t=most troublesome
 watering|s=waterings|i=watering
-welkom|s=welkoms
-whopper|s=whoppers
-wine-tasting|s=wine-tastings

@@ -1,38 +1,27 @@
 allergen|s=allergens|j=allergenic
-bola|s=bolas
+anything
 broad|s=broads|r=broader|t=broadest
-bus-stop|s=bus-stops
 ceremony|s=ceremonies
-chapelry|s=chapelries
-cielo|s=cielos
 complementary|s=complementaries
-costermonger|s=costermongers
 decamp|3=decamps|p=decamped|d=decamped|i=decamping
 decibel|s=decibels
-dehumidify|3=dehumidifies|p=dehumidified|d=dehumidified|i=dehumidifying
-detected|p=detected|d=detected
-dopant|s=dopants
-eliminated|p=eliminated|d=eliminated
-feild|i=feilding
-flugelhorn|s=flugelhorns
+dryness
 headset|s=headsets|3=headsets
+heterodox|r=more heterodox|t=most heterodox
 inoculate|3=inoculates|p=inoculated|d=inoculated|i=inoculating|n=inoculation
 lamentation|s=lamentations
-life-situation|s=life-situations
 mating|s=matings|i=mating
 mower|s=mowers
-nuclear-weapon|s=nuclear-weapons
-oob|s=oobs
-overdoor|s=overdoors
-peeping|s=peepings|i=peeping
+multifarious|r=more multifarious|t=most multifarious
+north-east|s=north-easts
+omnipresent|r=more omnipresent|t=most omnipresent
 pentecostal|s=pentecostals
-pinstriped|p=pinstriped
 punk|s=punks|j=punky
 registered|p=registered|d=registered
-re-people|p=re-peopled|d=re-peopled
-repin|p=repinned
 rue|s=rues|3=rues|p=rued|d=rued|i=ruing|j=rueful
-squeezed|p=squeezed|d=squeezed
+strings
 swig|s=swigs|3=swigs|p=swigged|d=swigged|i=swigging
+thurs
 tribal|s=tribals
-trigram|s=trigrams
+tv
+unctuous|r=more unctuous|t=most unctuous

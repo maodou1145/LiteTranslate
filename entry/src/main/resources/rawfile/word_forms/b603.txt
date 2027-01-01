@@ -1,41 +1,29 @@
-amnesiac|s=amnesiacs
+alone|r=more alone|t=most alone
 aspiring|i=aspiring
-boat-builder|s=boat-builders
-bowlful|s=bowlfuls
-bowstring|s=bowstrings
 carriageway|s=carriageways
 chafe|s=chafes|3=chafes|p=chafed|d=chafed|i=chafing|n=chafing
 cleanse|3=cleanses|p=cleansed|d=cleansed|i=cleansing|n=cleanser
 comic|s=comics|j=comical
-crackpot|s=crackpots
-crawling|i=crawling
-drubbing|i=drubbing
+disjointed|r=more disjointed|t=most disjointed
 earthwork|s=earthworks
 flower|s=flowers|3=flowers|p=flowered|d=flowered|i=flowering|j=flowery,flowerless|n=flowering
-fresher|s=freshers
-gawker|s=gawkers
-giblet|s=giblets
-hip-joint|s=hip-joints
+grimsby|s=grimsbies
 hoover|s=hoovers|3=hoovers|p=hoovered|d=hoovered|i=hoovering
+ianthe|s=ianthes
 indict|3=indicts|p=indicted|d=indicted|i=indicting|n=indictment
+innocently
+katy|s=katies
 moniker|p=monikered
-muscovite|s=muscovites
-mussulman|s=mussulmen
-obsidian|s=obsidians
+navigable|r=more navigable|t=most navigable
 panacea|s=panaceas
 policing|i=policing
+precise|r=more precise|t=most precise
 pressurise|3=pressurises|p=pressurised|d=pressurised|i=pressurising
-propagated|d=propagated
-puncher|s=punchers
-raving|s=ravings|i=raving
-recommended|p=recommended|d=recommended
+quiescent|r=more quiescent|t=most quiescent
+recent|r=more recent|t=most recent
+recommended|3=recommendeds|p=recommendeded|d=recommendeded|i=recommendeding
+reverent|r=more reverent|t=most reverent
 rudeness|s=rudenesses
-screeching|s=screechings|i=screeching
-selde|s=seldes
-sn|s=sns
-stair-rail|s=stair-rails
-time-check|s=time-checks
+scientists
+teak|s=teaks
 toffee|s=toffees
-vick|p=vicked
-yac|s=yacs
-yorkist|s=yorkists

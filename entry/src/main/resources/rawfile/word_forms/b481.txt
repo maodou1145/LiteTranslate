@@ -1,31 +1,26 @@
-bedhead|s=bedheads
-chess-player|s=chess-players
-citoyen|s=citoyens
-clear-out|s=clear-outs
+abacus
+ann|s=anns
+blankly
+crp
 decency|s=decencies
-digestif|s=digestifs
 distribute|3=distributes|p=distributed|d=distributed|i=distributing|n=distribution,distributor
-doohickey|s=doohickeys
-downtowner|s=downtowners
+faintly
 gaunt|r=gaunter
-groomed|d=groomed
-hitchen|s=hitchens
+impervious|r=more impervious|t=most impervious
 impressionist|s=impressionists|j=impressionistic
+informally
 instant|s=instants
 interviewee|s=interviewees
 intimidating|i=intimidating
 jockey|s=jockeys|3=jockeys|p=jockeyed|d=jockeyed|i=jockeying
-juggling|i=juggling
-maltreated|d=maltreated
-murk|s=murks|j=murky
+libelous|r=more libelous|t=most libelous
+mineralisation|s=mineralisations
 op|s=ops|p=opped
-overcloud|3=overclouds|p=overclouded|d=overclouded|i=overclouding
-parotid|s=parotids
-radicalise|p=radicalised|d=radicalised
 received|p=received|d=received
-remarried|p=remarried|d=remarried
+rightful|r=more rightful|t=most rightful
 scapegoat|s=scapegoats|p=scapegoated|d=scapegoated|i=scapegoating
-shoreline|s=shorelines
+shoreline|s=shore-lines
 spanking|s=spankings|i=spanking
 sting|s=stings|3=stings|p=stung|d=stung|i=stinging|j=stingy|n=stinger
-whomp|s=whomps|3=whomps|p=whomped|d=whomped|i=whomping
+upholstery|s=upholsteries
+well-off

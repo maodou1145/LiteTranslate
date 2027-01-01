@@ -1,42 +1,30 @@
-baird|s=bairds
-bandsman|s=bandsmen
+apolitical|r=more apolitical|t=most apolitical
+aylesbury
 cargo|s=cargoes
 civilised|p=civilised|d=civilised
 crook|s=crooks|3=crooks|p=crooked|d=crooked|i=crooking
-day-tripper|s=day-trippers
-deckchair|s=deckchairs
 developed|p=developed|d=developed
-encumbered|d=encumbered
-gorgon|s=gorgons
-historicise|d=historicised
+instinctive|r=more instinctive|t=most instinctive
+kings
 lagoon|s=lagoons
-land-use|s=land-uses
-leashed|p=leashed
-lorryload|s=lorryloads
-luteinise|i=luteinising
 marrow|s=marrows
 measurement|s=measurements
-member-country|s=member-countries
-mercat|s=mercats
-merce|3=merces|p=merced|n=mercy,mercer
-momzer|s=momzers
 mud|s=muds|3=muds|p=mudded|d=mudded|i=mudding|j=muddy
-mumbler|s=mumblers
-nativist|s=nativists
+mutinous|r=more mutinous|t=most mutinous
+noisome|r=more noisome|t=most noisome
 norm|s=norms|j=normal,norman
-poli|s=poli
+ponderable|r=more ponderable|t=most ponderable
 presumption|s=presumptions
 purple|s=purples|3=purples|p=purpled|d=purpled|i=purpling|r=purpler|t=purplest
+self-discipline|s=self-disciplines
 sonata|s=sonatas
-spector|s=spectors
-stabiliser|s=stabilisers
 stratum|s=strata
-sub-file|s=sub-files
 sufferer|s=sufferers
 sundial|s=sundials
-tea-boy|s=tea-boys
-train-shed|s=train-sheds
-twentieth-century|s=twentieth-centuries
-walke|3=walkes
+threadbare|r=more threadbare|t=most threadbare
+tripartite|r=more tripartite|t=most tripartite
+unbridgeable|r=more unbridgeable|t=most unbridgeable
+unequivocal|r=more unequivocal|t=most unequivocal
+upwards
 wardrobe|s=wardrobes
 whit|s=whits|p=whited|j=whitish

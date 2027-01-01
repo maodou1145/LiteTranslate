@@ -1,36 +1,33 @@
 adhere|3=adheres|p=adhered|d=adhered|i=adhering|n=adherence
-baptized|p=baptized|d=baptized
-blueprint|s=blueprints|3=blueprints|p=blueprinted|d=blueprinted|i=blueprinting
-capacitate|3=capacitates|p=capacitated|d=capacitated|i=capacitating
-closeup|s=closeups
+bloodless|r=more bloodless|t=most bloodless
+blueprint|s=blue-prints
+caribou|s=caribous
+closeup|s=close-ups
 collage|s=collages|p=collaged|d=collaged
+considerable|r=more considerable|t=most considerable
+desalination
 dissertation|s=dissertations
 elite|s=elites
+eventually
 explore|3=explores|p=explored|d=explored|i=exploring|n=exploration,explorer
+finicky|r=more finicky|t=most finicky
 generalise|3=generalises|p=generalised|d=generalised|i=generalising|n=generalisation
-great-grandson|s=great-grandsons
 grove|s=groves
 hal|s=hals
-hand-rear|p=hand-reared|d=hand-reared
-imagining|s=imaginings|i=imagining
+inane|r=more inane|t=most inane
 jen|s=jens|r=jenner
 labeled|p=labeled
 lip|s=lips|d=lipped|j=lipless,lippy
-liquidiser|s=liquidisers
-luxembourger|s=luxembourgers
 malpractice|s=malpractices
-mangonel|s=mangonels
 massed|p=massed|d=massed
-microinjection|s=microinjections
-microsleep|s=microsleeps
+memorisation|s=memorisations
 nanobot|s=nanobots
+nihilism
 paste|s=pastes|3=pastes|p=pasted|d=pasted|i=pasting|n=pastor,pasture
+pertaining|r=more pertaining|t=most pertaining
 prefect|s=prefects
-recalculate|3=recalculates|p=recalculated|d=recalculated|i=recalculating|n=recalculation
-recycle|3=recycles|p=recycled|d=recycled|i=recycling|n=recycling
-shiftwork|i=shiftworking
+recycle|d=re-cycled|i=re-cycling|n=recycling
+satan|s=satans|j=satanic
 sink|s=sinks|3=sinks|p=sank|d=sunk|i=sinking|n=sinking,sinker
-skidoo|3=skidoos
-ssat|s=ssats
 stunned|p=stunned|d=stunned
-tiki|s=tiki
+uh

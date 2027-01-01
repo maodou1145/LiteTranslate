@@ -1,30 +1,23 @@
-asid|s=asids
-brzezinski|s=brzezinski
-chieftaincy|s=chieftaincies
+alive|r=more alive|t=most alive
+bradbury|s=bradburies
+bradley|s=bradleys
+cancerous|r=more cancerous|t=most cancerous
 conscript|s=conscripts|3=conscripts|p=conscripted|d=conscripted|i=conscripting|n=conscription
-empath|s=empaths
+consumerism
 emu|s=emus
-euphausiid|s=euphausiids
+e-shopping
 federalist|s=federalists
-franconian|s=franconians
-funster|s=funsters
 guise|s=guises
-hannover|s=hannovers
-hanoverian|s=hanoverians
 henpecked|p=henpecked|d=henpecked
-needleworker|s=needleworkers
-pneumococci|s=pneumococci
-pooper|s=poopers
-rehouse|3=rehouses|p=rehoused|d=rehoused|i=rehousing
-reincorporate|p=reincorporated|d=reincorporated
-representation|s=representations|j=representational
+pell-mell
+philosophical|r=more philosophical|t=most philosophical
+providential|r=more providential|t=most providential
+rehouse|p=re-housed|d=re-housed|i=re-housing
+representation|s=re-presentations|j=representational
 rhetorical|s=rhetoricals
-riyal|s=riyals
-shooing|i=shooing
 sic|3=sics|p=sicked|d=sicked|i=sicking
-smelling-salt|s=smelling-salts
-suppo|s=suppos
+tewkesbury|s=tewkesburies
 throwback|s=throwbacks
 trance|s=trances|3=trances|p=tranced|d=tranced|i=trancing
-traumatise|p=traumatised|d=traumatised|i=traumatising
-water-level|s=water-levels
+unstinting|r=more unstinting|t=most unstinting
+visually

@@ -1,43 +1,30 @@
 accountability|s=accountabilities
-africander|s=africanders
+along
 award|s=awards|3=awards|p=awarded|d=awarded|i=awarding
-calk|3=calks|p=calked|d=calked|i=calking
+boneless|r=more boneless|t=most boneless
 cuban|s=cubans
-curandera|s=curanderas
-curetting|s=curettings
-delapidate|p=delapidated|d=delapidated
 develop|3=develops|p=developed|d=developed|i=developing|n=development,developer
-dilator|s=dilators|j=dilatory
-dipnoi|s=dipnoi
 earthworm|s=earthworms
-ebbing|s=ebbings|i=ebbing
 elevation|s=elevations
 encumber|s=encumbers|3=encumbers|p=encumbered|d=encumbered|i=encumbering
-equalizing|i=equalizing
 face|s=faces|3=faces|p=faced|d=faced|i=facing|j=facial,faceless|n=faction,facing
 fixate|s=fixates|3=fixates|p=fixated|d=fixated|i=fixating|n=fixation
-in-law|s=in-laws
+garrulity|s=garrulities
+helmut
 intangible|s=intangibles|3=intangibles
-isolator|s=isolators
+kew|s=kews
 leash|s=leashes|3=leashes|p=leashed|d=leashed|i=leashing
-neo-lamarckian|s=neo-lamarckians
-orgiast|s=orgiasts|j=orgiastic
-phlox|s=phloxes
-picquet|s=picquets|i=picquetting
+materialistic|r=more materialistic|t=most materialistic
+mcmahon|s=mcmahons
+mistakenly
 pilgrimage|s=pilgrimages
 purist|s=purists
-reiterated|p=reiterated
-remonstration|s=remonstrations
 rocking|i=rocking
-sawyer|s=sawyers
-scudding|i=scudding
-snapdragon|s=snapdragons
+sexism
 sorry|r=sorrier
 sp|s=sps
-spin-up|s=spin-ups
-stolon|s=stolons
-swallowing|i=swallowing
+spherical|r=more spherical|t=most spherical
 team|s=teams|3=teams|p=teamed|d=teamed|i=teaming
-torchbearer|s=torchbearers
-translocation|s=translocations
-uteri|s=uteri
+unbecoming|r=more unbecoming|t=most unbecoming
+vancouver|s=vancouvers
+wembley

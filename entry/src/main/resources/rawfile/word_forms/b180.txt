@@ -1,39 +1,28 @@
+amicably
 baton|s=batons|p=batoned|d=batoned|i=batoning
-boter|i=botering
 concussion|s=concussions
-conspecific|s=conspecifics
 couplet|s=couplets
+crudely
 crumble|s=crumbles|3=crumbles|p=crumbled|d=crumbled|i=crumbling
+cuzco|s=cuzcoes
 deduce|3=deduces|p=deduced|d=deduced|i=deducing|n=deduction
+devon|s=devons|j=devonian
 domesticate|3=domesticates|p=domesticated|d=domesticated|i=domesticating|n=domestication
-echolocating|i=echolocating
-everlast|s=everlasts
-ey|s=eys
-felt-tip|s=felt-tips
+especial|r=more especial|t=most especial
 footing|s=footings|i=footing
-hairstylist|s=hairstylists
-highlight|s=highlights|3=highlights|p=highlighted|d=highlighted|i=highlighting|n=highlighter
-hotter|s=hotters
+highlight|s=high-lights|3=high-lights|p=high-lighted|d=high-lighted|i=high-lighting|n=highlighter
+indifferent|r=more indifferent|t=most indifferent
 jerk|s=jerks|3=jerks|p=jerked|d=jerked|i=jerking|j=jerky|n=jerky,jerking
 juncture|s=junctures
 listener|s=listeners
 mailbox|s=mailboxes
-mindscape|i=mindscaping
-mummify|3=mummifies|p=mummified|d=mummified|i=mummifying|n=mummification
-offical|s=officals
+normally
+nutritious|r=more nutritious|t=most nutritious
 overhead|s=overheads
-prerecord|3=prerecords|p=prerecorded|d=prerecorded|i=prerecording
-ramson|s=ramsons
-refold|p=refolded|d=refolded|i=refolding
-resize|p=resized|d=resized|i=resizing
-re-tighten|p=re-tightened|d=re-tightened
-scalped|p=scalped
-scherzi|s=scherzi
+radon|s=radons
+ryan|s=ryans
 semblance|s=semblances
-semiquaver|s=semiquavers
-shi|s=shi
-solicited|d=solicited
+southall|s=southalls
 spectacle|s=spectacles|p=spectacled
 state-owned|p=state-owned
-stocklist|s=stocklists
-triallist|s=triallists
+stationary|r=more stationary|t=most stationary

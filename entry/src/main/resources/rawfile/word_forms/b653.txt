@@ -1,51 +1,28 @@
+abject|r=more abject|t=most abject
 analytic|s=analytics
-batholith|s=batholiths
-bedaub|3=bedaubs|p=bedaubed|d=bedaubed|i=bedaubing
-boll|s=bolls
-bookstand|s=bookstands
-carrycot|s=carrycots
-counting-house|s=counting-houses
-coxcomb|d=coxcombed
-durn|i=durning
+brattish|r=more brattish|t=most brattish
 enchilada|s=enchiladas
 fathom|s=fathoms|3=fathoms|p=fathomed|d=fathomed|i=fathoming|j=fathomless
+flamboyant|r=more flamboyant|t=most flamboyant
 great|s=greats|r=greater|t=greatest
-hailstorm|s=hailstorms
-hang-up|s=hang-ups
 header|s=headers
 highland|s=highlands
 huff|s=huffs|3=huffs|p=huffed|d=huffed|i=huffing|j=huffy
-itac|s=itacs
-iucd|s=iucds
+indestructible|r=more indestructible|t=most indestructible
 knave|s=knaves
 knight|s=knights|3=knights|p=knighted|d=knighted|i=knighting|j=knightly
 lobster|s=lobsters
-mapi|s=mapi
-michelin|s=michelins
 mountain|s=mountains|j=mountainous
-overruling|i=overruling
-penitential|s=penitentials
+no.|s=no.s
 postcode|s=postcodes|3=postcodes|d=postcoded|i=postcoding
-press-cutting|s=press-cuttings
-rebury|3=reburies|p=reburied|d=reburied|i=reburying
-re-contact|d=re-contacted
-re-expand|d=re-expanded|i=re-expanding
-regild|p=regilded|d=regilded
+prevalent|r=more prevalent|t=most prevalent
 remember|3=remembers|p=remembered|d=remembered|i=remembering|n=remembering,rememberer
 renew|3=renews|p=renewed|d=renewed|i=renewing|n=renewal
-reorganisation|s=reorganisations
-reprecipitate|p=reprecipitated|d=reprecipitated
-sea-dog|s=sea-dogs
+reorganisation|s=re-organisations
+sedately
 shackle|s=shackles|3=shackles|p=shackled|d=shackled|i=shackling
-shanny|s=shannies
-sine|s=sines
 structuralist|s=structuralists
 sympathy|s=sympathies
-thesauri|s=thesauri
-tyr|p=tyred|i=tyring
-unbuckle|s=unbuckles|3=unbuckles|p=unbuckled|d=unbuckled|i=unbuckling
-underwrote|p=underwrote
-vario|s=varios
 viable|s=viables
 vista|s=vistas
 waterproof|s=waterproofs|3=waterproofs|p=waterproofed|d=waterproofed|i=waterproofing|n=waterproofing

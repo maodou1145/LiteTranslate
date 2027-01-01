@@ -1,36 +1,24 @@
 abstraction|s=abstractions
 acupuncturist|s=acupuncturists
-aleksei|s=aleksei
+amorphous|r=more amorphous|t=most amorphous
 analyzer|s=analyzers
-bizjet|s=bizjets
-bodycheck|p=bodychecked|d=bodychecked|i=bodychecking
-bollard|s=bollards
 brawl|s=brawls|3=brawls|p=brawled|d=brawled|i=brawling|n=brawler
-chaffinch|s=chaffinches
-co-act|i=co-acting
-differentiator|s=differentiators
-drain-tile|s=drain-tiles
-ek|p=eked|d=eked|i=eking
+clannish|r=more clannish|t=most clannish
+communicative|r=more communicative|t=most communicative
 elm|s=elms
 enroll|3=enrols|p=enrolled|d=enrolled|i=enrolling|n=enrollment
-grammaticalize|p=grammaticalized|d=grammaticalized
-groundnut|s=groundnuts
-hellen|s=hellens|j=hellenic
-hobnob|s=hobnobs|3=hobnobs|p=hobnobbed|d=hobnobbed|i=hobnobbing
-homesite|s=homesites
-jodel|s=jodels
+giftedness
+humdrum|r=more humdrum|t=most humdrum
+julius
+kruger|s=krugers
 lynch|3=lynches|p=lynched|d=lynched|i=lynching|n=lynching
-major-domo|s=major-domos
-neuromere|s=neuromeres
-opossum|s=opossums
+mercilessly
 paragon|s=paragons
 paw|s=paws|3=paws|p=pawed|d=pawed|i=pawing
-piercement|s=piercements
-pitter|s=pitters
+scsi
+seymour|s=seymours
 sneeze|s=sneezes|3=sneezes|p=sneezed|d=sneezed|i=sneezing
 spying|i=spying
 tale|s=tales
-torpedo-bomber|s=torpedo-bombers
-viewport|s=viewports
-womble|s=wombles|3=wombles|i=wombling
-yearbook|s=yearbooks
+unjustified
+yearbook|s=year-books

@@ -1,40 +1,24 @@
 aerosol|s=aerosols|d=aerosolled
-anaesthetize|3=anaesthetizes|p=anaesthetized|d=anaesthetized|i=anaesthetizing
 ascension|s=ascensions
-backlight|p=backlighted|i=backlighting|n=backlighting
-ber|s=bers|i=bering
-brunnera|s=brunneras
 bushel|s=bushels|3=bushels|p=bushelled|d=bushelled|i=bushelling
-caruncle|s=caruncles
-coevolution|s=coevolutions|j=coevolutionary
-communize|3=communizes|p=communized|d=communized|i=communizing
 conceal|3=conceals|p=concealed|d=concealed|i=concealing|n=concealment,concealer
-contol|p=contolled
 disappointing|i=disappointing
-dit|s=dits
+ds
+eight
+ellis
 encroach|3=encroaches|p=encroached|d=encroached|i=encroaching|n=encroachment
-expositor|s=expositors|j=expository
-fortepiano|s=fortepianos
-frend|s=frends
-glassworm|s=glassworms
-glutton|s=gluttons|d=gluttoned|j=gluttonous
+firepower|s=firepowers
+gilbert|s=gilberts
 golfer|s=golfers
-hard-man|s=hard-men
-icpe|s=icpes
-limpet|s=limpets
-macaque|s=macaques
-minter|s=minters
+ministerial|r=more ministerial|t=most ministerial
 mourn|3=mourns|p=mourned|d=mourned|i=mourning|n=mourning,mourner
-munro-bagger|s=munro-baggers
 needle|s=needles|3=needles|p=needled|d=needled|i=needling
-power-station|s=power-stations
-prediction|s=predictions
-sano|s=sanos
+pernicious|r=more pernicious|t=most pernicious
+pitiful|r=more pitiful|t=most pitiful
+prediction|s=predic-tions
 starter|s=starters
-stepmother|s=stepmothers
+stepmother|s=step-mothers
 stoop|s=stoops|3=stoops|p=stooped|d=stooped|i=stooping
-sutter|3=sutters
-twittering|s=twitterings|i=twittering
-two-wheel|s=two-wheels
-waggy|t=waggiest
-wog|s=wogs
+undeserved|r=more undeserved|t=most undeserved
+unstoppable|r=more unstoppable|t=most unstoppable
+zoology|j=zoological

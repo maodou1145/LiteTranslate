@@ -1,38 +1,23 @@
-activated|p=activated|d=activated
-allergist|s=allergists
 atrophy|s=atrophies|3=atrophies|p=atrophied|d=atrophied|i=atrophying|j=atrophic
-bazooka|s=bazookas
 billiard|s=billiards
-bookman|s=bookmen
-bulrush|s=bulrushes
-burp|s=burps|3=burps|p=burped|d=burped|i=burping
-chitter|3=chitters|p=chittered|d=chittered|i=chittering
 corny|s=cornies|t=corniest
+disheveled|r=more disheveled|t=most disheveled
 dull|3=dulls|p=dulled|d=dulled|i=dulling|r=duller|t=dullest|n=dullness
 edgy|r=edgier
+empyrean|s=empyreans
 enthalpy|s=enthalpies
 envision|3=envisions|p=envisioned|d=envisioned|i=envisioning
-fuzzy-wuzzy|s=fuzzy-wuzzies
-glimmering|s=glimmerings
-globe-trotter|s=globe-trotters
-grindstone|s=grindstones
-headsail|s=headsails
-hutchin|s=hutchins
+footage|s=footages
 ingredient|s=ingredients
-jeune|s=jeunes
-kiddo|s=kiddos
-mei|s=mei
-merk|s=merks
-neotropic|s=neotropics
+macarthur|s=macarthurs
+miserly|r=more miserly|t=most miserly
+mohamed|s=mohameds
 nestle|3=nestles|p=nestled|d=nestled|i=nestling|n=nestling
 occurrence|s=occurrences
-oik|s=oiks
 original|s=originals
 persevere|3=perseveres|p=persevered|d=persevered|i=persevering|n=perseverance
-relique|s=reliques
-robotise|p=robotised
+reminiscent|r=more reminiscent|t=most reminiscent
+ron
 steer|s=steers|3=steers|p=steered|d=steered|i=steering|n=steering,steerer
 trimester|s=trimesters
-ukulele|s=ukuleles
-victimised|p=victimised|d=victimised
-wavefunction|s=wavefunctions
+tsp|s=tsps

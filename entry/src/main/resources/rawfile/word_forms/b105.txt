@@ -1,39 +1,28 @@
 announce|3=announces|p=announced|d=announced|i=announcing|n=announcement,announcer
 assuming|i=assuming
-banlieue|s=banlieues
-beerhall|s=beerhalls
+bronchitis
 catalogue|s=catalogues|3=catalogues|p=catalogued|d=catalogued|i=cataloguing|n=cataloguer
 cause|s=causes|3=causes|p=caused|d=caused|i=causing|j=causal|n=causal,causation
 champion|s=champions|3=champions|p=championed|d=championed|i=championing
-cockatiel|s=cockatiels
+chinatown|s=chinatowns
+cl
 contend|3=contends|p=contended|d=contended|i=contending|n=contender
-daytime|s=daytimes
-deist|s=deists|j=deistic
-deviationist|s=deviationists
-francophone|s=francophones|3=francophones
+daytime|s=day-times
 gnp|s=gnps
-hoik|s=hoiks|p=hoiked
-interleaved|p=interleaved
-irr|s=irrs
+i
+inexorably
 kebab|s=kebabs|3=kebabs
-layabout|s=layabouts|3=layabouts
-lemming|s=lemmings
-mudguard|s=mudguards
+licentious|r=more licentious|t=most licentious
+naylor|s=naylors
 nuptial|s=nuptials
 objection|s=objections
 obligated|p=obligated|d=obligated
-opened|p=opened|d=opened
-pontoon|s=pontoons|i=pontooning
-remuster|p=remustered|d=remustered
-re-phrasing|i=re-phrasing
 sanitize|3=sanitizes|p=sanitized|d=sanitized|i=sanitizing
-scrummaging|i=scrummaging
+saunders
+sensible|r=more sensible|t=most sensible
+sensual|r=more sensual|t=most sensual
 shouting|i=shouting
-silage|s=silages|i=silaging
-snifter|s=snifters
-spinel|s=spinels
-teetotaller|s=teetotallers
-telephonist|s=telephonists
+shrapnel|s=shrapnels
 therapy|s=therapies
-unspeaking|i=unspeaking
-whaler|s=whalers
+unsophisticated|r=more unsophisticated|t=most unsophisticated
+waterhouse|s=waterhouses

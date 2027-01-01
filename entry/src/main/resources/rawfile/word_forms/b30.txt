@@ -1,34 +1,21 @@
-actualized|p=actualized|d=actualized
 ailing|i=ailing
-aran|s=arans
-bushfire|s=bushfires
-conducting|i=conducting
+conciliatory|r=more conciliatory|t=most conciliatory
 convoy|s=convoys|3=convoys|p=convoyed|d=convoyed|i=convoying
-cuprate|s=cuprates
 drawing|s=drawings|i=drawing
 fanny|s=fannies
 finalize|3=finalizes|p=finalized|d=finalized|i=finalizing|n=finalization
 follower|s=followers
-inheritor|s=inheritors
-kohlrabi|s=kohlrabi
+foundational|r=more foundational|t=most foundational
+glc
+jihadist|s=jihadists
 lords|s=lords
-militarist|s=militarists|j=militaristic
-miln|s=milns
-organochloride|s=organochlorides
-pata|s=patas
-pich|p=piched
+montague|s=montagues
+pensive|r=more pensive|t=most pensive
 potential|s=potentials
-proofing|i=proofing
-prosody|s=prosodies|j=prosodic
+powerless|r=more powerless|t=most powerless
 ram|s=rams|3=rams|p=rammed|d=rammed|i=ramming
-rawling|s=rawlings
-redbreast|s=redbreasts
 shaping|s=shapings|i=shaping
-spaced|d=spaced
 teller|s=tellers
 touched|p=touched|d=touched
-toughy|s=toughies
-turbulator|s=turbulators
+unfamiliar|r=more unfamiliar|t=most unfamiliar
 unseat|3=unseats|p=unseated|d=unseated|i=unseating
-windsurf|3=windsurfs|p=windsurfed|d=windsurfed|i=windsurfing|n=windsurfing,windsurfer
-work-around|s=work-arounds

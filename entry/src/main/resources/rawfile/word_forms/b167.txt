@@ -1,37 +1,31 @@
 adjournment|s=adjournments
-agitator|s=agitators
-alexandrine|s=alexandrines
-bartender|s=bartenders
-carob|s=carobs
-cassell|s=cassells|3=cassells
+bartender|s=bar-tenders
+bedclothes
+causal|r=more causal|t=most causal
 commandeer|3=commandeers|p=commandeered|d=commandeered|i=commandeering
+consensual|r=more consensual|t=most consensual
 continue|3=continues|p=continued|d=continued|i=continuing|n=continuation,continuance
 cyanide|i=cyaniding
-deci|s=deci
-de-icing|i=de-icing
 disadvantaged|d=disadvantaged
-elamite|s=elamites
-etude|s=etudes
+el
+exclusivity
 fellow|s=fellows
-flattered|p=flattered|d=flattered
-freedom-fighter|s=freedom-fighters
-gsvq|s=gsvqs
+futuroscope
 habitat|s=habitats
 impostor|s=impostors
+johnson|s=johnsons|j=johnsonian
+markham|s=markhams
 mexican|s=mexicans
-mortice|s=mortices|3=mortices|p=morticed|d=morticed|i=morticing
-mussed|d=mussed
 nature|s=natures|j=natural
+outlying|r=more outlying|t=most outlying
+outstandingly
+parliamentary|r=more parliamentary|t=most parliamentary
 perturbation|s=perturbations
-photocopy|s=photocopies|3=photocopies|p=photocopied|d=photocopied|i=photocopying|n=photocopier
-pornographer|s=pornographers
+photocopy|s=photo-copies|d=photo-copied|i=photo-copying|n=photocopier
 propensity|s=propensities
-pteropod|s=pteropods
 reedy|r=reedier
-reline|3=relines|p=relined|d=relined|i=relining
 sniffle|s=sniffles|3=sniffles|p=sniffled|d=sniffled|i=sniffling
-sterilising|i=sterilising
 trained|p=trained|d=trained
-video-screen|s=video-screens
+unbearable|r=more unbearable|t=most unbearable
 wish|s=wishes|3=wishes|p=wished|d=wished|i=wishing|j=wishful|n=wishing,wisher
 yacht|s=yachts|3=yachts|p=yachted|d=yachted|i=yachting|n=yachting

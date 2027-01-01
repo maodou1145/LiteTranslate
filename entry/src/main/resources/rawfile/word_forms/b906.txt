@@ -1,34 +1,24 @@
-babbitt|3=babbitts|p=babbitted|d=babbitted|i=babbitting
 besiege|3=besieges|p=besieged|d=besieged|i=besieging|n=besieger
-blow-torch|s=blow-torches
+brooke|s=brookes
 cavalry|s=cavalries
+circumspect|r=more circumspect|t=most circumspect
 coastline|s=coastlines
-compounded|p=compounded|d=compounded
-contextualise|d=contextualised|i=contextualising
-cuerva|s=cuervas
-dag|s=dags|i=dagging
 dagger|s=daggers|p=daggered|d=daggered
-djebel|3=djebels
 enthuse|s=enthuses|3=enthuses|p=enthused|d=enthused|i=enthusing
-etherealize|3=etherealizes|p=etherealized|d=etherealized|i=etherealizing
-fei|s=fei
+fractious|r=more fractious|t=most fractious
 funny|s=funnies|r=funnier|t=funniest
+hangdog
 hunk|s=hunks|3=hunks
 ignite|3=ignites|p=ignited|d=ignited|i=igniting|n=ignition,igniter
-inductor|s=inductors
 lever|s=levers|3=levers|p=levered|d=levered|i=levering
+merchiston|s=merchistons
 microbiologist|s=microbiologists
 naivety|s=naiveties
-pruning-hook|s=pruning-hooks
 raid|s=raids|3=raids|p=raided|d=raided|i=raiding|n=raider
 risky|r=riskier|t=riskiest
-sarek|s=sareks
-seymouriamorph|s=seymouriamorphs
 sinew|s=sinews|p=sinewed|j=sinewy
-special-effect|s=special-effects
 tarmac|3=tarmacs|p=tarmacked|d=tarmacked|i=tarmacking
 tried|p=tried|d=tried
-valen|s=valens
-verbalize|3=verbalizes|p=verbalized|d=verbalized|i=verbalizing|n=verbalization
+unfairly
 volunteer|s=volunteers|3=volunteers|p=volunteered|d=volunteered|i=volunteering
-wing-mirror|s=wing-mirrors
+yellowish|r=more yellowish|t=most yellowish

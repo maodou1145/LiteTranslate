@@ -1,41 +1,27 @@
-anti-human|s=anti-humen
-arene|s=arenes
 ayatollah|s=ayatollahs
-constraining|i=constraining
-cross-reference|s=cross-references|3=cross-references|p=cross-referenced|d=cross-referenced|i=cross-referencing
-disembed|p=disembedded|d=disembedded
+caloric|r=more caloric|t=most caloric
+centripetal|r=more centripetal|t=most centripetal
 divided|p=divided|d=divided
-falaise|s=falaises|3=falaises
 fieldwork|i=fieldworking
 fucking|i=fucking
 goad|3=goads|p=goaded|d=goaded|i=goading
 grandchildren|s=grandchildren
-headlock|s=headlocks
-inflect|s=inflects|3=inflects|p=inflected|d=inflected|i=inflecting|n=inflection
-junk-bond|s=junk-bonds
-lacunae|s=lacunae
+hampshire|s=hampshires
+heh|s=hehs
 lift|s=lifts|3=lifts|p=lifted|d=lifted|i=lifting|n=lifter
-manuring|i=manuring
+marjorie|s=marjories
+metaplasia|s=metaplasias
 mom|s=moms
-nanogram|s=nanograms
-nodule|s=nodules
-over-commit|d=over-committed|i=over-committing
-oxyanion|s=oxyanions
+odoriferous|r=more odoriferous|t=most odoriferous
 pup|s=pups|3=pups|p=pupped|d=pupped|i=pupping|j=pupal
-reforming|s=reformings|i=reforming
-ryr|s=ryrs
-scfa|s=scfas
-secretaire|s=secretaires
-shadowland|s=shadowlands
-skirl|s=skirls|3=skirls|p=skirled|d=skirled|i=skirling
+reforming|i=re-forming
+sarah|s=sarahs
 subscript|s=subscripts
-sub-underwriter|s=sub-underwriters
-tankbuster|s=tankbusters
-taught|p=taught|d=taught
-tax-rate|s=tax-rates
-troubadour|s=troubadours
-tunesmith|s=tunesmiths
+tantamount|r=more tantamount|t=most tantamount
+telesurgery
+transcendence|s=transcendences
 unbutton|s=unbuttons|3=unbuttons|p=unbuttoned|d=unbuttoned|i=unbuttoning
 vice-president|s=vice-presidents
-viewfinder|s=viewfinders
-yd|s=yds
+viewfinder|s=view-finders
+virtual|r=more virtual|t=most virtual
+wryly

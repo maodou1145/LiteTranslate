@@ -1,36 +1,23 @@
-aggrandizement|s=aggrandizements
 aggravate|3=aggravates|p=aggravated|d=aggravated|i=aggravating|n=aggravation
-allinson|s=allinsons
 analyze|3=analyzes|p=analyzed|d=analyzed|i=analyzing|n=analyzer
 annotate|3=annotates|p=annotated|d=annotated|i=annotating|n=annotation
+antediluvian|r=more antediluvian|t=most antediluvian
+balsamic|r=more balsamic|t=most balsamic
 blanc|s=blancs
-bot-fly|s=bot-flies
-bung|s=bungs|3=bungs|p=bunged|d=bunged|i=bunging|n=bungy
-cannula|s=cannulae
-cavesson|s=cavessons
 cellphone|s=cellphones
-collectivism|s=collectivisms
+clancy
 competitor|s=competitors
+confident|r=more confident|t=most confident
 cygnet|s=cygnets
+cynosure|s=cynosures
+dow|s=dows
 empathy|s=empathies|j=empathic
-explication|s=explications
-fancify|3=fancifies|p=fancified|d=fancified|i=fancifying
-fleer|3=fleers|p=fleered|d=fleered|i=fleering
-gamage|s=gamages
 gaping|i=gaping
-gelding|s=geldings
-home-run|s=home-runs
 immunity|s=immunities
-interlinking|i=interlinking
+mcallister|s=mcallisters
+natasha|s=natashas
 proverb|s=proverbs|j=proverbial
-pythagorean|s=pythagoreans
-quai|s=quai
 riverboat|s=riverboats
-stallholder|s=stallholders
-tog|s=togs|3=togs|p=togged|d=togged|i=togging
-transferrin|s=transferrins
+shuttered|r=more shuttered|t=most shuttered
 triumphant|s=triumphants
 trucker|s=truckers
-trundler|s=trundlers
-vsi|s=vsi
-weeded|p=weeded

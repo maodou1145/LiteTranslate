@@ -1,34 +1,24 @@
-alouette|s=alouettes
-bargained|p=bargained|d=bargained
+agriculture|j=agricultural
 brisk|i=brisking|r=brisker|t=briskest|n=briskness
-calorimeter|s=calorimeters
 cookbook|s=cookbooks
-cooky|s=cookies
-countdown|s=countdowns
-dering|i=dering
 eye|s=eyes|3=eyes|p=eyed|d=eyed|i=eyeing|j=eyeless
-formulator|s=formulators
-groaning|s=groanings|i=groaning
+ferguson|s=fergusons
 housewife|s=housewives
+housework
 indiscriminate|i=indiscriminating
 joust|s=jousts|3=jousts|p=jousted|d=jousted|i=jousting
-marquesa|s=marquesas
-multi-storey|s=multi-storeys
+licit|r=more licit|t=most licit
 oblique|s=obliques
-overfed|p=overfed
-paddle-wheel|s=paddle-wheels
 passing|i=passing
+petulant|r=more petulant|t=most petulant
+predictability|s=predictabilities
+preliterate|r=more preliterate|t=most preliterate
 prevail|3=prevails|p=prevailed|d=prevailed|i=prevailing
-reeded|p=reeded
+rc
 retarded|p=retarded|d=retarded
 roadwork|s=roadworks
-sclerite|s=sclerites
-stable-companion|s=stable-companions
-street-door|s=street-doors
-stringing|s=stringings|i=stringing
+selby|s=selbies
+teheran|s=teherans
 trademark|s=trademarks|i=trademarking
-translucency|s=translucencies
+tvs
 typhoon|s=typhoons
-upraise|3=upraises|p=upraised|d=upraised|i=upraising
-wheel-arch|s=wheel-arches
-witton|s=wittons

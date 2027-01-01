@@ -1,37 +1,28 @@
-abbe|3=abbes
 accession|s=accessions|3=accessions|p=accessioned|d=accessioned|i=accessioning
 ballot|s=ballots|3=ballots|p=balloted|d=balloted|i=balloting
 beef|s=beefs|3=beefs|p=beefed|d=beefed|i=beefing|j=beefy
-between-subject|s=between-subjects
+braithwaite|s=braithwaites
 bridle|s=bridles|3=bridles|p=bridled|d=bridled|i=bridling
-brochette|s=brochettes
 brochure|s=brochures
+cavernous|r=more cavernous|t=most cavernous
 cocktail|s=cocktails
 deformed|d=deformed
-developmentalist|s=developmentalists
 dissolute|s=dissolutes
 driven|d=driven
-foraminifer|s=foraminifers
-galliard|s=galliards
+fanciful|r=more fanciful|t=most fanciful
 graft|s=grafts|3=grafts|p=grafted|d=grafted|i=grafting|n=grafting
-groupement|s=groupements
-handheld|s=handhelds
 horizontal|s=horizontals
-houshold|s=housholds
 instability|s=instabilities
-interferer|s=interferers
-lavvy|s=lavvys
 marsupial|s=marsupials
-moniter|s=moniters|p=monitered|i=monitering
-orang-utang|s=orang-utangs
-overhaul|s=overhauls|3=overhauls|p=overhauled|d=overhauled|i=overhauling
+overhaul|i=over-hauling
 perry|s=perries|p=perried
+salzburg
 scouting|i=scouting
 sentinel|s=sentinels|d=sentinelled
-singsong|s=singsongs
+squeamish|r=more squeamish|t=most squeamish
 swinging|i=swinging
-totten|d=totten
+systems
+tributes
 trio|s=trios
 tropical|s=tropicals
-weighing-scale|s=weighing-scales
 windmill|s=windmills

@@ -1,30 +1,27 @@
-bicentenary|s=bicentenaries
+avid|r=more avid|t=most avid
+benjamin
+bowles
+cerebral|r=more cerebral|t=most cerebral
 contribution|s=contributions
-curtaining|i=curtaining
+decentralization|s=decentralizations
+donegal
+dreadfully
 drove|s=droves|i=droving
+excessively
 extra|s=extras
 fight|s=fights|3=fights|p=fought|d=fought|i=fighting|n=fighter,fighting
-furlough|s=furloughs|3=furloughs|p=furloughed|d=furloughed|i=furloughing
-grot|s=grots|j=grotty
-grunger|3=grungers
+fis
 heighten|3=heightens|p=heightened|d=heightened|i=heightening
+impious|r=more impious|t=most impious
 infestation|s=infestations
-intrenched|d=intrenched
+lethargy|s=lethargies|j=lethargic
 muck|s=mucks|3=mucks|p=mucked|d=mucked|i=mucking|j=mucky
-offshoot|s=offshoots
-overstretched|p=overstretched|d=overstretched
-overthrowing|i=overthrowing
-parsec|s=parsecs
-pharmacokinetic|s=pharmacokinetics
-proteinase|s=proteinases
-reforest|3=reforests|p=reforested|d=reforested|i=reforesting|n=reforestation
-rivington|s=rivingtons
-schoolgirl|s=schoolgirls
-scimitar|s=scimitars
-serp|s=serps
+offshoot|s=off-shoots
+readers
+schoolgirl|s=school-girls
 speck|s=specks|p=specked|i=specking
 tea|s=teas
-tree-creeper|s=tree-creepers
 trout|s=trouts
+vic|s=vics
 whisk|s=whisks|3=whisks|p=whisked|d=whisked|i=whisking|n=whisky,whisker
 winery|s=wineries

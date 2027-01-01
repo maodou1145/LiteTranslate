@@ -1,36 +1,21 @@
-a-flutter|i=a-fluttering
-alsatian|s=alsatians
-anting|i=anting
-apartment-block|s=apartment-blocks
-big-endian|s=big-endians
-childminder|s=childminders
-collet|s=collets
-colourant|s=colourants
+blackpool|s=blackpools
 dalliance|s=dalliances
-daydreaming|i=daydreaming
-defoe|s=defoes
-dialled|p=dialled
-elb|i=elbing
 empress|s=empresses
 endear|3=endears|p=endeared|d=endeared|i=endearing|n=endearment
 foible|s=foibles
-glow-plug|s=glow-plugs
-half-hardy|s=half-hardies
-hostage-taking|i=hostage-taking
-hydroxyl|s=hydroxyls
+gerry|s=gerries
+hardbitten
 identified|p=identified|d=identified
-laci|s=laci
+internationally
+lawful|r=more lawful|t=most lawful
 leaver|s=leavers
-mistaking|i=mistaking
+methodological|r=more methodological|t=most methodological
 mottle|s=mottles|3=mottles|p=mottled|d=mottled|i=mottling|n=mottling
-owner-driver|s=owner-drivers
+naturalistic|r=more naturalistic|t=most naturalistic
+ozone|s=ozones
 pal|s=pals|3=pals|p=palled|d=palled|i=palling|j=pally|n=paling
 rottweiler|s=rottweilers
-sashay|s=sashays|3=sashays|p=sashayed|d=sashayed|i=sashaying
 scent|s=scents|3=scents|p=scented|d=scented|i=scenting|j=scentless
-shockwave|s=shockwaves
-shufti|s=shufti
-sprag|s=sprags|d=spragged
 tip|s=tips|3=tips|p=tipped|d=tipped|i=tipping|j=tippy|n=tipper,tipping
-transferring|i=transferring
-website|s=websites
+website
+wesley|s=wesleys|j=wesleyan

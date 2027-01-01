@@ -1,32 +1,22 @@
-anglicising|i=anglicising
-angularity|s=angularities
-apparatchik|s=apparatchiks
 aspirin|s=aspirins
-axeman|s=axemen
-burridge|s=burridges
+coleraine|s=coleraines
 dai|s=dai
 director|s=directors|j=directorial
-disembroil|3=disembroils|p=disembroiled|d=disembroiled|i=disembroiling
 distinction|s=distinctions
 him|s=hims
 interchange|s=interchanges|3=interchanges|p=interchanged|d=interchanged|i=interchanging
-kop|s=kops
+jennings
 labourer|s=labourers
-looker|s=lookers
-lowbrow|s=lowbrows
-lube|s=lubes
-paging|s=pagings|i=paging
-parafoil|s=parafoils
-poll-tax|s=poll-taxes
+owt
+pedro|s=pedroes
+perspicuous|r=more perspicuous|t=most perspicuous
+positronic
 profess|s=professes|3=professes|p=professed|d=professed|i=professing|n=professor,profession
-quasi-rent|s=quasi-rents
-reappointment|s=reappointments
 sabine|s=sabines
-slogging|i=slogging
-steamship|s=steamships
+scabrous|r=more scabrous|t=most scabrous
+sylvie|s=sylvies
+thorpe|s=thorpes
 transfigure|3=transfigures|p=transfigured|d=transfigured|i=transfiguring|n=transfiguration
-undercharge|3=undercharges|p=undercharged|d=undercharged|i=undercharging
-vivisector|s=vivisectors
-wall-plate|s=wall-plates
+unabated|r=more unabated|t=most unabated
+vengeance|s=vengeances
 washer|s=washers
-woodcutter|s=woodcutters

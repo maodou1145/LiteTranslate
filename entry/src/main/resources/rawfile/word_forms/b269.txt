@@ -1,45 +1,27 @@
-anchoring|i=anchoring
 attendant|s=attendants
-belemnoid|s=belemnoids
 bit|s=bits|j=bitty|n=bitter,biter
 bolster|s=bolsters|3=bolsters|p=bolstered|d=bolstered|i=bolstering
 bothered|p=bothered|d=bothered
 breather|s=breathers
-breccia|s=breccias
-charrington|s=charringtons
 climbing|i=climbing
-cocotte|s=cocottes
-coombe|s=coombes
+comatose|r=more comatose|t=most comatose
 cruel|r=crueller|t=cruellest
-cutinize|3=cutinizes|p=cutinized|d=cutinized|i=cutinizing
+cyberbully
 disorderly|s=disorderlies
-festival-goer|s=festival-goers
+evolutionary|r=more evolutionary|t=most evolutionary
 foaming|s=foamings|i=foaming
-golder|s=golders
 grocery|s=groceries
-gutted|p=gutted|d=gutted
 hijacker|s=hijackers
 interpret|3=interprets|p=interpreted|d=interpreted|i=interpreting|n=interpretation,interpreter
-kere|s=keres
+jittery|r=more jittery|t=most jittery
 liability|s=liabilities
 liaison|s=liaisons
 lumpy|r=lumpier
 maternity|s=maternities
-mela|s=melas
-miniaturize|3=miniaturizes|p=miniaturized|d=miniaturized|i=miniaturizing|n=miniaturization
-misfire|s=misfires|3=misfires|p=misfired|d=misfired|i=misfiring
+military
 mite|s=mites
 motto|s=mottos
-peb|s=pebs
 pejorative|s=pejoratives
 pencil|s=pencils|3=pencils|p=pencilled|d=pencilled|i=pencilling
-prelim|s=prelims
-prorate|3=prorates|p=prorated|d=prorated|i=prorating
-punctuated|p=punctuated|d=punctuated
 rid|3=rids|p=rid|d=rid|i=ridding|n=rider,riding
-romanized|p=romanized
-side-aisle|s=side-aisles
-snipped|p=snipped
-sperrin|s=sperrins
-whitethroat|s=whitethroats
-wronghead|p=wrongheaded
+unresponsive|r=more unresponsive|t=most unresponsive

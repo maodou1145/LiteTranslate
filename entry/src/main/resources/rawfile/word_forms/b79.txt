@@ -1,43 +1,24 @@
-accelerometer|s=accelerometers
-acer|s=acers
 adopted|p=adopted|d=adopted
+afoot|r=more afoot|t=most afoot
 amputate|3=amputates|p=amputated|d=amputated|i=amputating|n=amputation
-balaclava|s=balaclavas
-bloodletting|i=bloodletting
+atypical|r=more atypical|t=most atypical
+avoidable|r=more avoidable|t=most avoidable
 burnish|3=burnishes|p=burnished|d=burnished|i=burnishing|r=burnisher
-centre-line|s=centre-lines
 closeness|s=closenesses
 correspond|3=corresponds|p=corresponded|d=corresponded|i=corresponding|n=correspondence
-countermine|3=countermines|p=countermined|d=countermined|i=countermining
 defecate|3=defecates|p=defecated|d=defecated|i=defecating|n=defecation
 directive|s=directives
-down-draught|s=down-draughts
-embower|3=embowers|p=embowered|d=embowered|i=embowering
 exception|s=exceptions|j=exceptional
-flying-boat|s=flying-boats
 font|s=fonts
+fuzz|s=fuzzes|j=fuzzy
 gape|s=gapes|3=gapes|p=gaped|d=gaped|i=gaping
-hoofprint|s=hoofprints
 hostel|s=hostels|i=hostelling
+house-hunting|s=house-huntings
 inexperience|d=inexperienced
-johnsonian|s=johnsonians
 jumbo|s=jumbos
 kite|s=kites|3=kites|p=kited|d=kited|i=kiting
-krem|s=krems
-lookout|s=lookouts|3=lookouts
-mina|s=minas
-mitoplast|s=mitoplasts
 nonstop|s=nonstops
-outsize|3=outsizes|p=outsized
+peaceful|r=more peaceful|t=most peaceful
 pretension|s=pretensions
-rienzi|s=rienzi
 sea|s=seas
-serviced|d=serviced
-slitted|p=slitted
 stabilize|3=stabilizes|p=stabilized|d=stabilized|i=stabilizing|n=stabilization,stabilizer
-strophe|s=strophes
-trimer|s=trimers
-uic|s=uics
-vocalization|s=vocalizations
-washout|s=washouts
-watteau|s=watteaus

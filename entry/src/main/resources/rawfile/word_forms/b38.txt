@@ -1,44 +1,23 @@
-ag|s=ags
 articulated|p=articulated|d=articulated
 banking|s=bankings|i=banking
+basically
 boggle|3=boggles|p=boggled|d=boggled|i=boggling
 brash|d=brashed|r=brasher|t=brashest
 burgeoning|i=burgeoning
-cepheid|s=cepheids
+captious|r=more captious|t=most captious
 collate|3=collates|p=collated|d=collated|i=collating|n=collation
-contruct|d=contructed
 coupon|s=coupons
-cross-question|p=cross-questioned|d=cross-questioned
-deathblow|s=deathblows
 dither|s=dithers|3=dithers|p=dithered|d=dithered|i=dithering|n=dithering
 entanglement|s=entanglements
-euro-credit|s=euro-credits
-euro-sceptic|s=euro-sceptics
+extant|r=more extant|t=most extant
+extraneous|r=more extraneous|t=most extraneous
 finder|s=finders
-godparent|s=godparents
 incoming|s=incomings
-kilohm|s=kilohms
-lapwing|s=lapwings
+inconceivable|r=more inconceivable|t=most inconceivable
 letter|s=letters|3=letters|p=lettered|d=lettered|i=lettering|n=lettering
-meerschaum|s=meerschaums
-molesting|i=molesting
 nanny|s=nannies|d=nannied|i=nannying
-neap|s=neaps
-nefertiti|s=nefertiti
-peddar|s=peddars
-postmultiplication|s=postmultiplications
+pancreatic|r=more pancreatic|t=most pancreatic
 profiling|i=profiling
-propagandize|3=propagandizes|p=propagandized|d=propagandized|i=propagandizing
 queasy|r=queasier
-rau|s=raus
-reactivate|3=reactivates|p=reactivated|d=reactivated|i=reactivating
-rheologist|s=rheologists
-rinsing|s=rinsings|i=rinsing
-shamrock|s=shamrocks
-shoulder-width|s=shoulder-widths
-subassembly|s=subassemblies
-unremember|i=unremembering
 uplift|s=uplifts|3=uplifts|p=uplifted|d=uplifted|i=uplifting|n=uplifting
-vire|s=vires|3=vires|i=viring|j=viral
-waymarking|i=waymarking
 wonderland|s=wonderlands

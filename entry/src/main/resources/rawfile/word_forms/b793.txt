@@ -1,34 +1,18 @@
-ascribed|d=ascribed
-bedlinen|s=bedlinens
-bronchoscope|s=bronchoscopes
+accountants
 centrality|s=centralities
 councilman|s=councilmen
 dahlia|s=dahlias
+devout|r=more devout|t=most devout
+dishevelled|r=more dishevelled|t=most dishevelled
 divider|s=dividers
 engrossment|s=engrossments
 fat|s=fats|3=fats|p=fatted|d=fatted|i=fatting|r=fatter|t=fattest|j=fatal,fatty
-fielded|p=fielded|d=fielded
-film-goer|s=film-goers
-insulinoma|s=insulinomas
-lugging|i=lugging
-mazurka|s=mazurkas
-mida|s=midas
+inaccurate|r=more inaccurate|t=most inaccurate
+iraq|s=iraqs
+laity|s=laities
 mitigating|i=mitigating
 nome|s=nomes|j=nomic
-overpressure|i=overpressuring
-peacemaking|i=peacemaking
-percolator|s=percolators
+passengers
 project|s=projects|3=projects|p=projected|d=projected|i=projecting|j=projective|n=projection,projector
-selvedge|s=selvedges
-servo|s=servos
-shovelling|s=shovellings|i=shovelling
-showgirl|s=showgirls
-sick-room|s=sick-rooms
-sprung|p=sprung
-theoretician|s=theoreticians
-time-step|s=time-steps
-tootle|3=tootles|p=tootled|d=tootled|i=tootling
-two-time|s=two-times
-under-achiever|s=under-achievers
-vad|s=vads
+wrenching|s=wrenchings
 yr|s=yrs

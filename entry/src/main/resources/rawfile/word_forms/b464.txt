@@ -1,33 +1,21 @@
 affix|s=affixes|3=affixes|p=affixed|d=affixed|i=affixing
-aphrodisia|s=aphrodisias
-cast-off|s=cast-offs
-circumfuse|3=circumfuses|p=circumfused|d=circumfused|i=circumfusing
-downhiller|s=downhillers
-enfranchised|d=enfranchised
 essence|s=essences|j=essential
-gerrymandering|i=gerrymandering
-glaciate|3=glaciates|p=glaciated|d=glaciated|i=glaciating|n=glaciation
-hardhat|s=hardhats
-head-in-the-sand|s=head-in-the-sands
+eva|s=evas
+flemish|r=more flemish|t=most flemish
+hartlepool
+immaculate|r=more immaculate|t=most immaculate
 indexing|i=indexing
+moderately
 nifty|t=niftiest
-non-reader|s=non-readers
 nucleotide|s=nucleotides
 orientation|s=orientations
-overrule|3=overrules|p=overruled|d=overruled|i=overruling
-palm-tree|s=palm-trees
+overrule|p=over-ruled|d=over-ruled
 plait|s=plaits|3=plaits|p=plaited|d=plaited|i=plaiting
 planetary|s=planetaries
-polyunsaturated|p=polyunsaturated|d=polyunsaturated
-psychocentric|s=psychocentrics
-quadricep|s=quadriceps
 returnee|s=returnees
-reverser|s=reversers
 rom|s=roms
-spatialize|3=spatializes|p=spatialized
-step-child|s=step-children
-sunday|s=sundays
-tso|s=tsos
+sectional|r=more sectional|t=most sectional
+southwark|s=southwarks
+sunday|s=sun-days
+vacuous|r=more vacuous|t=most vacuous
 viaduct|s=viaducts
-weatherproof|3=weatherproofs|p=weatherproofed|d=weatherproofed|i=weatherproofing
-wheaten|d=wheaten

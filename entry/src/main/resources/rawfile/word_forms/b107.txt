@@ -1,45 +1,29 @@
-abl|r=abler|t=ablest
-ayre|s=ayres
-belly-laugh|s=belly-laughs
-bleared|d=bleared
-caddisfly|s=caddisflies
-cell-block|s=cell-blocks
+alistair
+belinda|s=belindas
+checks
 chimera|s=chimeras
-consumptive|s=consumptives
-contradicting|i=contradicting
-depopulate|3=depopulates|p=depopulated|d=depopulated|i=depopulating|n=depopulation
 deserving|i=deserving
-disestablish|3=disestablishes|p=disestablished|d=disestablished|i=disestablishing|n=disestablishment
+durkheim|s=durkheims
 excise|s=excises|3=excises|p=excised|d=excised|i=excising|n=excision
-expectorant|s=expectorants
-eyebright|s=eyebrights
-have-not|s=have-nots
+expeditious|r=more expeditious|t=most expeditious
+gentry|s=gentries
+impertinent|r=more impertinent|t=most impertinent
 impresario|s=impresarios
+inactive|r=more inactive|t=most inactive
 incompatibility|s=incompatibilities
-lordling|s=lordlings|i=lordling
-megatrend|s=megatrends
-neo-darwinist|s=neo-darwinists
-pamphleteer|s=pamphleteers|i=pamphleteering
-parado|s=parados
-pibroch|s=pibrochs
+k
+martyn|s=martyns
 postmodernist|s=postmodernists
-precook|3=precooks|p=precooked|d=precooked|i=precooking
-prizefighter|s=prizefighters
-quince|s=quinces
+premature|r=more premature|t=most premature
 recruiter|s=recruiters
 referent|s=referents|j=referential
-regalist|s=regalists
-slabstone|s=slabstones
+rickety|r=more rickety|t=most rickety
 sportscaster|s=sportscasters
-stonk|s=stonks|3=stonks|i=stonking
+subatomic|r=more subatomic|t=most subatomic
 surging|s=surgings|i=surging
-theologizing|i=theologizing
 threshold|s=thresholds
 trill|s=trills|3=trills|p=trilled|d=trilled|i=trilling|n=trillion,trilling
-unlay|p=unlaid|d=unlaid
+unmatched|r=more unmatched|t=most unmatched
 vocation|s=vocations|j=vocational
-waiting-list|s=waiting-lists
-woodbine|s=woodbines|3=woodbines
-woodworker|s=woodworkers
-yowl|s=yowls|3=yowls|p=yowled|d=yowled|i=yowling
-yrd|s=yrds
+willful|r=more willful|t=most willful
+within

@@ -1,40 +1,19 @@
-allograft|s=allografts
 barbican|s=barbicans
-blam|i=blamming
-clubbing|i=clubbing
 cordial|s=cordials
-cymbal|s=cymbals
 depending|i=depending
-digitised|p=digitised|d=digitised
-dug|s=dugs
-enkindle|3=enkindles|p=enkindled|d=enkindled|i=enkindling
-face-pack|s=face-packs
-fonte|s=fontes
-freeing|i=freeing
+egregious|r=more egregious|t=most egregious
 fumigate|3=fumigates|p=fumigated|d=fumigated|i=fumigating|n=fumigation
+glastonbury|s=glastonburies
 hemorrhage|3=hemorrhages|p=hemorrhaged|d=hemorrhaged|i=hemorrhaging|j=hemorrhagic
 hove|3=hoves|p=hove|d=hove|i=hoving
-humanised|d=humanised
-imparted|p=imparted
-kneeler|s=kneelers
-letter-writing|s=letter-writings|i=letter-writing
-lowdown|s=lowdowns
-lubber|s=lubbers|3=lubbers
+insular|r=more insular|t=most insular
+lowdown
+michelangelo|s=michelangeloes
 pause|s=pauses|3=pauses|p=paused|d=paused|i=pausing
-phonetician|s=phoneticians
-preprocessing|i=preprocessing
 remaining|i=remaining
 saleswoman|s=saleswomen
-salme|s=salmes
-sepia|s=sepias
 shirt|s=shirts|j=shirtless,shirty
+slovenly|r=more slovenly|t=most slovenly
 socialism|s=socialisms
-south-westerly|s=south-westerlies
-superstate|s=superstates
-swaddle|3=swaddles|p=swaddled|d=swaddled|i=swaddling
 terrorist|s=terrorists|j=terroristic
 theorist|s=theorists
-tone-unit|s=tone-units
-torpedoed|p=torpedoed|d=torpedoed
-twat|s=twats|3=twats|p=twatted
-unicycle|i=unicycling

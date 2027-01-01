@@ -1,41 +1,20 @@
+accidents
+americanization|s=americanizations
 avoidance|s=avoidances
 beacon|s=beacons|3=beacons|p=beaconed|d=beaconed|i=beaconing
-bullock-cart|s=bullock-carts
 burglary|s=burglaries
 capping|s=cappings|i=capping
-circulator|s=circulators|j=circulatory
+claire|s=claires
 climax|s=climaxes|3=climaxes|p=climaxed|d=climaxed|i=climaxing
 damning|i=damning
-deadhead|s=deadheads|i=deadheading
-decoder|s=decoders|3=decoders
-dimmed|p=dimmed
-disagreeing|i=disagreeing
-documentalist|s=documentalists
-fructification|s=fructifications
-garotter|s=garotters
-gigabyte|s=gigabytes
-grilling|i=grilling
-imbiber|s=imbibers
-intoxicated|p=intoxicated|d=intoxicated
-jung|p=jung|d=jung|j=jungly
-katydid|s=katydids
+eastern
+glutinous|r=more glutinous|t=most glutinous
+hauser
 licensee|s=licensees
 maker|s=makers
-mayorship|s=mayorships
-neo-malthusian|s=neo-malthusians
-nethercott|s=nethercotts
-photochemical|s=photochemicals
-primula|s=primulas
-rarefied|p=rarefied
-reoccurrence|s=reoccurrences
-re-record|p=re-recorded|d=re-recorded|i=re-recording
-reticulocyte|s=reticulocytes
-rigger|s=riggers
-rose-garden|s=rose-gardens
-rumpus|s=rumpuses
+nefarious|r=more nefarious|t=most nefarious
+sedulous|r=more sedulous|t=most sedulous
 sheltered|p=sheltered|d=sheltered
-sub-program|s=sub-programs
-tale-teller|s=tale-tellers
-tiddler|s=tiddlers
-ufologist|s=ufologists
-weight-watcher|s=weight-watchers
+storied|r=more storied|t=most storied
+unanimity|s=unanimities
+uncharted|r=more uncharted|t=most uncharted

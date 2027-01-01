@@ -1,41 +1,25 @@
-angora|s=angoras
-anthelmintic|s=anthelmintics
-bandolier|s=bandoliers
-blabber|3=blabbers|p=blabbered|d=blabbered|i=blabbering
+adams
 bone|s=bones|3=bones|p=boned|d=boned|i=boning|j=boneless|n=boner
-breathing-space|s=breathing-spaces
-broch|s=brochs
-celebrating|i=celebrating
 charmer|s=charmers
-chewer|s=chewers
+circuitous|r=more circuitous|t=most circuitous
 concession|s=concessions|j=concessionary,concessional
-copied|p=copied|d=copied
-doornail|s=doornails
 eucharist|s=eucharists|j=eucharistic
-figurehead|s=figureheads
+figurative|r=more figurative|t=most figurative
+figurehead|s=figure-heads
 flair|s=flairs|i=flairing
 frost|s=frosts|3=frosts|p=frosted|d=frosted|i=frosting|j=frosty|n=frosting
-gesneriaceae|s=gesneriaceae
-glycerine|d=glycerined
-gramaphone|s=gramaphones
-hierarch|s=hierarchs|j=hierarchical,hierarchal
+hargreaves
 holograph|s=holographs|j=holographic
-incubating|i=incubating
-kazoo|s=kazoos
+indignation|s=indignations
 laud|3=lauds|p=lauded|d=lauded|i=lauding|n=lauder
-metacharacter|s=metacharacters
+macintosh
+matter-of-fact
 micro|s=micros
-minisatellite|s=minisatellites
-noe|s=noes|3=noes
+obese|r=more obese|t=most obese
 painting|s=paintings|i=painting
-postmultiply|p=postmultiplied|i=postmultiplying|r=postmultiplier
-preschooler|s=preschoolers
-pulli|s=pulli
-quick-freeze|3=quick-freezes|p=quick-froze|d=quick-frozen|i=quick-freezing
-seroconvert|p=seroconverted|d=seroconverted
-showground|s=showgrounds
-stage-whisper|s=stage-whispers
-strath|s=straths
-swallowed|p=swallowed|d=swallowed
-tippler|s=tipplers
-westphalian|s=westphalians
+preschooler|s=pre-schoolers
+previously
+sapient|r=more sapient|t=most sapient
+uncouth|r=more uncouth|t=most uncouth
+what
+yeltsin|s=yeltsins

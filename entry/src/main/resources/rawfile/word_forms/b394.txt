@@ -1,41 +1,24 @@
-about-turn|s=about-turns
-atomise|d=atomised|i=atomising
-automatise|d=automatised|i=automatising
-cheapy|s=cheapies
-crop-sprayer|s=crop-sprayers
-crossbow|s=crossbows|3=crossbows
-delocalize|3=delocalizes|p=delocalized|d=delocalized|i=delocalizing
+cedric|s=cedrics
+corpulent|r=more corpulent|t=most corpulent
+doctoral|r=more doctoral|t=most doctoral
 drive|s=drives|3=drives|p=drove|d=driven|i=driving|n=driver,driving
 eating|i=eating
-electronegativity|s=electronegativities
+ethereal|r=more ethereal|t=most ethereal
 extinguish|3=extinguishes|p=extinguished|d=extinguished|i=extinguishing|n=extinguisher
 failure|s=failures
-flanking|i=flanking
 forester|s=foresters
-forrester|s=forresters
 franc|s=francs
-gestalt|s=gestalts
-goatherd|s=goatherds
-godown|s=godowns
-kindling|i=kindling
-levitate|3=levitates|p=levitated|d=levitated|i=levitating|n=levitation
-lustrate|3=lustrates|p=lustrated|d=lustrated|i=lustrating
+humorous|r=more humorous|t=most humorous
+lavishly
+longest
+majestic|r=more majestic|t=most majestic
 mock|s=mocks|3=mocks|p=mocked|d=mocked|i=mocking
-mylonitize|p=mylonitized|d=mylonitized
 nerve|s=nerves|3=nerves|p=nerved|d=nerved|i=nerving|j=nervous,nerveless
-participator|s=participators|j=participatory
-peaberry|s=peaberries
 personage|s=personages
 petal|s=petals|p=petalled|i=petalling
 pic|s=pics
-preclear|d=precleared|i=preclearing
-razor-blade|s=razor-blades
 reprobate|s=reprobates|3=reprobates|p=reprobated|d=reprobated|i=reprobating|n=reprobation
-reviewing|i=reviewing
 rival|s=rivals|3=rivals|p=rivalled|d=rivalled|i=rivalling
-swag|s=swags|3=swags|p=swagged|d=swagged|i=swagging|n=swagger
 swagger|s=swaggers|3=swaggers|p=swaggered|d=swaggered|i=swaggering
-taxed|p=taxed|d=taxed
-transjordanian|s=transjordanians
+trafalgar|s=trafalgars
 verbal|s=verbals
-viper|s=vipers

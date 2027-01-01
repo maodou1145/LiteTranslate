@@ -1,30 +1,19 @@
-alumino-silicate|s=alumino-silicates
-anthropomorphize|3=anthropomorphizes|p=anthropomorphized|d=anthropomorphized|i=anthropomorphizing
-bake-oven|s=bake-ovens
-boxcar|s=boxcars
-bry|s=bries
+bashful|r=more bashful|t=most bashful
+boxcar|s=box-cars
 candlelight|s=candlelights
-clarkia|s=clarkias
-cordillera|s=cordilleras
-cutback|s=cutbacks
-dbit|s=dbits
+comedienne|s=comediennes
+delicious|r=more delicious|t=most delicious
 discourse|s=discourses|3=discourses|p=discoursed|d=discoursed|i=discoursing
+exceptionable|r=more exceptionable|t=most exceptionable
 expulsion|s=expulsions
-flambeau|s=flambeaus
 front|s=fronts|3=fronts|p=fronted|d=fronted|i=fronting|j=frontal|n=frontal
-fuente|s=fuentes
-glossed|p=glossed|d=glossed
-kabbalist|s=kabbalists
-mudstone|s=mudstones
+livingston|s=livingstons
 nerd|s=nerds|j=nerdy
-overawed|p=overawed|d=overawed
-over-painted|d=over-painted
-polypectomy|s=polypectomies
+plausibly
 projecting|i=projecting
 reaction|s=reactions|j=reactionary
-spin-dry|3=spin-dries|p=spin-dried|d=spin-dried|i=spin-drying
+regularly
 stray|s=strays|3=strays|p=strayed|d=strayed|i=straying
 symptom|s=symptoms|j=symptomless
-treaded|d=treaded
-trondhjemite|s=trondhjemites
+volunteers
 zap|3=zaps|p=zapped|d=zapped|i=zapping|n=zapper

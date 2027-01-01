@@ -1,35 +1,31 @@
-birchwood|s=birchwoods
+ambivalent|r=more ambivalent|t=most ambivalent
 clone|s=clones|3=clones|p=cloned|d=cloned|i=cloning|j=clonal
-constriction|s=constrictions
+conservation|s=conservations
 control|s=controls|3=controls|p=controlled|d=controlled|i=controlling
+debbie|s=debbies
+despotic|r=more despotic|t=most despotic
+discriminatory|r=more discriminatory|t=most discriminatory
 disgust|3=disgusts|p=disgusted|d=disgusted|i=disgusting
 dispense|3=dispenses|p=dispensed|d=dispensed|i=dispensing|n=dispensation,dispenser
-dpi|s=dpi
-egoist|s=egoists|j=egoistic
+ecuador|s=ecuadors|j=ecuadorian
 empower|s=empowers|3=empowers|p=empowered|d=empowered|i=empowering|n=empowerment
-euro-loan|s=euro-loans
-folke|s=folkes|3=folkes
-girly|s=girlies
-kissed|d=kissed
-lawford|s=lawfords
-levite|s=levites
+fifteen
+hypnosis|j=hypnotic
+julie|s=julies
 lustre|s=lustres|j=lustrous,lustreless
-migrator|s=migrators|j=migratory
-name-check|s=name-checks
+ncr
+nietzsche|r=nietzscher|t=nietzschest
 opponent|s=opponents
+otiose|r=more otiose|t=most otiose
 overbridge|s=overbridges
-padlocked|p=padlocked
+pedagogue|s=pedagogues
 pricy|r=pricier|t=priciest
-re-adopt|p=re-adopted|d=re-adopted
-reprobe|p=reprobed|d=reprobed|i=reprobing
-restructuring|s=restructurings|i=restructuring
-screw-eye|s=screw-eyes
-sculling|i=sculling
-seceder|s=seceders
+restructuring|i=re-structuring
+roderick|s=rodericks
+ross
 sewing|s=sewings|i=sewing
 sheer|s=sheers|3=sheers|p=sheered|d=sheered|i=sheering|n=sheerness
-shippen|3=shippens
 stove|s=stoves|p=stoved|d=stoved|n=stover
-thymidine|s=thymidines
-topknot|s=topknots
+typically
+unexplained
 ventilation|s=ventilations

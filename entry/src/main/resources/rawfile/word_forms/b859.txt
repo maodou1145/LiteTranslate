@@ -1,34 +1,20 @@
-arbour|s=arbours
-chaw|3=chaws|p=chawed|d=chawed|i=chawing
-cubit|s=cubits
-delimitation|s=delimitations
 enigma|s=enigmas
+factitious|r=more factitious|t=most factitious
 foregone|d=foregone
-interleave|3=interleaves|p=interleaved|d=interleaved|i=interleaving
-intrada|s=intradas
-jackdaw|s=jackdaws
+gynecologist|s=gynecologists
+indirectly
 jacobite|s=jacobites
 jubilation|s=jubilations
-kili|s=kili
-loudhailer|s=loudhailers
-lurcher|s=lurchers
-megabit|s=megabits
+laughable|r=more laughable|t=most laughable
 obligate|3=obligates|p=obligated|d=obligated|i=obligating|n=obligation
-opene|t=openest
-overground|s=overgrounds
-overtake|3=overtakes|p=overtook|d=overtaken|i=overtaking
+orally
+overtake|i=over-taking
 perjure|3=perjures|p=perjured|d=perjured|i=perjuring|n=perjury,perjurer
+precipitous|r=more precipitous|t=most precipitous
 receptionist|s=receptionists
-remilitarize|3=remilitarizes|p=remilitarized|d=remilitarized|i=remilitarizing|n=remilitarization
 renunciation|s=renunciations
 reverence|s=reverences|3=reverences|p=reverenced|d=reverenced|i=reverencing|j=reverential
-staging-post|s=staging-posts
-surtax|s=surtaxes|3=surtaxes|p=surtaxed|d=surtaxed|i=surtaxing
-toll-booth|s=toll-booths
-transduce|3=transduces|p=transduced|d=transduced|i=transducing
+subtitles
 twisting|s=twistings|i=twisting
 unionist|s=unionists
-uplight|s=uplights
-wei|s=wei
 wheel|s=wheels|3=wheels|p=wheeled|d=wheeled|i=wheeling|j=wheely|n=wheeler,wheeling
-wringing|i=wringing

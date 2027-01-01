@@ -1,36 +1,18 @@
 antiseptic|s=antiseptics
-aton|p=atoned|d=atoned|i=atoning|j=atonal
-auricula|s=auriculas
+billy|s=billies
 blockage|s=blockages
-bookend|s=bookends|i=bookending
-breeze-block|s=breeze-blocks
-caravanserai|s=caravanserai
-cicatrize|3=cicatrizes|p=cicatrized|d=cicatrized|i=cicatrizing
-co-heir|s=co-heirs
 coroner|s=coroners
-fluter|s=fluters
-freeload|3=freeloads|p=freeloaded|d=freeloaded|i=freeloading|n=freeloader
-houser|s=housers
+hyde|s=hydes
 incriminating|i=incriminating
 lefty|s=lefties
-macrobiotic|s=macrobiotics
-misprice|p=mispriced|d=mispriced|i=mispricing|n=mispricing
-modernizing|i=modernizing
-mousetrap|s=mousetraps
-non-black|s=non-blacks
-non-westerner|s=non-westerners
-overlooked|d=overlooked
-picketing|i=picketing
-ptolemaic|s=ptolemaics
+mystical|r=more mystical|t=most mystical
+occasional|r=more occasional|t=most occasional
 resection|s=resections
-resew|d=resewn
+resentful|r=more resentful|t=most resentful
+respective|r=more respective|t=most respective
 rhea|s=rheas
-show-off|s=show-offs
 sticking|i=sticking
-stinker|s=stinkers
+technological|r=more technological|t=most technological
 tom|s=toms
 transparent|s=transparents
-tube-well|s=tube-wells
 western|s=westerns
-wheatland|s=wheatlands
-zeolite|s=zeolites

@@ -1,32 +1,27 @@
 abyss|s=abysses|j=abyssal
 apportion|3=apportions|p=apportioned|d=apportioned|i=apportioning|n=apportionment
 appreciate|3=appreciates|p=appreciated|d=appreciated|i=appreciating|n=appreciation,appreciator
-blubber|3=blubbers|p=blubbered|d=blubbered|i=blubbering|j=blubbery
-bonking|i=bonking
 boomer|s=boomers
-broadcloth|s=broadcloths
+burrows
 coincidence|s=coincidences
-cookhouse|s=cookhouses
-cruzado|s=cruzados
 distressed|p=distressed|d=distressed
-dyskinesia|s=dyskinesias
 extortion|s=extortions
-extrapolation|s=extrapolations
-fly-in|s=fly-ins
 focus|s=foci|3=focuses|p=focused|d=focused|i=focusing
-frog-hopper|s=frog-hoppers
-frye|s=fryes
 godfather|s=godfathers
+hatton|s=hattons
 herbal|s=herbals
-hooley|s=hooleys
-inspirer|s=inspirers
+himself
+humane|r=more humane|t=most humane
+-ive
 millennium|s=millenniums
-netto|s=nettos
-randomise|d=randomised
+overseas|r=more overseas|t=most overseas
+procrustean|r=more procrustean|t=most procrustean
 sin|s=sins|3=sins|p=sinned|d=sinned|i=sinning|j=sinful,sinless|n=sinner
-sociolinguist|s=sociolinguists|j=sociolinguistic
-sponger|s=spongers
-thirtysomething|s=thirtysomethings|i=thirtysomething
-twyn|i=twyning
-ump|i=umping
+snappish|r=more snappish|t=most snappish
+stereotypical|r=more stereotypical|t=most stereotypical
+stevens
+tinder|s=tinders
+tone-deaf
+uneasily
+upton|s=uptons
 version|s=versions

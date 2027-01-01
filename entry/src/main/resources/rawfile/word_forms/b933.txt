@@ -1,47 +1,31 @@
-acrocentric|s=acrocentrics
 appendage|s=appendages
-beneficed|p=beneficed
-bustler|s=bustlers
-castrated|p=castrated|d=castrated
-clogged|d=clogged
+brackish|r=more brackish|t=most brackish
+carnage|s=carnages
+commodious|r=more commodious|t=most commodious
 cork|s=corks|3=corks|p=corked|d=corked|i=corking|j=corky
 demographic|s=demographics
-demythologise|i=demythologising
 dissociation|s=dissociations
-elucidation|s=elucidations
-exopterygote|s=exopterygotes
 extrude|3=extrudes|p=extruded|d=extruded|i=extruding|n=extrusion,extruder
-faxing|i=faxing
-foundationalism|s=foundationalisms
+gasification|s=gasifications
 glide|s=glides|3=glides|p=glided|d=glided|i=gliding|n=glider
-glitterati|s=glitterati
 hamstring|s=hamstrings|3=hamstrings|p=hamstrung|d=hamstrung|i=hamstringing
-heart-to-heart|s=heart-to-hearts
 import|s=imports|3=imports|p=imported|d=imported|i=importing|n=importance,importer
 incorrect|3=incorrects
-ligging|i=ligging
 lithuanian|s=lithuanians
-lowy|s=lowys
-lysed|p=lysed|d=lysed
-middleman|s=middlemen
+middleman|s=middle-men
 minister|s=ministers|3=ministers|p=ministered|d=ministered|i=ministering|j=ministerial
 nasty|s=nasties|3=nasties|r=nastier|t=nastiest
-pillorying|i=pillorying
+nightly|r=more nightly|t=most nightly
+oatmeal|s=oatmeals
+outlandish|r=more outlandish|t=most outlandish
 possessed|p=possessed|d=possessed
-promulgation|s=promulgations
-ray-ban|s=ray-bans
-reboot|s=reboots|3=reboots|p=rebooted|d=rebooted|i=rebooting
-reclose|3=recloses|p=reclosed
-refiner|s=refiners
-retreatment|s=retreatments
+ruinous|r=more ruinous|t=most ruinous
 scuff|s=scuffs|3=scuffs|p=scuffed|d=scuffed|i=scuffing
 sensuality|s=sensualities
 succor|s=succors|3=succors|p=succored|d=succored|i=succoring
 suffuse|s=suffuses|3=suffuses|p=suffused|d=suffused|i=suffusing
+swiss
 tar|s=tars|3=tars|p=tarred|d=tarred|i=tarring|j=tarry
-tatsumi|s=tatsumi
 testicle|s=testicles
-thematize|3=thematizes|p=thematized|i=thematizing
-time-lag|s=time-lags
-unloose|3=unlooses|p=unloosed|d=unloosed|i=unloosing
 vet|s=vets|3=vets|p=vetted|d=vetted|i=vetting
+xiv

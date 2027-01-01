@@ -1,33 +1,25 @@
 abet|3=abets|p=abetted|d=abetted|i=abetting
+adversarial|r=more adversarial|t=most adversarial
 assassination|s=assassinations
 augur|3=augurs|p=augured|d=augured|i=auguring|n=augury
 backwater|s=backwaters
 bargaining|i=bargaining
-brassed|d=brassed
-cordoba|s=cordobas
-cowichan|s=cowichans
-dadaist|s=dadaists
 enlargement|s=enlargements
-eugenicist|s=eugenicists
-fish-cake|s=fish-cakes
-gotcha|s=gotchas
-graduand|s=graduands
+gorman
+inland|r=more inland|t=most inland
 invocation|s=invocations
+jewels
+lancashire|s=lancashires
+neurology|j=neurological,neurologic
 nightingale|s=nightingales
-notarize|3=notarizes|p=notarized|d=notarized|i=notarizing
-pater|s=paters
+octagonal|r=more octagonal|t=most octagonal
+orton
 picket|s=pickets|3=pickets|p=picketed|d=picketted|i=picketing|n=picketer
 rec|s=recs|d=recced
-redetermination|s=redeterminations
+refillable
 rever|s=revers|3=revers|p=revered|d=revered|i=revering
-seatbelt|s=seatbelts
-shoveler|s=shovelers
 stick|s=sticks|3=sticks|p=stuck|d=stuck|i=sticking|j=sticky|n=sticker
 strut|s=struts|3=struts|p=strutted|d=strutted|i=strutting
-subfragment|s=subfragments
-surfboard|s=surfboards|i=surfboarding
 tie|s=ties|3=ties|p=tied|d=tied|i=tying|n=tier
 tranquilizer|s=tranquilizers
-vecchi|s=vecchi
-venturing|i=venturing
-videodisc|s=videodiscs
+unconnected|r=more unconnected|t=most unconnected

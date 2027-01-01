@@ -1,37 +1,24 @@
-aerogramme|s=aerogrammes
-attestation|s=attestations
-ave|i=aving
-carabid|s=carabids
-cardine|s=cardines
 chequered|p=chequered
 conflicting|i=conflicting
-constan|s=constans
+denominational|r=more denominational|t=most denominational
 designated|p=designated|d=designated
 domesticity|s=domesticities
-durance|s=durances
-embayment|s=embayments
 endorse|3=endorses|p=endorsed|d=endorsed|i=endorsing|n=endorsement,endorser
 feint|s=feints|3=feints|p=feinted|d=feinted|i=feinting
-gunfight|s=gunfights
+functionally
+galore|s=galores
 intensified|p=intensified|d=intensified
-interline|s=interlines|d=interlined
 itch|s=itches|3=itches|p=itched|d=itched|i=itching|j=itchy
+kin
 manifold|s=manifolds|3=manifolds|p=manifolded|d=manifolded|i=manifolding
 midnight|s=midnights
-mindset|s=mindsets
-pappa|s=pappas
-pinto|s=pintos
 pretzel|s=pretzels
-rasputin|s=rasputins
-refused|p=refused|d=refused
-rockland|s=rocklands
-seeded|p=seeded|d=seeded
-skimmed|p=skimmed|d=skimmed
+regretful|r=more regretful|t=most regretful
 speaking|s=speakings|i=speaking
-stet|3=stets|p=stetted|d=stetted|i=stetting
+swarthy|r=swarthier|t=swarthiest
 trapper|s=trappers
-underpay|3=underpays|p=underpaid|d=underpaid|i=underpaying|n=underpayment
+unforeseen|r=more unforeseen|t=most unforeseen
 urinate|s=urinates|3=urinates|p=urinated|d=urinated|i=urinating|n=urination
-wavefront|s=wavefronts
 willing|i=willing
+winsome|r=more winsome|t=most winsome
 withstand|3=withstands|p=withstood|d=withstood|i=withstanding

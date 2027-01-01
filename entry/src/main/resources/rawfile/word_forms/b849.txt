@@ -1,36 +1,22 @@
 ascii|s=asciis
-bevelled|p=bevelled
-burgler|s=burglers
-buttoned|p=buttoned|d=buttoned
-cauterise|p=cauterised|d=cauterised|i=cauterising
-coot|s=coots
+bibliographic|r=more bibliographic|t=most bibliographic
+chromosphere|s=chromospheres
+contextual|r=more contextual|t=most contextual
 decimal|s=decimals
-ectopic|s=ectopics
-focking|i=focking
-foraminiferan|s=foraminiferans
-gastronome|s=gastronomes|j=gastronomic
-geo|s=geos
-haemodynamic|s=haemodynamics
+diplomas
+figuratively
 individualist|s=individualists|j=individualistic
-interlaced|d=interlaced
-interlacement|s=interlacements
-ionised|d=ionised
-jackboot|s=jackboots
-landplane|s=landplanes
 lot|3=lots|p=lotted|d=lotted|i=lotting|n=lotion
-mechanise|d=mechanised|i=mechanising
-moppet|s=moppets
-mora|s=moras
-non-profit|s=non-profits
-office-block|s=office-blocks
-overturn|3=overturns|p=overturned|d=overturned|i=overturning
-quasi-partnership|s=quasi-partnerships
+naught|s=naughts|j=naughty
+nonprofit|s=non-profits
+overturn|d=over-turned|i=over-turning
+petrology|j=petrological
+promiscuous|r=more promiscuous|t=most promiscuous
+rhodesia
 slither|s=slithers|3=slithers|p=slithered|d=slithered|i=slithering
 suffix|s=suffixes|3=suffixes|p=suffixed|d=suffixed|i=suffixing
 synthesise|s=synthesises|3=synthesises|p=synthesised|d=synthesised|i=synthesising
 taxonomy|s=taxonomies|j=taxonomic
-trolling|i=trolling
-tutworker|s=tutworkers
-tympanogram|s=tympanograms
-viki|s=viki
-vulcanize|3=vulcanizes|p=vulcanized|d=vulcanized|i=vulcanizing
+tenth
+veterinary|r=more veterinary|t=most veterinary
+wharton|s=whartons

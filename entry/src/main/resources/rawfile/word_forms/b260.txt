@@ -1,39 +1,29 @@
-aioli|s=aioli
+aesthetically
 arabian|s=arabians
+avaricious|r=more avaricious|t=most avaricious
+bereft|r=more bereft|t=most bereft
 carcase|s=carcases|i=carcasing
-danseuse|s=danseuses|3=danseuses
+discreetly
 dispersion|s=dispersions
-dissembler|s=dissemblers
-dunter|s=dunters
 embattled|p=embattled
 eon|s=eons
-eschar|s=eschars
-fragmentize|3=fragmentizes|p=fragmentized|d=fragmentized|i=fragmentizing
-grillade|s=grillades
-h.p.|s=h.p.s
-hedge-cutter|s=hedge-cutters
+factors
+fatal|r=more fatal|t=most fatal
+genial|r=more genial|t=most genial
+grandiose|r=more grandiose|t=most grandiose
+hl
 honk|s=honks|3=honks|p=honked|d=honked|i=honking|n=honky,honker
 honoured|p=honoured|d=honoured
-kitchenette|s=kitchenettes
 korean|s=koreans
-lahar|s=lahars
 leper|s=lepers
 liberated|p=liberated|d=liberated
-materialisation|s=materialisations
 modernism|s=modernisms
-overboil|d=overboiled|i=overboiling
-palimpsest|s=palimpsests
-pedestrianised|d=pedestrianised
-performative|s=performatives
+oversecretion
 pestilence|s=pestilences|j=pestilential
-puffball|s=puffballs
 robotic|s=robotics
 sandbag|s=sandbags|3=sandbags|p=sandbagged|d=sandbagged|i=sandbagging
-semanticist|s=semanticists
+sheffield|s=sheffields
+spatial|r=more spatial|t=most spatial
+spinach|s=spinaches
 strategist|s=strategists
-subtotal|s=subtotals
-superkey|s=superkeys
 surcharge|s=surcharges|3=surcharges|p=surcharged|d=surcharged|i=surcharging
-test-kit|s=test-kits
-wend|3=wends|p=wended|d=wended|i=wending|n=wendy
-yugo|s=yugos

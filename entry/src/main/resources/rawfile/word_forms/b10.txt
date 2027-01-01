@@ -1,40 +1,18 @@
 appetite|s=appetites|j=appetitive
-bai|s=bai
-bellowed|p=bellowed
-blubbering|i=blubbering
-briar|s=briars|3=briars
-clop|s=clops|3=clops|p=clopped|d=clopped|i=clopping
-collapsible|s=collapsibles
 consulate|s=consulates
-dek|s=deks|3=deks
-fim|s=fims
-fly-by|s=fly-bys
-focusing|i=focusing
+croydon|s=croydons
 gloss|s=glosses|3=glosses|p=glossed|d=glossed|i=glossing|j=glossy|n=glossy
-hard-on|s=hard-ons
-haver|s=havers|3=havers|p=havered|i=havering|n=havering
 hmo|s=hmos
 hornbill|s=hornbills
-limite|s=limites
-litterbug|s=litterbugs
-multi-effect|s=multi-effects
-over-paint|d=over-painted
-oxlip|s=oxlips
-ozonize|3=ozonizes|p=ozonized|d=ozonized|i=ozonizing
-plant-pot|s=plant-pots
+impermanent|r=more impermanent|t=most impermanent
+mercifully
 pony|s=ponies
-porphyrio|s=porphyrios
-protozoan|s=protozoans
 radioactivity|s=radioactivities
+recognisable|r=more recognisable|t=most recognisable
 shrub|s=shrubs|j=shrubby
-status-symbol|s=status-symbols
-stradling|s=stradlings
+stornoway|s=stornoways
 syrian|s=syrians
-tea-cloth|s=tea-cloths
-toilet-roll|s=toilet-rolls
 tomato|s=tomatoes
-transponder|s=transponders|3=transponders
+toulouse|s=toulouses
 tread|s=treads|3=treads|p=trod|d=trodden|i=treading
-unevenness|s=unevennesses
-unveiled|p=unveiled
-waterbed|p=waterbed
+venal|r=more venal|t=most venal

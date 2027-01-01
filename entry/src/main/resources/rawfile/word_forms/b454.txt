@@ -1,36 +1,29 @@
 abuse|s=abuses|3=abuses|p=abused|d=abused|i=abusing|j=abusive|n=abuser
-alehouse|s=alehouses
 basket|s=baskets
-blaspheming|i=blaspheming
 bottle|s=bottles|3=bottles|p=bottled|d=bottled|i=bottling|n=bottler,bottling
-brugh|s=brughs
 bully|s=bullies|3=bullies|p=bullied|d=bullied|i=bullying|n=bullying
-civita|s=civitas
-constantino|s=constantinos
 constituency|s=constituencies
 demeanour|s=demeanours
 dependable|s=dependables
 divulge|s=divulges|3=divulges|p=divulged|d=divulged|i=divulging
+emotional|r=more emotional|t=most emotional
 extradite|3=extradites|p=extradited|d=extradited|i=extraditing|n=extradition
-five-a-side|s=five-a-sides
 foreword|s=forewords
-galactoside|s=galactosides
 has-been|s=has-beens
-helpmate|s=helpmates
-marini|s=marini
+imbroglio|s=imbroglios
+jocular|r=more jocular|t=most jocular
+lesley|s=lesleys
+liberalism
+n't
 oppression|s=oppressions
-overboot|s=overboots
-overexcited|p=overexcited|d=overexcited
-payphone|s=payphones
-profer|p=proferred|d=proferred|i=proferring
+overexcited|p=over-excited|d=over-excited
+petrifaction|s=petrifactions
 racket|s=rackets
-remount|s=remounts|3=remounts|p=remounted|d=remounted|i=remounting
-requisitioning|i=requisitioning
 respect|s=respects|3=respects|p=respected|d=respected|i=respecting|j=respective,respectful|n=respecter
-scape|s=scapes|d=scaped
-superuser|s=superusers
-tachyarrhythmia|s=tachyarrhythmias
-threepenny|s=threepennies
+semantic|r=more semantic|t=most semantic
+senile|r=more senile|t=most senile
+simply
+temples
 twinge|s=twinges|3=twinges|p=twinged|d=twinged|i=twingeing
-upvaluation|s=upvaluations
 width|s=widths
+wildlife

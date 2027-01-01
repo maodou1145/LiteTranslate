@@ -1,43 +1,23 @@
 allocated|p=allocated|d=allocated
-attender|s=attenders
-birr|3=birrs|p=birred|d=birred|i=birring
-browsing|i=browsing
-carbonize|3=carbonizes|p=carbonized|d=carbonized|i=carbonizing
-chemstation|s=chemstations
 combustible|s=combustibles
-crackly|r=cracklier
-deputation|s=deputations
-dosseret|s=dosserets
+concisely
 dramatic|s=dramatics
-emo|s=emos
 enlist|3=enlists|p=enlisted|d=enlisted|i=enlisting|n=enlistment
 equalise|s=equalises|3=equalises|p=equalised|d=equalised|i=equalising|n=equaliser
-eventer|s=eventers
-expander|s=expanders
-femidom|s=femidoms
+finely
 fm|s=fms
 fop|s=fops|p=fopped
-funboard|s=funboards
-goon|s=goons|d=gooned
-granulocyte|s=granulocytes
-handstand|s=handstands
 heavy|s=heavies|r=heavier|t=heaviest
-holl|i=holling
-hotshot|s=hotshots
-immunocompromise|d=immunocompromised
+hotshot|s=hot-shots
 infuriate|3=infuriates|p=infuriated|d=infuriated|i=infuriating
+lanky|r=lankier|t=lankiest
+marbled
 millionaire|s=millionaires
 mouth|s=mouths|3=mouths|p=mouthed|d=mouthed|i=mouthing|j=mouthy|n=mouthing
-nuff|i=nuffing
-pby|s=pbys
-pooling-of-interest|s=pooling-of-interests
-roisterer|s=roisterers
+pitiless|r=more pitiless|t=most pitiless
+pliable|r=more pliable|t=most pliable
+rapacious|r=more rapacious|t=most rapacious
 sabbath|s=sabbaths
-scratch-mark|s=scratch-marks
-semiologist|s=semiologists
-siltstone|s=siltstones
-slimeball|s=slimeballs
-tabernacle|s=tabernacles
-taken|d=taken
-tolling|i=tolling
-trouser-press|s=trouser-presses
+subjects
+sumptuous|r=more sumptuous|t=most sumptuous
+unilateral|r=more unilateral|t=most unilateral

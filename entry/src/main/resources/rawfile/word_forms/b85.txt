@@ -1,40 +1,24 @@
 alligator|s=alligators
-ampullae|s=ampullae
-booking-office|s=booking-offices
-brogan|s=brogans
-browned|p=browned
 center|s=centers|3=centers|p=centered|d=centered|i=centering|n=centering
 clerk|s=clerks|3=clerks|p=clerked|d=clerked|i=clerking|j=clerkly
+co-discover
+coleman|s=colemans
 communicator|s=communicators
 congratulations|s=congratulations
-daughter-in-law|s=daughters-in-law
-fold-over|s=fold-overs
-grassbox|s=grassboxes
-gunnel|s=gunnels
-hindquarter|s=hindquarters
+customers
+dermatology|j=dermatologic,dermatological
+geomagnetic|r=more geomagnetic|t=most geomagnetic
 ideal|s=ideals
-lauraceae|s=lauraceae
-leaching|i=leaching
+inexorable|r=more inexorable|t=most inexorable
+irving|s=irvings
+lebanon|s=lebanons
 majority|s=majorities
-misreading|s=misreadings|i=misreading
-mizzle|3=mizzles|p=mizzled|d=mizzled|i=mizzling
-nike|s=nikes
 notion|s=notions|j=notional
 pancake|s=pancakes|d=pancaked
-patristic|s=patristics
 peninsula|s=peninsulas
-plotline|s=plotlines
-prager|s=pragers
 quandary|s=quandaries
-razorbill|s=razorbills|3=razorbills
-reaver|s=reavers
-resonator|s=resonators
-sagittarian|s=sagittarians
 searcher|s=searchers
-seg|s=segs
 servitude|s=servitudes
-speer|p=speered
-stammering|s=stammerings|i=stammering
-sugared|p=sugared
-volleying|i=volleying
+silent|r=more silent|t=most silent
+tenuous|r=more tenuous|t=most tenuous
 waylay|3=waylays|p=waylaid|d=waylaid|i=waylaying

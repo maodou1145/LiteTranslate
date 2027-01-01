@@ -1,34 +1,24 @@
 abuser|s=abusers
+backseat
 bedeck|3=bedecks|p=bedecked|d=bedecked|i=bedecking
-belvedere|s=belvederes
-bottler|s=bottlers
 brazil|s=brazils|j=brazilian
 cherish|3=cherishes|p=cherished|d=cherished|i=cherishing
-copp|s=copps
-corrupted|p=corrupted|d=corrupted
 criminology|s=criminologies|j=criminological
-erector|s=erectors
 feller|s=fellers
+feta|s=fetas
 flag|s=flags|3=flags|p=flagged|d=flagged|i=flagging|n=flagging
 generalize|3=generalizes|p=generalized|d=generalized|i=generalizing|n=generalization
-grouper|s=groupers
 hammond|t=hammondest
+hopkins
+jaded|r=more jaded|t=most jaded
 jurisdictional|s=jurisdictionals
-kiefer|s=kiefers
-leat|s=leats
-lupin|s=lupins
-mass-produce|3=mass-produces|p=mass-produced|d=mass-produced|i=mass-producing
-microprobe|s=microprobes
+meritorious|r=more meritorious|t=most meritorious
 minivan|s=minivans
-outgoing|s=outgoings|i=outgoing
+outgoing|s=out-goings
+picturesque|r=more picturesque|t=most picturesque
 scarcity|s=scarcities
-silver-grey|s=silver-greys
-spiff|p=spiffed|i=spiffing|j=spiffy
-submerse|3=submerses|p=submersed|d=submersed|i=submersing|n=submersion
 transform|3=transforms|p=transformed|d=transformed|i=transforming|n=transformation,transformer
 truism|s=truisms
-tuned|d=tuned
 vile|r=viler|t=vilest
 woody|r=woodyer
-workhorse|s=workhorses
-workroom|s=workrooms
+workhorse|s=work-horses

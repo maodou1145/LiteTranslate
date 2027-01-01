@@ -1,39 +1,24 @@
-aelred|p=aelred
+arafat
 asking|s=askings|i=asking
-baiji|s=baiji
-balkanize|3=balkanizes|p=balkanized|d=balkanized|i=balkanizing|n=balkanization
-bodine|s=bodines
-brilliantine|p=brilliantined|d=brilliantined
+available|r=more available|t=most available
+birkenhead
 calculation|s=calculations
-childer|s=childers
-clee|s=clees
-connexion|s=connexions
-counterstain|p=counterstained|d=counterstained
+distressing|r=more distressing|t=most distressing
 diversification|s=diversifications
-douceur|s=douceurs
-face-mask|s=face-masks
 fancy|s=fancies|3=fancies|p=fancied|d=fancied|i=fancying|r=fancier|n=fancier
+fearless|r=more fearless|t=most fearless
 garret|s=garrets
-granter|s=granters
-hindlimb|s=hindlimbs
+incubus
 ingratiating|i=ingratiating
-isoform|s=isoforms|3=isoforms
-lairg|s=lairgs
 massacre|s=massacres|3=massacres|p=massacred|d=massacred|i=massacring
-mmi|s=mmi
+minibus
 modified|p=modified|d=modified
-re-grant|p=re-granted|d=re-granted
+poverty
 rise|s=rises|3=rises|p=rose|d=risen|i=rising|n=rising,riser
 riser|s=risers
 saxophone|s=saxophones
-shop-fitting|s=shop-fittings
-slitty|r=slittier
-sonne|s=sonnes
 stem|s=stems|3=stems|p=stemmed|d=stemmed|i=stemming
-strengthened|p=strengthened|d=strengthened
 strict|r=stricter|t=strictest
-tenanted|p=tenanted|d=tenanted
+tardis
 thanks|s=thanks
-thornley|s=thornleys
-timar|s=timars
-vice-admiral|s=vice-admirals
+veracious|r=more veracious|t=most veracious

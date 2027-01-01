@@ -1,39 +1,30 @@
 adjutant|s=adjutants
-att|s=atts
-azem|s=azems
-clarkson|s=clarksons
+artistic|r=more artistic|t=most artistic
+asymmetrical|r=more asymmetrical|t=most asymmetrical
+billion
+cannibalism
 composting|i=composting
 consortium|s=consortiums
 council|s=councils
 criterion|s=criteria|j=criterial
-day-job|s=day-jobs
 drafting|i=drafting
-enounce|3=enounces|p=enounced|d=enounced|i=enouncing
-exchanged|p=exchanged|d=exchanged
-exuded|p=exuded
-gabi|s=gabi
-glute|s=glutes
+epistemological|r=more epistemological|t=most epistemological
+everyday
+fungi|s=fungis
 gobble|s=gobbles|3=gobbles|p=gobbled|d=gobbled|i=gobbling|n=gobbler
-goiss|s=goisses
 harmonize|3=harmonizes|p=harmonized|d=harmonized|i=harmonizing|n=harmonization
-highball|s=highballs
 illusion|s=illusions|j=illusionary
+infinitely
+inured|r=more inured|t=most inured
+invariable|s=invariables
 loom|s=looms|3=looms|p=loomed|d=loomed|i=looming|n=looming
-pi-meson|s=pi-mesons
-plastid|s=plastids
-potbelly|p=potbellied
+miami|s=miamis
+minutely
+prizes
 provide|3=provides|p=provided|d=provided|i=providing|n=provision,provider
-rehear|3=rehears|p=reheard|d=reheard|i=rehearing
-remake|s=remakes|3=remakes|p=remade|d=remade|i=remaking
+remake|p=re-made|d=re-made|i=re-making
 resurrect|3=resurrects|p=resurrected|d=resurrected|i=resurrecting|n=resurrection
-rve|d=riven
-seance|s=seances
-sequal|s=sequals
-snotter|s=snotters
-squinch|s=squinches
-stagnogley|s=stagnogleys
-stunner|s=stunners
-supervene|3=supervenes|p=supervened|d=supervened|i=supervening
-tailor-make|s=tailor-makes|3=tailor-makes|p=tailor-made|i=tailor-making
-tucc|s=tuccs
+scientifically
+tecs
 unbalanced|p=unbalanced|d=unbalanced
+uv

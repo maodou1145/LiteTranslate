@@ -1,37 +1,32 @@
 admit|3=admits|p=admitted|d=admitted|i=admitting
 airlift|s=airlifts|3=airlifts|p=airlifted|d=airlifted|i=airlifting
+austria|s=austrias
 awed|p=awed|d=awed
 blind|s=blinds|3=blinds|p=blinded|d=blinded|i=blinding|r=blinder|n=blindness,blinding
+brett|s=bretts
 chang|s=changs
-chippy|s=chippies
-clashing|i=clashing
+compositional
+composure|s=composures
+controversial|r=more controversial|t=most controversial
 detective|s=detectives
 digress|3=digresses|p=digressed|d=digressed|i=digressing|n=digression
 disobey|3=disobeys|p=disobeyed|d=disobeyed|i=disobeying
 divest|3=divests|p=divested|d=divested|i=divesting|n=divestment
 enclosed|p=enclosed|d=enclosed
+entrepreneurship
 fake|s=fakes|3=fakes|p=faked|d=faked|i=faking|n=faker,faking
-farmed|p=farmed|d=farmed
-ghibelline|3=ghibellines
-lampshade|s=lampshades
+foppish|r=more foppish|t=most foppish
+gladly
+lachrymose|r=more lachrymose|t=most lachrymose
+lampshade|s=lamp-shades
 legality|s=legalities
-lochan|s=lochans
-nosebag|s=nosebags
+more|j=moral
 payer|s=payers
+perceptible|r=more perceptible|t=most perceptible
 person|s=persons|j=personal
-popsicle|s=popsicles
-prob|s=probs
 pronunciation|s=pronunciations
-ram-raider|s=ram-raiders
 saccharine|s=saccharines
-sclerosing|i=sclerosing
-selectron|s=selectrons
-skullcap|s=skullcaps|3=skullcaps
-spay|3=spays|p=spaid|d=spayed|i=spaying
-struggler|s=strugglers
 televised|p=televised|d=televised
 textile|s=textiles
 tornado|s=tornados
 upsetting|i=upsetting
-vorticist|s=vorticists
-wailing|s=wailings|i=wailing

@@ -1,47 +1,27 @@
-afterword|s=afterwords
-amate|s=amates|3=amates
-angelica|s=angelicas
-angered|p=angered|d=angered
-announcing|i=announcing
 beluga|s=belugas
-billed|d=billed
 board|s=boards|3=boards|p=boarded|d=boarded|i=boarding|n=boarding,boarder
-cataloguing|i=cataloguing
 centralise|3=centralises|p=centralised|d=centralised|i=centralising|n=centralisation
 clint|s=clints
+coleridge
 configure|3=configures|p=configured|d=configured|i=configuring|n=configuration
 convict|s=convicts|3=convicts|p=convicted|d=convicted|i=convicting|n=conviction
 crohn|s=crohns
-cyanotype|s=cyanotypes
 desolation|s=desolations
-diamagnet|s=diamagnets|j=diamagnetic
-fellah|s=fellahs
-gregorian|s=gregorians
-heartbreaker|s=heartbreakers
+diligent|r=more diligent|t=most diligent
 heir|s=heirs
-interlocked|d=interlocked
+interchangeable|r=more interchangeable|t=most interchangeable
 length|s=lengths|j=lengthy
 lien|s=liens
+lockerbie
 manuscript|s=manuscripts
 murdered|p=murdered|d=murdered
 muslin|s=muslins
-ori|s=ori
-outbreed|i=outbreeding
+often
 palestinian|s=palestinians
 party|s=parties|3=parties|p=partied|d=partied|i=partying|n=partial,partyer
-pentland|s=pentlands
-pinwheel|s=pinwheels
-prioritise|s=prioritises|3=prioritises|p=prioritised|d=prioritised|i=prioritising
-psaltery|s=psalteries
-pseudoscience|s=pseudosciences
-reawakening|i=reawakening
-re-emerge|3=re-emerges|p=re-emerged|d=re-emerged|i=re-emerging
-reorganization|s=reorganizations
-resettled|d=resettled
+reorganization|s=re-organizations
+rotten|r=more rotten|t=most rotten
 scholar|s=scholars|j=scholarly
-sugar-daddy|s=sugar-daddies
-tax-dodger|s=tax-dodgers
 throw|s=throws|3=throws|p=threw|d=thrown|i=throwing|n=thrower,throwing
-window-shop|3=window-shops|p=window-shopped|d=window-shopped|i=window-shopping
+untroubled|r=more untroubled|t=most untroubled
 yer|s=yers
-yet-to-be|s=yet-to-bes

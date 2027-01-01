@@ -1,55 +1,34 @@
 allow|3=allows|p=allowed|d=allowed|i=allowing|n=allowance
-ankle-boot|s=ankle-boots
-betraying|i=betraying
-blaspheme|s=blasphemes|3=blasphemes|p=blasphemed|d=blasphemed|i=blaspheming|n=blasphemy,blasphemer
+blanche|s=blanches
 born|p=born|d=born|i=borning
 bulldog|s=bulldogs
-carburize|3=carburizes|p=carburized|d=carburized|i=carburizing
-chocoholic|s=chocoholics
+casey|s=caseys
+cities
 collected|p=collected|d=collected
-con-artist|s=con-artists
 cool|3=cools|p=cooled|d=cooled|i=cooling|r=cooler|t=coolest|n=cooler,cooling
-dumbo|s=dumbos
+eliza|s=elizas
 enact|3=enacts|p=enacted|d=enacted|i=enacting|n=enactment
-espadrille|s=espadrilles
 exhausted|p=exhausted|d=exhausted
-fauve|s=fauves
+exiguous|r=more exiguous|t=most exiguous
 forswear|3=forswears|p=forswore|d=forsworn|i=forswearing
-furl|s=furls|3=furls|p=furled|d=furled|i=furling
-inside-forward|s=inside-forwards
-jinx|3=jinxes|p=jinxed|d=jinxed|i=jinxing
-joined|p=joined|d=joined
-lignin|s=lignins
+heretical|r=more heretical|t=most heretical
+iii
+klein|s=kleins
+longtime|r=more longtime|t=most longtime
 lottery|s=lotteries
-matsutake|s=matsutakes
-micro-electrode|s=micro-electrodes|3=micro-electrodes
 minimalist|s=minimalists
 mortgagee|s=mortgagees
-neo-impressionist|s=neo-impressionists
-non-reproductive|s=non-reproductives
 notify|3=notifies|p=notified|d=notified|i=notifying|n=notification
 number|s=numbers|3=numbs|p=numbered|d=numbered|i=numbering|j=numberless|n=numbering
-outguess|3=outguesses|p=outguessed|d=outguessed|i=outguessing
-overstrain|3=overstrains|p=overstrained|d=overstrained|i=overstraining
-pterosaur|s=pterosaurs
-rearm|3=rearms|p=rearmed|d=rearmed|i=rearming
-redeemer|s=redeemers
-remix|s=remixes|3=remixes|p=remixed|d=remixed|i=remixing
-re-occurring|i=re-occurring
 revolution|s=revolutions|j=revolutionary
-rewriting|s=rewritings|i=rewriting
+robots
 router|s=routers|d=routered
-runt|s=runts|p=runted|j=runty
-sauce-boat|s=sauce-boats
 saxon|s=saxons
-scandalise|3=scandalises|p=scandalised|d=scandalised|i=scandalising
-signboard|s=signboards
 slather|3=slathers|p=slathered|d=slathered|i=slathering
-slippy|r=slippier
 spam|s=spams|3=spams|p=spammed|d=spammed|i=spamming|n=spammer
 stair|s=stairs
-swot|s=swots|3=swots|p=swotted|d=swotted|i=swotting
-toastmaster|s=toastmasters
-trunkful|s=trunkfuls
+stressful|r=more stressful|t=most stressful
+synchronous|r=more synchronous|t=most synchronous
+unthinking|r=more unthinking|t=most unthinking
 urgency|s=urgencies
-vulgarize|3=vulgarizes|p=vulgarized|d=vulgarized|i=vulgarizing|n=vulgarization
+vivacious|r=more vivacious|t=most vivacious

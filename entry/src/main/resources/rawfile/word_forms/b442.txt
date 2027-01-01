@@ -1,46 +1,33 @@
 adult|s=adults
 apostle|s=apostles
-audited|p=audited|d=audited
-beri|s=beri
-bloodsport|s=bloodsports
 boer|s=boers
 bog|s=bogs|3=bogs|p=bogged|d=bogged|i=bogging|j=boggy|n=bogy
-cabling|i=cabling
+bombastic|r=more bombastic|t=most bombastic
+breathable|r=more breathable|t=most breathable
+concise|r=more concise|t=most concise
 controversy|s=controversies
 crack|s=cracks|3=cracks|p=cracked|d=cracked|i=cracking|j=crackly|n=cracker,cracking
 crouch|3=crouches|p=crouched|d=crouched|i=crouching
-cul-de-sac|s=cul-de-sacs
 culminate|3=culminates|p=culminated|d=culminated|i=culminating|n=culmination
 dada|s=dadas
 disgraced|d=disgraced
-doorjamb|s=doorjambs
+duodenal|r=more duodenal|t=most duodenal
 embarrass|3=embarrasses|p=embarrassed|d=embarrassed|i=embarrassing|n=embarrassment
+eugenic|r=more eugenic|t=most eugenic
 fine|s=fines|3=fines|p=fined|d=fined|i=fining|r=finer|t=finest|j=final|n=final,finance
-gleaner|s=gleaners
-grumbler|s=grumblers
-hurdler|s=hurdlers
-ileum|s=ileums
-jevon|s=jevons
-lute|s=lutes
-magnetization|s=magnetizations
-mathew|s=mathews|3=mathews
-mulling|s=mullings|i=mulling
-neo-nazi|s=neo-nazis
-nh|r=nher
-nitpick|i=nitpicking
-overmanning|i=overmanning
-parapsychologist|s=parapsychologists
+heredity|s=heredities
+influenza|s=influenzas
+maurice|s=maurices
+nitpick|i=nit-picking
+orkney|s=orkneys
 pleased|p=pleased|d=pleased
 pray|3=prays|p=prayed|d=prayed|i=praying|n=prayer
-reapprove|p=reapproved
-re-qualify|p=re-qualified
+restlessly
 secrecy|s=secrecies
-slapping|i=slapping
+socially
 spelling|s=spellings|i=spelling
+spontaneously
 spur|s=spurs|3=spurs|p=spurred|d=spurred|i=spurring
+strasbourg|s=strasbourgs
 subsume|s=subsumes|3=subsumes|p=subsumed|d=subsumed|i=subsuming
-tarsiidae|s=tarsiidae
-topo|s=topos
-valise|s=valises
-washy|r=washier
-winge|p=winged|d=winged|i=wingeing
+upon

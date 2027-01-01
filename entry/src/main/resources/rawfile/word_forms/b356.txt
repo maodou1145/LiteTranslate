@@ -1,43 +1,26 @@
 access|s=accesses|3=accesses|p=accessed|d=accessed|i=accessing|n=accession
-bestialize|3=bestializes|p=bestialized|d=bestialized|i=bestializing
-bewitch|3=bewitches|p=bewitched|d=bewitched|i=bewitching|n=bewitchment
-blandishments|s=blandishments
-boarding-house|s=boarding-houses
-chanteuse|s=chanteuses
-croquette|s=croquettes
-decentralized|p=decentralized|d=decentralized
+boardinghouse|s=boarding-houses
+combative|r=more combative|t=most combative
+decentralized|3=decentralizeds|p=decentralizeded|d=decentralizeded|i=decentralizeding
 designing|i=designing
-epilator|s=epilators
-evangelize|3=evangelizes|p=evangelized|d=evangelized|i=evangelizing|n=evangelization
+dpp
 fallen|d=fallen
-field-marshal|s=field-marshals
-fusilli|s=fusilli
-gamekeeper|s=gamekeepers
+flippant|r=more flippant|t=most flippant
+funereal|r=more funereal|t=most funereal
+gamekeeper|s=game-keepers
 hinder|3=hinders|p=hindered|d=hindered|i=hindering
-histogram|s=histograms
-infested|p=infested|d=infested
-ko|s=kos
-lally|s=lallies
-loophole|s=loopholes|p=loopholed|d=loopholed
-mountainside|s=mountainsides
-netter|s=netters
-non-emergency|s=non-emergencies
-overcrop|3=overcrops|p=overcropped|d=overcropped|i=overcropping
-packhorse|s=packhorses
-peet|s=peets
+ideological|r=more ideological|t=most ideological
+lexical|r=more lexical|t=most lexical
+liza|s=lizas
+loophole|s=loop-holes
+massive|r=more massive|t=most massive
+max
+mountainside|s=mountain-sides
+products
 prompt|s=prompts|3=prompts|p=prompted|d=prompted|i=prompting|r=prompter|n=prompting,prompter
-recover|3=recovers|p=recovered|d=recovered|i=recovering|n=recovery
-ripper|s=rippers
+recover|p=re-covered|d=re-covered|i=re-covering|n=recovery
 seated|p=seated|d=seated
-servitor|s=servitors
-sleeping-pill|s=sleeping-pills
-squawking|i=squawking
-switchblade|s=switchblades
+spectral|r=more spectral|t=most spectral
 technician|s=technicians
-technosphere|s=technospheres
 trade|s=trades|3=trades|p=traded|d=traded|i=trading|n=trading,trader
-trick-or-treat|s=trick-or-treats
-tweezer|p=tweezered
-unclothe|3=unclothes|p=unclothed|d=unclothed|i=unclothing
 vale|s=vales
-wood-anemone|s=wood-anemones

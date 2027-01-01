@@ -1,42 +1,34 @@
 antigen|s=antigens|j=antigenic
 antithesis|s=antitheses
-appurtenance|s=appurtenances
-architectonic|s=architectonics
-ceramide|s=ceramides
-chemical-weapon|s=chemical-weapons
-cochleae|s=cochleae
-commissariat|s=commissariats
-concurring|i=concurring
+buxton|s=buxtons
+condign|r=more condign|t=most condign
 crowe|s=crowes
+es
+falklands
 fencing|s=fencings|i=fencing
-foaling|i=foaling
-folktale|s=folktales
-fontaine|3=fontaines
-fulguration|s=fulgurations
+garlic
 halter|s=halters|3=halts|p=halted|d=haltered|i=halting
-ity|s=ities
+indebtedness
+info|s=infoes
 juvenile|s=juveniles
 lite|s=lites
-locky|r=lockyer
 necessitate|3=necessitates|p=necessitated|d=necessitated|i=necessitating
-over-gild|i=over-gilding
-pawnbroking|i=pawnbroking
-playset|s=playsets
+nina|s=ninas
+permanent|r=more permanent|t=most permanent
+plaintive|r=more plaintive|t=most plaintive
 proceed|s=proceeds|3=proceeds|p=proceeded|d=proceeded|i=proceeding|n=proceeding
-reinterview|p=reinterviewed|d=reinterviewed
-remanufacture|3=remanufactures|p=remanufactured|d=remanufactured|i=remanufacturing
+pygmalion|s=pygmalions
+ramadan|s=ramadans
 revolting|i=revolting
+ribald|r=more ribald|t=most ribald
 schoolyard|s=schoolyards
-spewed|p=spewed
 stiletto|s=stilettos
+stones
 stub|s=stubs|3=stubs|p=stubbed|d=stubbed|i=stubbing|j=stubby
 supplicate|3=supplicates|p=supplicated|d=supplicated|i=supplicating|n=supplication
-supported|p=supported|d=supported
 termite|s=termites
-unbolt|s=unbolts|3=unbolts|p=unbolted|d=unbolted|i=unbolting
+theda
+tractable|r=more tractable|t=most tractable
 voodoo|s=voodoos|3=voodoos|p=voodooed|d=voodooed|i=voodooing
 vortex|s=vortices|p=vortexed|i=vortexing
-walk-in|s=walk-ins
-waveband|s=wavebands
-wilcock|s=wilcocks
-word-class|s=word-classes
+winnie|s=winnies

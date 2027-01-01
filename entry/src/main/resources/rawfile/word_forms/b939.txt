@@ -1,26 +1,20 @@
-ambulante|s=ambulantes
 baboon|s=baboons
-barchart|s=barcharts
+barcelona|s=barcelonas
+beholden|r=more beholden|t=most beholden
+canterbury|s=canterburies
 caprice|s=caprices|3=caprices
-clamouring|s=clamourings|i=clamouring
 counselling|i=counselling
-cromlech|s=cromlechs
 crony|s=cronies
+desultory|r=more desultory|t=most desultory
 dough|s=doughs|j=doughy
-failsafe|s=failsafes
-fault-block|s=fault-blocks
-fron|s=frons
-game-bird|s=game-birds
-gyrostabiliser|s=gyrostabilisers
+fail-safe|s=fail-safes
+humility|s=humilities
 inveigle|3=inveigles|p=inveigled|d=inveigled|i=inveigling
-josephite|s=josephites
-jump-jet|s=jump-jets
 luce|s=luces
-psychodynamic|s=psychodynamics
-risk-decision|s=risk-decisions
-roller-blind|s=roller-blinds
-salvager|s=salvagers
+phyllis
+really
 snitch|3=snitches|p=snitched|d=snitched|i=snitching
 subsidy|s=subsidies
-surfactant|s=surfactants
 tax|s=taxes|3=taxes|p=taxed|d=taxed|i=taxing|n=taxation,taxer
+thirteenth
+volkswagen|s=volkswagens

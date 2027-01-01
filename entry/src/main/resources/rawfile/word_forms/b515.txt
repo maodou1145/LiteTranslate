@@ -1,44 +1,28 @@
 acquaintance|s=acquaintances
-advect|p=advected|d=advected
+august|s=augusts|j=augustan
 bloom|s=blooms|3=blooms|p=bloomed|d=bloomed|i=blooming|n=blooming,bloomer
-bombe|s=bombes
 browny|s=brownies
 bumpy|r=bumpier|t=bumpiest
-catecholamine|s=catecholamines
-champney|s=champneys
+cain|s=cains
+christine|s=christines
 civilized|d=civilized
 condemned|p=condemned|d=condemned
-contactor|s=contactors
-counter-revolutionary|s=counter-revolutionaries
-disinvest|s=disinvests|i=disinvesting|n=disinvestment
-ealdorman|s=ealdormen
-eco-label|s=eco-labels
-excommunication|s=excommunications
-farthingale|s=farthingales
-fisted|d=fisted
-flack|s=flacks
+diabetes
 functional|s=functionals
-heeled|p=heeled
-incoherency|s=incoherencies
-ingested|p=ingested|d=ingested
-inside-left|s=inside-lefts
+margery|s=margeries
 materialist|s=materialists|j=materialistic
 motherboard|s=motherboards
-mythologising|i=mythologising
-nower|s=nowers
-outdoorsman|s=outdoorsmen
 outfit|s=outfits|3=outfits|p=outfitted|d=outfitted|i=outfitting
-pentameter|s=pentameters
-prepayment|s=prepayments
 ps|s=pss
-savoured|p=savoured
+rainwater
+saatchi|s=saatchis
 sear|s=sears|3=sears|p=seared|d=seared|i=searing
 shrine|s=shrines|3=shrines|p=shrined|d=shrined|i=shrining
-sipper|s=sippers
+spacious|r=more spacious|t=most spacious
 stabilizer|s=stabilizers
 sugary|t=sugariest
-swashbuckling|i=swashbuckling
-transmigrate|3=transmigrates|p=transmigrated|d=transmigrated|i=transmigrating|n=transmigration
-tupamaro|s=tupamaros
+trustworthy|r=more trustworthy|t=most trustworthy
+unquestioning|r=more unquestioning|t=most unquestioning
+unwarranted|r=more unwarranted|t=most unwarranted
 visor|s=visors
 wang|i=wanging

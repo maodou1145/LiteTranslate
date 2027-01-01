@@ -1,39 +1,23 @@
-bavin|s=bavins
-bookbinding|s=bookbindings
-bourse|s=bourses
-campanula|s=campanulas
-canonisation|s=canonisations
+adaptable|r=more adaptable|t=most adaptable
+bathetic|r=more bathetic|t=most bathetic
+bittersweet
+colorless|r=more colorless|t=most colorless
 committed|s=committeds|p=committed|d=committed
-contrivance|s=contrivances
 corpse|s=corpses
 dabbler|s=dabblers
-detoxicate|3=detoxicates|p=detoxicated|d=detoxicated|i=detoxicating
-eroticized|p=eroticized
-facture|i=facturing
 flaw|s=flaws|3=flaws|p=flawed|d=flawed|i=flawing|j=flawless
 fuller|s=fullers
 geography|s=geographies|j=geographical,geographic
 glass|s=glasses|3=glasses|p=glassed|d=glassed|i=glassing|j=glassy
 gunship|s=gunships
 hiccup|s=hiccups|3=hiccups|p=hiccupped|d=hiccuped|i=hiccupping
-infolding|s=infoldings
-laski|s=laski
-libri|s=libri
-narrating|i=narrating
+indefensible|r=more indefensible|t=most indefensible
+infantile|r=more infantile|t=most infantile
 nurturing|i=nurturing
-outroar|3=outroars|p=outroared|d=outroared|i=outroaring
-policeman|s=policemen
-priming|i=priming
-puffa|s=puffas
-reawaken|3=reawakens|p=reawakened|d=reawakened|i=reawakening
+policeman|s=police-men
 rectum|s=rectums
-republish|3=republishes|p=republished|d=republished|i=republishing
-requester|s=requesters
+serfdom|s=serfdoms
 singer|s=singers
-souterrain|s=souterrains
 strange|r=stranger|t=strangest
-swim-bladder|s=swim-bladders
-trampling|i=trampling
-ubi|s=ubi
-washer-drier|s=washer-driers
+tranquility|s=tranquilities
 yokel|s=yokels

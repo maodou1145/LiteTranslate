@@ -1,52 +1,28 @@
 adjective|s=adjectives|j=adjectival
-afrikaner|s=afrikaners
-ammoniate|3=ammoniates|p=ammoniated|d=ammoniated|i=ammoniating
 arbiter|s=arbiters
-autochrome|s=autochromes
-barn-door|s=barn-doors
-beta-wave|s=beta-waves
-bomb-site|s=bomb-sites
-bridgehead|s=bridgeheads
-buka|s=bukas
-co-evolve|d=co-evolved
+authorial|r=more authorial|t=most authorial
+baseman|s=basemans
+burmese|s=burmeses
 complain|3=complains|p=complained|d=complained|i=complaining|n=complainer
-crossen|s=crossens
-damask|s=damasks
-decorticate|3=decorticates|p=decorticated|d=decorticated|i=decorticating
 deem|3=deems|p=deemed|d=deemed|i=deeming
 dethrone|3=dethrones|p=dethroned|d=dethroned|i=dethroning
-diploid|s=diploids
-dissipation|s=dissipations
 elective|s=electives|3=electives
 emollient|s=emollients
 enchanting|i=enchanting
-exosphere|s=exospheres
-filippi|s=filippi
-fire-watching|i=fire-watching
-footfall|s=footfalls
-foss|s=fosses|3=fosses|p=fossed
-gaud|s=gauds|j=gaudy
+fruitful|r=more fruitful|t=most fruitful
 gp|s=gps
-hamming|i=hamming
-heatwave|s=heatwaves
-homo|s=homos
+gymnastic|r=more gymnastic|t=most gymnastic
+hanover|s=hanovers|j=hanoverian
+jokingly
 kiosk|s=kiosks
-kowtow|3=kowtows|p=kowtowed|d=kowtowed|i=kowtowing
-laingian|s=laingians
-mercaptan|s=mercaptans
 newborn|s=newborns
 norman|s=normans
-notelet|s=notelets
-outsource|3=outsources|p=outsourced|d=outsourced|i=outsourcing
-overcrowding|i=overcrowding
+outsource|p=out-sourced|i=out-sourcing
 pointy|r=pointier
 possessor|s=possessors|j=possessory
-premultiplication|s=premultiplications
-ramrod|s=ramrods|p=ramrodded|d=ramrodded
-salt-cellar|s=salt-cellars
-seise|p=seised|d=seised
+satiric|r=more satiric|t=most satiric
+selectively
 shove|s=shoves|3=shoves|p=shoved|d=shoved|i=shoving
+stentorian|r=more stentorian|t=most stentorian
 storm|s=storms|3=storms|p=stormed|d=stormed|i=storming|j=stormy|n=storming,stormer
-stylolite|s=stylolites
-time-gap|s=time-gaps
 wicket|s=wickets

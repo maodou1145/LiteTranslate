@@ -1,36 +1,25 @@
-aonb|s=aonbs
-arte|s=artes
+acceptable|r=more acceptable|t=most acceptable
 ballad|s=ballads
-banana-skin|s=banana-skins
 banquet|s=banquets|3=banquets|p=banqueted|d=banqueted|i=banquetting
-boldface|d=boldfaced
-chortling|i=chortling
 clarify|3=clarifies|p=clarified|d=clarified|i=clarifying|n=clarification,clarifier
-demarch|s=demarchs
-do-it-yourselfer|s=do-it-yourselfers
-drover|s=drovers
-engined|p=engined|d=engined
+errant|r=more errant|t=most errant
 evacuee|s=evacuees
 fitted|p=fitted|d=fitted
-gramsci|s=gramsci
-haemophiliac|s=haemophiliacs
-harpy|s=harpies
+heathrow|s=heathrows
 increased|p=increased|d=increased
-lentil|s=lentils|3=lentils
 master|s=masters|3=masters|p=mastered|d=mastered|i=mastering|j=masterful,masterly|n=mastery
-messuage|s=messuages|3=messuages
-muria|s=murias
 nationalize|3=nationalizes|p=nationalized|d=nationalized|i=nationalizing|n=nationalization
 oblivion|s=oblivions
+olivia|s=olivias
 parabola|s=parabolas
+pegasus
 plank|s=planks|3=planks|p=planked|d=planked|i=planking|n=planking
-proband|s=probands|3=probands
-procuration|s=procurations
-scarab|s=scarabs
+practically
+priceless|r=more priceless|t=most priceless
+punjab|s=punjabs
+sanders
+sophisticated|r=more sophisticated|t=most sophisticated
 taint|s=taints|3=taints|p=tainted|d=tainted|i=tainting
 tear|s=tears|3=tears|p=tore|d=torn|i=tearing|j=tearful,teary
 tease|s=teases|3=teases|p=teased|d=teased|i=teasing|n=teasing,teaser
-tergiversation|s=tergiversations
-tinner|s=tinners
 tiramisu|s=tiramisus
-trachyte|s=trachytes

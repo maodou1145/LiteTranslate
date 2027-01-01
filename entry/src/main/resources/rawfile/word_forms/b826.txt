@@ -1,48 +1,31 @@
-air-freshener|s=air-fresheners
 approaching|i=approaching
+ayr|s=ayrs
 batch|s=batches|3=batches|p=batched|d=batched|i=batching
 bleed|3=bleeds|p=bled|d=bled|i=bleeding|n=bleeding,bleeder
 brush|s=brushes|3=brushes|p=brushed|d=brushed|i=brushing|j=brushy,brushless
-catalysed|d=catalysed
-catkin|s=catkins
-cattle-rancher|s=cattle-ranchers
-chettiar|s=chettiars
-clip-joint|s=clip-joints
-computer-service|s=computer-services
+colorful|r=more colorful|t=most colorful
 conjecture|s=conjectures|3=conjectures|p=conjectured|d=conjectured|i=conjecturing|j=conjectural
-craftman|s=craftmen
-cuteness|s=cutenesses
-de-iced|d=de-iced
 deracinate|3=deracinates|p=deracinated|d=deracinated|i=deracinating
-edging|s=edgings|i=edging
-egyptologist|s=egyptologists
+embryonic|r=more embryonic|t=most embryonic
 espouse|3=espouses|p=espoused|d=espoused|i=espousing|n=espousal
 exaggeration|s=exaggerations
-flood-bank|s=flood-banks
 frown|s=frowns|3=frowns|p=frowned|d=frowned|i=frowning
-hade|s=hades|i=hading
-heli|s=heli
 legion|s=legions|j=legionary
 merger|s=mergers
-methanogen|s=methanogens
-noddle|s=noddles
+notorious|r=more notorious|t=most notorious
 pioneer|s=pioneers|3=pioneers|p=pioneered|d=pioneered|i=pioneering
 pounce|s=pounces|3=pounces|p=pounced|d=pounced|i=pouncing
 prudent|r=prudenter
-pwa|s=pwas
+psycholinguistics
 rarefaction|s=rarefactions
-reassure|3=reassures|p=reassured|d=reassured|i=reassuring|n=reassurance
+reassure|p=re-assured|d=re-assured|i=re-assuring|n=reassurance
 rune|s=runes|i=runing|j=runic
-scandal-monger|s=scandal-mongers
 seafront|s=seafronts
-ski-slope|s=ski-slopes
+since
 sortie|s=sorties
-steamroller|s=steamrollers|3=steamrollers|p=steamrollered|d=steamrollered|i=steamrollering
-sterilised|p=sterilised|d=sterilised
 striate|3=striates|p=striated|d=striated|i=striating|n=striation
-stuccoed|p=stuccoed
+stringent|r=more stringent|t=most stringent
 swipe|s=swipes|3=swipes|p=swiped|d=swiped|i=swiping
-tomboy|s=tomboys|j=tomboyish
 type|s=types|3=types|p=typed|d=typed|i=typing|n=typing
-unbrace|3=unbraces|p=unbraced|d=unbraced|i=unbracing
+when
 yard|s=yards

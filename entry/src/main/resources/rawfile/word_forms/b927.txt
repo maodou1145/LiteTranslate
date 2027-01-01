@@ -1,43 +1,27 @@
-agglomeration|s=agglomerations
-anthologised|d=anthologised
+applicable|r=more applicable|t=most applicable
 appointment|s=appointments
-barbule|s=barbules
-beaching|s=beachings
-beadle|s=beadles
-cayman|s=caymans
-charoseth|3=charoseth
-coppice|s=coppices|i=coppicing
+consistently
 core|s=cores|3=cores|p=cored|d=cored|i=coring|n=coral,cory
+critical|r=more critical|t=most critical
 crucifixion|s=crucifixions
-diffusing|i=diffusing
-elute|3=elutes|p=eluted|d=eluted|i=eluting
 erection|s=erections
-este|s=estes
-favela|s=favelas
-feasting|s=feastings|i=feasting
-flamer|s=flamers
-fortune-teller|s=fortune-tellers
-fracturing|i=fracturing
-glioma|s=gliomas
-immunochemical|s=immunochemicals
-keyhole|s=keyholes
-krone|r=kroner
+germane|r=more germane|t=most germane
+insentient|r=more insentient|t=most insentient
+keyhole|s=key-holes
 managed|p=managed|d=managed
-mythologize|3=mythologizes|p=mythologized|d=mythologized|i=mythologizing
-paramour|s=paramours
+modigliani|s=modiglianis
+northeastern|r=more northeastern|t=most northeastern
+p.m.
 paratrooper|s=paratroopers
-pearmain|s=pearmains
 posterior|s=posteriors
-propagator|s=propagators
-pterodactyl|s=pterodactyls
+purposeful|r=more purposeful|t=most purposeful
 reactionary|s=reactionaries
-redpoint|s=redpoints|p=redpointed|d=redpointed
+receptive|r=more receptive|t=most receptive
 reject|s=rejects|3=rejects|p=rejected|d=rejected|i=rejecting|n=rejection,rejecter
 required|p=required|d=required
-smooch|3=smooches|p=smooched|d=smooched|i=smooching|j=smoochy
 stalk|s=stalks|3=stalks|p=stalked|d=stalked|i=stalking|n=stalker,stalking
-sunk|d=sunk
-thwarted|p=thwarted|d=thwarted
+stupor|s=stupors|j=stuporous
 treaty|s=treaties
 ugly|s=uglies|r=uglier|t=ugliest
+ven
 welcoming|i=welcoming

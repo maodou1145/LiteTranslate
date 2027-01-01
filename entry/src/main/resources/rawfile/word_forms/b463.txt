@@ -1,44 +1,32 @@
-anneal|s=anneals|3=anneals|p=annealed|d=annealed|i=annealing|n=annealing
+antrim
 assignee|s=assignees
-beguine|s=beguines
-bird-catcher|s=bird-catchers
+assistive|r=more assistive|t=most assistive
 burn|s=burns|3=burns|p=burned|d=burnt|i=burning|n=burning,burner
 cd-rom|s=cd-roms
 coastguard|s=coastguards
-composing|i=composing
-cross-appeal|s=cross-appeals
-defeating|i=defeating
+collor|s=collors
+empyreal|r=more empyreal|t=most empyreal
+ethnic|r=more ethnic|t=most ethnic|j=ethnical
+ethnology|j=ethnological
 exhibition|s=exhibitions
-extorted|p=extorted
 feared|p=feared|d=feared
-gawping|i=gawping
 gifted|p=gifted|d=gifted
-goose-bump|s=goose-bumps
 higher|s=highers
-hotdog|s=hotdogs|i=hotdogging
 illumination|s=illuminations
-immoveable|s=immoveables
 incandescent|s=incandescents
 instalment|s=instalments
 leveraged|d=leveraged
 meg|s=megs
-meri|s=meri
-meskhetian|s=meskhetians
-misally|3=misallies|p=misallied|d=misallied|i=misallying
 occupy|3=occupies|p=occupied|d=occupied|i=occupying|n=occupier
-orate|s=orates|3=orates|p=orated|d=orated|i=orating|n=orator,oration
 perfectionist|s=perfectionists|j=perfectionistic
 permission|s=permissions
-preempt|3=preempts|p=preempted|d=preempted|i=preempting|n=preemption
+preempt|3=pre-empts|n=preemption
 reaper|s=reapers
 respirator|s=respirators|j=respiratory
-returned|p=returned|d=returned
-slicing|i=slicing
 sorghum|s=sorghums
 spiritual|s=spirituals
 steep|3=steeps|p=steeped|d=steeped|i=steeping|r=steeper|t=steepest|n=steepness
-taxman|s=taxmen
-terrine|s=terrines
 turbine|s=turbines
-vitrine|s=vitrines
-weakness|s=weaknesses
+versed|r=more versed|t=most versed
+vitriolic|r=more vitriolic|t=most vitriolic
+weakness|s=weak-nesses

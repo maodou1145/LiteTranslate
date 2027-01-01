@@ -1,38 +1,38 @@
-afm|s=afms
 blacken|3=blackens|p=blackened|d=blackened|i=blackening|n=blackening
-burrower|s=burrowers
-bypass|s=bypasses|3=bypasses|p=bypassed|d=bypassed|i=bypassing
+boyhood|s=boyhoods
+bypass|s=by-passes|3=by-passes|p=by-passed|d=by-passed|i=by-passing
 canopy|s=canopies|3=canopies|p=canopied|d=canopied|i=canopying
 cellulose|s=celluloses
 clinic|s=clinics|j=clinical
 condescend|3=condescends|p=condescended|d=condescended|i=condescending
-corgi|s=corgi
-countertrade|i=countertrading
 coward|s=cowards|j=cowardly
 density|s=densities
+destructible|r=more destructible|t=most destructible
+dlp
+drizzly|r=more drizzly|t=most drizzly
 engraved|p=engraved|d=engraved
 excitement|s=excitements
-forcing|i=forcing
-frying-pan|s=frying-pans
+experimental|r=more experimental|t=most experimental
 general|s=generals
 go|3=goes|p=went|d=gone|i=going|n=going,goal
 guided|p=guided|d=guided
-hodge-podge|s=hodge-podges
+heavenly|r=more heavenly|t=most heavenly
+hodgepodge|s=hodge-podges
+incest|s=incests
 insect|s=insects
+likable|r=more likable|t=most likable
 loaf|s=loaves|3=loafs|p=loafed|d=loafed|i=loafing|n=loafer
-militarize|3=militarizes|p=militarized|d=militarized|i=militarizing|n=militarization
-modifying|i=modifying
+long-term
 organiser|s=organisers
-pavlo|s=pavlos
 peat|s=peats|i=peating|j=peaty
+prototypical
 raffle|s=raffles|3=raffles|p=raffled|d=raffled|i=raffling
 recalcitrant|s=recalcitrants
-ruffled|p=ruffled|d=ruffled
-ruled|p=ruled|d=ruled
+repressive|r=more repressive|t=most repressive
 scum|s=scums|3=scums|p=scummed|d=scummed|i=scumming|j=scummy
 stiff|s=stiffs|r=stiffer|t=stiffest|n=stiffness
+sub-zero
 testator|s=testators
-tinter|s=tinters
+troy|s=troys
+truculent|r=more truculent|t=most truculent
 waltz|3=waltzes|p=waltzed|d=waltzed|i=waltzing
-wiener|s=wieners
-yve|s=yves|3=yves

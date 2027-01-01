@@ -1,39 +1,31 @@
 avowal|s=avowals
-bell-pull|s=bell-pulls
 brando|s=brandos
-chemisorb|p=chemisorbed|d=chemisorbed
+copious|r=more copious|t=most copious
 crib|s=cribs|3=cribs|p=cribbed|d=cribbed|i=cribbing
-dado|s=dados|3=dados|p=dadoed|d=dadoed|i=dadoing
-data-collection|s=data-collections
-discolouring|s=discolourings|i=discolouring
-duddy|s=duddies
-entrapping|s=entrappings
+cytoplasmic|r=more cytoplasmic|t=most cytoplasmic
+diarrhea|s=diarrheas
 equivocate|s=equivocates|3=equivocates|p=equivocated|d=equivocated|i=equivocating|n=equivocation
-estopped|p=estopped
+famously
+fifty
+flagella
 fogged|p=fogged
-galling|i=galling
 handwritten|d=handwritten
 harmonise|3=harmonises|p=harmonised|d=harmonised|i=harmonising|n=harmonisation
 hurtle|s=hurtles|3=hurtles|p=hurtled|d=hurtled|i=hurtling
 informed|p=informed|d=informed
-intercalator|s=intercalators
 interject|3=interjects|p=interjected|d=interjected|i=interjecting|n=interjection
-kissogram|s=kissograms|d=kissogrammed
-koko|s=kokos
+intracellular|r=more intracellular|t=most intracellular
+islamic|r=more islamic|t=most islamic
+kipling|s=kiplings
 merchant|s=merchants|i=merchanting
 nigger|s=niggers|3=niggers
-pleaser|s=pleasers
+perfectionism
 poised|d=poised
-predisposed|d=predisposed
-proved|p=proved|d=proved
-questionmaster|s=questionmasters
 roe|s=roes
-shielded|p=shielded|d=shielded
-songwriter|s=songwriters
+songwriter|s=song-writers
 syndicated|p=syndicated|d=syndicated
-undernourish|3=undernourishes|p=undernourished|d=undernourished|i=undernourishing
-upgraded|p=upgraded|d=upgraded
+taiwan|s=taiwans|j=taiwanese
+talbot|s=talbots
+unforgettable|r=more unforgettable|t=most unforgettable
 vitalize|3=vitalizes|p=vitalized|d=vitalized|i=vitalizing
-wilting|i=wilting
 winkle|s=winkles|3=winkles|p=winkled|d=winkled|i=winkling|n=winkler
-womanist|s=womanists

@@ -1,39 +1,26 @@
-aero|s=aeros
+ambit|s=ambits
 articulation|s=articulations
+baltic|r=more baltic|t=most baltic
 baronet|s=baronets
 chink|s=chinks|3=chinks|p=chinked|d=chinked|i=chinking
 churchyard|s=churchyards
-cloyster|s=cloysters
 commodore|s=commodores
-copy-holder|s=copy-holders
 crew|s=crews|3=crews|p=crewed|d=crewed|i=crewing
-diktat|s=diktats
+dermot
 domed|p=domed|d=domed
-downlighter|s=downlighters
-forewarned|d=forewarned
 gangster|s=gangsters
-golf-ball|s=golf-balls
+impatient|r=more impatient|t=most impatient
 injured|p=injured|d=injured
-itemize|3=itemizes|p=itemized|d=itemized|i=itemizing
-kerbside|s=kerbsides
-levada|s=levadas
-mung|p=mung
+longevity|s=longevities
 nuke|s=nukes|3=nukes|p=nuked|d=nuked|i=nuking
 obliterate|3=obliterates|p=obliterated|d=obliterated|i=obliterating|n=obliteration
 omega|s=omegas
 overly|3=overlies
-paternalist|s=paternalists|j=paternalistic
-photo-opportunity|s=photo-opportunities
-prosthetist|s=prosthetists
-race-card|s=race-cards
-saddlebag|s=saddlebags
-shipper|s=shippers
+pusillanimous|r=more pusillanimous|t=most pusillanimous
+rodriguez|s=rodriguezes
 shroud|s=shrouds|3=shrouds|p=shrouded|d=shrouded|i=shrouding
 specify|3=specifies|p=specified|d=specified|i=specifying|n=specification,specifier
 squeaky|s=squeakies|t=squeakiest
 superstition|s=superstitions
-theorbo|s=theorbos
-time-out|s=time-outs
+treacherous|r=more treacherous|t=most treacherous
 waking|s=wakings|i=waking
-waterlily|s=waterlilies
-wheeler-dealer|s=wheeler-dealers

@@ -1,35 +1,31 @@
+alacrity|s=alacrities
 alec|s=alecs
-alembic|s=alembics
-brown-nose|s=brown-noses|3=brown-noses|p=brown-nosed|d=brown-nosed|i=brown-nosing
-cait|s=caits
 catholic|s=catholics
-crump|s=crumps|3=crumps|p=crumped|d=crumped|i=crumping
+corps
 defined|p=defined|d=defined
-dishwashing|i=dishwashing
+faster
 fixture|s=fixtures|i=fixturing
+flighty|r=flightier|t=flightiest
 fluke|s=flukes|p=fluked|d=fluked
-hailstone|s=hailstones
 hamper|s=hampers|3=hampers|p=hampered|d=hampered|i=hampering
 impression|s=impressions
-ionizing|i=ionizing
+innate|r=more innate|t=most innate
+insouciance|s=insouciances
 localize|3=localizes|p=localized|d=localized|i=localizing|n=localization
 majesty|s=majesties|j=majestic
 mala|s=malas|j=malay
 mantra|s=mantras
+mayfair|s=mayfairs
+mental|r=more mental|t=most mental
 mete|s=metes|3=metes|p=meted|d=meted|i=meting|j=metal|n=metal,meter
+must|j=musty
 nimble|p=nimbled
-over-control|d=over-controlled|i=over-controlling
 parked|p=parked|d=parked
 paroxysm|s=paroxysms|j=paroxysmal
-petrarch|s=petrarchs
-preload|p=preloaded|d=preloaded|i=preloading
-renting|i=renting
+referential|r=more referential|t=most referential
+regulations
 resolute|s=resolutes
-road-book|s=road-books
 shrink|s=shrinks|3=shrinks|p=shrank|d=shrunk|i=shrinking|n=shrinking
-ssi|s=ssi
-stickle|3=stickles|p=stickled|d=stickled|i=stickling|n=stickler
-straitjacket|s=straitjackets
-thromboxane|s=thromboxanes
+strangely
 transfuse|3=transfuses|p=transfused|d=transfused|i=transfusing|n=transfusion
-wall-bar|s=wall-bars
+uninterrupted|r=more uninterrupted|t=most uninterrupted

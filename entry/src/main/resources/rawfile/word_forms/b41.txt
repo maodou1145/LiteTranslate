@@ -1,39 +1,21 @@
 appropriate|3=appropriates|p=appropriated|d=appropriated|i=appropriating|n=appropriation,appropriateness
 artery|s=arteries
 biscuit|s=biscuits
-bordello|s=bordellos
-catspaw|s=catspaws
-cosign|3=cosigns|p=cosigned|d=cosigned|i=cosigning
-crooke|s=crookes|3=crookes|i=crookeing
-demilitarize|3=demilitarizes|p=demilitarized|d=demilitarized|i=demilitarizing|n=demilitarization
+commendable|r=more commendable|t=most commendable
+continual|r=more continual|t=most continual
+demeanor
 denunciation|s=denunciations
-descaler|s=descalers
-edited|p=edited|d=edited
 electioneering|i=electioneering
-ipp|s=ipps
-laundress|s=laundresses
-lead-time|s=lead-times
 leather|s=leathers|3=leathers|p=leathered|d=leathered|i=leathering|j=leathery
 ledge|s=ledges|p=ledged
-nasalize|3=nasalizes|p=nasalized|d=nasalized|i=nasalizing
-norite|s=norites
+longer
+natural
 optician|s=opticians
-ostrogoth|s=ostrogoths
-problematise|3=problematises|p=problematised|d=problematised|i=problematising
+outraged|r=more outraged|t=most outraged
 pulsation|s=pulsations
-raceme|s=racemes
 resentment|s=resentments
+scientific|r=more scientific|t=most scientific
 secluded|d=secluded
-serosurvey|s=serosurveys
-shovell|s=shovells
-silver-plate|3=silver-plates|p=silver-plated|d=silver-plated|i=silver-plating
-skeeter|p=skeetered
-slubber|p=slubbered
-spaceway|s=spaceways
-threaded|p=threaded
-tocopherol|s=tocopherols
-vellicate|3=vellicates|p=vellicated|d=vellicated|i=vellicating
-warder|s=warders
 weaverbird|s=weaverbirds
 white|s=whites|3=whites|p=whited|d=whited|i=whiting|r=whiter|j=whitely
 wrench|s=wrenches|3=wrenches|p=wrenched|d=wrenched|i=wrenching|n=wrenching

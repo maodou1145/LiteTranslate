@@ -1,44 +1,25 @@
 accompany|3=accompanies|p=accompanied|d=accompanied|i=accompanying
 andean|s=andeans
-arbuthnot|s=arbuthnots
 attire|3=attires|p=attired|d=attired|i=attiring
-backwoodsman|s=backwoodsmen
+backset|s=backsets
+bangor|s=bangors
+buttermilk|s=buttermilks
 canvass|s=canvasses|3=canvasses|p=canvassed|d=canvassed|i=canvassing|n=canvasser
 capitalism|s=capitalisms
 complicate|3=complicates|p=complicated|d=complicated|i=complicating|n=complication
-corner-kick|s=corner-kicks
-crash-dive|3=crash-dives'|p=crash-dived|d=crash-dived|i=crash-diving
-cypher|s=cyphers|3=cyphers|p=cyphered|d=cyphered|i=cyphering
-endoparasite|s=endoparasites
-endorphin|s=endorphins
-gameplan|s=gameplans
-ging|i=ging
-hat-stand|s=hat-stands
+entrepreneurial|r=more entrepreneurial|t=most entrepreneurial
+harlow
 heaven|s=heavens|j=heavenly
 hike|s=hikes|3=hikes|p=hiked|d=hiked|i=hiking|n=hiker,hiking
+humid|r=more humid|t=most humid
 jar|s=jars|3=jars|p=jarred|d=jarred|i=jarring|n=jarring
-jet-engine|s=jet-engines
-leaf-edge|s=leaf-edges
 let|3=lets|p=let|d=let|i=letting|n=letter
-line-ending|s=line-endings
-mannikin|s=mannikins
-marjoram|s=marjorams
-methacrylate|s=methacrylates|3=methacrylates
-mylonite|s=mylonites
-old-stager|s=old-stagers
-pilchard|s=pilchards
-playback|s=playbacks
-quintain|s=quintains
-quiteron|s=quiterons
-saponify|3=saponifies|p=saponified|d=saponified|i=saponifying
-sjambok|s=sjamboks
-slurred|p=slurred|d=slurred
-sultanate|s=sultanates
+playback|s=play-backs
+roosevelt
+sawdust
+scandalous|r=more scandalous|t=most scandalous
 sunburn|s=sunburns|p=sunburned|d=sunburned|i=sunburning
-sundowner|s=sundowners
-switchback|s=switchbacks|p=switchbacked|i=switchbacking
-synthon|s=synthons
 toss|s=tosses|3=tosses|p=tossed|d=tossed|i=tossing|n=tossing,tosser
 tricycle|s=tricycles
-upstand|3=upstands
+uneasy|r=more uneasy|t=most uneasy
 verification|s=verifications

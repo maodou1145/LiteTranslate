@@ -1,47 +1,27 @@
-anti-marketeer|s=anti-marketeers
 aphid|s=aphids
-beeping|i=beeping
-bita|s=bitas
-compart|3=comparts|p=comparted|d=comparted|i=comparting|n=compartment
+barclay|s=barclays
+breezeway|s=breezeways
+canonical|r=more canonical|t=most canonical
 conceive|3=conceives|p=conceived|d=conceived|i=conceiving
-conciliarist|s=conciliarists
-co-researcher|s=co-researchers
-covenantee|s=covenantees
+covetous|r=more covetous|t=most covetous
 departure|s=departures
-dicotyledon|s=dicotyledons
-eclogite|s=eclogites
-excellency|s=excellencies
-fauchard|s=fauchards
-ferreting|s=ferretings|i=ferreting
-formicate|3=formicates|p=formicated|d=formicated|i=formicating
-granuloma|s=granulomas
+endless|r=more endless|t=most endless
+glynn
 harm|s=harms|3=harms|p=harmed|d=harmed|i=harming|j=harmful,harmless
 hurrah|s=hurrahs|3=hurrahs|p=hurrahed|d=hurrahed|i=hurrahing
 husky|s=huskies|r=huskier|t=huskiest
-huzza|s=huzzas|i=huzzaing
 infringe|s=infringes|3=infringes|p=infringed|d=infringed|i=infringing|r=infringer|n=infringement
-jali|s=jali
+intuitively
 jumping|i=jumping
-jumpstart|3=jumpstarts|p=jumpstarted|d=jumpstarted|i=jumpstarting
-lacerating|i=lacerating
-leni|s=leni
 lobbyist|s=lobbyists
 manicure|s=manicures|3=manicures|p=manicured|d=manicured|i=manicuring
-marmot|s=marmots
-past-master|s=past-masters
-pegged|d=pegged
+marital|r=more marital|t=most marital
+materially
+newham
 placenta|s=placentas
-powder-keg|s=powder-kegs
-professionalise|p=professionalised|d=professionalised|i=professionalising
-prophylactic|s=prophylactics
 randy|t=randiest
-retributivist|s=retributivists
-rollick|3=rollicks|p=rollicked|d=rollicked|i=rollicking
-roustabout|s=roustabouts
-sadist|s=sadists|j=sadistic
-salvadorean|s=salvadoreans
-smatter|3=smatters|p=smattered|d=smattered|i=smattering|n=smattering
-sonogram|s=sonograms
-soundproofed|p=soundproofed
+some
+spanish|s=spanishes
+transformational
 troubling|i=troubling
-wanker|s=wankers
+unauthorized|r=more unauthorized|t=most unauthorized

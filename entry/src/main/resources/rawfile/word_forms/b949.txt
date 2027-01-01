@@ -1,39 +1,29 @@
 absurd|s=absurds
-baldric|s=baldrics
 biting|s=bitings|i=biting
-bolstering|i=bolstering
 checker|s=checkers|3=checkers|p=checkered|d=checkered|i=checkering
-climatologist|s=climatologists
+delightfully
 deprive|3=deprives|p=deprived|d=deprived|i=depriving|n=deprivation
-emboldened|p=emboldened|d=emboldened
+dubious|r=more dubious|t=most dubious
 fidget|s=fidgets|3=fidgets|p=fidgeted|d=fidgeted|i=fidgeting|j=fidgety
-gobsmack|p=gobsmacked|d=gobsmacked|i=gobsmacking
-gothick|s=gothicks
-greenkeeper|s=greenkeepers
-grinch|s=grinches
 impose|3=imposes|p=imposed|d=imposed|i=imposing
-interpreting|i=interpreting
+inclement|r=more inclement|t=most inclement
+innocuous|r=more innocuous|t=most innocuous
+inverness
 isotope|s=isotopes|j=isotopic
 location|s=locations|j=locational
 merovingian|s=merovingians
+methamphetamine
 minor|s=minors
 misery|s=miseries
-needed|p=needed|d=needed
-outmarch|3=outmarches|p=outmarched|d=outmarched|i=outmarching
-re-afforest|3=re-afforests|p=re-afforested|d=re-afforested|i=re-afforesting
+nearly
+oppositional|r=more oppositional|t=most oppositional
 recognise|3=recognises|p=recognised|d=recognised|i=recognising
-retrain|3=retrains|p=retrained|d=retrained|i=retraining|n=retraining
-revising|i=revising
+retrain|d=re-trained|i=re-training|n=retraining
 riding|s=ridings|i=riding
+rookie|s=rookies
 rustler|s=rustlers
 secrete|3=secretes|p=secreted|d=secreted|i=secreting|n=secretion
-shakuhachi|s=shakuhachi
-superfine|s=superfines
-time-signal|s=time-signals
-tramwayman|s=tramwaymen
 vaccine|s=vaccines
 vacuum|s=vacuums|3=vacuums|p=vacuumed|d=vacuumed|i=vacuuming|n=vacuuming
 waistband|s=waistbands
-water-taxi|s=water-taxis
-weberian|s=weberians
 whim|s=whims

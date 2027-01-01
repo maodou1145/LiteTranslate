@@ -1,31 +1,25 @@
-agni|s=agni
-aset|s=asets
-beefeater|s=beefeaters
-bergen|s=bergens
+a
 cd|s=cds
 challenged|p=challenged|d=challenged
-collarbone|s=collarbones
+collarbone|s=collar-bones
 contraception|s=contraceptions
 cowboy|s=cowboys
 cushion|s=cushions|3=cushions|p=cushioned|d=cushioned|i=cushioning|j=cushiony
 dimple|s=dimples|3=dimples|p=dimpled|d=dimpled|i=dimpling
 disperse|3=disperses|p=dispersed|d=dispersed|i=dispersing|n=dispersal,dispersion
-fairy-light|s=fairy-lights
-firkin|s=firkins
-foot-bath|s=foot-baths
-furriner|s=furriners
-gole|s=goles
-hpi|s=hpi
-jerker|s=jerkers
-lean-to|s=lean-tos
-non-existent|s=non-existents
+harrogate|s=harrogates
+humanity|s=humanities
+nonexistent|s=non-existents
 outgrow|3=outgrows|p=outgrew|d=outgrown|i=outgrowing|n=outgrowth
+overwhelming|r=more overwhelming|t=most overwhelming
 parade|s=parades|3=parades|p=paraded|d=paraded|i=parading
+patricia|s=patricias
 profligate|s=profligates
-shoe-shop|s=shoe-shops
-sleighbell|s=sleighbells
+regrettable|r=more regrettable|t=most regrettable
+rufus
+spined|r=more spined|t=most spined
 supernatant|s=supernatants
-sussed|d=sussed
-touchdown|s=touchdowns
+toothless|r=more toothless|t=most toothless
+unobserved|r=more unobserved|t=most unobserved
 upright|s=uprights|d=uprighted
 worry|s=worries|3=worries|p=worried|d=worried|i=worrying|n=worrying,worrier

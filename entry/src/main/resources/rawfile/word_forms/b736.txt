@@ -1,31 +1,16 @@
 bather|s=bathers
-big-head|s=big-heads
-bipack|p=bipacked|d=bipacked
 birdy|s=birdies|p=birdied|d=birdied
 boob|s=boobs|3=boobs|p=boobed|d=boobed|i=boobing
-congrat|s=congrats
-corroded|p=corroded|d=corroded
 damp|s=damps|3=damps|p=damped|d=damped|i=damping|r=damper|t=dampest|n=damper,damping
-dander|s=danders
-ducky|s=duckies
-grooming|s=groomings|i=grooming
-gurkha|s=gurkhas
+economical|r=more economical|t=most economical
 happy|r=happier|t=happiest
+inapt|r=more inapt|t=most inapt
 lava|s=lavas
-maquiladora|s=maquiladoras
-means-test|s=means-tests|d=means-tested|i=means-testing
-optimised|p=optimised|d=optimised
+october|s=octobers
 orc|s=orcs
-peacekeeper|s=peacekeepers
+peacekeeper|s=peace-keepers
 receiving|i=receiving
-recollapse|s=recollapses|3=recollapses|p=recollapsed|d=recollapsed
-roughy|s=roughies
 sardine|s=sardines|p=sardined
-savannah|s=savannahs
 scared|p=scared|d=scared
-scoutmaster|s=scoutmasters
-serialize|3=serializes|p=serialized|d=serialized|i=serializing|n=serialization
 staff|s=staffs|3=staffs|p=staffed|d=staffed|i=staffing|n=staffer
-value-system|s=value-systems
-withers|s=withers
-zale|s=zales
+swiftly

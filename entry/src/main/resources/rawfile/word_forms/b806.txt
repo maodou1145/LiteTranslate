@@ -1,40 +1,21 @@
-avar|s=avars
-birder|s=birders
-body-bag|s=body-bags
-braincase|s=braincases
-castellany|s=castellanies
-cupola|s=cupolas
+adolf|s=adolves
+budapest|s=budapests
+bullpen
 decadent|s=decadents
-deglamorise|p=deglamorised|i=deglamorising
 dessert|s=desserts
-ducker|i=duckering
-end-user|s=end-users
-fait|s=faits|3=faits
+edentate|r=more edentate|t=most edentate
 fantasy|s=fantasies|3=fantasies|p=fantasied|d=fantasied|i=fantasying
 flashlight|s=flashlights
-hallucinate|s=hallucinates|3=hallucinates|p=hallucinated|d=hallucinated|i=hallucinating|n=hallucination
-intercorrelation|s=intercorrelations
+geothermal|r=more geothermal|t=most geothermal
 jeep|s=jeeps
-joyrider|s=joyriders
-level-crossing|s=level-crossings
-maximizer|s=maximizers
-nare|s=nares
-navvy|s=navvies|i=navvying
+methodical|r=more methodical|t=most methodical
 origin|s=origins|j=original
-pectinid|s=pectinids
 perpetrator|s=perpetrators
-pictured|p=pictured|d=pictured
-pseudopolyp|s=pseudopolyps
+pete|s=petes
 recital|s=recitals
-rena|s=renas
 rive|3=rives|p=rived|d=riven|i=riving|n=river,rival
-rumination|s=ruminations
 rump|s=rumps
-self-justification|s=self-justifications
-shitload|s=shitloads
-speeded|d=speeded
-teleost|s=teleosts
-trai|s=trai
+titanic|r=more titanic|t=most titanic
 treadmill|s=treadmills
-tumuli|s=tumuli
-y-direction|s=y-directions
+tudor|s=tudors
+wechat

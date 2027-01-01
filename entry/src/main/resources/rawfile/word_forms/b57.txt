@@ -1,49 +1,27 @@
-amidine|s=amidines
-antiphon|s=antiphons|j=antiphonal
 basin|s=basins|3=basins
-bomblet|s=bomblets
-burbling|s=burblings
-clothed|d=clothed
-cybercrime|s=cybercrimes
-deinstitutionalise|d=deinstitutionalised
-dithiadiazole|s=dithiadiazoles
+cybercrime
+different|r=more different|t=most different
 fading|i=fading
-fakir|s=fakirs
-fleetland|s=fleetlands
-flogging|s=floggings|i=flogging
-foreskin|s=foreskins
-greaser|s=greasers
+feudal|r=more feudal|t=most feudal
+glasnost|s=glasnosts
 greeting|s=greetings|i=greeting
 grovel|3=grovels|p=grovelled|d=grovelled|i=grovelling
 hall|s=halls|i=halling
-life-raft|s=life-rafts
-lookalike|s=lookalikes
-massaged|p=massaged
+inescapable|r=more inescapable|t=most inescapable
 memento|s=mementoes
-microcopy|s=microcopies|3=microcopies|p=microcopied|d=microcopied|i=microcoping
-moralize|3=moralizes|p=moralized|d=moralized|i=moralizing|n=moralizing
-nitty-gritty|s=nitty-gritties
-non-party|s=non-parties
+multiracial|r=more multiracial|t=most multiracial
+paramount
 pastel|s=pastels
-pedestrianize|i=pedestrianizing
 playmate|s=playmates
-playwright|s=playwrights|i=playwrighting
-pounder|s=pounders
-precepting|i=precepting
+playwright|s=play-wrights
 psychopath|s=psychopaths|j=psychopathic
 quadrilateral|s=quadrilaterals
-quoting|i=quoting
 rbi|s=rbi
-reconstituted|p=reconstituted|d=reconstituted
-rehung|p=rehung|d=rehung
 resistance|s=resistances
-shagger|s=shaggers
-shoemaker|s=shoemakers
+sardonic|r=more sardonic|t=most sardonic
+shoemaker|s=shoe-makers
 slacken|3=slackens|p=slackened|d=slackened|i=slackening
-soil-type|s=soil-types
-splicing|i=splicing
-strickle|3=strickles|p=strickled|d=strickled|i=strickling
 subpoena|s=subpoenas|3=subpoenas|p=subpoenaed|d=subpoenaed|i=subpoenaing
 technocrat|s=technocrats|j=technocratic
 towering|i=towering
-typesetter|s=typesetters
+whyte

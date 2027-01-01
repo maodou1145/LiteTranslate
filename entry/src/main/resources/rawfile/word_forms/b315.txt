@@ -1,44 +1,27 @@
+adulation|s=adulations
+alain|s=alains
 anatomy|s=anatomies|j=anatomical,anatomic
-articulating|i=articulating
-aspro|s=aspros
-backrest|s=backrests
+auditory|r=more auditory|t=most auditory
+bibulous|r=more bibulous|t=most bibulous
 cardiac|s=cardiacs
 chalice|s=chalices
-chapped|p=chapped
-chooser|s=choosers
-chromodynamic|s=chromodynamics
-clocker|s=clockers
-commix|3=commixes|p=commixed|d=commixed|i=commixing
 development|s=developments|j=developmental
-drudge|s=drudges|3=drudges|p=drudged|d=drudged|i=drudging
-echinoid|s=echinoids
-eisteddfod|s=eisteddfods
-first-name|s=first-names
-gui|s=gui
-hopping|i=hopping
-howdah|s=howdahs
+discordant|r=more discordant|t=most discordant
+fastidious|r=more fastidious|t=most fastidious
+felicitous|r=more felicitous|t=most felicitous
 hudson|p=hudsoned|i=hudsoning
-intermezzo|s=intermezzos
+indie|s=indies
 invalidate|3=invalidates|p=invalidated|d=invalidated|i=invalidating|n=invalidation
-je|s=jes|3=jes
-land-crab|s=land-crabs
-landrover|s=landrovers
-lungful|s=lungfuls
-medica|s=medicas
-merop|s=merops
-montonero|s=montoneros
-playbill|s=playbills
+jackie|s=jackies
 pouch|s=pouches|3=pouches|p=pouched|d=pouched|i=pouching
-powerhouse|s=powerhouses
+powerhouse|s=power-houses
 practice|s=practices|3=practices|p=practiced|d=practiced|i=practicing|j=practical
-recep|s=receps
 revival|s=revivals
+righteousness
 sandwich|s=sandwiches|3=sandwiches|p=sandwiched|d=sandwiched|i=sandwiching
 satellite|s=satellites
-shag|s=shags|3=shags|p=shagged|d=shagged|i=shagging|j=shaggy
-soliloquise|i=soliloquising
-steading|s=steadings|i=steading
+sideways|r=more sideways|t=most sideways
+soon
 toll|s=tolls|3=tolls|p=tolled|d=tolled|i=tolling
-trekking|i=trekking
 visualise|3=visualises|p=visualised|d=visualised|i=visualising|n=visualisation
-vocative|s=vocatives
+warrington|s=warringtons

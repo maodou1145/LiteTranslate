@@ -1,46 +1,25 @@
-acclimatize|3=acclimatises|p=acclimatized|d=acclimatized|i=acclimatizing|n=acclimatization
-admired|p=admired|d=admired
+airborne
 apartment|s=apartments
-birching|i=birching
-bobbin|s=bobbins
-broker-dealer|s=broker-dealers
+boyish|r=more boyish|t=most boyish
 button|s=buttons|3=buttons|p=buttoned|d=buttoned|i=buttoning
-cave-dweller|s=cave-dwellers
 collision|s=collisions
-compa|s=compas
-conjurer|s=conjurers
-cont|i=conting
+constance|s=constances
 contravention|s=contraventions
-counteraction|s=counteractions
-cysteine|s=cysteines
 dissuade|3=dissuades|p=dissuaded|d=dissuaded|i=dissuading
-dratted|p=dratted
 dwell|3=dwells|p=dwelt|d=dwelt|i=dwelling|n=dwelling,dweller
-emboli|s=emboli
-fraudster|s=fraudsters
-futurize|d=futurized
-gdo|s=gdos
-hyponym|s=hyponyms
+feces
 imposing|i=imposing
-internee|s=internees
 jordanian|s=jordanians
 judiciary|s=judiciaries
 leukaemia|s=leukaemias
 loved|p=loved|d=loved
-mantilla|s=mantillas
-neuroleptic|s=neuroleptics
-oldy|s=oldies
-outgun|p=outgunned|d=outgunned
+nervous|r=more nervous|t=most nervous
 palm|s=palms|3=palms|p=palmed|d=palmed|i=palming|j=palmy|n=palmer
-part-timer|s=part-timers
-powerboater|s=powerboaters
-secreting|i=secreting
-spheroid|s=spheroids|j=spheroidal
-stage-play|s=stage-plays
-stereotype|s=stereotypes|3=stereotypes|p=stereotyped|d=stereotyped|i=stereotyping|n=stereotypy
-systematized|p=systematized
-toasty|s=toasties
+preventable|r=more preventable|t=most preventable
+purview|s=purviews
+stereotype|s=stereo-types|n=stereotypy
+thoughtless|r=more thoughtless|t=most thoughtless
 tourist|s=tourists|j=touristy,touristic
-tricked|d=tricked
-zany|r=zanier|t=zaniest
-zombify|d=zombified|i=zombifying
+truthful|r=more truthful|t=most truthful
+unprecedented|r=more unprecedented|t=most unprecedented
+validity|s=validities

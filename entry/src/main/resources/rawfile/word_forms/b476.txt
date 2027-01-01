@@ -1,35 +1,31 @@
-ani|s=ani
-back-garden|s=back-gardens
-bootleg|s=bootlegs|3=bootlegs|p=bootlegged|d=bootlegged|i=bootlegging
+after
+bathsheba|s=bathshebas
 brotherhood|s=brotherhoods
 cartilage|s=cartilages
-conga|s=congas|3=congas|p=congaed|d=congaed|i=congaing
-conversationalist|s=conversationalists
-drupe|s=drupes
-fictionalise|p=fictionalised|d=fictionalised
-gearbox|s=gearboxes
-halfway|r=halfwayer|t=halfwayest
-home-builder|s=home-builders
-homing|i=homing
+demure|r=more demure|t=most demure
+destitution|s=destitutions
+full-time
+gearbox|s=gear-boxes
+governmental|r=more governmental|t=most governmental
+halfway
+histological
+identities
 insist|3=insists|p=insisted|d=insisted|i=insisting|n=insistence
-kar|s=kars
-kick-start|3=kick-starts|p=kick-started|d=kick-started|i=kick-starting
 lender|s=lenders
+loutish|r=more loutish|t=most loutish
 met|s=mets
 metaphysical|s=metaphysicals|3=metaphysicals
-piastre|s=piastres
-polarizer|s=polarizers
-ratter|s=ratters
+newmarket
+ok|r=more ok|t=most ok
 redden|3=reddens|p=reddened|d=reddened|i=reddening
 rolled|p=rolled|d=rolled
-sledgehammer|s=sledgehammers|3=sledgehammers|p=sledgehammered|d=sledgehammered|i=sledgehammering
+roy|s=roys|j=royal
+sledgehammer|s=sledge-hammers
 smash|s=smashes|3=smashes|p=smashed|d=smashed|i=smashing|n=smashing,smasher
-sons-in-law|s=sons-in-law
-subwoofer|s=subwoofers
-superbike|s=superbikes
-surrealist|s=surrealists|j=surrealistic
+supplementation|s=supplementations
 tartan|s=tartans
-telluride|s=tellurides
 tithe|s=tithes|3=tithes|p=tithed|d=tithed|i=tithing|n=tithing
-traipse|3=traipses|p=traipsed|d=traipsed|i=traipsing
-turned|p=turned|d=turned
+unlicensed|r=more unlicensed|t=most unlicensed
+unsavoury|r=more unsavoury|t=most unsavoury
+whoever
+winston|s=winstons

@@ -1,41 +1,26 @@
-breadstick|s=breadsticks
-corolla|s=corollas
-cryptogram|s=cryptograms
+ambient|r=more ambient|t=most ambient
 cultivar|s=cultivars
-echidna|s=echidnas
+denny|s=dennies
 educe|3=educes|p=educed|d=educed|i=educing|n=education
 embodiment|s=embodiments
-enraptured|d=enraptured
 exhume|3=exhumes|p=exhumed|d=exhumed|i=exhuming|n=exhumation
 expression|s=expressions|j=expressionless
-furuseth|3=furuseth
-haricot|s=haricots
-hoggar|s=hoggars
+externally
 indies|s=indies
-infiltrator|s=infiltrators
 lethal|s=lethals
-liquidize|3=liquidizes|p=liquidized|d=liquidized|i=liquidizing
-macrofossil|s=macrofossils|3=macrofossils
+magical|r=more magical|t=most magical
 maiden|s=maidens|j=maidenly
-metalwork|s=metalworks
-moleskin|s=moleskins
-mottling|s=mottlings
-noddy|s=noddies
+newcastle
 oceanic|s=oceanics
-oncoprotein|s=oncoproteins
-overspending|i=overspending
-page-number|s=page-numbers
+parasitic|r=more parasitic|t=most parasitic
 partridge|s=partridges
-pretending|i=pretending
+pauline|r=more pauline|t=most pauline
+picasso|s=picassoes
 protocol|s=protocols
-pyrimidine|s=pyrimidines|3=pyrimidines
 rectify|3=rectifies|p=rectified|d=rectified|i=rectifying|n=rectification,rectifier
+regulatory|r=more regulatory|t=most regulatory
 rein|s=reins|3=reins|p=reined|d=reined|i=reining|n=reiner
-show-jumper|s=show-jumpers
-skewing|i=skewing
-slackened|p=slackened
-spoonbill|s=spoonbills
-subordinated|p=subordinated
-subpoenaed|p=subpoenaed
 subversion|s=subversions
 um|s=ums|p=ummed|i=umming
+uneducated|r=more uneducated|t=most uneducated
+unfavourably

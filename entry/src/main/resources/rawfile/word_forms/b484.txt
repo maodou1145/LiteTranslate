@@ -1,35 +1,26 @@
-alpha-particle|s=alpha-particles
+aintree|s=aintrees
 best|3=bests|p=bested|d=bested|i=besting|r=best|j=bestial
-chirr|3=chirrs|p=chirred|d=chirred|i=chirring
 circulate|3=circulates|p=circulated|d=circulated|i=circulating|n=circulation,circulator
-cutdown|s=cutdowns
-data-type|s=data-types
-dinner-plate|s=dinner-plates
-earplug|s=earplugs
+dhss
+earplug|s=ear-plugs
+extra-curricular
 gulag|s=gulags
 haze|s=hazes|3=hazes|p=hazed|d=hazed|i=hazing|n=hazing
 hour|s=hours|j=hourly
-individuate|3=individuates|p=individuated|d=individuated|i=individuating|n=individuation
-jodhpur|s=jodhpurs|3=jodhpurs
+inappropriate|r=more inappropriate|t=most inappropriate
+inept|r=more inept|t=most inept
+isobel|s=isobels
 karaoke|s=karaokes
-misremember|3=misremembers|p=misremembered|d=misremembered|i=misremembering
-petitioning|i=petitioning
+muhammad|s=muhammads
+os
 precipice|s=precipices
-ravisher|s=ravishers
+rabies
 revert|3=reverts|p=reverted|d=reverted|i=reverting
-ritter|s=ritters
-romanza|s=romanzas
-seiner|s=seiners
-seismologist|s=seismologists
-spaghettini|s=spaghettini
-stymy|3=stymies|p=stymied|d=stymied|i=stymying
-suedehead|s=suedeheads
 surrounding|i=surrounding
-teletype|s=teletypes
 thump|s=thumps|3=thumps|p=thumped|d=thumped|i=thumping|n=thumper
 transmission|s=transmissions
-tribble|s=tribbles
+unbelievable|r=more unbelievable|t=most unbelievable
+unwillingly
 vineyard|s=vineyards
-warmed|p=warmed|d=warmed
 wharf|s=wharves|3=wharfs|p=wharfed|d=wharfed|i=wharfing
 wrinkle|s=wrinkles|3=wrinkles|p=wrinkled|d=wrinkled|i=wrinkling

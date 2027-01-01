@@ -1,42 +1,26 @@
 ar|s=ars|3=ars
 armenian|s=armenians
+astra|s=astras
 barge|s=barges|3=barges|p=barged|d=barged|i=barging
+bbq
+below
 brass|s=brasses|d=brassed|j=brassy|n=brassy
 chairmanship|s=chairmanships
-chargee|s=chargees
-chigger|s=chiggers|3=chiggers
+colourful|r=more colourful|t=most colourful
+constantly
 coral|s=corals
-detribalize|3=detribalizes|p=detribalized|d=detribalized|i=detribalizing
+cuba|s=cubas
 disorganize|3=disorganizes|p=disorganized|d=disorganized|i=disorganizing|n=disorganization
-disperser|s=dispersers
-eglise|3=eglises
-explored|d=explored
+expressionless|r=more expressionless|t=most expressionless
 fence|s=fences|3=fences|p=fenced|d=fenced|i=fencing|n=fencing,fencer
-gas-lamp|s=gas-lamps
 generalised|d=generalised
-glory-hole|s=glory-holes
-hayloft|s=haylofts
 hesitate|3=hesitates|p=hesitated|d=hesitated|i=hesitating|n=hesitation
 imprecation|s=imprecations
-ipx|s=ipxs
-kampuchean|s=kampucheans
-luddite|s=luddites
 mummy|s=mummies
-neurofilament|s=neurofilaments
-oligopolist|s=oligopolists
 primacy|s=primacies
-prophetess|s=prophetesses
+puckish|r=more puckish|t=most puckish
 pudgy|r=pudgier
-put-down|s=put-downs
-ramped|p=ramped
-rba|s=rbas
-recycled|d=recycled
-sander|s=sanders
-scarring|i=scarring
-scop|s=scops|3=scops
-sub-government|s=sub-governments
+recycled|p=re-cycled
 technicality|s=technicalities
-tethered|d=tethered
-toppling|i=toppling
+uninsured|r=more uninsured|t=most uninsured
 veiled|p=veiled|d=veiled
-wanchai|s=wanchai

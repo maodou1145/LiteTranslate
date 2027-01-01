@@ -1,34 +1,24 @@
-air-hole|s=air-holes
-barne|s=barnes
-caving|i=caving
-cheekbone|s=cheekbones
-countervail|3=countervails|p=countervailed|d=countervailed|i=countervailing
+barnett|s=barnetts
+changeable|r=more changeable|t=most changeable
+cheekbone|s=cheek-bones
+coltish|r=more coltish|t=most coltish
 crocodile|s=crocodiles|p=crocodiled
-dozy|t=doziest
 encouraging|i=encouraging
 factory|s=factories
-ferri|s=ferri
 functioning|i=functioning
 groundbreaking|i=groundbreaking
-hoodwinked|d=hoodwinked
 hr|s=hrs
+internally
 kerb|s=kerbs|d=kerbed|i=kerbing
 median|s=medians
-micrograph|s=micrographs
 navel|s=navels
-overspend|3=overspends|p=overspent|d=overspent|i=overspending
-paranoiac|s=paranoiacs
-paren|s=parens
-paymaster|s=paymasters
+papal|r=more papal|t=most papal
+paymaster|s=pay-masters
 pretend|3=pretends|p=pretended|d=pretended|i=pretending|n=pretender
 procrastination|s=procrastinations
-pull-off|s=pull-offs
-ria|s=rias
+retrospectively
 rushing|s=rushings|i=rushing
 scorching|i=scorching
+secularism
 skew|s=skews|3=skews|p=skewed|d=skewed|i=skewing|n=skewer
-sofa-bed|s=sofa-beds
-summariser|s=summarisers
 unpredictability|s=unpredictabilities
-washland|s=washlands
-worker-director|s=worker-directors

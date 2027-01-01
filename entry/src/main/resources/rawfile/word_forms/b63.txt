@@ -1,49 +1,39 @@
-arsenide|s=arsenides
 ba|s=bas
-battleground|s=battlegrounds
-bedser|s=bedsers
+battleground|s=battle-grounds
+buildings
+charges
+chic|s=chics
 construe|s=construes|3=construes|p=construed|d=construed|i=construing
-coquet|3=coquets|p=coquetted|d=coquetted|i=coquetting
+convenient|r=more convenient|t=most convenient
 creature|s=creatures|j=creaturely
-crystallised|p=crystallised
-deaccessioning|i=deaccessioning
+dramatically
 drought|s=droughts
-eaux|s=eaux
+dynamic|r=more dynamic|t=most dynamic|j=dynamical
+einstein|s=einsteins|j=einsteinian
 engagement|s=engagements
 explorer|s=explorers
 extension|s=extensions|j=extensional
-fin-ray|s=fin-rays
+flaubert
 fond|s=fonds|r=fonder|t=fondest
-gelatine|s=gelatines|j=gelatinous
-honeyman|s=honeymen
-illumine|3=illumines|p=illumined|d=illumined|i=illumining|n=illumination
-ingurgitate|3=ingurgitates|p=ingurgitated|d=ingurgitated|i=ingurgitating
-kaffir|s=kaffirs
-ketch|s=ketches
-kist|s=kists
-kui|s=kui
+indigestion|s=indigestions
 latvian|s=latvians
 lighten|3=lightens|p=lightened|d=lightened|i=lightening|n=lightening
-misheard|p=misheard|d=misheard
-needlecase|s=needlecases
-nephelinite|s=nephelinites
-olmo|s=olmos
-outsail|3=outsails|p=outsailed|d=outsailed|i=outsailing
-over-watering|i=over-watering
-paster|s=pasters
-patrolled|p=patrolled
-rbo|s=rbos
-recycler|s=recyclers
-restocking|i=restocking
+manageable|r=more manageable|t=most manageable
+miriam|s=miriams
+nervously
+opus
+rancid|r=more rancid|t=most rancid
+reliance|s=reliances
 reuter|s=reuters
-ringo|s=ringos
-r-value|s=r-values
+sdp
 slag|s=slags|3=slags|p=slagged|d=slagged|i=slagging
-smoak|i=smoaking
 solve|3=solves|p=solved|d=solved|i=solving
 stalled|p=stalled|d=stalled
-subgroup|s=subgroups|i=subgrouping
-tamed|p=tamed|d=tamed
-tie-beam|s=tie-beams
-unhitch|3=unhitches|p=unhitched|d=unhitched|i=unhitching
+subgroup|s=sub-groups
+subprime|r=more subprime|t=most subprime
+truthfully
+uninteresting|r=more uninteresting|t=most uninteresting
+unparalleled|r=more unparalleled|t=most unparalleled
+unprecedentedly
 winner|s=winners
+worthington|s=worthingtons

@@ -1,33 +1,22 @@
-banger|s=bangers
-baptistery|s=baptisteries
-bed-and-breakfast|s=bed-and-breakfasts
-brower|s=browers
-caballero|s=caballeros
-caravanner|s=caravanners
+arsenic|s=arsenics|j=arsenical
+cirencester|s=cirencesters
 compare|3=compares|p=compared|d=compared|i=comparing
 concede|3=concedes|p=conceded|d=conceded|i=conceding
-craw|s=craws|j=crawly
-disorientated|p=disorientated|d=disorientated
 dwindle|s=dwindles|3=dwindles|p=dwindled|d=dwindled|i=dwindling|n=dwindling
-elderflower|s=elderflowers|3=elderflowers
-enchase|p=enchased|d=enchased
-escheat|s=escheats|p=escheated|d=escheated
 ethiopian|s=ethiopians
-gazania|s=gazanias
-gloating|s=gloatings|i=gloating
+euphoric|r=more euphoric|t=most euphoric
 handling|s=handlings|i=handling
-haveli|s=havelis
-helichrysum|s=helichrysums
-librate|s=librates|3=librates|p=librated|d=librated|i=librating|n=libration
-lunette|s=lunettes
-merry-go-round|s=merry-go-rounds
-porsch|s=porsches
+howdy
+lupus
+mabs
+menstrual|r=more menstrual|t=most menstrual
 respected|p=respected|d=respected
-roundness|s=roundnesses
+runic|r=more runic|t=most runic
 selectivity|s=selectivities
 shelter|s=shelters|3=shelters|p=sheltered|d=sheltered|i=sheltering
 sputter|3=sputters|p=sputtered|d=sputtered|i=sputtering
 theory|s=theories
 tissue|s=tissues|3=tissues|p=tissued|d=tissued|i=tissuing
-typewrite|3=typewrites|p=typewrote|d=typewritten|i=typewriting|n=typewriter,typewriting
-walkout|s=walkouts
+unpaid|r=more unpaid|t=most unpaid
+untitled|r=more untitled|t=most untitled
+walkout|s=walk-outs

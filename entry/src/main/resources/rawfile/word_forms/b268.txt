@@ -1,42 +1,32 @@
 anxiety|s=anxieties
-aske|s=askes
-beaked|p=beaked
-bludgeoning|i=bludgeoning
-bootscraper|s=bootscrapers
-cachinnate|3=cachinnates|p=cachinnated|d=cachinnated|i=cachinnating
-comprised|p=comprised
-decrepitate|3=decrepitates|p=decrepitated|d=decrepitated|i=decrepitating
-diabolo|s=diabolos
-dyne|s=dynes
-embolism|s=embolisms
+arid|r=more arid|t=most arid
+currish|r=more currish|t=most currish
+diaphanous|r=more diaphanous|t=most diaphanous
 enhancement|s=enhancements
-frere|s=freres
 grand|s=grands|r=grander|t=grandest
-greenway|s=greenways
-half-sheet|s=half-sheets
-ht|s=hts|r=hter
+hitchcock|s=hitchcocks|j=hitchcockian
+huy|s=huys
 idiom|s=idioms
 ingratiate|3=ingratiates|p=ingratiated|d=ingratiated|i=ingratiating
 jamb|s=jambs
 kinship|s=kinships
-lymphokine|s=lymphokines|3=lymphokines
-mandolin|s=mandolins
-multiprocessing|i=multiprocessing
+machines
+natal|r=more natal|t=most natal
+necessarily
 obviate|3=obviates|p=obviated|d=obviated|i=obviating
 offend|3=offends|p=offended|d=offended|i=offending|n=offender
-ordinate|s=ordinates|p=ordinated|i=ordinating
+ontario|s=ontarios
 pea|s=peas
-phosphatase|s=phosphatases
-regionalisation|s=regionalisations
-ric|s=rics
+sales|r=more sales|t=most sales
 shooter|s=shooters
 sizzling|i=sizzling
-squarial|s=squarials
 staggered|p=staggered|d=staggered
 stocking|s=stockings|i=stocking
-superconductor|s=superconductors
+sufficiency|s=sufficiencies
 technology|s=technologies|j=technological,technologic
 thicket|s=thickets
 titan|s=titans|j=titanic
 titled|d=titled
-turbo-alternator|s=turbo-alternators
+transience|s=transiences
+ulcerative|r=more ulcerative|t=most ulcerative
+waugh

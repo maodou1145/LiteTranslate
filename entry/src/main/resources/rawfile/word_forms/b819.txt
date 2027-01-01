@@ -1,29 +1,27 @@
 aesthete|s=aesthetes|j=aesthetic
-assize|s=assizes
+aloud
+antony|s=antonies
+bluish|r=more bluish|t=most bluish
+boulogne
 cash|3=cashes|p=cashed|d=cashed|i=cashing|j=cashless
-catenate|3=catenates|p=catenated|d=catenated|i=catenating
-degrading|i=degrading
-dormer|s=dormers|p=dormered
+cheerio
+choral|r=more choral|t=most choral
+diane|s=dianes
+ecclesiastical|r=more ecclesiastical|t=most ecclesiastical
 emend|3=emends|p=emended|d=emended|i=emending|n=emendation
+fernando|s=fernandoes
 flame|s=flames|3=flames|p=flamed|d=flamed|i=flaming
 gdp|s=gdps
-hose-reel|s=hose-reels
-introducer|s=introducers
-mechanised|d=mechanised
-outlawed|p=outlawed|d=outlawed
-owlet|s=owlets
+hence
+impalpable|r=more impalpable|t=most impalpable
+influential|r=more influential|t=most influential
+methodically
+oldfield
 participant|s=participants
-party-pooper|s=party-poopers
-pessary|s=pessaries
-plug-in|s=plug-ins
-pyroclast|s=pyroclasts
 raincoat|s=raincoats|p=raincoated
-rerouting|i=rerouting
-scrawled|p=scrawled|d=scrawled
+sculptural|r=more sculptural|t=most sculptural
 segment|s=segments|3=segments|p=segmented|d=segmented|i=segmenting|j=segmental,segmentary|n=segmentation
-sherpa|s=sherpas
-shipway|s=shipways
+significant|r=more significant|t=most significant
 stanch|3=stanches|p=stanched|d=stanched|i=stanching|n=stanchion
-substructure|s=substructures
-telefax|p=telefaxed
-v-sign|s=v-signs
+torquay|s=torquays
+uneven|r=more uneven|t=most uneven

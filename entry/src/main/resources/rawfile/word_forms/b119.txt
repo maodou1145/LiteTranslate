@@ -1,39 +1,20 @@
 annoying|i=annoying
-caeruloplasmin|s=caeruloplasmins
 centenary|s=centenaries
-centipede|s=centipedes
 commotion|s=commotions
-complementarity|s=complementarities
-danio|s=danios
-distorting|i=distorting
-donning|i=donning
-easterly|s=easterlies
+consensus
+derek|s=dereks
+dulcet|r=more dulcet|t=most dulcet
 eavesdrop|3=eavesdrops|p=eavesdropped|d=eavesdropped|i=eavesdropping
-guard-dog|s=guard-dogs
-hoplite|s=hoplites
-larvicide|s=larvicides
-lollygag|3=lollygags|p=lollygagged|d=lollygagged|i=lollygagging
-mander|s=manders
-margine|i=margining|j=marginal
-moabite|s=moabites
+florescence|s=florescences
+headstrong|r=more headstrong|t=most headstrong
+isa
+obstreperous|r=more obstreperous|t=most obstreperous
 opener|s=openers
-paginate|3=paginates|p=paginated|d=paginated|i=paginating|n=pagination
-patroness|s=patronesses
-pember|s=pembers
-perjurer|s=perjurers
-quintile|s=quintiles
-railway-station|s=railway-stations
 roadside|s=roadsides
-rolf|i=rolfing
 sadden|3=saddens|p=saddened|d=saddened|i=saddening
-self-reflection|s=self-reflections
-sonatina|s=sonatinas
+spiny|r=spinier|t=spiniest
 sucker|s=suckers|p=suckered|d=suckered|i=suckering
-synapsid|s=synapsids
-synchronise|3=synchronises|p=synchronised|d=synchronised|i=synchronising|n=synchronisation
 transducer|s=transducers
-twang|s=twangs|3=twangs|p=twanged|d=twanged|i=twanging
-undercoat|s=undercoats|3=undercoats|p=undercoated|d=undercoated|i=undercoating
 w|s=ws
+waspish|r=more waspish|t=most waspish
 weir|s=weirs
-window-shopper|s=window-shoppers

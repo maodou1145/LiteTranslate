@@ -1,31 +1,20 @@
+argot|s=argots
 barn|s=barns
-brew-pub|s=brew-pubs
+catastrophic|r=more catastrophic|t=most catastrophic
 catch|s=catches|3=catches|p=caught|d=caught|i=catching|j=catchy|n=catcher,catchment
 crush|s=crushes|3=crushes|p=crushed|d=crushed|i=crushing|n=crusher
+detroit|s=detroits
 divagate|3=divagates|p=divagated|d=divagated|i=divagating
-doodle-bug|s=doodle-bugs
 employer|s=employers
-envied|p=envied
-faff|i=faffing
-flower-head|s=flower-heads
+faultless|r=more faultless|t=most faultless
 grown|p=grown
-heliport|s=heliports
-infanta|s=infantas
+hooded|r=more hooded|t=most hooded
+immersive|r=more immersive|t=most immersive
+incomprehensible|r=more incomprehensible|t=most incomprehensible
 landscape|s=landscapes|3=landscapes|p=landscaped|d=landscaped|i=landscaping|n=landscaping,landscaper
-lecturing|i=lecturing
-love-affair|s=love-affairs
-novio|s=novios
-opic|s=opics
-palm-print|s=palm-prints
+mitzvah|s=mitzvahs
+permanently
 progression|s=progressions
-roomette|s=roomettes
-sarcophagi|s=sarcophagi
-sea-lane|s=sea-lanes
-sweetmeat|s=sweetmeats
-sya|s=syas
-taster|s=tasters
+protestantism
 triumph|s=triumphs|3=triumphs|p=triumphed|d=triumphed|i=triumphing|j=triumphal
-unfulfilling|i=unfulfilling
-verderer|s=verderers
-witching|i=witching
-work-attitude|s=work-attitudes
+unmarried|r=more unmarried|t=most unmarried

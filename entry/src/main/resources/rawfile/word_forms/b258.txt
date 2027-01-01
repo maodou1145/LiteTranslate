@@ -1,42 +1,23 @@
-acquitted|d=acquitted
-afro-asian|s=afro-asians
-auster|s=austers
-borda|s=bordas
-bottle-bank|s=bottle-banks
+amity|s=amities
+approachable|r=more approachable|t=most approachable
 brew|s=brews|3=brews|p=brewed|d=brewed|i=brewing|n=brewer,brewing
 bullet|s=bullets
-damping|i=damping
-delegating|i=delegating
+chernobyl
 dignity|s=dignities
-dink|s=dinks|p=dinked|j=dinky|n=dinky
+disaffected|r=more disaffected|t=most disaffected
 druid|s=druids|j=druidical
-family-tree|s=family-trees
-ferra|s=ferras
-furnaceman|s=furnacemen
-gazing|i=gazing
+effects
+futurology
+harrison|s=harrisons
 hawser|s=hawsers
-herniate|d=herniated
-hooked|d=hooked
-implemented|d=implemented
 innovate|3=innovates|p=innovated|d=innovated|i=innovating|n=innovation,innovator
-liven|3=livens|p=livened|d=liven|i=livening
 lung|s=lungs|i=lunging
-masque|s=masques
-paid-out|s=paid-outs
+metastasis|j=metastatic
 pardon|s=pardons|3=pardons|p=pardoned|d=pardoned|i=pardoning
 parietal|s=parietals
-perpetuation|s=perpetuations
-pipit|s=pipits
-pleiade|s=pleiades
 polygraph|s=polygraphs
-readmit|p=readmitted|d=readmitted|i=readmitting
-refix|p=refixed|d=refixed|i=refixing
-secularise|p=secularised|d=secularised
-senora|s=senoras
-speke|3=spekes
+scornful|r=more scornful|t=most scornful
+scrumptious|r=more scrumptious|t=most scrumptious
 spot|s=spots|3=spots|p=spotted|d=spotted|i=spotting|j=spotless,spotty|n=spotter
 staffing|i=staffing
-stampe|s=stampes
-straightened|p=straightened
-tuvan|s=tuvans
-w.c.|s=w.c.s
+unarmed|r=more unarmed|t=most unarmed

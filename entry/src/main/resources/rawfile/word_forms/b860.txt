@@ -1,42 +1,27 @@
 blink|s=blinks|3=blinks|p=blinked|d=blinked|i=blinking|n=blinker
-boxwork|s=boxworks
-catalanist|s=catalanists
-christy|s=christies
+bondage|s=bondages
 cichlid|s=cichlids
-cordoned|p=cordoned
-cotransfection|s=cotransfections
-curie|s=curies|j=curious
-degreasant|s=degreasants
-encash|d=encashed|i=encashing
-etymologize|3=etymologizes|p=etymologized|d=etymologized|i=etymologizing
-exigence|s=exigences
+conventional|r=more conventional|t=most conventional
 fossilized|p=fossilized|d=fossilized
-foveae|s=foveae
 goody|s=goodies
-hammering|s=hammerings|i=hammering
 immigrant|s=immigrants
-inanity|s=inanities
-ionization|s=ionizations
-jostling|s=jostlings|i=jostling
+insistently
 kingfisher|s=kingfishers
 lead|s=leads|3=leads|p=led|d=led|i=leading|j=leaden|n=leader,leading
+livingstone
+lucinda|s=lucindas
 miff|3=miffs|p=miffed|d=miffed|i=miffing
-molehill|s=molehills
-morl|i=morling
-onlap|d=onlapped|i=onlapping
-park-keeper|s=park-keepers
-physiognomy|s=physiognomies|j=physiognomic
-post-office|s=post-offices
-processer|s=processers
-propagandist|s=propagandists|j=propagandistic
-risk-taker|s=risk-takers
-ronny|s=ronnies
+multistory|r=more multistory|t=most multistory
+randall|s=randalls
+richards
+rogers
 sealed|p=sealed|d=sealed
 sidebar|s=sidebars
 skulk|s=skulks|3=skulks|p=skulked|d=skulked|i=skulking
-steelwork|s=steelworks
+sorely
+subjection|s=subjections
+superficially
+surgical|r=more surgical|t=most surgical
 tickler|s=ticklers
-tiebreaker|s=tiebreakers
-tomahawk|s=tomahawks
+uphill|r=more uphill|t=most uphill
 uprooted|d=uprooted
-wall-board|s=wall-boards

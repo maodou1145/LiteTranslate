@@ -1,37 +1,29 @@
 accredited|p=accredited|d=accredited
-bedizened|p=bedizened
-cap-sleeve|s=cap-sleeves
+amoral|r=more amoral|t=most amoral
 careen|3=careens|p=careened|d=careened|i=careening
 charismatic|s=charismatics
-cordwainer|s=cordwainers
-disclosed|p=disclosed|d=disclosed
+djibouti
 doorstep|s=doorsteps|i=doorstepping
 dried|p=dried|d=dried
+feverish|r=more feverish|t=most feverish
 gizmo|s=gizmos
-hard-boiled|d=hard-boiled
 headman|s=headmen
+homey|r=homeyer|t=homeyest
+humanly
 independent|s=independents
-insole|s=insoles
-installed|p=installed|d=installed
-kimi|s=kimi
-leaf-blade|s=leaf-blades
-leaping|i=leaping
-libran|s=librans
-mineralized|p=mineralized
-moire|s=moires
-moonlet|s=moonlets
+jehan
+katie|s=katies
 mortification|s=mortifications
-obliquity|s=obliquities
-obstructing|i=obstructing
-recidivate|3=recidivates|p=recidivated|d=recidivated|i=recidivating
+newbury|s=newburies
+peaky|r=peakier|t=peakiest
+purlieu|s=purlieus
 repeated|p=repeated|d=repeated
-researched|d=researched
+ricky|s=rickies
+rigorous|r=more rigorous|t=most rigorous
+satisfactory|r=more satisfactory|t=most satisfactory
 sea-slug|s=sea-slugs
+sentient|r=more sentient|t=most sentient
 sought|p=sought|d=sought
-springer|s=springers
 stake|s=stakes|3=stakes|p=staked|d=staked|i=staking
-standpoint|s=standpoints
-sub-adult|s=sub-adults
-tandoori|s=tandoori
-tuner|s=tuners
-upsilon|s=upsilons
+standpoint|s=stand-points
+verdun|s=verduns

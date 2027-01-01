@@ -1,36 +1,18 @@
-achaean|s=achaeans
 apologise|3=apologises|p=apologised|d=apologised|i=apologising
+bandmaster|s=bandmasters
 cheese|s=cheeses|3=cheese|p=cheesed|d=cheesed|i=cheesing
 clamour|s=clamours|3=clamours|p=clamoured|d=clamoured|i=clamouring
-climbdown|s=climbdowns
-copenhagener|s=copenhageners
 corral|s=corrals|3=corrals|p=corralled|d=corralled|i=corralling
-depolarize|3=depolarizes|p=depolarized|d=depolarized|i=depolarizing
-dramatization|s=dramatizations
-flashback|s=flashbacks
-floorcovering|s=floorcoverings|i=floorcovering
-fluorochrome|s=fluorochromes
-grubber|s=grubbers
+flashback|s=flash-backs
 hairy|s=hairies|r=hairier|t=hairiest
-icecream|s=icecreams
 injection|s=injections
-intumesce|3=intumesces|p=intumesced|d=intumesced|i=intumescing
-lapsed|p=lapsed|d=lapsed
 lutheran|s=lutherans
-mauling|s=maulings|i=mauling
-microfilariae|s=microfilariae
-mistranslate|3=mistranslates|p=mistranslated|d=mistranslated|i=mistranslating|n=mistranslation
-parvenu|s=parvenus
-prefiguration|s=prefigurations
+mandeville|s=mandevilles
+methadone
+nicolas
+physical|r=more physical|t=most physical
+plainly
+problematical|r=more problematical|t=most problematical
+pubic|r=more pubic|t=most pubic
 quake|s=quakes|3=quakes|p=quaked|d=quaked|i=quaking|n=quaker,quaking
-rebounding|i=rebounding
-receipted|d=receipted
-remagnetize|p=remagnetized|d=remagnetized
-sea-wind|s=sea-winds
-siddhi|s=siddhi
-side-table|s=side-tables
-sim|s=sims|3=sims
-smoke-signal|s=smoke-signals
-torpedo-boat|s=torpedo-boats
-train-spotter|s=train-spotters
-uncloak|3=uncloaks|p=uncloaked|d=uncloaked|i=uncloaking
+tedious|r=more tedious|t=most tedious

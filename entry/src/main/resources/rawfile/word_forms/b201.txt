@@ -1,28 +1,21 @@
 affair|s=affairs
-bedraggle|3=bedraggles|p=bedraggled|d=bedraggled|i=bedraggling
-carpe|s=carpes|j=carpal
-carper|s=carpers
-coronae|s=coronae
+bilious|r=more bilious|t=most bilious
+birt|s=birts
+byrd|s=byrds
 diaphragm|s=diaphragms
 distaste|s=distastes|j=distasteful
 doubter|s=doubters
 fetish|s=fetishes
-fo|s=fos|t=foest
-heye|s=heyes
-intermarry|3=intermarries|p=intermarried|d=intermarried|i=intermarrying
-intermesh|s=intermeshes|3=intermeshes|p=intermeshed|d=intermeshed|i=intermeshing
-joint-venture|s=joint-ventures
+for
+heartbreaking
+imaginable|r=more imaginable|t=most imaginable
+irate|r=more irate|t=most irate
 lull|s=lulls|3=lulls|p=lulled|d=lulled|i=lulling|n=lully
 meteorologist|s=meteorologists
-mindfuck|i=mindfucking
-moralization|s=moralizations
+moralistic|r=more moralistic|t=most moralistic
 operand|s=operands
-playgoer|s=playgoers|3=playgoers
+pathos
 rapist|s=rapists
-redoubt|s=redoubts
-scrip|s=scrips
+rubbery|r=more rubbery|t=most rubbery
 slugger|s=sluggers
-synapomorphy|s=synapomorphies
-tami|s=tami
-throw-off|s=throw-offs
-update|s=updates|3=updates|p=updated|d=updated|i=updating|n=updating
+update|s=up-dates|3=up-dates|p=up-dated|d=up-dated|i=up-dating|n=updating

@@ -1,47 +1,22 @@
-annalist|s=annalists
-aviate|3=aviates|p=aviated|d=aviated|i=aviating|n=aviation,aviator
-caldera|s=calderas
 calendar|s=calendars|3=calendars|p=calendared|d=calendared|i=calendaring
-clawed|p=clawed
-colourist|s=colourists
-commented|p=commented|d=commented
-concocted|p=concocted|d=concocted
-conferer|s=conferers
-crud|s=cruds|j=cruddy
 drool|s=drools|3=drools|p=drooled|d=drooled|i=drooling
-fiord|s=fiords
-fuddy-duddy|s=fuddy-duddies
-globe-trotting|i=globe-trotting
-haddock|s=haddocks
 helm|s=helms|d=helmed|i=helming
+inventive|r=more inventive|t=most inventive
+johann|s=johanns
 lettuce|s=lettuces
-loa|s=loas
-loto|s=lotos
-multiplying|i=multiplying
-nick-nack|s=nick-nacks
+normandy|s=normandies
 outfitter|s=outfitters
-overact|s=overacts|3=overacts|p=overacted|d=overacted|i=overacting
-paly|i=palying|r=palyer
 polar|s=polars
-polycation|s=polycations
-printwork|s=printworks
-prizefight|s=prizefights|i=prizefighting
 recruit|s=recruits|3=recruits|p=recruited|d=recruited|i=recruiting|n=recruitment,recruiter
-rename|3=renames|p=renamed|d=renamed|i=renaming
+rename|p=re-named|d=re-named|i=re-naming
 royce|s=royces|3=royces
 seethe|3=seethes|p=seethed|d=seethed|i=seething
 skipper|s=skippers|3=skippers|p=skippered|d=skippered|i=skippering
-sportscast|s=sportscasts
-subcategory|s=subcategories
+subcategory|s=sub-categories
 surmise|s=surmises|3=surmises|p=surmised|d=surmised|i=surmising
 survival|s=survivals
-sylph|s=sylphs
-tablature|s=tablatures
-test-rig|s=test-rigs
-under-dressed|d=under-dressed
-underplate|i=underplating
-understock|3=understocks|p=understocked|d=understocked|i=understocking
-undertrial|s=undertrials
+tragic|r=more tragic|t=most tragic
+undemanding|r=more undemanding|t=most undemanding
 undress|3=undresses|p=undressed|d=undressed|i=undressing
-wainscoting|i=wainscoting
+voluptuous|r=more voluptuous|t=most voluptuous
 woodwork|s=woodworks

@@ -1,48 +1,36 @@
-africanist|s=africanists
 anarchy|s=anarchies|j=anarchic,anarchical
-appoggiatura|s=appoggiaturas
-azerbaijani|s=azerbaijanis
-bitterroot|s=bitterroots
-brahm|s=brahms
-cash-register|s=cash-registers
+betty|s=betties
+blackness
+bridal|r=more bridal|t=most bridal
+carpentry|s=carpentries
 chlorine|s=chlorines
 conjunction|s=conjunctions
 contender|s=contenders
-convertor|s=convertors
 copse|s=copses
-downplay|3=downplays|p=downplayed|d=downplayed|i=downplaying
+downplay|i=down-playing
 duty|s=duties
-eble|s=ebles|3=ebles
 filament|s=filaments|j=filamentous,filamentary
-frazzled|p=frazzled|d=frazzled
 gap|s=gaps|3=gaps|p=gapped|d=gapped|i=gapping
-geld|s=gelds|3=gelds|p=gelt|d=gelded|i=gelding|n=gelding,gelder
-gloving|i=gloving
 hairline|s=hairlines
-hostelry|s=hostelries
 inlet|s=inlets
-interlink|3=interlinks|p=interlinked|d=interlinked|i=interlinking
+insensate|r=more insensate|t=most insensate
+jobless|r=more jobless|t=most jobless
 kit|s=kits|3=kits|p=kitted|d=kitted|i=kitting
 macerate|3=macerates|p=macerated|d=macerated|i=macerating
-mart|s=marts|j=martial,martian
+mercedes
+methanol|s=methanols
 monoclonal|s=monoclonals
+nichols
+now
 observer|s=observers
-paediatrician|s=paediatricians
+outstretched|r=more outstretched|t=most outstretched
 pain|s=pains|3=pains|p=pained|d=pained|i=paining|j=painful,painless
-parti|s=parti|j=partial
-phonograph|s=phonographs|j=phonographic
-press-gang|s=press-gangs
+prolific|r=more prolific|t=most prolific
 proposition|s=propositions|3=propositions|p=propositioned|d=propositioned|i=propositioning|j=propositional
 prospecting|i=prospecting
-reconciled|p=reconciled|d=reconciled
-re-energize|p=re-energized|i=re-energizing
 ruddy|s=ruddys|p=ruddied|r=ruddier
 schoolmaster|s=schoolmasters|i=schoolmastering
-sipp|s=sipps
+sixth
 stylist|s=stylists|j=stylistic
 subjugate|3=subjugates|p=subjugated|d=subjugated|i=subjugating|n=subjugation
-tented|p=tented
-thought-experiment|s=thought-experiments
-unban|i=unbanning
-verifier|s=verifiers
-yelling|i=yelling
+upstate|r=more upstate|t=most upstate

@@ -1,35 +1,27 @@
-abstractor|s=abstractors
 assassin|s=assassins
 awake|3=awakes|p=awoke|d=awoken|i=awaking
 baste|3=bastes|p=basted|d=basted|i=basting|n=bastion,baster
 bauble|s=baubles|3=baubles|p=baubled
-bullbaiting|i=bullbaiting
-cadillac|s=cadillacs
+closely
 conclave|s=conclaves
-convergency|s=convergencies
-crystalise|p=crystalised|d=crystalised
-decarboniser|s=decarbonisers
+convergent|r=more convergent|t=most convergent
+curative|r=more curative|t=most curative
 delegate|s=delegates|3=delegates|p=delegated|d=delegated|i=delegating|n=delegation,delegator
-draping|s=drapings|i=draping
-eco-terrorist|s=eco-terrorists
+distent|r=more distent|t=most distent
 eschew|s=eschews|3=eschews|p=eschewed|d=eschewed|i=eschewing
-ess|s=esses
+frigid|r=more frigid|t=most frigid
 gaze|s=gazes|3=gazes|p=gazed|d=gazed|i=gazing
-homopolymer|s=homopolymers
-kraal|s=kraals
-laundrywoman|s=laundrywomen
-marinaded|p=marinaded
 masculine|s=masculines
-patmo|s=patmos
+melodie
 penthouse|s=penthouses
+possibly
+preparatory|r=more preparatory|t=most preparatory
+proceeds
 puff|s=puffs|3=puffs|p=puffed|d=puffed|i=puffing|j=puffy|n=puffing,puffer
-rifling|i=rifling
-shinny|3=shinnies|p=shinnied|d=shinnied|i=shinnying
-snorkeller|s=snorkellers
-soa|s=soas
+sodden|r=more sodden|t=most sodden
 stubby|s=stubbies|r=stubbier
 swab|s=swabs|3=swabs|p=swabbed|d=swabbed|i=swabbing|j=swabian
-swapping|i=swapping
 task|s=tasks|3=tasks|p=tasked|d=tasked|i=tasking
-terrapin|s=terrapins
+underwood|s=underwoods
 virtue|s=virtues|j=virtual,virtuous
+warwickshire

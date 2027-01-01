@@ -1,41 +1,27 @@
 acolyte|s=acolytes
-atalaya|s=atalayas
-blowjob|s=blowjobs
-candelabra|s=candelabras
-canulate|3=canulates|p=canulated|d=canulated|i=canulating
-casuarina|s=casuarinas
-colostomy|s=colostomies
+adroit|r=more adroit|t=most adroit
+boding|r=more boding|t=most boding
+constitutive|r=more constitutive|t=most constitutive
 constrict|3=constricts|p=constricted|d=constricted|i=constricting|n=constriction,constrictor
 conveyor|s=conveyors
 cotton|s=cottons|3=cottons|p=cottoned|d=cottoned|i=cottoning|j=cottony
-darcy|s=darcies
-dendrogram|s=dendrograms
 describe|3=describes|p=described|d=described|i=describing|n=describer
 dossier|s=dossiers
 feeder|s=feeders
-finger-bowl|s=finger-bowls
-gae|s=gae
-galvanometer|s=galvanometers
-guppy|s=guppies
+garrett|s=garretts
+gratuitous|r=more gratuitous|t=most gratuitous
+herpetologist|s=herpetologists
+hideous|r=more hideous|t=most hideous
+indecipherable|r=more indecipherable|t=most indecipherable
 jarring|i=jarring
 jeans|s=jeans
-knurled|p=knurled
 laser|s=lasers|p=lasered|d=lasered|i=lasering
 lichen|s=lichens
 mailing|s=mailings|i=mailing
-oilstove|s=oilstoves
-overran|p=overran
-overween|i=overweening
-prego|s=pregos
-quo|s=quos
+pragmatism
 reminisce|3=reminisces|p=reminisced|d=reminisced|i=reminiscing|n=reminiscence
-self-delusion|s=self-delusions
-sighing|s=sighings|i=sighing
+ruins
 sonnet|s=sonnets|3=sonnets|p=sonneted|d=sonneted|i=sonneting
-sorter|s=sorters
-squiggle|s=squiggles|3=squiggles
-sram|s=srams
-strato|s=stratos
-swampland|s=swamplands
-underpart|s=underparts|3=underparts
+subjected|3=subjecteds|p=subjecteded|d=subjecteded|i=subjecteding
 understated|p=understated|d=understated
+unknowingly

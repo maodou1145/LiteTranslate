@@ -1,40 +1,30 @@
-aoki|s=aoki
+ambiguous|r=more ambiguous|t=most ambiguous
 appal|3=appals|p=appalled|d=appalled|i=appalling
-bight|s=bights|3=bights|p=bighted|d=bighted|i=bighting
-blackhawk|3=blackhawks
-blistered|p=blistered
-cincar|s=cincars
+cairns
 contrived|p=contrived|d=contrived
+conveniently|r=more conveniently|t=most conveniently
 crowded|p=crowded|d=crowded
 demarcate|3=demarcates|p=demarcated|d=demarcated|i=demarcating|n=demarcation
 deny|3=denies|p=denied|d=denied|i=denying|n=denial,denier
 dictator|s=dictators|j=dictatorial
-disinherited|p=disinherited
-electroencephalogram|s=electroencephalograms
-euro-issue|s=euro-issues
-evil-doer|s=evil-doers
-financial-service|s=financial-services
-flatworm|s=flatworms|3=flatworms
-floosy|s=floosies
-follow-up|s=follow-ups
+enormous|r=more enormous|t=most enormous
+eyesight
+fondly
 gambol|s=gambols|3=gambols|p=gambolled|d=gambolled|i=gambolling
 grumpy|s=grumpies|r=grumpier
+honduras
 horde|s=hordes
 hurry|3=hurries|p=hurried|d=hurried|i=hurrying
-immunoassay|s=immunoassays
 infelicity|s=infelicities
 initiative|s=initiatives
 lee|s=lees|j=leary,leal
+marseille|s=marseilles
+mavis
 meth|s=meths|3=meth
-newsbreak|s=newsbreaks
-nig|s=nigs
+optimism
+paralyzed|r=more paralyzed|t=most paralyzed
 peter|3=peters|p=petered|d=petered
-pmi|s=pmi
 river|s=rivers
-running-cost|s=running-costs
-scoffer|s=scoffers
-skerry|s=skerries
-sprayed|p=sprayed|d=sprayed
-tum|s=tums
+sites
+skinflint|s=skinflints
 underplay|3=underplays|p=underplayed|d=underplayed|i=underplaying
-under-report|s=under-reports|3=under-reports|i=under-reporting

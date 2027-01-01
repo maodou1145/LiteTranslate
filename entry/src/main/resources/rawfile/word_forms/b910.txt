@@ -1,36 +1,27 @@
-biomolecule|s=biomolecules
+barbed|r=more barbed|t=most barbed
 caring|i=caring
 clapboard|3=clapboards|p=clapboarded|d=clapboarded|i=clapboarding
 controlled|p=controlled|d=controlled
-coxite|s=coxites
 district|s=districts|3=districts|p=districted|d=districted|i=districting
-doddy|s=doddies
-electromyogram|s=electromyograms
-epidural|s=epidurals
-etherize|3=etherizes|p=etherized|d=etherized|i=etherizing
+equitable|r=more equitable|t=most equitable
 famine|s=famines
-fem|s=fems
 feud|s=feuds|3=feuds|p=feuded|d=feuded|i=feuding|j=feudal
-free-rider|s=free-riders
 giving|s=givings|i=giving
 hacker|s=hackers
-handwash|s=handwashes|3=handwashes|p=handwashed|i=handwashing
 headphone|s=headphones
-hummingbird|s=hummingbirds
+hummingbird|s=humming-birds
 implantation|s=implantations
+insufferable|r=more insufferable|t=most insufferable
+intolerant|r=more intolerant|t=most intolerant
 invading|i=invading
-jenni|s=jenni
-kor|p=korred
-maudit|s=maudits
 nuanced|d=nuanced
 outright|s=outrights
 patrolman|s=patrolmen
-petra|s=petras
+profuse|r=more profuse|t=most profuse
 repatriation|s=repatriations
 resting|i=resting
-rollason|s=rollasons
-sevak|s=sevaks
-slum-dweller|s=slum-dwellers
 starship|s=starships
+temporarily
 trader|s=traders
-vixen|s=vixens
+webb|s=webbs|j=webby
+wretched|r=more wretched|t=most wretched

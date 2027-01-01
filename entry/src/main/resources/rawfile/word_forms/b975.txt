@@ -1,37 +1,21 @@
 aborted|p=aborted
-alternant|s=alternants
 annihilate|s=annihilates|3=annihilates|p=annihilated|d=annihilated|i=annihilating|n=annihilation
-arpeggiate|3=arpeggiates|p=arpeggiated
-berliner|s=berliners
+bearded|r=more bearded|t=most bearded
 cam|s=cams|p=cammed
-cartway|s=cartways
-charleston|p=charlestoned
-cinematographer|s=cinematographers
+clive|s=clives
 clump|s=clumps|3=clumps|p=clumped|d=clumped|i=clumping|j=clumpy|n=clumpy
 corkscrew|s=corkscrews|3=corkscrews|p=corkscrewed|d=corkscrewed|i=corkscrewing
-discontinued|p=discontinued|d=discontinued
-doomsayer|s=doomsayers
-elicitor|s=elicitors
 esther|s=esthers
-fusilier|s=fusiliers
 gala|s=galas
-galli|s=galli
-gete|s=getes|i=geting
 gust|s=gusts|3=gusts|p=gusted|d=gusted|i=gusting|j=gusty
-interrelated|p=interrelated|d=interrelated
+interrelated|d=inter-related
 jot|s=jots|3=jots|p=jotted|d=jotted|i=jotting|n=jotting
-krytron|s=krytrons
-midwater|s=midwaters
-numnah|s=numnahs
+laura|s=lauras
+lydia|s=lydias
+omnipotent|r=more omnipotent|t=most omnipotent
 perquisite|s=perquisites
-phonogram|s=phonograms
-pillow-fight|s=pillow-fights
-prescriptivist|s=prescriptivists
-remortgage|s=remortgages|3=remortgages|p=remortgaged|d=remortgaged|i=remortgaging
 roadway|s=roadways
-segmenting|s=segmentings|i=segmenting
 slippage|s=slippages
-slipped|p=slipped|d=slipped
 sluice|s=sluices|3=sluices|p=sluiced|d=sluiced|i=sluicing
 spacewalk|s=spacewalks|3=spacewalks|p=spacewalked|d=spacewalked|i=spacewalking|n=spacewalker
 spew|3=spews|p=spewed|d=spewed|i=spewing
@@ -39,6 +23,7 @@ support|s=supports|3=supports|p=supported|d=supported|i=supporting|j=supportive|
 suspicion|s=suspicions
 tadpole|s=tadpoles
 tumble|s=tumbles|3=tumbles|p=tumbled|d=tumbled|i=tumbling|n=tumbler,tumbling
-undrape|3=undrapes|p=undraped|d=undraped|i=undraping
-winter-sport|s=winter-sports
+vacant|r=more vacant|t=most vacant
+vermin|s=vermins|j=verminous
 wrist|s=wrists
+york|s=yorks

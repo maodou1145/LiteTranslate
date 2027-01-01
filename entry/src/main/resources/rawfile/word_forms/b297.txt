@@ -1,45 +1,37 @@
 announcer|s=announcers
-aquae|s=aquae
-arsonist|s=arsonists
-beckoned|d=beckoned
-bisected|p=bisected
-cataloging|i=cataloging
-cataloguer|s=cataloguers
+apocalyptic|r=more apocalyptic|t=most apocalyptic
+assertiveness
+befuddlement
 categorization|s=categorizations
-causer|s=causers
-cavorting|s=cavortings
-chantry|s=chantries
-contortion|s=contortions
-daytimer|s=daytimers
-debris-flow|s=debris-flows
+chalmers
+culinary|r=more culinary|t=most culinary
+degenerative|r=more degenerative|t=most degenerative
 extradition|s=extraditions
 fervour|s=fervours
 folio|s=folios
-graffitist|s=graffitists
+helpfully
 hick|s=hicks
+intently
+intractable|r=more intractable|t=most intractable
+ir
 israeli|s=israelis
+joyful|r=more joyful|t=most joyful
 knighthood|s=knighthoods
-landworker|s=landworkers
-law-court|s=law-courts
 legging|s=leggings|i=legging
-lifeguard|s=lifeguards|i=lifeguarding
-loci|s=loci
+lifeguard|s=life-guards
 mounting|s=mountings|i=mounting
-naaw|s=naaws
-nucleoprotein|s=nucleoproteins
+nongovernmental|r=more nongovernmental|t=most nongovernmental
+pettish|r=more pettish|t=most pettish
 position|s=positions|3=positions|p=positioned|d=positioned|i=positioning|j=positional|n=positioning
 proponent|s=proponents
 replicate|3=replicates|p=replicated|d=replicated|i=replicating|n=replication
+restful|r=more restful|t=most restful
 roach|s=roaches|3=roaches|p=roached|d=roached|i=roaching
-sanitizer|s=sanitizers
+sentimentalism
 settlement|s=settlements
-soft-ball|s=soft-balls
-tankard|s=tankards
+softball|s=soft-balls
+steamy|r=steamier|t=steamiest
 tortoise|s=tortoises|p=tortoised|i=tortoising
-tumble-dryer|s=tumble-dryers
-unacceptability|s=unacceptabilities
 unruly|r=unrulier
-westerly|s=westerlies
 whale|s=whales|3=whales|p=whaled|d=whaled|i=whaling|n=whaling,whaler
-whammy|s=whammies
-worded|p=worded|d=worded
+wondrous|r=more wondrous|t=most wondrous

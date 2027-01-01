@@ -1,49 +1,29 @@
-a-couple|p=a-coupled
-adjure|3=adjures|p=adjured|d=adjured|i=adjuring
+arrhythmic|r=more arrhythmic|t=most arrhythmic
 aureole|s=aureoles
-bare-knuckle|s=bare-knuckles
 bearer|s=bearers
-bluesman|s=bluesmen
-cantonment|s=cantonments
 cope|3=copes|p=coped|d=coped|i=coping|n=copy,coping
-cosmid|s=cosmids
-coulomb|s=coulombs
-counter-offensive|s=counter-offensives
-deltoid|s=deltoids
 dismantle|3=dismantles|p=dismantled|d=dismantled|i=dismantling|n=dismantling
-drive-by|s=drive-bys
 engage|3=engages|p=engaged|d=engaged|i=engaging|n=engagement
 enterprise|s=enterprises
-eroded|p=eroded|d=eroded
 examine|3=examines|p=examined|d=examined|i=examining|n=examination,examiner
 exporter|s=exporters
 fiasco|s=fiascos
-funicular|s=funiculars
 fuse|s=fuses|3=fuses|p=fused|d=fused|i=fusing|n=fusion
-galleried|p=galleried
+globalization
 goblet|s=goblets
-good-for-nothing|s=good-for-nothings
 kilo|s=kilos
-lymphoblast|s=lymphoblasts
-ministership|s=ministerships
+ladylike|r=more ladylike|t=most ladylike
 notepad|s=notepads
-parthian|s=parthians
 perform|3=performs|p=performed|d=performed|i=performing|n=performance,performer
 perfusion|s=perfusions
-pron|p=proned
-recoiled|p=recoiled
+politics
 regimen|s=regimens
-relict|s=relicts
-re-tile|d=re-tiled|i=re-tiling
 salesperson|s=salespersons
-sauropod|s=sauropods
-shearing|s=shearings|i=shearing
 stutter|s=stutters|3=stutters|p=stuttered|d=stuttered|i=stuttering|n=stutterer,stuttering
 sulk|s=sulks|3=sulks|p=sulked|d=sulked|i=sulking|j=sulky|n=sulky
-summoning|s=summonings|i=summoning
-sunshade|s=sunshades
+tenderly
+timeworn|r=more timeworn|t=most timeworn
+uninformed|r=more uninformed|t=most uninformed
 unite|3=unites|p=united|d=united|i=uniting|n=unity
 vacillate|3=vacillates|p=vacillated|d=vacillated|i=vacillating|n=vacillation
-vacuum-cleaner|s=vacuum-cleaners
 vodka|s=vodkas
-wowser|s=wowsers

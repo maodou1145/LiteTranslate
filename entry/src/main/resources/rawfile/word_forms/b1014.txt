@@ -1,41 +1,31 @@
-andalusian|s=andalusians
 arsenal|s=arsenals
+asymmetric|r=more asymmetric|t=most asymmetric
+audrey|s=audreys
 chasm|s=chasms
 compel|s=compels|3=compels|p=compelled|d=compelled|i=compelling
+conjectural|r=more conjectural|t=most conjectural
 consumer|s=consumers
-cross-motion|s=cross-motions
-davo|s=davos
 dealing|s=dealings|i=dealing
+deep-set
 degrade|s=degrades|3=degrades|p=degraded|d=degraded|i=degrading|n=degradation
 depravity|s=depravities
-divaricate|3=divaricates|p=divaricated|d=divaricated|i=divaricating
-fullback|s=fullbacks
-geum|s=geums
-gratia|s=gratias
-inciter|s=inciters
+espousal|s=espousals
+fullback|s=full-backs
+hippomenes
+inaugural|r=more inaugural|t=most inaugural
 insider|s=insiders
-instigated|p=instigated
 inveigh|s=inveighs|3=inveighs|p=inveighed|d=inveighed|i=inveighing
-jammed|d=jammed
-leopard-skin|s=leopard-skins
-lighthead|p=lightheaded
 ling|s=lings
-masseuse|s=masseuses
 mike|s=mikes
-moon-landing|s=moon-landings
-pre-adaptation|s=pre-adaptations
-psychopomp|s=psychopomps
+moonlit|r=more moonlit|t=most moonlit
+piggott|s=piggotts
+prosperous|r=more prosperous|t=most prosperous
+quite
 racist|s=racists
-re-route|i=re-routing
+results
+rotherham|s=rotherhams
 scaffold|s=scaffolds|3=scaffolds|p=scaffolded|d=scaffolded|i=scaffolding
 screening|s=screenings|i=screening
-secant|s=secants
 silicone|s=silicones
-smokery|s=smokeries
 spinning|i=spinning
-stenographer|s=stenographers
-tens|r=tenser
-vocalisation|s=vocalisations
-watered|p=watered|d=watered
-work-in|s=work-ins
 yeast|s=yeasts|j=yeasty

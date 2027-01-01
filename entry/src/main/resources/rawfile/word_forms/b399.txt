@@ -1,49 +1,33 @@
 actuate|3=actuates|p=actuated|d=actuated|i=actuating|n=actuator,actuation
-alae|s=alae
-antinomy|s=antinomies
 appeal|s=appeals|3=appeals|p=appealed|d=appealed|i=appealing
 appease|3=appeases|p=appeased|d=appeased|i=appeasing|n=appeasement,appeaser
-beer-mug|s=beer-mugs
-broadleaved|p=broadleaved
+authoritative|r=more authoritative|t=most authoritative
+beatrice|s=beatrices
+caroline|s=carolines
 catbird|s=catbirds
 choppy|r=choppier
 conceit|s=conceits
-contraflow|s=contraflows
-diplococci|s=diplococci
-distemper|s=distempers|3=distempers|p=distempered|d=distempered|i=distempering
-divorcee|s=divorcees
 elect|3=elects|p=elected|d=elected|i=electing|j=elective|n=election,elector
-executorship|s=executorships
-fire-eater|s=fire-eaters
+excitability|s=excitabilities
+expansive|r=more expansive|t=most expansive
+featureless|r=more featureless|t=most featureless
+gardner|s=gardners
 gear|s=gears|3=gears|p=geared|d=geared|i=gearing|n=gearing
-generated|p=generated|d=generated
 headhunting|i=headhunting
-ice-skate|s=ice-skates
+illusory|r=more illusory|t=most illusory
 impend|3=impends|p=impended|d=impended|i=impending
-inlier|s=inliers
-insurrectionary|s=insurrectionaries
+inappreciable|r=more inappreciable|t=most inappreciable
+insistent|r=more insistent|t=most insistent
+interdisciplinary
 lad|s=lads|j=laden
 lake|s=lakes|n=laker
-lighthearted|p=lighthearted|d=lighthearted
-lineup|s=lineups
-loaned|p=loaned
-mispricing|s=mispricings|i=mispricing
-mobber|s=mobbers
-nef|s=nefs
-payback|s=paybacks
+lumbar|r=more lumbar|t=most lumbar
+motorola|s=motorolas
 phoenix|s=phoenixes
-phormium|s=phormiums
-reaching|s=reachings|i=reaching
-sauce-bottle|s=sauce-bottles
-self-image|s=self-images
-sitar|s=sitars
-softy|s=softies
+serviceable|r=more serviceable|t=most serviceable
 sore|s=sores|r=sorer
-spheroplast|s=spheroplasts|3=spheroplasts
 spreading|s=spreadings|i=spreading
-sterilizer|s=sterilizers
+superficial|s=superficials
 sympathise|s=sympathises|3=sympathises|p=sympathised|d=sympathised|i=sympathising|n=sympathiser
 syringe|s=syringes|3=syringes|p=syringed|d=syringed|i=syringing
 thistle|s=thistles
-timbrel|s=timbrels
-whatnot|s=whatnots|d=whatnotted

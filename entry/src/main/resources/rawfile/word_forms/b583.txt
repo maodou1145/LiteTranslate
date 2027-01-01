@@ -1,43 +1,28 @@
-ablate|s=ablates|3=ablates|p=ablated|d=ablated|i=ablating|n=ablation
+amid
 antecedent|s=antecedents
-approached|p=approached|d=approached
 authorship|s=authorships
-bacchante|s=bacchantes
 blackboard|s=blackboards
-chaplet|s=chaplets
-cotinga|s=cotingas
 courtship|s=courtships
-crosfield|s=crosfields
-cush|i=cushing|j=cushy
-deary|s=dearies
-denounced|p=denounced|d=denounced
+danube|s=danubes
 eclipse|s=eclipses|3=eclipses|p=eclipsed|d=eclipsed|i=eclipsing
 edged|p=edged|d=edged
-enumeration|s=enumerations
+educable|r=more educable|t=most educable
 firework|s=fireworks
-flume|s=flumes
-kea|s=keas
-lambskin|s=lambskins
+furious|r=more furious|t=most furious
+impecunious|r=more impecunious|t=most impecunious
+kate|s=kates
 limiting|i=limiting
-mana|s=manas
-mic|s=mics
 monsoon|s=monsoons
-newel|s=newels
+notoriously
 nubile|s=nubiles
-ochre|s=ochres
-ostinato|s=ostinatos
-polymorphism|s=polymorphisms
+physics
 prologue|s=prologues
-punjabi|s=punjabis
-quorn|s=quorns
+prudently
 refinance|3=refinances|p=refinanced|d=refinanced|i=refinancing
-reman|s=remans
-shillelagh|s=shillelaghs
-soffit|s=soffits
-spitball|s=spitballs
+senseless|r=more senseless|t=most senseless
+southerly|r=more southerly|t=most southerly
 stag|s=stags|3=stags|p=stagged|d=stagged|i=stagging|j=stagy|n=stagger,staging
-sui|s=sui
+such
 tighten|3=tightens|p=tightened|d=tightened|i=tightening|n=tightening
 tress|s=tresses
 welshman|s=welshmen
-wondering|s=wonderings|i=wondering

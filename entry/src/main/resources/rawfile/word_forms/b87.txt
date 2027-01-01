@@ -1,28 +1,15 @@
-blub|s=blubs|3=blubs|p=blubbed|d=blubbed|i=blubbing|n=blubber
+aristotle|s=aristotles
+by
 carlo|s=carlos
 credential|p=credentialed
-demerge|p=demerged|d=demerged|i=demerging|n=demerger
 depraved|p=depraved|d=depraved
-desalt|3=desalts|p=desalted|d=desalted|i=desalting
-diphthong|s=diphthongs|3=diphthongs
-ensheathe|d=ensheathed
-glew|d=glewed
-headdress|s=headdresses
-humpback|s=humpbacks|p=humpbacked
+disinterested|r=more disinterested|t=most disinterested
+headdress|s=head-dresses
 intuition|s=intuitions
-maimed|d=maimed
+liable|r=more liable|t=most liable
 mini|s=minis
-mozo|s=mozos
-muppet|s=muppets
-over-dry|i=over-drying
-over-fill|3=over-fills
-owner-operator|s=owner-operators
-pastellist|s=pastellists
-shearling|s=shearlings|i=shearling
-skirting-board|s=skirting-boards
-stylisation|s=stylisations
+osseous|r=more osseous|t=most osseous
+socialization|s=socializations
 taxing|i=taxing
+terribly
 thermostat|s=thermostats|d=thermostatted|j=thermostatic
-thylacine|s=thylacines
-turion|s=turions
-water-softener|s=water-softeners

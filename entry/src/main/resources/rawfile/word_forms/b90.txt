@@ -1,46 +1,24 @@
 accelerating|i=accelerating
-amalfi|s=amalfi
-applet|s=applets
-betook|p=betook
-blacky|s=blackies
 blue|s=blues|3=blues|p=blued|d=blued|i=bluing|n=blueness,bluing
 bride|s=brides|j=bridal
-caretaker|s=caretakers
+caretaker|s=care-takers
 compensation|s=compensations
-condensing|i=condensing
-cubist|s=cubists
+delicately
+denmark|s=denmarks
 embroidery|s=embroideries
-exterminator|s=exterminators
-flagged|p=flagged|d=flagged
-grudger|s=grudgers
-guaranteeing|i=guaranteeing
-hackle|s=hackles|3=hackles|p=hackled|d=hackled|i=hackling
+filings
+helpless|r=more helpless|t=most helpless
 impede|3=impedes|p=impeded|d=impeded|i=impeding|n=impedance
-inamorata|s=inamoratas
-information-flow|s=information-flows
 insensitivity|s=insensitivities
-irc|s=ircs
-kell|i=kelling
-leeboard|s=leeboards
-love-scene|s=love-scenes
-neo-expressionist|s=neo-expressionists
-non-metal|s=non-metals
-optimizing|i=optimizing
-outshining|i=outshining
+iridescent|r=more iridescent|t=most iridescent
+overbearing|r=more overbearing|t=most overbearing
 pendulum|s=pendulums
 plasmid|s=plasmids
-prattler|s=prattlers
+prosocial|r=more prosocial|t=most prosocial
 radical|s=radicals
-reprint|s=reprints|3=reprints|p=reprinted|d=reprinted|i=reprinting
+reprint|d=re-printed|i=re-printing
 scaled|p=scaled|d=scaled
-seneschal|s=seneschals
-spilite|s=spilites
-stacking|s=stackings|i=stacking
-teach-in|s=teach-ins
-tea-drinking|s=tea-drinkings
-tranquillize|3=tranquillizes|p=tranquillized|d=tranquillized|i=tranquillizing|n=tranquillizer
+toed|r=more toed|t=most toed
 transnational|s=transnationals
 vanished|p=vanished|d=vanished
-warping|i=warping
-wing-forward|s=wing-forwards
 wreathe|s=wreathes|3=wreathes|p=wreathed|d=wreathed|i=wreathing

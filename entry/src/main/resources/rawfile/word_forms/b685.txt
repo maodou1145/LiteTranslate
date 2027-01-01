@@ -1,36 +1,24 @@
+almighty|r=more almighty|t=most almighty
 bawdy|t=bawdiest
-behaviourist|s=behaviourists
-call-box|s=call-boxes
-castaway|s=castaways
 caveman|s=cavemen
-disrupting|i=disrupting
+devore|s=devores
 employed|p=employed|d=employed
 endure|3=endures|p=endured|d=endured|i=enduring|n=endurance
-foresail|s=foresails
-halley|s=halleys
-insectivore|s=insectivores|j=insectivorous
-laced|p=laced
-lagging|i=lagging
-looy|s=looies
-louvred|d=louvred
+fraternal|r=more fraternal|t=most fraternal
+geologic|r=more geologic|t=most geologic
+higgins
 modal|s=modals
 notable|s=notables|3=notables
-novia|s=novias
 obstetrician|s=obstetricians
-participle|s=participles
-physiognomist|s=physiognomists
 preconceived|p=preconceived
 print|s=prints|3=prints|p=printed|d=printed|i=printing|n=printer,printing
 pro|s=pros
 regime|s=regimes
-reinsure|3=reinsures|p=reinsured|d=reinsured|i=reinsuring|n=reinsurance
 repairman|s=repairmen
-resinate|3=resinates|p=resinated|d=resinated|i=resinating
+requital|s=requitals
 rounded|p=rounded|d=rounded
-standby|s=standbys
+stephenson|s=stephensons
 subtle|r=subtler|t=subtlest
-trestle-table|s=trestle-tables
-vc|s=vcs
+unauthorised|r=more unauthorised|t=most unauthorised
 wander|3=wanders|p=wandered|d=wandered|i=wandering|n=wanderer,wandering
 wood|s=woods|j=wooden,woody
-zoonose|s=zoonoses

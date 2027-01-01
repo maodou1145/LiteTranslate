@@ -1,46 +1,27 @@
-babbling|s=babblings|i=babbling
-battlemented|p=battlemented
-breakbeat|s=breakbeats
-cellarmaster|s=cellarmasters
-codicil|s=codicils
-coefficient|s=coefficients
+coefficient|s=co-efficients
 collocation|s=collocations
 condenser|s=condensers
-conduce|3=conduces|p=conduced|d=conduced|i=conducing|n=conduction
+cortisol|s=cortisols
 daffodil|s=daffodils
+deductive|r=more deductive|t=most deductive
 delight|s=delights|3=delights|p=delighted|d=delighted|i=delighting|j=delightful
-enmeshed|p=enmeshed|d=enmeshed
 extrapolate|s=extrapolates|3=extrapolates|p=extrapolated|d=extrapolated|i=extrapolating|n=extrapolation
 fireball|s=fireballs
-floor-plan|s=floor-plans
-gatehouse|s=gatehouses
-germanise|p=germanised|d=germanised
 glitch|s=glitches
 gyration|s=gyrations
-hasid|s=hasids|j=hasidic
+huxley|s=huxleys
 interstate|s=interstates
-itinerate|3=itinerates|p=itinerated|d=itinerated|i=itinerating
-itwa|s=itwas
 landlady|s=landladies
 leverage|s=leverages|3=leverages|p=leveraged|d=leveraged|i=leveraging
-miscall|3=miscalls|p=miscalled|d=miscalled|i=miscalling
-mudflat|s=mudflats
-nailed|d=nailed
-non-driver|s=non-drivers
-optimizer|s=optimizers
-quintuplet|s=quintuplets
+maclean|s=macleans
+potassium
+prefer…to…
 reassessment|s=reassessments
-rectifier|s=rectifiers
 refraction|s=refractions
-repairing|i=repairing
-serpin|s=serpins
-shipwrecked|p=shipwrecked
-siamese|p=siamesed
+renascent|r=more renascent|t=most renascent
 soaring|i=soaring
-stacker|s=stackers
-swallow-tail|s=swallow-tails
-teetering|i=teetering
-trogon|s=trogons
+telescopic|r=more telescopic|t=most telescopic
+tresses
+unprotected|r=more unprotected|t=most unprotected
 verse|s=verses|3=verses|p=versed|d=versed|i=versing|n=version
 yielding|i=yielding
-yodel|3=yodels|p=yodelled|d=yodelled|i=yodelling

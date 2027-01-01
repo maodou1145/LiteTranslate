@@ -1,40 +1,24 @@
-alginate|s=alginates
-bathurst|s=bathursts
-bearskin|s=bearskins
+biodegradable|r=more biodegradable|t=most biodegradable
 calumny|s=calumnies
-coelom|s=coeloms
-conferee|s=conferees
 conflagration|s=conflagrations
-disunited|p=disunited
 draught|s=draughts|p=draughted|d=draughted|i=draughting|j=draughty
-fange|p=fanged
-gdn|s=gdns
-harmonization|s=harmonizations
+elitism
+exemplary|r=more exemplary|t=most exemplary
+famed|r=more famed|t=most famed
+grueling|r=more grueling|t=most grueling
 heartland|s=heartlands
-interned|d=interned
-legalist|s=legalists|j=legalistic
-lieutenant-general|s=lieutenant-generals
-merlon|s=merlons
-monoamine|s=monoamines
-mustang|s=mustangs|3=mustangs
-nerve-ending|s=nerve-endings
-oceano|s=oceanos
-olearia|s=olearias
-over-sexed|p=over-sexed
-paganize|3=paganizes|p=paganized|d=paganized|i=paganizing
+hysterically
+mckenna|s=mckennas
 pall|s=palls|3=palls|p=palled|d=palled|i=palling|j=pally|n=pallor
 polishing|i=polishing
-radioimmunoassay|s=radioimmunoassays
-recalling|i=recalling
-reinforcement|s=reinforcements
+reinforcement|s=re-inforcements
+roberts
 sacrifice|s=sacrifices|3=sacrifices|p=sacrificed|d=sacrificed|i=sacrificing|j=sacrificial
-self-adhesive|s=self-adhesives
-shute|s=shutes
-spooning|i=spooning
-streamlining|i=streamlining
+seriously
 sultry|t=sultriest
-tuberculin|s=tuberculins
 tumult|s=tumults
-turnround|s=turnrounds
+unsightly|r=more unsightly|t=most unsightly
 variegation|s=variegations
+walton|s=waltons
+while
 working|s=workings|i=working

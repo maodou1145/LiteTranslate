@@ -1,41 +1,30 @@
-bal|s=bals
-bathhouse|s=bathhouses
-bloodworm|s=bloodworms
-cestode|s=cestodes
-checkmate|3=checkmates|p=checkmated|d=checkmated|i=checkmating
-curiae|s=curiae
-dawg|s=dawgs
+anova
+bathhouse|s=bath-houses
+brevity|s=brevities
 deaden|3=deadens|p=deadened|d=deadened|i=deadening|n=deadening
 den|s=dens
+didactic|r=more didactic|t=most didactic
 ego|s=egos
-fellow-heir|s=fellow-heirs
 fester|s=festers|3=festers|p=festered|d=festered|i=festering|n=festering
-fidgeting|i=fidgeting
-fip|s=fips|3=fips
 frontier|s=frontiers
-goin|i=goin
-grump|s=grumps|3=grumps|p=grumped|i=grumping|j=grumpy
 hydro-electric|s=hydro-electrics
-irim|s=irims|3=irims
 kindle|3=kindles|p=kindled|d=kindled|i=kindling|n=kindling
 legend|s=legends|j=legendary
-luv|s=luvs|3=luvs
-metanarrative|s=metanarratives
-minicab|s=minicabs
+lynn|s=lynns
 monthly|s=monthlies
+much
 nordic|s=nordics
+ought
 outlet|s=outlets
-panhandler|s=panhandlers
 perfect|3=perfects|p=perfected|d=perfected|i=perfecting|j=perfective|n=perfection,perfecting
-retraining|i=retraining
-rhumba|s=rhumbas
-sailing-ship|s=sailing-ships
+pervasive|r=more pervasive|t=most pervasive
+retraining|i=re-training
+seven
 shabby|r=shabbier|t=shabbiest
-tagg|s=taggs
-thun|s=thuns
+symbiotic|r=more symbiotic|t=most symbiotic
+those
 tolerance|s=tolerances
-travel-writer|s=travel-writers
 trowel|s=trowels|3=trowels|p=trowelled|d=trowelled|i=trowelling
+unaffected|r=more unaffected|t=most unaffected
+underserved|r=more underserved|t=most underserved
 waxed|p=waxed|d=waxed
-wesson|s=wessons
-whish|3=whishes|p=whished|d=whished|i=whishing

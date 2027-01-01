@@ -1,30 +1,28 @@
 affirm|s=affirms|3=affirms|p=affirmed|d=affirmed|i=affirming|n=affirmation
 anthology|s=anthologies
-babee|s=babees
-befoul|3=befouls|p=befouled|d=befouled|i=befouling
-catsuit|s=catsuits
-come-on|s=come-ons
+backward|r=more backward|t=most backward
+chary|r=more chary|t=most chary
 confuse|3=confuses|p=confused|d=confused|i=confusing|n=confusion
+crops
+cursory|r=more cursory|t=most cursory
 determination|s=determinations
-double-test|s=double-tests
 enrichment|s=enrichments
 entity|s=entities
 ethanol|s=ethanols
-glycoprotein|s=glycoproteins
-high-achiever|s=high-achievers
+frankfurt|s=frankfurts
+harris
+idiosyncratic|r=more idiosyncratic|t=most idiosyncratic
 institutional|s=institutionals
-journo|s=journos
-living-quarter|s=living-quarters
+macabre|r=more macabre|t=most macabre
 memoir|s=memoirs
-outgoer|s=outgoers|3=outgoers
-russ|3=russes
-sitcom|s=sitcoms
-skipping-rope|s=skipping-ropes
-smooching|i=smooching
-sneezing|i=sneezing
+oops
+sadly
+sitcom|s=sit-coms
 snipe|s=snipes|3=snipes|p=sniped|d=sniped|i=sniping|n=sniper
 stalking|i=stalking
 symbolise|3=symbolises|p=symbolised|d=symbolised|i=symbolising
-thurible|s=thuribles
+syntax|s=syntaxes
+tcr
 uncle|s=uncles
 untidy|r=untidier|t=untidiest
+winnings

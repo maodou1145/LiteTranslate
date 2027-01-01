@@ -1,47 +1,26 @@
-air-bubble|s=air-bubbles
-anesthetize|3=anesthetizes|p=anesthetized|d=anesthetized|i=anesthetizing
-araceae|s=araceae
-artex|p=artexed
-barnacle|s=barnacles|p=barnacled
+amis
+approaches
+atkins
 biennial|s=biennials
-bowser|s=bowsers
-cadenza|s=cadenzas
+bodybuilding|s=bodybuildings
 clan|s=clans
-close-out|s=close-outs
-codebook|s=codebooks
-coelacanth|s=coelacanths
-conveyor-belt|s=conveyor-belts
-coxswain|s=coxswains
-deer-hound|s=deer-hounds
-denying|i=denying
+comprehensible|r=more comprehensible|t=most comprehensible
 device|s=devices
-discommode|3=discommodes|p=discommoded|d=discommoded|i=discommoding
-discoverer|s=discoverers
-dodo|s=dodos
-epoxide|s=epoxides
-flared|p=flared
-fokker|s=fokkers
-gloomster|s=gloomsters
+fahrenheit|r=more fahrenheit|t=most fahrenheit
+grateful|r=more grateful|t=most grateful
 heresy|s=heresies
-hurrying|i=hurrying
-indri|s=indri
+ian
+identifiable|r=more identifiable|t=most identifiable
 indurate|3=indurates|p=indurated|d=indurated|i=indurating|n=induration
-intubate|3=intubates|p=intubated|d=intubated|i=intubating|n=intubation
-lamborghini|s=lamborghini
+inner
 locust|s=locusts|3=locusts
-mameluk|s=mameluks
-midshipman|s=midshipmen
-mini-roundabout|s=mini-roundabouts
-overdone|d=overdone
-personified|p=personified
-police-station|s=police-stations
+mozambique|s=mozambiques
+occupants
+pou
+qqv
 rhapsody|s=rhapsodies|j=rhapsodic
 shrinkage|s=shrinkages
-shutdown|s=shutdowns
 sill|s=sills|j=silly
-snick|s=snicks|3=snicks|p=snicked|d=snicked|i=snicking|n=snicker
 soluble|s=solubles
-tabled|s=tableds
-ultimacy|s=ultimacies
-unbind|3=unbinds|p=unbound|d=unbound|i=unbinding
-underreporting|i=underreporting
+subconscious
+unassailable|r=more unassailable|t=most unassailable

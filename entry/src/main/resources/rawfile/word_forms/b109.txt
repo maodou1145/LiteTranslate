@@ -1,50 +1,39 @@
-aspinwall|3=aspinwalls
+anonymous|r=more anonymous|t=most anonymous
 blinding|s=blindings|i=blinding
 booze|3=boozes|p=boozed|d=boozed|i=boozing|n=boozer
 breakaway|s=breakaways
-buy-back|s=buy-backs
-capriati|s=capriati
 changing|i=changing
+colossus
 concentration|s=concentrations
-crepitate|3=crepitates|p=crepitated|d=crepitated|i=crepitating
-divesting|i=divesting
-dressmaker|s=dressmakers
+cp
+detestable|r=more detestable|t=most detestable
+economically
 flip|s=flips|3=flips|p=flipped|d=flipped|i=flipping|j=flippy|n=flipper
-gallica|s=gallicas
+frantically
+greece|s=greeces
 helmet|s=helmets
 hogan|s=hogans
 humanitarian|s=humanitarians
-impingement|s=impingements
-inglese|s=ingleses
-inhaled|p=inhaled
-insufflate|3=insufflates|p=insufflated|d=insufflated|i=insufflating
-jeremiad|s=jeremiads
 jock|s=jocks|p=jocked|d=jocked
+jocund|r=more jocund|t=most jocund
 laundromat|s=laundromats
 leach|3=leaches|p=leached|d=leached|i=leaching
-leadwork|s=leadworks
 lightness|s=lightnesses
-loudspeaker|s=loudspeakers|p=loudspeakered|i=loudspeakering
+loudspeaker|s=loud-speakers
 m|p=med
 manatee|s=manatees
 manipulative|s=manipulatives
 matriarch|s=matriarchs|j=matriarchal
-mauritanian|s=mauritanians
+melodious|r=more melodious|t=most melodious
 misread|3=misreads|p=misread|d=misread|i=misreading|n=misreading
 ordered|p=ordered|d=ordered
-paracelsian|s=paracelsians
 parity|s=parities
 probing|s=probings|i=probing
 puree|s=purees|3=purees|p=pureed|d=pureed|i=pureeing
-pushrod|s=pushrods
-redrafted|p=redrafted
 shore|s=shores|3=shores|p=shored|d=shored|i=shoring
-stagehand|s=stagehands
 stammer|s=stammers|3=stammers|p=stammered|d=stammered|i=stammering|n=stammering
-sub-harmonic|s=sub-harmonics
-tapescript|s=tapescripts
 tern|s=terns|j=ternary
 tha|s=thas
 transfix|s=transfixes|3=transfixes|p=transfixed|d=transfixed|i=transfixing
-ungulate|s=ungulates|3=ungulates
+virtuous|r=more virtuous|t=most virtuous
 volley|s=volleys|3=volleys|p=volleyed|d=volleyed|i=volleying

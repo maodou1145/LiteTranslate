@@ -1,47 +1,29 @@
-adio|s=adios
+anecdotal|r=more anecdotal|t=most anecdotal
 arbitrage|s=arbitrages|3=arbitrages|p=arbitraged|d=arbitraged|i=arbitraging
-bel|s=bels
+biomedical|r=more biomedical|t=most biomedical
 bulldoze|3=bulldozes|p=bulldozed|d=bulldozed|i=bulldozing|n=bulldozer,bulldozing
-cigarette-end|s=cigarette-ends
 claret|s=clarets
-controllable|s=controllables
+compulsory|r=more compulsory|t=most compulsory
+corbett
+decidedly
 denude|3=denudes|p=denuded|d=denuded|i=denuding
 din|s=dins|3=dins|p=dinned|d=dinned|i=dinning|n=dinner,dining
+disparaging|r=more disparaging|t=most disparaging
 dm|s=dms
-ducking|s=duckings|i=ducking
-eko|s=ekos
 epoch|s=epochs|j=epochal
-firebreak|s=firebreaks
-floss|s=flosses|3=flosses|p=flossed|d=flossed|i=flossing
-gas-ring|s=gas-rings
-in-hour|s=in-hours
-iss|d=issed
-jewell|s=jewells|n=jeweller
-joyriding|i=joyriding
+expiation|s=expiations
+financial|r=more financial|t=most financial
+illustrious|r=more illustrious|t=most illustrious
 jut|s=juts|3=juts|p=jutted|d=jutted|i=jutting
-kelvin|s=kelvins
-kiva|s=kivas
-lacto|s=lactos
-lily-pad|s=lily-pads
-maximizing|i=maximizing
+nervousness
+obtrusive|r=more obtrusive|t=most obtrusive
 opencast|i=opencasting
-oxcart|s=oxcarts
+oxfam
 penalty|s=penalties
-philander|3=philanders|p=philandered|d=philandered|i=philandering|n=philanderer
-pseudolymphoma|s=pseudolymphomas
-quiddity|s=quiddities
-roughing|i=roughing
-sani|s=sani
-slavonian|s=slavonians
-slot-machine|s=slot-machines
-stabled|d=stabled
+proudly
+riley|r=rileyer|t=rileyest
 strum|s=strums|3=strums|p=strummed|d=strummed|i=strumming
-sunblind|s=sunblinds
 susceptible|s=susceptibles
-toft|s=tofts
-two-year|s=two-years
-underlining|s=underlinings|i=underlining
-unfound|3=unfounds
 wafer|s=wafers
 waggon|s=waggons|p=waggoned|i=waggoning
-workingman|s=workingmen
+woodstock|s=woodstocks

@@ -1,39 +1,21 @@
-actualise|p=actualised|d=actualised|i=actualising
-anthraquinone|s=anthraquinones
-backpacker|s=backpackers
-barga|s=bargas
+an
+backpacker|s=back-packers
+barbarous|r=more barbarous|t=most barbarous
 cactus|s=cacti
-check-in|s=check-ins
-cinephile|s=cinephiles
-constabulary|s=constabularies
+competent|r=more competent|t=most competent
 daring|i=daring
-demoiselle|s=demoiselles
-disciplining|i=disciplining
-endocrinologist|s=endocrinologists
+elliptical|r=more elliptical|t=most elliptical
 enthusiasm|s=enthusiasms
-fir-tree|s=fir-trees
-gamine|s=gamines
-gummed|p=gummed|d=gummed
-highwayman|s=highwaymen
+hairdressing|s=hairdressings
 icicle|s=icicles
-judged|p=judged|d=judged
-kickback|s=kickbacks
-logbook|s=logbooks
-moped|s=mopeds|3=mopeds|p=moped
+kickback|s=kick-backs
+lamentable|r=more lamentable|t=most lamentable
 orientate|3=orientates|p=orientated|d=orientated|i=orientating|n=orientation
-osred|p=osred
-outgrown|d=outgrown
 patrician|s=patricians
-perturbed|p=perturbed|d=perturbed
-re-enforcement|s=re-enforcements
+penniless|r=more penniless|t=most penniless
 resume|s=resumes|3=resumes|p=resumed|d=resumed|i=resuming
-sacrist|s=sacrists
-slide-rule|s=slide-rules
-spooked|p=spooked|d=spooked
+rotura
 streamer|s=streamers
-sub-directory|s=sub-directories
 summit|s=summits
-tacking|i=tacking
 typewriter|s=typewriters
 urinal|s=urinals
-vasectomy|s=vasectomies

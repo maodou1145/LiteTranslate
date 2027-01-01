@@ -1,48 +1,20 @@
-akkadian|s=akkadians
-attainer|s=attainers
-bushman|s=bushmen
-cama|s=camas
-carlist|s=carlists
-counter-accusation|s=counter-accusations
-cryptogam|s=cryptogams
-de-seed|p=de-seeded
-diorite|s=diorites
-disconfirm|3=disconfirms|p=disconfirmed|d=disconfirmed|i=disconfirming
-dualling|i=dualling
-durbar|s=durbars
+aptly
+astronomical|r=more astronomical|t=most astronomical
+cloud-capped
+earsplitting|r=more earsplitting|t=most earsplitting
 enervate|3=enervates|p=enervated|d=enervated|i=enervating
 enlarged|p=enlarged|d=enlarged
 faltering|i=faltering
-feuille|s=feuilles
 fibre|s=fibres|j=fibrous
-flaking|i=flaking
-fumigator|s=fumigators
-godling|s=godlings
 governorship|s=governorships
-humping|i=humping
-hydrogenated|p=hydrogenated
 hymn|s=hymns|3=hymns|p=hymned|d=hymned|i=hymning|j=hymnal|n=hymnal
-influencing|i=influencing
+infallible|r=more infallible|t=most infallible
 jealousy|s=jealousies
-lunacy|s=lunacies|j=lunatic
-mispronounce|3=mispronounces|p=mispronounced|d=mispronounced|i=mispronouncing
+leisurely|r=more leisurely|t=most leisurely
 nationalization|s=nationalizations
-open-topper|s=open-toppers
-osier|s=osiers
-palpebrate|3=palpebrates|p=palpebrated|d=palpebrated|i=palpebrating
-parenthetical|s=parentheticals
-process-server|s=process-servers
-rebreathe|p=rebreathed
-record-player|s=record-players
-re-educate|p=re-educated|d=re-educated|i=re-educating
-ricci|s=ricci
-roof-tree|s=roof-trees
-shellshock|p=shellshocked
-squill|s=squills|3=squills
-strangulated|p=strangulated|d=strangulated
+rubicund|r=more rubicund|t=most rubicund
 stretcher|s=stretchers|p=stretchered|d=stretchered
-stroma|s=stromas
 swear|3=swears|p=swore|d=sworn|i=swearing
 terrace|s=terraces|3=terraces|p=terraced|d=terraced|i=terracing
+uninitiated|r=more uninitiated|t=most uninitiated
 upside|s=upsides
-u-turn|s=u-turns

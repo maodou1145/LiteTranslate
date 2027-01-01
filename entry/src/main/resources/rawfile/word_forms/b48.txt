@@ -1,53 +1,32 @@
-airbrush|s=airbrushes|3=airbrushes|p=airbrushed|d=airbrushed|i=airbrushing
-armrest|s=armrests
+agape|r=more agape|t=most agape
+armrest|s=arm-rests
 ascertain|3=ascertains|p=ascertained|d=ascertained|i=ascertaining|n=ascertainment
 beer|s=beers|j=beery
-bewail|3=bewails|p=bewailed|d=bewailed|i=bewailing
 binoculars|s=binoculars
-buckled|p=buckled|d=buckled
-call-out|s=call-outs
 charged|p=charged|d=charged
+contemptible|r=more contemptible|t=most contemptible
 coronation|s=coronations
-cutaway|s=cutaways
+coterminous|r=more coterminous|t=most coterminous
+cumulus
 cutting|s=cuttings|i=cutting
-deconsecrate|3=deconsecrates|p=deconsecrated|d=deconsecrated|i=deconsecrating
 didgeridoo|s=didgeridoos
-dissected|p=dissected|d=dissected
+diligence|s=diligences
 distiller|s=distillers
-dogmatize|3=dogmatizes|p=dogmatized|d=dogmatized|i=dogmatizing
+dunlop|s=dunlops
 dynasty|s=dynasties|j=dynastic
-electrophorese|p=electrophoresed|d=electrophoresed
 equip|3=equips|p=equipped|d=equipped|i=equipping|n=equipment
-fibber|s=fibbers
 flirtation|s=flirtations
-garryowen|s=garryowens
 greenwood|s=greenwoods
 grunt|s=grunts|3=grunts|p=grunted|d=grunted|i=grunting
 headmistress|s=headmistresses
-heinkel|s=heinkels
-home-base|s=home-bases
 incursion|s=incursions
-irrupt|3=irrupts|p=irrupted|d=irrupted|i=irrupting|n=irruption
-keyway|s=keyways
+jeweler|s=jewelers
 labor|s=labors|3=labors|p=labored|d=labored|i=laboring|n=laborer
-non-sentence|s=non-sentences
-pathname|s=pathnames
+outspoken|r=more outspoken|t=most outspoken
 pathologist|s=pathologists
 performance|s=performances
-placated|p=placated
-plectrum|s=plectrums
-pooh-pooh|3=pooh-poohs|p=pooh-poohed|d=pooh-poohed|i=pooh-poohing
-presser|s=pressers
-replaced|p=replaced|d=replaced
-reverberating|i=reverberating
 rhythmic|s=rhythmics
-scene-stealer|s=scene-stealers
-scraped|p=scraped|d=scraped
-secretary-general|s=secretary-generals
-sulci|s=sulci
-superglue|s=superglues|p=superglued|d=superglued
 swearing|i=swearing
 theologian|s=theologians
-train-driver|s=train-drivers
-unitholder|s=unitholders
-wedged|d=wedged
+unexceptionable|r=more unexceptionable|t=most unexceptionable
+wilfully

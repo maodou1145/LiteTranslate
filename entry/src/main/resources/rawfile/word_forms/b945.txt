@@ -1,39 +1,27 @@
-assoil|3=assoils|p=assoiled|d=assoiled|i=assoiling
-bareheaded|p=bareheaded
-began|s=begans
-burgy|s=burgies
+bryony|s=bryonies
 chipmunk|s=chipmunks
-coining|s=coinings|i=coining
-cross-examination|s=cross-examinations
-dashed|p=dashed|d=dashed
-depilatory|s=depilatories
-desensitize|3=desensitizes|p=desensitized|d=desensitized|i=desensitizing|n=desensitization
-exploder|s=exploders
-flocking|i=flocking
+condescension|s=condescensions
+congregational|r=more congregational|t=most congregational
+fairly
 follow|3=follows|p=followed|d=followed|i=following|n=following,follower
-greybeard|s=greybeards
+gently
+guru|s=gurus
 hillbilly|s=hillbillies
 historian|s=historians
-insurrectionist|s=insurrectionists
-intrench|3=intrenches|p=intrenched|d=intrenched|i=intrenching
-lemur|s=lemurs|3=lemurs
+immediate|r=more immediate|t=most immediate
+impartiality|s=impartialities
+imperceptible|r=more imperceptible|t=most imperceptible
+japanese|s=japaneses
 lining|s=linings|i=lining
-medievalist|s=medievalists
+luck|j=lucky,luckless
 monopolise|3=monopolises|p=monopolised|d=monopolised|i=monopolising
 negligent|r=negligenter
-overstretch|3=overstretches|p=overstretched|d=overstretched|i=overstretching
-playe|s=playes
-relaying|i=relaying
-schistosome|s=schistosomes
-seddon|s=seddons
-skinning|i=skinning
-starduster|s=stardusters
-storer|s=storers
+persnickety|r=more persnickety|t=most persnickety
+piecemeal|r=more piecemeal|t=most piecemeal
+plankton|s=planktons|j=planktonic
+sarajevo|s=sarajevoes
 talisman|s=talismans|j=talismanic
 tell|3=tells|p=told|d=told|i=telling|n=telly,telling
-tractarian|s=tractarians
-vaseline|s=vaselines
-vfa|s=vfas
-white-and-black|s=white-and-blacks
+t-rex
+unaccompanied|r=more unaccompanied|t=most unaccompanied
 whittle|s=whittles|3=whittles|p=whittled|d=whittled|i=whittling
-zoanthid|s=zoanthids

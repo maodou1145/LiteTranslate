@@ -1,34 +1,23 @@
-allometry|s=allometries|j=allometric
-anencephalic|s=anencephalics
-arcuated|p=arcuated
-ation|s=ations
-blit|r=blitter
+automotive|r=more automotive|t=most automotive
 cadet|s=cadets
 carcinogen|s=carcinogens|j=carcinogenic
-centralist|s=centralists
-combust|3=combusts|p=combusted|d=combusted|i=combusting|n=combustion,combustor
-couloir|s=couloirs
+conversant|r=more conversant|t=most conversant
 cramp|s=cramps|3=cramps|p=cramped|d=cramped|i=cramping
-death-camp|s=death-camps
-despiser|s=despisers
+entitled|r=more entitled|t=most entitled
 flake|s=flakes|3=flakes|p=flaked|d=flaked|i=flaking
+holman|s=holmans
 infield|s=infields
 influence|s=influences|3=influences|p=influenced|d=influenced|i=influencing|j=influential
 inverted|p=inverted|d=inverted
-junker|s=junkers
+labile|r=more labile|t=most labile
 lord|3=lords|p=lorded|d=lorded|i=lording|j=lordly
 mast|s=masts|p=masted|n=master
-mbyte|s=mbytes
 merging|i=merging
-muralist|s=muralists
 pulitzer|s=pulitzers
 recess|s=recesses|3=recesses|p=recessed|d=recessed|i=recessing|j=recessive|n=recession
 riverbed|s=riverbeds
 schizophrenia|s=schizophrenias
-self-deception|s=self-deceptions
-shoo|s=shoos|3=shoos|p=shooed|d=shooed|i=shooing
-splosh|s=sploshes|3=sploshes|p=sploshed|d=sploshed|i=sploshing
-subvent|d=subvented
+subsequent|r=more subsequent|t=most subsequent
 tawny|s=tawnies
-video-link|s=video-links
-wide-body|s=wide-bodies
+unsigned
+waterfowl|s=waterfowls
