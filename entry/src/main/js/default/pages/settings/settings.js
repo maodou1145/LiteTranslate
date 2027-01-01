@@ -29,7 +29,9 @@ export default {
 
         isShow: {
             Main: true,
-            SearchSettings: false
+            SearchSettings: false,
+            chineseCount: false,
+            historyCount: false
         },
         AutoSearch: true,
         AlwaysOn: true,
@@ -49,16 +51,9 @@ export default {
         historyRange: [10,20,30,40,50,60,70,80],
         /* 中文反查上限：默认 4、最少 2、最多 10（用户 2026-12-31 指定：上限改回 10）；值即所见 */
         chineseRange: [2, 4, 6, 8, 10],
-        /* NexusBox 弹窗：上限选择 */
-        pickIf: false,
-        pickShow: false,
-        pickKind: '',
-        pickTitle: '',
-        pickItems: [],
-        pickH: 260,
-        pickListH: 160,
-        pickLeft: 14,
-        pickTop: 80,
+        /* 上限调整：picker-view 子页面状态 */
+        defaultIndex: 0,
+        selectProcessName: "",
         /* NexusBox 确定框：清除历史确认 */
         confirmIf: false,
         confirmShow: false,
@@ -72,7 +67,6 @@ export default {
         devui.attach(this, function (sz) {
             that.confirmLeft = Math.round((sz.screenWidth - 340) / 2);
             that.confirmTop = Math.round((sz.screenHeight - 150) / 2) - 10;
-            that.pickLeft = Math.round((sz.screenWidth - 400) / 2);
         });
         this.getBoolean("AutoSearch", "1");
         this.getBoolean("ExtDict", "1");
@@ -141,11 +135,11 @@ export default {
         this.rotation(_ref.list, true);
     },
     onHide() {
-        crown.offAll(this, ['list', 'settings']);
+        crown.offAll(this, ['list', 'settings', 'chineseCount', 'historyCount']);
     },
     onDestroy() {
         devui.destroy(this);
-        crown.offAll(this, ['list', 'settings']);
+        crown.offAll(this, ['list', 'settings', 'chineseCount', 'historyCount']);
     },
     handleBack() {
         /* 双绑（on:click + grab:click）会冒泡两次，80ms 去重 */
@@ -229,50 +223,61 @@ export default {
             this.rotation(_ref.settings, true);
         }, 50);
     },
-    openPick(kind) {
-        var range = (kind === 'chineseCount') ? this.chineseRange : this.historyRange;
-        var cur = (kind === 'chineseCount') ? this.chineseCount : this.historyCount;
-        var items = [];
-        for (var i = 0; i < range.length; i++) {
-            var on = (range[i] === cur);
-            items.push({ label: range[i] + ' 条', value: range[i], color: on ? '#3895FF' : '#d9d9d9' });
-        }
-        this.pickKind = kind;
-        this.pickTitle = (kind === 'chineseCount') ? '中文搜索上限' : '历史记录上限';
-        this.pickItems = items;
-        var screenH = Number(this.uiSizes.screenHeight) || 480;
-        var cap = Math.min(4 * 74, screenH - 190);
-        this.pickListH = Math.max(74, Math.min(items.length * 74, cap));
-        this.pickH = 100 + this.pickListH;
-        this.pickTop = Math.max(12, Math.round((screenH - this.pickH) / 2));
-        this.pickIf = true;
-        this.pickShow = true;
+    /* 上限调整：进入独立子页面，picker-view 选择 + 确定 */
+    switchCount(value) {
         this.rotation(_ref.list, false);
+        this.isShow.Main = false;
+        /* ★ 原来 `range` 是没声明的隐式全局，现在挂实例上，避免确认时取到旧值 */
+        if (value === "historyCount") {
+            this._range = this.historyRange;
+        } else if (value === "chineseCount") {
+            this._range = this.chineseRange;
+        } else {
+            this._range = this.historyRange;
+        }
+        var idx = this._range.indexOf(this[value]);
+        if (idx < 0) { idx = 0; }
+        this.defaultIndex = idx;
+        this.selectProcessName = value;
+        setTimeout(() => {
+            this.isShow[value] = true;
+            this.rotation(value, true);
+        }, 50);
     },
-    closePick() {
-        this.pickShow = false;
-        var that = this;
-        setTimeout(function () {
-            if (!that.pickShow) { that.pickIf = false; }
-        }, 300);
-        this.rotation(_ref.list, true);
+    selectChange(data) {
+        this.defaultIndex = data.newSelected;
     },
-    onPickItem(idx) {
-        var it = this.pickItems[idx];
-        if (!it) { return; }
-        /* 冒泡去重 80ms */
+    confirmSelect() {
+        /* div 与 text 双绑同一 handler ⇒ 冒泡会触发两次，80ms 去重 */
         var now = (new Date()).getTime();
-        if (this._lastPick && now - this._lastPick < 80) { return; }
-        this._lastPick = now;
-        var kind = this.pickKind;
-        this[kind] = it.value;
+        if (this._lastConfirm && now - this._lastConfirm < 80) { return; }
+        this._lastConfirm = now;
+        if (!this._range) { this._range = this.historyRange; }
+        var idx = this.defaultIndex;
+        if (!(idx >= 0) || idx >= this._range.length) { idx = 0; }
+        this[this.selectProcessName] = this._range[idx];
         storage.set({
-            key: kind,
-            value: String(it.value)
+            key: this.selectProcessName,
+            value: String(this[this.selectProcessName])
         });
-        this.closePick();
-        if (kind === 'historyCount') {
+        this.rotation(this.selectProcessName, false);
+        if (this.selectProcessName == "historyCount") {
             this.trimHistory();
+        }
+        this.isShow[this.selectProcessName] = false;
+        setTimeout(() => {
+            this.isShow.Main = true
+            this.rotation(_ref.list, true);
+        }, 50);
+    },
+    countSwipe(e) {
+        if (e.direction == 'right' && (!e.distance || e.distance >= 80)) {
+            this.rotation(this.selectProcessName, false);
+            this.isShow[this.selectProcessName] = false;
+            setTimeout(() => {
+                this.isShow.Main = true;
+                this.rotation(_ref.list, true);
+            }, 50);
         }
     },
     /* 历史上限调小后把多出来的历史记录删掉 */

@@ -22,7 +22,7 @@
             </div>
         </list-item>
 
-        <list-item class="interactiveCard-wrapper" style="width: 100%;" on:click="openPick('historyCount')">
+        <list-item class="interactiveCard-wrapper" style="width: 100%;" on:click="switchCount('historyCount')">
             <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
                 <div class="interactiveCard-row">
                     <text class="text-30px interactiveCard-rowText">历史记录上限</text>
@@ -31,7 +31,7 @@
             </div>
         </list-item>
 
-        <list-item class="interactiveCard-wrapper" style="width: 100%;" on:click="openPick('chineseCount')">
+        <list-item class="interactiveCard-wrapper" style="width: 100%;" on:click="switchCount('chineseCount')">
             <div class="interactiveCard-base" style="width: {{uiSizes.uiWidth}}px;">
                 <div class="interactiveCard-row">
                     <text class="text-30px interactiveCard-rowText">中文搜索上限</text>
@@ -95,23 +95,32 @@
         <list-item style="width: 0px; height: {{uiSizes.topMargin - 40}}px; background-color: transparent;"></list-item>
     </list>
 
-    <!-- NexusBox 弹窗：上限选择（点击选项即保存） -->
-    <stack class="nx-mask" show="{{ pickShow }}" on:click="closePick"></stack>
-    <div class="nx-alert" show="{{ pickIf }}" style="width: 400px; height: {{ pickH }}px; left: {{ pickLeft }}px; top: {{ pickTop + (pickShow ? 0 : 420) }}px; animation-name: {{ pickShow ? 'nxAlertUp' : 'nxAlertDown' }};">
-        <div class="nx-alert-bar">
-            <text class="nx-alert-title">{{ pickTitle }}</text>
-            <div class="nx-alert-close" on:click="closePick">
-                <image class="nx-alert-close-img" src="/common/keyboard/common/close.png"></image>
+
+    <stack class="container" if="{{ isShow.chineseCount }}" style="width: 100%; height: 100%; background-color: transparent;" on:swipe="countSwipe">
+        <div class="st-pick-wrap" style="left: {{uiSizes.leftMargin}}px; top: 0px; width: {{uiSizes.uiWidth}}px; height: 100%;">
+            <text class="st-pick-title">设置上限值</text>
+            <text class="st-pick-tips">值越低，性能越好</text>
+            <picker-view class="select-view" ref="chineseCount" type="text" range="{{ chineseRange }}"
+                         selected="{{ defaultIndex }}" on:change="selectChange">
+            </picker-view>
+            <div class="st-ok-btn" on:click="confirmSelect">
+                <text class="st-ok-txt" on:click="confirmSelect">确定</text>
             </div>
         </div>
-        <list class="nx-alert-list" style="width: 100%; height: {{ pickListH }}px;">
-            <list-item class="nx-alert-item" for="{{ pickItems }}" on:click="onPickItem($idx)">
-                <div class="nx-alert-row">
-                    <text class="nx-alert-txt" style="color: {{ $item.color }};">{{ $item.label }}</text>
-                </div>
-            </list-item>
-        </list>
-    </div>
+    </stack>
+
+    <stack class="container" if="{{ isShow.historyCount }}" style="width: 100%; height: 100%; background-color: transparent;" on:swipe="countSwipe">
+        <div class="st-pick-wrap" style="left: {{uiSizes.leftMargin}}px; top: 0px; width: {{uiSizes.uiWidth}}px; height: 100%;">
+            <text class="st-pick-title">设置上限值</text>
+            <text class="st-pick-tips">值越低，性能越好</text>
+            <picker-view class="select-view" ref="historyCount" type="text" range="{{ historyRange }}"
+                         selected="{{ defaultIndex }}" on:change="selectChange">
+            </picker-view>
+            <div class="st-ok-btn" on:click="confirmSelect">
+                <text class="st-ok-txt" on:click="confirmSelect">确定</text>
+            </div>
+        </div>
+    </stack>
 
     <!-- NexusBox 确定框：清除历史确认 -->
     <stack class="nx-mask" show="{{ confirmShow }}" on:click="confirmCancel"></stack>
