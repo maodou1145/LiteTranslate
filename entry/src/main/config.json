@@ -37,9 +37,7 @@
           "pages/search_word/search_word",
           "pages/show_word/show_word",
           "pages/keyboard_circle/keyboard",
-          "pages/keyboard_rect/keyboard",
-          "pages/common_words/common_words",
-          "pages/forms/forms"
+          "pages/keyboard_rect/keyboard"
         ],
         "name": "default"
       }

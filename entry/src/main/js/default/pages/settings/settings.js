@@ -34,7 +34,7 @@ export default {
         AutoSearch: true,
         AlwaysOn: true,
         ScreenOffAlive: true,
-        /* 扩展词库 B（ECDICT 5 万常用词）：主库查不到时自动兜底 */
+        /* 扩展词库 B（ECDICT 高频前 2 万 + 考纲词）：主库查不到时自动兜底 */
         ExtDict: true,
         dictType: 0,
         historyCount: 30,

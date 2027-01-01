@@ -17,11 +17,6 @@
                     <text class="section-text" style="color: #ffffff;">{{ $item.text }}</text>
                 </div>
             </list-item>
-            <list-item class="button-item" style="height: 96px;">
-                <div class="button-item" style="height: 96px;">
-                    <input type="button" class="button" value="联想" grab:click="openForms"></input>
-                </div>
-            </list-item>
             <list-item class="long-text-item" if="{{ searchType === 'b' }}" style="height: {{ inner.longTextHeight + inner.overFlowHeight }}">
                 <div class="long-text-item" style="height: {{ inner.longTextHeight + inner.overFlowHeight }}">
                     <div style="width: 100%;height: 0px;" ref="topBox"></div>

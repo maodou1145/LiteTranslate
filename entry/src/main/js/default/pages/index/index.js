@@ -11,7 +11,6 @@ import crown from '../../common/crown.js';
 var MENUS = [
     { name: '英文查词', icon: '/common/menu/search.png' },
     { name: '中文反查', icon: '/common/menu/search.png' },
-    { name: '常用词', icon: '/common/menu/exam.png' },
     { name: '单词笔记', icon: '/common/menu/wordbook.png' },
     { name: '搜索历史', icon: '/common/menu/history.png' },
     { name: '词典设置', icon: '/common/menu/settings.png' },
@@ -21,7 +20,6 @@ var MENUS = [
 var URIS = [
     'pages/search_word/search_word',
     'pages/search_word/search_word',
-    'pages/common_words/common_words',
     'pages/wordbook/wordbook',
     'pages/history/history',
     'pages/settings/settings',

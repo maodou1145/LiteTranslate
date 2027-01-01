@@ -3,8 +3,11 @@
 > 鸿蒙 Lite Wearable（轻量穿戴，JS FA / API 10）上的**离线英汉词典**。
 > 完全离线、不联网、不收集任何个人信息。
 
-为 466×466 圆屏与 408×480 方屏手表设计：11 个页面，含中英互查、常用词、词形联想、
+为 466×466 圆屏与 408×480 方屏手表设计：9 个页面，含中英互查、
 单词笔记、搜索历史、自定义键盘与原生 `<list>` 主页。
+
+> `tiny-v3.0.1` 分支：在 v3.0.1 基础上移除词形联想与常用词功能，并按 ECDICT 词频前 2 万 + 考纲词精简词库、
+> 保留词形还原（lemma）以保证变形词查词。
 
 ---
 
@@ -12,9 +15,8 @@
 
 | 功能 | 说明 |
 |---|---|
-| 英文查词 | 词典树索引（base94 偏移）+ 词形还原（lemma）+ 词形联想（复数/三单/过去式/过去分词/现在分词/比较级/最高级/形容词/名词派生） |
+| 英文查词 | 词典树索引（base94 偏移）+ 词形还原（lemma） |
 | 中文反查 | 拼音/中文首字前缀索引 → 英文候选 → 查完整词条，候选带释义预览 |
-| 常用词 | 职业 / 月份 / 节日 / 星期 / 季节 / 身体部位 / 家庭成员 / 学科 / 颜色 / 数字 / 国家 11 类共 191 条常用词汇 |
 | 单词笔记 | 自定义收藏夹：新建/重命名/删除收藏夹，长按移除单词，点击进词条详情 |
 | 搜索历史 | 英文/中文搜索记录，可设上限、一键清空 |
 | 词典设置 | 搜索偏好、扩展词库（10.9 万词）、历史/中文上限、屏幕常亮、息屏保活、清除历史等 |
@@ -22,10 +24,10 @@
 | 离线键盘 | 圆屏/方屏两套自绘键盘：中文拼音、小写、大写、符号四面板，按键震动反馈 |
 | 关于 | NexusBox 风格卡片：开发人员、鸣谢、更新日志、开源许可（二维码）、隐私政策 |
 
-### 页面清单（11 页）
+### 页面清单（9 页）
 
-`index`（原生 `<list>` 主页，7 入口） / `search_word`（一体候选搜索） / `show_word`（词条详情） /
-`forms`（词形联想列表） / `common_words`（常用词分类） / `wordbook`（笔记） / `history`（历史） / `settings`（设置） / `about`（关于） /
+`index`（原生 `<list>` 主页，6 入口） / `search_word`（一体候选搜索） / `show_word`（词条详情） /
+`wordbook`（笔记） / `history`（历史） / `settings`（设置） / `about`（关于） /
 `keyboard_rect` / `keyboard_circle`（方/圆屏键盘）
 
 ---
@@ -37,11 +39,9 @@
 | 目录 | 内容 | 规模 |
 |---|---|---|
 | `dictv5/en` | 高考 A 库（带出处例句） | 约 1.1 万词 |
-| `dictv5/en_b` | ECDICT 常用词 + 短语（补词性/音标/例句） | 约 10.9 万词 |
-| `dictv5/cn` | 中文反查前缀索引 | 约 9.4 万前缀键 |
-| `lemma/b0..b255.txt` | 词形还原桶（变形 → 原形） | 约 3.2 万条 |
-| `word_forms/b0..b1023.txt` | 词形联想桶（原形 → 词形变化 + 名词→形容词、动词→名词派生） | 约 4.4 万条 |
-| `common_words/<id>.txt` | 常用词分类词汇（word\|中文，11 类） | 191 条 |
+| `dictv5/en_b` | ECDICT 高频前 2 万 + 8 类考纲词（不含无词频短语） | 19413 条 |
+| `dictv5/cn` | 中文反查前缀索引（仅基于 A 库 + 精简 en_b） | 约 2.71 MB |
+| `lemma/b0..b255.txt` | 词形还原桶（变形 → 原形，仅保留词库内原形） | 21422 条 |
 | `pinyinDictV5_20260416` | 键盘拼音词典 | — |
 
 ### 词典格式（V5）
@@ -59,7 +59,7 @@
 | `gen_exam_vocab.py` | en_b 扩充（只加不减）、补词性/音标/例句、lemma |
 | `gen_dict_cn.py` | 生成中文反查库 `dictv5/cn` |
 | `gen_examples.py` | 三源例句抽取（open-learner-dict / KyleBing / BNC_COCA） |
-| `gen_word_forms.py` | 生成词形联想库 `word_forms` |
+| `gen_dict_tiny.py` | tiny 分支精简词库：重建 en_b / cn 并裁剪 lemma |
 | `test_dict_v5.py` | 词典树读写自检 |
 
 ---
@@ -94,20 +94,20 @@ node <hap-sign-utils>/sign-app-to-hap.js <in.app> <debug.p7b> <out.hap>
 
 ```
 entry/src/main/
-├── config.json                 # 应用配置（11 页面、权限仅 VIBRATE）
+├── config.json                 # 应用配置（9 页面、权限仅 VIBRATE）
 ├── resources/
 │   ├── base/media/             # 应用图标 icon.png / icon_small.png
 │   └── rawfile/                # 离线词库（见上表）
 └── js/default/
     ├── app.js
     ├── common/                 # 公共模块（按页面内联）
-    │   ├── dictv5.js           # 词典树读取 / 查找 / lemma / 词形联想
+    │   ├── dictv5.js           # 词典树读取 / 查找 / lemma
     │   ├── router.js           # 页面栈与参数通道
     │   ├── crown.js            # 表冠滚动
     │   ├── devui.js            # 设备尺寸 uiSizes
     │   ├── textlayout.js       # 中英混排测宽
     │   └── keyboard/           # 键盘词典查找
-    └── pages/                  # 11 个页面（hml / css / js）
+    └── pages/                  # 9 个页面（hml / css / js）
 ```
 
 ### Lite Wearable 开发注意点（本项目踩过的坑）

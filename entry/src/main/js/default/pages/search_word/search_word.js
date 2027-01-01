@@ -27,7 +27,6 @@ var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
 var DICT_EN_B_URI = 'internal://app/rawfile/dictv5/en_b';
 var DICT_CN_URI = 'internal://app/rawfile/dictv5/cn';
 var DICT_LEMMA_URI = 'internal://app/rawfile/lemma';
-var DICT_FORMS_URI = 'internal://app/rawfile/word_forms';
 
 var useExtDict = true;
 storage.get({
@@ -404,7 +403,6 @@ export default {
     clearSearchTimers() {
         if (this._searchTimer) { clearTimeout(this._searchTimer); this._searchTimer = null; }
         if (this._v5Timer) { clearTimeout(this._v5Timer); this._v5Timer = null; }
-        if (this._formsTimer) { clearTimeout(this._formsTimer); this._formsTimer = null; }
     },
 
     armCrown() {
@@ -514,8 +512,6 @@ export default {
         this.cnPageText = '1/1';
         this.cnHasPrev = false;
         this.cnHasNext = false;
-        /* 新搜索作废旧搜索的词形联想回调（见 searchEnglishCompleted 的 gen 守卫） */
-        this._formsGen = (this._formsGen || 0) + 1;
         this.applyUiState('loading');
         this.startSpin();
         KeepLight(true);
@@ -644,41 +640,8 @@ export default {
         var pv = cleanPreview(obj.mean, obj.part || '');
         if (!pv && obj.phonetic) { pv = obj.phonetic; }
         var baseItem = { words: obj.words, sub: pv };
-        /* 先出原词，别让 loading 干等联想桶 */
         this.finishResultItems([baseItem]);
         this.recordIntoHistory(obj, function () {});
-
-        /* 联想：词形变化（复数/三单/过去式/过去分词/现在分词/比较级/最高级）
-         * 1.5s 超时兜底；超时/失败/空数组时只保留原词这一项，用 settled 保证只完成一次。
-         * gen：每次 runSearch 自增，旧搜索迟到的联想回调直接丢弃，不覆盖新结果、
-         *      也不误清新搜索的兜底定时器 */
-        var that = this;
-        var gen = this._formsGen || 0;
-        var settled = false;
-        var done = function (forms) {
-            if (settled) { return; }
-            settled = true;
-            if (that._formsGen !== gen) { return; }
-            if (that._formsTimer) { clearTimeout(that._formsTimer); that._formsTimer = null; }
-            if (!that._alive()) { return; }
-            var arr = [baseItem];
-            if (forms && forms.length > 0) {
-                for (var i = 0; i < forms.length && arr.length < 13; i++) {
-                    var f = forms[i];
-                    if (!f || !f.w) { continue; }
-                    arr.push({ words: f.w, sub: f.label || '' });
-                }
-            }
-            that.finishResultItems(arr);
-        };
-        this._formsTimer = setTimeout(function () { done(null); }, 1500);
-        try {
-            dictv5.lookupForms(DICT_FORMS_URI, obj.words, function (forms) {
-                done(forms || []);
-            });
-        } catch (e) {
-            done(null);
-        }
     },
 
     searchEnglishResultNullFunc() {

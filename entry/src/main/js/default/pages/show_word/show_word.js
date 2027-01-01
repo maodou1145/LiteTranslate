@@ -700,33 +700,6 @@ export default {
      *   改成真正的「重新查询」= 回到螃蟹键盘重新输入。
      *   ⚠️ 必须把 allowNewline:false 和 from 一起带上，否则键盘重建后搜索键会变换行键。*/
     /* 本地查词结果页：回到键盘继续查下一个词（按来源方向：中文反查→中文键盘，英文查词→英文键盘）*/
-    /* 单词详情页「联想」：跳独立列表页，一次列出全部词形，不翻页 */
-    openForms() {
-        var word = String(this.dict && this.dict.words || '');
-        if (!word) { return; }
-        this.rotation("main", false, false);
-        var that = this;
-        try {
-            $app.getData(function (d) {
-                d = d || {};
-                d.formsWord = word;
-                /* 记下本详情页参数：从 forms 返回时带回，避免原详情页被联想页里点过的词覆盖 */
-                if (!d.formsBack || !(d.formsBack instanceof Array)) { d.formsBack = []; }
-                d.formsBack.push({
-                    result: that.result,
-                    searchType: that.searchType,
-                    wantType: that.wantType,
-                    moveY: that.moveY,
-                    chineseWord: that.chineseWord
-                });
-                $app.saveData(d);
-            });
-        } catch (e) {}
-        /* ★ 不传 params：common/router.push 的 addAllParams 会整体替换 $app 全局参数，
-         *   一旦传 {word} 就会把 show_word 依赖的 result 冲掉，返回时显示「搜索无结果」。
-         *   单词只存 $app.formsWord，由 forms 页读取；返回时由 forms.goBack 带回 formsBack 快照。*/
-        router.push({ uri: 'pages/forms/forms' });
-    },
     searchAgain() {
         this.rotation("main", false, false);
         var kt = (this.wantType === 'chinese' || this.searchType === 'b' || this.chineseWord) ? 0 : 1;
