@@ -7,6 +7,7 @@ import dictv5 from '../../common/dictv5.js';
 import Device from '@system.device';
 import crown from '../../common/crown.js';
 import wbstore from '../../common/wbstore.js';
+import devui from '../../common/devui.js';
 
 var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
 var DICT_EN_B_URI = 'internal://app/rawfile/dictv5/en_b';
@@ -126,11 +127,13 @@ export default {
         confirmLeft: 34,
         confirmTop: 160,
         width: 408,
-        height: 480
+        height: 480,
+        uiSizes: { screenWidth: 408, screenHeight: 480, uiWidth: 336, uiHeight: 396, topMargin: 42, topPad: 66, leftMargin: 36 },
     },
     onInit() {
         console.log('[LT] 结果页:初始化');
         var that = this;
+        devui.attach(this);
         Device.getInfo({
             success: function (d) {
                 var rect = (d.screenShape === 'rect') || (Number(d.screenHeight) > Number(d.screenWidth));
@@ -200,6 +203,7 @@ export default {
     onDestroy() {
         clearTimeout(toastTimeout);
         this.toast.show = false;
+        devui.destroy(this);
     },
     getDictData() {
         if (this.searchType == "a") {
@@ -802,16 +806,19 @@ export default {
             });
         }
     },
+    multiGoBack() {
+        this.rotation("multi", false, false);
+        common.clean();
+        router.back({
+            params: {
+                moveY: this.moveY,
+                wantType: this.wantType || ''
+            }
+        });
+    },
     multiSwipe(e) {
         if (e.direction == 'right' && (!e.distance || e.distance >= 80)) {
-            this.rotation("multi", false, false);
-            common.clean();
-            router.back({
-                params: {
-                    moveY: this.moveY,
-                    wantType: this.wantType || ''
-                }
-            });
+            this.multiGoBack();
         }
     },
     getTextHeight(text, width, topRef, bottomRef) {

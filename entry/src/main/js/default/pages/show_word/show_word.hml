@@ -59,43 +59,57 @@
     </div>
     <div class="ani-container" show="{{ !isShow.Loading }}" if="{{ !isShow.Multi }}" style="animation-name: {{ (isShow.Main || isShow.Empty) ? 'appearOut' : '' }};"></div>
     <div class="multi-result" if="true" show="{{ isShow.Multi }}" on:swipe="multiSwipe">
-        <list class="multi-list" ref="multi">
-            <list-item class="multi-title-item">
-                <div class="multi-title-item">
-                    <text class="multi-title">{{ chineseWord }}</text>
-                    <text class="multi-title-tips">共{{ inner.chineseTotalCount }}条, 最多{{ inner.chineseCount }}条</text>
+        <list class="multi-list" ref="multi" style="width: 100%; height: 100%; background-color: transparent;">
+            <list-item style="width: 100%; height: {{uiSizes.topPad}}px; background-color: transparent;"></list-item>
+
+            <list-item style="width: 100%; height: 96px; justify-content: center; background-color: transparent;">
+                <stack style="width: {{uiSizes.uiWidth}}px; height: 72px; background-color: transparent;">
+                    <text class="multi-hdr-title">中文反查</text>
+                    <div on:click="multiGoBack" class="multi-back" style="left: {{uiSizes.uiWidth - 72}}px;">
+                        <image style="width: 44px; height: 44px;" src="/common/chevron_left-44px.png"></image>
+                    </div>
+                </stack>
+            </list-item>
+
+            <list-item style="width: 100%; height: 48px; justify-content: center; background-color: transparent;">
+                <text class="multi-sub">{{chineseWord}}</text>
+            </list-item>
+
+            <list-item style="width: 100%; height: 40px; justify-content: center; background-color: transparent;">
+                <text class="multi-tips">共{{ inner.chineseTotalCount }}条 · 最多{{ inner.chineseCount }}条</text>
+            </list-item>
+
+            <list-item class="multi-row" for="{{ inner.multiContent }}" on:click="multiReplace($idx)">
+                <div class="multi-card" style="width: {{uiSizes.uiWidth}}px;">
+                    <text class="multi-card-word">{{ $item.words }}</text>
+                    <text class="multi-card-mean">{{ $item.showMean }}</text>
                 </div>
             </list-item>
-            <list-item class="multi-item" for="{{ inner.multiContent }}"
-                       grab:click="multiReplace($idx)">
-                <div class="multi-item background"
-                     style="background-color: {{ RounderBackgroundValue.background }};
-                             border-radius: {{ RounderBackgroundValue.radius }};">
-                    <text class="multi-word">{{ $item.words }}</text>
-                    <text class="multi-part-mean">{{ $item.showMean }}</text>
-                </div>
+
+            <list-item if="{{ inner.multiContent.length === 0 }}" style="width: 100%; height: 120px; justify-content: center; background-color: transparent;">
+                <text class="multi-empty">暂无结果</text>
             </list-item>
+
             <list-item if="{{ inner.multiShowPager }}" class="multi-pager-item" style="width: 100%;">
-                <div class="multi-pager-row">
-                    <div class="multi-pager-btn" grab:click="multiPrevPage">
+                <div class="multi-pager-row" style="width: {{uiSizes.uiWidth}}px;">
+                    <div class="multi-pager-btn" on:click="multiPrevPage">
                         <text class="multi-pager-txt" style="opacity: {{inner.multiHasPrev ? 1 : 0.35}};">上一页</text>
                     </div>
                     <text class="multi-pager-info">{{ inner.multiPageText }}</text>
-                    <div class="multi-pager-btn" grab:click="multiNextPage">
+                    <div class="multi-pager-btn" on:click="multiNextPage">
                         <text class="multi-pager-txt" style="opacity: {{inner.multiHasNext ? 1 : 0.35}};">下一页</text>
                     </div>
                 </div>
             </list-item>
-            <list-item class="multi-item" style="width: 100%;" @click="chineseSearchAgain">
-                <div class="multi-item background"
-                     style="flex-direction: row; margin-left: 0px;
-                             background-color: {{ RounderBackgroundValue.background }};
-                             border-radius: {{ RounderBackgroundValue.radius }};">
-                    <text class="multi-word" style="width: 80%;">继续查词</text>
-                    <image class="right" src="/common/right.png" style="margin-top: 8px;"></image>
+
+            <list-item class="multi-row" on:click="chineseSearchAgain">
+                <div class="multi-card" style="width: {{uiSizes.uiWidth}}px;">
+                    <text class="multi-card-word">继续查词</text>
+                    <image class="multi-action-icon" src="/common/chevron_right-30px-translucent.png"></image>
                 </div>
             </list-item>
-            <list-item class="multi-item" style="height: 80px;"></list-item>
+
+            <list-item style="width: 0px; height: {{uiSizes.topMargin - 12}}px; background-color: transparent;"></list-item>
         </list>
     </div>
 <!--提示框-->
