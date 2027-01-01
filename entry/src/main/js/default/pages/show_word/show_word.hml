@@ -99,7 +99,7 @@
         </list>
     </div>
 <!--提示框-->
-    <div class="toast-container" show="{{ toast.show }}" style="width: {{ toast.width }} px; left: {{ toast.left }} px;">
+    <div class="toast-container" show="{{ toast.show }}" style="width: {{ toast.width }} px; left: {{ toast.left }} px; top: {{ toast.top }} px;">
         <text>{{ toast.text }}</text>
     </div>
 

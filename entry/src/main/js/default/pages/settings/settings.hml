@@ -124,7 +124,7 @@
         </div>
     </div>
 
-    <div class="toast-container" if="{{ toast.show }}" style="width: {{ toast.width }}px; left: {{ toast.left }}px;">
+    <div class="toast-container" if="{{ toast.show }}" style="width: {{ toast.width }}px; left: {{ toast.left }}px; top: {{ toast.top }}px;">
         <text>{{ toast.text }}</text>
     </div>
 

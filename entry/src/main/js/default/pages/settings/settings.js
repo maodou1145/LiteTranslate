@@ -43,6 +43,7 @@ export default {
             show: false,
             width: 0,
             left: 0,
+            top: 350,
             text: ""
         },
         historyRange: [10,20,30,40,50,60,70,80],
@@ -328,7 +329,9 @@ export default {
         clearTimeout(toastTimeout);
         this.toast.text = text;
         this.toast.width = width;
-        this.toast.left = (466 - this.toast.width) / 2;
+        /* 按实际屏宽居中（原来写死 466，方屏上偏右）；贴屏幕底部显示 */
+        this.toast.left = Math.round((Number(this.uiSizes.screenWidth) - this.toast.width) / 2);
+        this.toast.top = Math.max(0, Number(this.uiSizes.screenHeight) - 130);
         this.toast.show = true;
         toastTimeout = setTimeout(() => {
             this.toast.show = false;

@@ -98,6 +98,7 @@ export default {
             show: false,
             width: 0,
             left: 0,
+            top: 350,
             text: ""
         },
         result: null,
@@ -919,7 +920,9 @@ export default {
         clearTimeout(toastTimeout);
         this.toast.text = text;
         this.toast.width = width === "auto" ? this.getTextWidth(text) + 70 : width;
-        this.toast.left = (466 - this.toast.width) / 2;
+        /* 按实际屏宽居中（原来写死 466，方屏 408 上整体偏右 29px）；贴屏幕底部显示 */
+        this.toast.left = Math.round((Number(this.width) - this.toast.width) / 2);
+        this.toast.top = Math.max(0, Number(this.height) - 130);
         this.toast.show = true;
         toastTimeout = setTimeout(() => {
             this.toast.show = false;
