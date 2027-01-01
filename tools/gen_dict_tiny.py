@@ -8,18 +8,16 @@ gen_dict_tiny.py —— tiny-v3.0.1 精简词库生成器。
      （zk/gk/cet4/cet6/ky/ielts/toefl/gre），排除 A 库已覆盖键；
      不收任何无词频短语（冷门长尾与短语全部删除）。
   2. cn：中文反查索引只基于「A 库 + 精简后的 en_b」重建，避免候选指向已删词条。
-  3. lemma：只保留原形仍存在于 A 库 ∪ 精简 en_b 的映射行，按桶 <4096B 不变。
+  3. tiny 分支不含词形还原（lemma 已删除），只查精确词条。
 
 输出：
   entry/src/main/resources/rawfile/dictv5/en_b/
   entry/src/main/resources/rawfile/dictv5/cn/
-  entry/src/main/resources/rawfile/lemma/b0..b255.txt
 
 用法： python tools/gen_dict_tiny.py [--max 20000] [--zip H:/下载/ECDICT-master.zip]
 """
 import argparse
 import collections
-import io
 import os
 import sys
 
@@ -34,7 +32,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, 'entry', 'src', 'main', 'resources', 'rawfile')
 ENB = os.path.join(RAW, 'dictv5', 'en_b')
 CN = os.path.join(RAW, 'dictv5', 'cn')
-LEMMA = os.path.join(RAW, 'lemma')
 A_BIN = os.path.join(ROOT, 'tools', 'dictsrc_gaokao', 'dic_a.bin')
 DEFAULT_ZIP = r'H:\下载\ECDICT-master.zip'
 
@@ -151,39 +148,6 @@ def build_cn(sel, rank_map):
     return values
 
 
-def trim_lemma(valid_roots):
-    if not os.path.isdir(LEMMA):
-        return
-    kept = dropped = 0
-    max_size = 0
-    for fn in sorted(os.listdir(LEMMA)):
-        if not (fn.startswith('b') and fn.endswith('.txt')):
-            continue
-        p = os.path.join(LEMMA, fn)
-        with io.open(p, 'r', encoding='utf-8') as f:
-            lines = f.read().split('\n')
-        out = []
-        for ln in lines:
-            ln = ln.rstrip('\r')
-            if not ln:
-                continue
-            eq = ln.find('=')
-            if eq <= 0:
-                continue
-            root = normalize_key(key_clean(ln[eq + 1:]))
-            if root in valid_roots:
-                out.append(ln)
-                kept += 1
-            else:
-                dropped += 1
-        data = '\n'.join(out) + ('\n' if out else '')
-        assert len(data.encode('utf-8')) < 4096, '%s 桶超限' % fn
-        max_size = max(max_size, len(data.encode('utf-8')))
-        with io.open(p, 'w', encoding='utf-8', newline='') as f:
-            f.write(data)
-    print('lemma 裁剪：保留 %d 条 / 删除 %d 条，最大桶 %dB' % (kept, dropped, max_size))
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--max', type=int, default=20000)
@@ -195,8 +159,6 @@ def main():
     a_keys = load_a_keys()
     pairs, sel, rank_map = build_en_b(args.zip, args.max, a_keys)
     build_cn(sel, rank_map)
-    valid_roots = set(a_keys) | set(pairs.keys())
-    trim_lemma(valid_roots)
     return 0
 
 

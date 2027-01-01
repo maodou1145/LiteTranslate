@@ -279,60 +279,9 @@ export function lookupCn(baseDir, q, then) {
     lookup(baseDir, head + s, then);
 }
 
-/* ---------------- 2026-12-26 考纲扩充：词形还原（lemma 哈希桶） ---------------- */
-
-function lemmaBucketOf(nk) {
-    var h = 0;
-    for (var i = 0; i < nk.length; i++) {
-        h = (h * 31 + nk.charCodeAt(i)) & 255;
-    }
-    return h;
-}
-
-/* 查变形词对应的原形（rawfile/lemma/b0..b255.txt，每桶 <4096B 一次读全），回调 cb(原形或'') */
-export function lookupLemma(baseLemmaDir, word, cb) {
-    var nk = normalizeKey(word);
-    if (!baseLemmaDir || !nk) { cb(''); return; }
-    var uri = baseLemmaDir + '/b' + lemmaBucketOf(nk) + '.txt';
-    var settled = false;
-    var tmr = null;
-    var finish = function (w) {
-        if (settled) { return; }
-        settled = true;
-        if (tmr) { clearTimeout(tmr); tmr = null; }
-        cb(w || '');
-    };
-    var parseText = function (txt) {
-        if (!txt) { return false; }
-        var lines = String(txt).split('\n');
-        for (var i = 0; i < lines.length; i++) {
-            var ln = lines[i];
-            if (ln.length > nk.length && ln.charAt(nk.length) === '=' &&
-                ln.substring(0, nk.length) === nk) {
-                finish(ln.substring(nk.length + 1));
-                return true;
-            }
-        }
-        return false;
-    };
-    tmr = setTimeout(function () { finish(''); }, 2500);
-    readOnce(uri, 0, CHUNK, function (t) {
-        if (settled) { return; }
-        if (t && parseText(t)) { return; }
-        if (t) { finish(''); return; }
-        /* 首块失败时降级裸读一次 */
-        readOnce(uri, null, null, function (t2) {
-            if (settled) { return; }
-            if (t2 && parseText(t2)) { return; }
-            finish('');
-        });
-    });
-}
-
-/* 英文精确查词 + 变形还原回退（回调原始 V5 value 字符串或 null）：
- * 顺序：en 精确 -> en_b 精确(allowExt 时) -> lemma 找原形 -> 原形的 en -> en_b
- * 只处理「本身没有精确词条」的变形（如 went->go），不会把已有词条的词强行改写。*/
-export function lookupEnRaw(baseEn, baseEnB, baseLemma, word, allowExt, then) {
+/* 英文精确查词（回调原始 V5 value 字符串或 null）：
+ * 顺序：en 精确 -> en_b 精确(allowExt 时)；tiny 分支不含词形还原，仅查精确词条。*/
+export function lookupEnRaw(baseEn, baseEnB, word, allowExt, then) {
     var settled = false;
     var tmr = null;
     var finish = function (val) {
@@ -343,28 +292,13 @@ export function lookupEnRaw(baseEn, baseEnB, baseLemma, word, allowExt, then) {
     };
     tmr = setTimeout(function () { finish(null); }, 11000);
 
-    var lookupExactB = function (w, onMiss) {
-        if (!allowExt || !baseEnB) { onMiss(); return; }
-        lookup(baseEnB, w, function (m, k, v) {
-            if (m && v) { finish(v); } else { onMiss(); }
-        });
-    };
-    var tryLemma = function () {
-        if (!baseLemma) { finish(null); return; }
-        lookupLemma(baseLemma, word, function (baseW) {
-            if (settled) { return; }
-            var bwKey = normalizeKey(baseW);
-            if (!baseW || !bwKey || bwKey === normalizeKey(word)) { finish(null); return; }
-            lookup(baseEn, bwKey, function (m3, k3, v3) {
-                if (m3 && v3) { finish(v3); }
-                else { lookupExactB(bwKey, function () { finish(null); }); }
-            });
-        });
-    };
     try {
         lookup(baseEn, word, function (m, k, v) {
-            if (m && v) { finish(v); }
-            else { lookupExactB(word, tryLemma); }
+            if (m && v) { finish(v); return; }
+            if (!allowExt || !baseEnB) { finish(null); return; }
+            lookup(baseEnB, word, function (m2, k2, v2) {
+                finish((m2 && v2) ? v2 : null);
+            });
         });
     } catch (e) {
         finish(null);
@@ -372,8 +306,8 @@ export function lookupEnRaw(baseEn, baseEnB, baseLemma, word, allowExt, then) {
 }
 
 /* 同上，直接返回 parseEntry 后的对象（cb(objOrNull)） */
-export function lookupEnObj(baseEn, baseEnB, baseLemma, word, allowExt, then) {
-    lookupEnRaw(baseEn, baseEnB, baseLemma, word, allowExt, function (val) {
+export function lookupEnObj(baseEn, baseEnB, word, allowExt, then) {
+    lookupEnRaw(baseEn, baseEnB, word, allowExt, function (val) {
         if (!val) { then(null); return; }
         var obj = parseEntry(val);
         then(obj);
@@ -404,7 +338,6 @@ export default {
     lookupCn: lookupCn,
     normalizeKey: normalizeKey,
     parseEntry: parseEntry,
-    lookupLemma: lookupLemma,
     lookupEnRaw: lookupEnRaw,
     lookupEnObj: lookupEnObj,
     readFileSlice: readFileSlice,

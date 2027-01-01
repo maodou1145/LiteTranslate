@@ -3,8 +3,8 @@
 """
 simulate_tiny.py —— tiny-v3.0.1 离线 E2E 模拟（不构建、不依赖真机）。
 
-模拟：页面注册与首页入口点击 -> 英文查词(A/B/lemma) -> 中文反查候选一致性
-      -> 4096B 读块限制 -> 联想/常用词残留引用检查。
+模拟：页面注册与首页入口点击 -> 英文查词(A/B 精确) -> 中文反查候选一致性
+      -> 4096B 读块限制 -> 联想/常用词/lemma 残留引用检查。
 
 用法： python tools/simulate_tiny.py
 """
@@ -24,7 +24,6 @@ RAW = os.path.join(MAIN, 'resources', 'rawfile')
 EN = os.path.join(RAW, 'dictv5', 'en')
 ENB = os.path.join(RAW, 'dictv5', 'en_b')
 CN = os.path.join(RAW, 'dictv5', 'cn')
-LEMMA = os.path.join(RAW, 'lemma')
 
 ok = fail = 0
 
@@ -70,7 +69,7 @@ def main():
         check(os.path.isfile(os.path.join(JS, 'common', rel.split('/common/')[-1])),
               '菜单图标', rel)
 
-    print('== 3. 英文查词模拟（A 库 -> B 库 -> lemma）==')
+    print('== 3. 英文查词模拟（A 库 -> B 库精确）==')
     for w in ['apple', 'book', 'study', 'zebra', 'X-ray', 'due to']:
         k, v = lookup(EN, w)
         check(v is not None and v.startswith('A|'), 'A 库精确', w)
@@ -80,22 +79,6 @@ def main():
     for w in ['xylylene', 'zecchino', 'zygomorphic', 'abracadabra']:
         k, v = lookup_any(w)
         check(not (k == normalize(w) and v is not None), '冷门词已剔除', w)
-    for w in ['walked', 'studies', 'bigger']:
-        _, v = lookup_any(w)
-        # 走 lemma 桶：变形 -> 原形 -> 查完整词条
-        h = 0
-        nk = normalize(w)
-        for c in nk:
-            h = (h * 31 + ord(c)) & 255
-        lp = os.path.join(LEMMA, 'b%d.txt' % h)
-        root = ''
-        if os.path.isfile(lp):
-            for ln in io.open(lp, encoding='utf-8').read().split('\n'):
-                if ln.startswith(nk + '='):
-                    root = ln.split('=', 1)[1]
-                    break
-        _, rv = lookup_any(root) if root else (None, None)
-        check(v is not None or rv is not None, 'lemma 还原查词', '%s -> %s' % (w, root or '(无)'))
 
     print('== 4. 中文反查候选一致性（无悬空英文词）==')
     dangling = []
@@ -111,12 +94,6 @@ def main():
     check(not dangling, '中文候选无悬空', '%d 个候选校验，悬空 %d' % (checked, len(dangling)))
 
     print('== 5. 4096B 单次读块限制 ==')
-    big = []
-    for fn in os.listdir(LEMMA):
-        p = os.path.join(LEMMA, fn)
-        if fn.startswith('b') and fn.endswith('.txt') and os.path.getsize(p) >= 4096:
-            big.append((fn, os.path.getsize(p)))
-    check(not big, 'lemma 整桶 < 4096B', '超限 %d 个' % len(big))
     for name, base in (('en', EN), ('en_b', ENB), ('cn', CN)):
         k0 = os.path.getsize(os.path.join(base, 'key0.dat'))
         check(k0 < 4096, 'V5 key0 < 4096B', '%s=%dB' % (name, k0))
@@ -133,8 +110,45 @@ def main():
                 if pat in txt:
                     hits.append((p, pat))
     check(not hits, '源码无联想/常用词残留', '%d 处' % len(hits))
+    lhits = []
+    for dirpath, _, files in os.walk(JS):
+        for fn in files:
+            if not fn.endswith(('.js', '.hml', '.css')):
+                continue
+            p = os.path.join(dirpath, fn)
+            txt = io.open(p, encoding='utf-8').read()
+            for pat in ('lookupLemma', 'DICT_LEMMA_URI', 'lookupEnRaw(DICT_EN_URI, DICT_EN_B_URI, DICT_LEMMA_URI'):
+                if pat in txt:
+                    lhits.append((p, pat))
+    check(not lhits, '源码无 lemma 残留', '%d 处' % len(lhits))
     check(not os.path.exists(os.path.join(RAW, 'word_forms')), 'word_forms 已删')
     check(not os.path.exists(os.path.join(RAW, 'common_words')), 'common_words 已删')
+    check(not os.path.exists(os.path.join(RAW, 'lemma')), 'lemma 已删')
+
+    print('== 7. CrabKeyboard v2.0.0-patch03 移植与 flash 词库 ==')
+    flash_dir = os.path.join(RAW, 'pinyinDictV5_flash1001')
+    check(os.path.isfile(os.path.join(flash_dir, 'key0.dat')), 'flash 词库已部署')
+    check(not os.path.exists(os.path.join(RAW, 'pinyinDictV5_20260416')), '全量词库已移出')
+    kb = {}
+    for page in ('keyboard_circle', 'keyboard_rect'):
+        base = os.path.join(JS, 'pages', page)
+        js = io.open(os.path.join(base, 'keyboard.js'), encoding='utf-8').read()
+        hml = io.open(os.path.join(base, 'keyboard.hml'), encoding='utf-8').read()
+        kb[page] = js
+        for pat in ("pinyinDictV5_flash1001", 'showPopup', 'moveType', 'cursorSteady',
+                    'LAST_CFG', 'parseAllowTypes', "crown.on(this, 'text')", 'swState',
+                    'Math.ceil(cw*30-1e-6)/30', 'targetPage:\'/pages/search_word/search_word\''):
+            check(pat in js, '键盘定制/新版标记', page.replace('keyboard_', '') + ':' + pat)
+        for pat in ('class="popup"', 'ref="py"', 'ref="shear"'):
+            check(pat in hml, '键盘新版 HML', page.replace('keyboard_', '') + ':' + pat)
+    check('const numOfLists=320/30;' in kb['keyboard_circle'] and
+          'const numOfLists=370/30;' in kb['keyboard_rect'], '圆方屏行宽独立适配')
+    check('(e.globalY-205)/60' in kb['keyboard_circle'] and
+          '(e.globalY-230)/60' in kb['keyboard_rect'], '圆方屏触摸坐标独立适配')
+    check('this.move(466,100)' in kb['keyboard_circle'] and
+          'this.move(408,100)' in kb['keyboard_rect'], '圆方屏键盘切换位移独立适配')
+    lk = io.open(os.path.join(JS, 'common', 'keyboard', 'lookupDictV5.js'), encoding='utf-8').read()
+    check('readWhole' in lk and '4096' in lk, '词典读取器保留 4096 分块修复')
 
     print('\n模拟结果：%d 通过 / %d 失败' % (ok, fail))
     return 0 if fail == 0 else 1

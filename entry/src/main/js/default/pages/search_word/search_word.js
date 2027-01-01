@@ -26,7 +26,6 @@ import devui from '../../common/devui.js';
 var DICT_EN_URI = 'internal://app/rawfile/dictv5/en';
 var DICT_EN_B_URI = 'internal://app/rawfile/dictv5/en_b';
 var DICT_CN_URI = 'internal://app/rawfile/dictv5/cn';
-var DICT_LEMMA_URI = 'internal://app/rawfile/lemma';
 
 var useExtDict = true;
 storage.get({
@@ -620,8 +619,8 @@ export default {
         };
         this._v5Timer = setTimeout(function () { finish(null); }, 12000);
         try {
-            /* en 精确 -> en_b 精确(开关允许时) -> lemma 变形还原到原形再查完整词条 */
-            dictv5.lookupEnRaw(DICT_EN_URI, DICT_EN_B_URI, DICT_LEMMA_URI,
+            /* en 精确 -> en_b 精确(开关允许时) */
+            dictv5.lookupEnRaw(DICT_EN_URI, DICT_EN_B_URI,
                 this.searchWord, useExtDict, function (val) {
                     finish(val || null);
                 });
@@ -941,7 +940,7 @@ export default {
     deleteDir(uri) { file.rmdir({ uri: uri, recursive: true }); }
 }
 
-/* 按英文词查完整词条：A 库 -> B 库 -> lemma 变形还原，6s 超时兜底 */
+/* 按英文词查完整词条：A 库 -> B 库，6s 超时兜底 */
 function lookupFullEntry(word, cb) {
     var settled = false;
     var done = function (obj) {
@@ -950,7 +949,7 @@ function lookupFullEntry(word, cb) {
         cb(obj);
     };
     try {
-        dictv5.lookupEnObj(DICT_EN_URI, DICT_EN_B_URI, DICT_LEMMA_URI, word, useExtDict, function (obj) {
+        dictv5.lookupEnObj(DICT_EN_URI, DICT_EN_B_URI, word, useExtDict, function (obj) {
             done(obj || null);
         });
     } catch (e) { done(null); }

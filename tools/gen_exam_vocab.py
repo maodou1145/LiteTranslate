@@ -12,11 +12,7 @@ gen_exam_vocab.py —— 考纲词库扩充总生成器（2026-12-26）
      - 旧键里 part（词性）为空的，从 ECDICT translation 行首提取词性补上（新版 ECDICT 的 pos 列整列为空）；
      - 旧键里 phonetic（音标）为空的，从 ECDICT phonetic 列补上；已有释义 mean 一律原样不动；
      - 8 类考纲单词（含少量带连字符词）全量保底收录进 en/en_b 联合集合。
-  2. lemma/b0.txt .. b255.txt  【词形还原哈希桶】
-     - 收集「考纲词 ∪ 词频前 5 万原形词」的 exchange 变形（复数 s/过去式 p/过去分词 d/现在分词 i/三单 3/比较级 r/最高级 t）；
-     - 剔除在 en 或扩充后 en_b 里本来就能精确查到的变形键；
-     - 每行 `变形=原形`，按简单哈希分 256 桶，每桶严格 < 4096 B（真机一次 readText 整桶读完）。
-  3. exam_lists/<tag>.txt + <tag>.idx  【8 类考纲词表浏览数据】
+  2. exam_lists/<tag>.txt + <tag>.idx  【8 类考纲词表浏览数据】
      - <tag>.txt：该考纲单单词（按词频升序，无词频的按字母序排后）每行一个词 `word\\n`；
      - <tag>.idx：每 PAGE_SIZE(30) 个词一页，每行 `字节起点,区间字节长度`，翻页时一次 readText 精确读本页。
      - 同时写出 tools/exam_lists_meta.json 记录每类词数（供核对页面静态配置）。
@@ -41,14 +37,12 @@ from gen_dict_v5 import build, emit, clean, normalize_key, key_clean, MAX_KEY_LE
 RAW = os.path.join(ROOT, 'entry', 'src', 'main', 'resources', 'rawfile')
 EN_DIR = os.path.join(RAW, 'dictv5', 'en')
 ENB_DIR = os.path.join(RAW, 'dictv5', 'en_b')
-LEMMA_DIR = os.path.join(RAW, 'lemma')
 EXAM_LIST_DIR = os.path.join(RAW, 'exam_lists')
 
 DEFAULT_ZIP = r'H:\下载\ECDICT-master.zip'
 EXAMPLES_MAP = os.path.join(ROOT, 'tools', 'examples_map.json')
 EXAM_TAGS = ['zk', 'gk', 'cet4', 'cet6', 'ky', 'ielts', 'toefl', 'gre']
 EXAM_TAG_SET = set(EXAM_TAGS)
-LEMMA_BUCKETS = 256
 PAGE_SIZE = 30
 
 SEP_ENTRY = '\x1e'
@@ -246,7 +240,7 @@ def main():
                         if prev is None or rk < prev[2] or (rk == prev[2] and w < prev[1]):
                             exam_tag_words[t][nk] = (sc, w.lower(), rk, row)
 
-            # lemma 原形候选：考纲词 或 词频 rank<=50000 的纯单词
+            # 词形候选原形：考纲词 或 词频 rank<=50000 的纯单词
             if ' ' not in w and (has_tag or rk <= 50000) and len(w) <= MAX_KEY_LEN:
                 sc_b = max(0, (rk if rk < 10 ** 8 else 100000) - (20000 if has_tag else 0))
                 prev_b = bases.get(nk)
@@ -254,7 +248,7 @@ def main():
                 if prev_b is None or sc_b < prev_b[0]:
                     bases[nk] = (sc_b, w.lower(), ex)
 
-    print('ECDICT 行数 %d，最优行索引 %d，考纲条目(含短语) %d，词形还原候选原形 %d'
+    print('ECDICT 行数 %d，最优行索引 %d，考纲条目(含短语) %d，词形候选原形 %d'
           % (total, len(best_row), len(exam_rows), len(bases)))
 
     # 2. 构造新 en_b：保留全部旧键并补 part / phonetic
@@ -363,52 +357,7 @@ def main():
     print('  key0=%d B / 最大节点块 %d B / 最大取值 %d B' % (k0, mb, mv))
     assert k0 < 4096 and mb <= 4096 and mv <= 4096, 'en_b 块/值超出 4096 限制'
 
-    # 3. lemma 词形还原哈希桶（只收最终仍不能精确查到的变形）
-    all_direct = have_all
-    lemma_map = {}   # inflected_nk -> (score, base_word_display)
-    for bnk, (sc_b, bw, ex) in bases.items():
-        for part in ex.split('/'):
-            if ':' not in part:
-                continue
-            k, vals = part.split(':', 1)
-            if k not in ('s', 'p', 'd', 'i', '3', 'r', 't'):
-                continue
-            for v in vals.split(','):
-                v = v.strip().lower()
-                if not v or v == bw or len(v) < 2 or len(v) > MAX_KEY_LEN:
-                    continue
-                if not v.isalpha():
-                    continue
-                ink = normalize_key(key_clean(v))
-                if not ink or ink in all_direct:
-                    continue
-                prev = lemma_map.get(ink)
-                if prev is None or sc_b < prev[0]:
-                    lemma_map[ink] = (sc_b, bw)
-
-    if not os.path.isdir(LEMMA_DIR):
-        os.makedirs(LEMMA_DIR)
-    buckets = [''] * LEMMA_BUCKETS
-    sizes = [0] * LEMMA_BUCKETS
-    # 排序写入保证生成稳定
-    for ink in sorted(lemma_map.keys()):
-        bw = lemma_map[ink][1]
-        h = 0
-        for ch in ink:
-            h = (h * 31 + ord(ch)) & 0xFF
-        line = ink + '=' + bw + '\n'
-        ln = len(line.encode('utf-8'))
-        buckets[h] += line
-        sizes[h] += ln
-    max_bucket = max(sizes)
-    for i in range(LEMMA_BUCKETS):
-        with io.open(os.path.join(LEMMA_DIR, 'b%d.txt' % i), 'w', encoding='utf-8', newline='\n') as fh:
-            fh.write(buckets[i])
-    print('lemma 哈希桶：%d 条变形映射 / %d 桶，总大小 %.0f KB，最大桶 %d B（上限 4096）'
-          % (len(lemma_map), LEMMA_BUCKETS, sum(sizes) / 1024.0, max_bucket))
-    assert max_bucket < 4000, 'lemma 桶超过安全上限：%d' % max_bucket
-
-    # 4. 8 类考纲词表 .txt + .idx
+    # 3. 8 类考纲词表 .txt + .idx
     if not os.path.isdir(EXAM_LIST_DIR):
         os.makedirs(EXAM_LIST_DIR)
     meta = []
